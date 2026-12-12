@@ -1,14 +1,17 @@
 import { info, warn, error, installGlobalHandlers } from './log.js';
-import { initTidal, startLogin, handleRedirect, pastedToQuery, isLoggedIn, loadUser, doLogout, resolveSongs, tidalStart, tidalPause, tidalResume, tidalStop, user } from './tidal.js';
+import { initTidal, startLogin, handleRedirect, pastedToQuery, isLoggedIn, loadUser, doLogout, tidalStart, tidalPause, tidalResume, tidalStop, user } from './tidal.js';
 
 // ===== Game (from throwback-prototype.html; gameplay unchanged, audio routed to TIDAL) =====
-// Temporary hard-coded list (artist, title, release year) until the verified song database exists.
-// TIDAL track IDs are looked up at runtime by search (see src/tidal.js).
+// Songs come from the verified database (data/<category>.json, built by scripts/build.mjs).
+// Fallback stand-in list only for playing without TIDAL (generated tunes).
 const SONGS=[["Elvis Presley","Jailhouse Rock",1957],["Ben E. King","Stand by Me",1961],["The Beatles","Hey Jude",1968],["Omega","Gyöngyhajú lány",1969],["Don McLean","American Pie",1971],["Queen","Bohemian Rhapsody",1975],["ABBA","Dancing Queen",1976],["Fleetwood Mac","Dreams",1977],["Bee Gees","Stayin' Alive",1977],["Gloria Gaynor","I Will Survive",1978],["Survivor","Eye of the Tiger",1982],["Toto","Africa",1982],["Cyndi Lauper","Girls Just Want to Have Fun",1983],["Prince","Purple Rain",1984],["Kate Bush","Running Up That Hill",1985],["Bon Jovi","Livin' on a Prayer",1986],["Madonna","Like a Prayer",1989],["Nirvana","Smells Like Teen Spirit",1991],["Whitney Houston","I Will Always Love You",1992],["Oasis","Wonderwall",1995],["Spice Girls","Wannabe",1996],["Britney Spears","...Baby One More Time",1998],["Eminem","Lose Yourself",2002],["Beyoncé","Crazy in Love",2003],["Rihanna","Umbrella",2007],["Adele","Rolling in the Deep",2010],["Daft Punk","Get Lucky",2013],["Pharrell Williams","Happy",2013],["Avicii","Wake Me Up",2013],["The Weeknd","Blinding Lights",2019]];
 const MAX_PER_YEAR=2;
 // Rule: one game's deck (starting cards included) holds at most MAX_PER_YEAR songs per year.
 const capYears=list=>{const n={};return list.filter(s=>(n[s.y]=(n[s.y]||0)+1)<=MAX_PER_YEAR)};
-let tidalSongs=[],resolving=false,startSec=30,kind=null;
+let tidalSongs=[],resolving=false,startSec=-1,kind=null,dbInfo='';
+const BANDS={easy:['easy'],normal:['easy','normal'],hard:['easy','normal','hard']};
+const OBS_KEY='throwback.obscure';
+const obscure=()=>JSON.parse(localStorage.getItem(OBS_KEY)||'[]');
 const THEMES=['midnight','walnut','casino','lounge','stone','picnic','study','beach','cabin','workshop','tatami','diner','deco','frost','pub'];
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -91,6 +94,7 @@ function layoutAll(){
   place($('#bankl'),bankP.x,bankP.y+bd/2+14);
   place($('#menu'),binP.x,binP.y+ch*.725+52);
   place($('#peek'),binP.x,binP.y+ch*.725+100);
+  place($('#obsc'),binP.x,binP.y-ch*.725-40);
   placeLabels();placeHints();
   tokens.forEach(k=>{if(!steal||!steal.toks.includes(k)){k.el.classList.remove('st','st2');place(k.el,k.fx*W,k.fy*H)}});
   if(active&&active.st==='loose')place(active.el,clamp(active.el._x,cw/2,W-cw/2),clamp(active.el._y,ch/2,H-ch/2));
@@ -115,7 +119,7 @@ function hints(){
 function updDeck(){$('#dn').textContent=deck.length;$('#deck').classList.toggle('locked',!!active||!deck.length);peekUpd()}
 function peekUpd(){
   const b=$('#peekbox');if(b.hidden)return;
-  b.textContent=active?`${active.s.a} – ${active.s.t} (${active.s.y})`:'No card in play';
+  b.textContent=active?`${active.s.a} – ${active.s.t} (${active.s.y})${active.s.band?` · ${active.s.band} ${active.s.score}`:''}`:'No card in play';
   place(b,binP.x,binP.y+ch*.725+142);
 }
 
@@ -301,10 +305,10 @@ function start(keep){
   stop();T.querySelectorAll('.card,.tok').forEach(e=>e.remove());
   const th=$('#th').value;if(!keep)T.dataset.theme=th==='random'?THEMES[Math.floor(Math.random()*THEMES.length)]:th;
   target=+$('#tg').value;clip=+$('#cl').value;startSec=+$('#ss').value;dev=$('#dev').checked;
-  $('#peek').hidden=!dev;$('#peekbox').hidden=true;
-  const pool=mine.length>=6?mine:tidalSongs.length>=6?tidalSongs:SONGS.map(([a,t,y],i)=>({a,t,y,seed:i+1}));
+  $('#peek').hidden=!dev;$('#obsc').hidden=!dev;$('#peekbox').hidden=true;
+  const pool=mine.length>=6?mine:user?tidalSongs.filter(s=>BANDS[$('#diff').value].includes(s.band)):SONGS.map(([a,t,y],i)=>({a,t,y,seed:i+1}));
   deck=capYears(shuffle(pool.map(s=>({...s}))));
-  info('Deck built',{source:mine.length>=6?'MP3':tidalSongs.length>=6?'TIDAL':'stand-in tunes',cards:deck.length,from:pool.length,maxPerYear:MAX_PER_YEAR});
+  info('Deck built',{source:mine.length>=6?'MP3':user?`TIDAL ${$('#cat').value} ${$('#diff').value}`:'stand-in tunes',cards:deck.length,from:pool.length,maxPerYear:MAX_PER_YEAR});
   bin=[];tokens=[];active=null;hover=null;steal=null;
   teams=[0,1].map(i=>({name:$('#n'+i).value.trim()||'Team '+(i+1),cards:[]}));
   L();T.classList.add('still');
@@ -320,6 +324,14 @@ $('#go').onclick=()=>start(false);$('#again').onclick=()=>start(true);
 $('#back').onclick=()=>{$('#win').hidden=true;showMenu()};
 $('#menu').onclick=()=>{stop();showMenu()};
 $('#peek').onclick=()=>{const b=$('#peekbox');b.hidden=!b.hidden;peekUpd()};
+// Developer mode: mark the card in play as too obscure (collected for the blocklist)
+$('#obsc').onclick=()=>{
+  if(!active)return setHint('No card in play','Mark a card while it is out of the deck');
+  const s=active.s,list=obscure();
+  if(!list.some(x=>x.tid===s.tid&&x.t===s.t))list.push({cat:$('#cat').value,a:s.a,t:s.t,y:s.y,tid:s.tid??null,wiki:s.wiki??null});
+  localStorage.setItem(OBS_KEY,JSON.stringify(list));
+  setHint('Marked as too obscure',`${list.length} in the list (Menu → Developer)`);info('Too obscure:',s.a,'-',s.t);
+};
 $('#fs').onclick=()=>{try{const d=document.documentElement,f=d.requestFullscreen||d.webkitRequestFullscreen;const p=f&&f.call(d);if(p&&p.catch)p.catch(()=>{})}catch(e){}};
 addEventListener('resize',()=>{if(!teams.length)return;L();T.classList.add('still');layoutAll();score();peekUpd();T.offsetWidth;T.classList.remove('still')});
 
@@ -343,12 +355,12 @@ function play(){
   if(a.s.src){
     kind='mp3';
     audio=new Audio(a.s.src);
-    audio.addEventListener('loadedmetadata',()=>{const d=audio?.duration;if(audio&&isFinite(d))audio.currentTime=Math.max(0,Math.min(startSec,d-clip))},{once:true});
+    audio.addEventListener('loadedmetadata',()=>{const d=audio?.duration;if(audio&&isFinite(d))audio.currentTime=startSec<0?Math.random()*Math.max(0,d-clip):Math.max(0,Math.min(startSec,d-clip))},{once:true});
     audio.play().catch(()=>{});
   }else if(a.s.tid){
     // TIDAL: the clip timer and ring start only once audio really plays.
     kind='tidal';a.loading=true;a.el.classList.add('paused');
-    tidalStart(a.s.tid,startSec,clip,{
+    tidalStart(a.s.tid,startSec,clip,a.s.st,{
       onPlaying(){if(active!==a||a.au!=='playing'||!a.loading)return;a.loading=false;a.t0=Date.now();a.el.classList.remove('paused');stopT=setTimeout(finish,a.left)},
       onEnded(){if(active===a)finish()},
       onError(){
@@ -419,25 +431,37 @@ function synth(seed){
 // ===== Login screen, menu status, boot =====
 const show=(s,on=true)=>{$(s).hidden=!on};
 function updGo(){
-  const g=$('#go'),blocked=resolving&&mine.length<6;
+  const g=$('#go'),blocked=mine.length<6&&!!user&&(resolving||tidalSongs.length<6);
   g.disabled=blocked;g.style.opacity=blocked?.5:'';
-  if(!blocked)g.textContent='Deal';
+  g.textContent=resolving&&mine.length<6&&user?'Loading songs…':'Deal';
 }
-function showMenu(){show('#login',false);show('#setup');tstat()}
+function showMenu(){show('#login',false);show('#setup');tstat();obsUpd()}
 function tstat(){
   const on=!!user;
   show('#tlogin',!on);show('#tlogout',on);
-  $('#tstat').textContent=!on?'Not logged in: cards use your MP3s or stand-in tunes.'
-    :resolving?`Logged in as ${user.username} (${user.country}). Finding songs on TIDAL…`
-    :`Logged in as ${user.username} (${user.country}). ${tidalSongs.length} of ${SONGS.length} songs found on TIDAL.`;
+  if(!on){$('#tstat').textContent='Not logged in: cards use your MP3s or stand-in tunes.';return}
+  const n=tidalSongs.filter(s=>BANDS[$('#diff').value].includes(s.band)).length;
+  $('#tstat').textContent=`Logged in as ${user.username} (${user.country}). `+(resolving?'Loading song database…':dbInfo||`${n} songs at this difficulty.`);
+  if(!resolving&&!dbInfo)$('#tstat').textContent+=` Deck per game: max 2 per year.`;
 }
 async function findSongs(){
-  resolving=true;updGo();tstat();
-  const list=SONGS.map(([a,t,y],i)=>({a,t,y,seed:i+1}));
+  // Verified songs only: data/<category>.json minus data/blocklist.json
+  const cat=$('#cat').value;resolving=true;dbInfo='';updGo();tstat();
   try{
-    tidalSongs=await resolveSongs(list,(d,n)=>{if(resolving&&mine.length<6)$('#go').textContent=`Finding songs… ${d}/${n}`});
-  }catch(e){error('Song lookup failed',e);tidalSongs=[]}
+    const base=import.meta.env.BASE_URL+'data/',bust='?v='+Date.now();
+    const r=await fetch(base+cat+'.json'+bust);
+    if(!r.ok)throw new Error(r.status===404?'not built yet':'HTTP '+r.status);
+    const db=await r.json();
+    const bl=await fetch(base+'blocklist.json'+bust).then(x=>x.ok?x.json():[]).catch(()=>[]);
+    const blocked=s=>bl.some(b=>(b.tid&&b.tid===s.tid)||(b.wiki&&b.wiki===s.wiki)||(b.a===s.a&&b.t===s.t));
+    tidalSongs=db.songs.filter(s=>s.tid&&!blocked(s)).map((s,i)=>({...s,seed:i+1}));
+    info('Song database',{category:cat,songs:db.songs.length,blocked:db.songs.length-tidalSongs.length,built:db.generated});
+  }catch(e){tidalSongs=[];dbInfo=`The ${$('#cat').selectedOptions[0].text} song database is ${String(e.message).includes('not built')?'not built yet':'unavailable'}.`;warn('Song database:',cat,e.message)}
   resolving=false;updGo();tstat();
+}
+function obsUpd(){
+  const l=obscure();show('#obsbox',l.length>0||$('#dev').checked);
+  $('#obsn').textContent=l.length?`${l.length} marked: `+l.map(s=>`${s.a} – ${s.t} (${s.y})`).join('; '):'No songs marked yet. In a game, tap "Too obscure" while a card is in play.';
 }
 function loginScreen(msg){
   show('#setup',false);show('#login');show('#lmain');show('#handoff',false);
@@ -449,6 +473,11 @@ async function afterLogin(){
   showMenu();
   findSongs();
 }
+$('#cat').onchange=()=>{if(user)findSongs()};
+$('#diff').onchange=()=>{tstat()};
+$('#dev').addEventListener('change',obsUpd);
+$('#obscopy').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(obscure()));$('#obscopy').textContent='Copied ✓'}catch(e){error('Copy failed',e)}};
+$('#obsclear').onclick=()=>{localStorage.removeItem(OBS_KEY);obsUpd()};
 async function boot(){
   installGlobalHandlers();
   const standalone=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;

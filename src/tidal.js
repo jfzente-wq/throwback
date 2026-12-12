@@ -167,17 +167,26 @@ function wirePlayerEvents() {
 /**
  * Plays track `tid` from `startSec` for the game. The game owns the clip timer; we report
  * onPlaying (audio really started), onEnded (stream ran out) and onError.
+ * startSec < 0 means random: a fresh random start inside what we can stream for every card
+ * (TIDAL gives this app 30 s previews). On a full stream the database start `st` is used as the base.
  * If the stream is a 30 s preview, the start moves earlier so the whole clip fits.
  */
-export async function tidalStart(tid, startSec, clipSec, cb) {
+export async function tidalStart(tid, startSec, clipSec, st, cb) {
   const my = ++gen;
   cur = { ...cb, started: false };
   await resetting;
   if (my !== gen) return;
   stripCrossOrigin();
   const product = { productId: String(tid), productType: 'track', sourceId: 'throwback', sourceType: 'GAME' };
-  const fit = (dur) => Math.max(0, Math.min(startSec, dur - clipSec));
-  let pos = previewLen ? fit(previewLen) : startSec;
+  const rnd = Math.random();
+  const fit = (dur, full) => {
+    const room = Math.max(0, dur - clipSec);
+    if (startSec >= 0) return Math.min(startSec, room);
+    // random: on a full track stay around the database start; on a preview use the whole preview
+    if (full && st != null) return Math.round(Math.min(room, Math.max(0, st - 15 + rnd * 30)));
+    return Math.round(rnd * room * 10) / 10;
+  };
+  let pos = previewLen ? fit(previewLen, false) : startSec >= 0 ? startSec : 0;
   try {
     info('TIDAL load', tid, 'at', pos, 's');
     await Player.load(product, pos);
@@ -185,8 +194,9 @@ export async function tidalStart(tid, startSec, clipSec, cb) {
     const ctx = Player.getPlaybackContext();
     const dur = ctx?.actualDuration || 0;
     if (ctx?.actualAssetPresentation === 'PREVIEW') previewLen = dur;
-    if (dur && Math.abs(fit(dur) - pos) > 0.5) {
-      pos = fit(dur);
+    const full = ctx?.actualAssetPresentation === 'FULL';
+    if (dur && Math.abs(fit(dur, full) - pos) > 0.5) {
+      pos = fit(dur, full);
       info(`Stream is ${Math.round(dur)} s (${ctx.actualAssetPresentation}) → reloading at ${pos} s so the clip fits`);
       await Player.load(product, pos);
       if (my !== gen) return;

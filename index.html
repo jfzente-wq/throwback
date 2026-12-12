@@ -127,6 +127,7 @@ button,select,input{font:inherit}
 </div>
 <button id="menu" class="mbtn abs" type="button">Menu</button>
 <button id="peek" class="mbtn abs" type="button" hidden>Peek</button>
+<button id="obsc" class="mbtn abs" type="button" hidden>Too obscure</button>
 <div id="peekbox" class="abs" hidden></div>
 <section id="win" hidden>
 <div id="wt" class="plq"><b></b><small></small></div>
@@ -161,7 +162,11 @@ button,select,input{font:inherit}
 <label>Top team<input type="text" id="n1" value="Team 2" maxlength="16"></label>
 <label>Cards to win<select id="tg"><option>5</option><option selected>10</option><option>15</option></select></label>
 <label>Clip length<select id="cl"><option value="8">8 seconds</option><option value="15" selected>15 seconds</option><option value="25">25 seconds</option></select></label>
-<label>Clip starts at<select id="ss"><option value="0">0 seconds</option><option value="15">15 seconds</option><option value="30" selected>30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option></select></label>
+<label>Clip starts at<select id="ss"><option value="-1" selected>Random</option><option value="0">0 seconds</option><option value="15">15 seconds</option><option value="30">30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option></select></label>
+</div>
+<div class="two">
+<label>Songs<select id="cat"><option value="global">Global (US Billboard year-end)</option><option value="hungary">Hungary</option></select></label>
+<label>Difficulty<select id="diff"><option value="easy">Easy: top 10 per year</option><option value="normal" selected>Normal: top 25 per year</option><option value="hard">Hard: all songs</option></select></label>
 </div>
 <label>Table<select id="th"><option value="random">Surprise me</option><option value="midnight">Midnight acrylic</option><option value="walnut">Walnut and wooden chips</option><option value="casino">Casino felt and poker chips</option><option value="lounge">Velvet lounge and brass coins</option><option value="stone">Concrete and pebbles</option><option value="picnic">Gingham picnic and bottle caps</option><option value="study">Leather study and wax seals</option><option value="beach">Beach sand and sea glass</option><option value="cabin">Birch cabin and wool felt</option><option value="workshop">Steel workshop and hex nuts</option><option value="tatami">Tatami and lacquer discs</option><option value="diner">Retro diner and nickels</option><option value="deco">Marble deco and pearl</option><option value="frost">Frozen lake and ice cubes</option><option value="pub">Pub bar and pennies</option></select></label>
 <div class="drop" id="tbox">
@@ -175,8 +180,13 @@ button,select,input{font:inherit}
 <input type="file" id="files" accept="audio/*" multiple>
 <small id="fstat"></small>
 </div>
+<div class="drop" id="obsbox" hidden>
+<b>Developer: too obscure</b>
+<small id="obsn"></small>
+<div class="row"><button class="btn" id="obscopy" type="button">Copy list</button><button class="btn" id="obsclear" type="button">Clear</button></div>
+</div>
 <label class="chk"><input type="checkbox" id="dev"> Developer mode: adds a Peek button that shows the card before it's flipped</label>
-<small>Stealing: once a team settles on a spot, the other team can stack two of their own tokens on a different gap in that timeline. Songs come from TIDAL (30 sample songs for now); at least 6 MP3 files override TIDAL; with neither, each card plays a generated stand-in tune. A deck never has more than 2 songs from the same year. TIDAL only gives this app 30-second previews, so the clip start is moved earlier when needed to fit.</small>
+<small>Stealing: once a team settles on a spot, the other team can stack two of their own tokens on a different gap in that timeline. Only verified songs are played (year-end charts, release year checked, matched on TIDAL). A deck never has more than 2 songs from the same year. TIDAL only gives this app 30-second previews; "Random" picks a different start inside the preview for each card.</small>
 <div class="row"><button class="btn" id="fs" type="button">Full screen</button><button class="btn pri" id="go" type="button">Deal</button></div>
 </div>
 </section>
