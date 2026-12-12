@@ -175,27 +175,34 @@ async function loadUser(userId) {
 async function runSearch() {
   $('results').innerHTML = '<li class="muted">Searching…</li>';
   info('Search', SEARCH_QUERY, { countryCode });
-  const s = await api.GET('/searchResults/{id}/relationships/tracks', {
-    params: { path: { id: SEARCH_QUERY }, query: { countryCode, explicitFilter: 'INCLUDE' } },
+  // Current API: GET /searchResults?filter[query]=… returns one searchResults resource
+  // whose "tracks" relationship lists the hits in ranked order.
+  const s = await api.GET('/searchResults', {
+    params: { query: { 'filter[query]': SEARCH_QUERY, countryCode, explicitFilter: 'INCLUDE', include: ['tracks'] } },
   });
   if (s.error) {
     error('Search failed', s.response?.status, s.error);
     $('results').innerHTML = '<li class="err">Search failed (see log)</li>';
     return;
   }
-  const ids = (s.data.data ?? []).slice(0, 3).map((x) => x.id);
+  const result = s.data.data?.[0];
+  let ids = (result?.relationships?.tracks?.data ?? []).map((x) => x.id);
+  if (!ids.length) ids = (s.data.included ?? []).filter((r) => r.type === 'tracks').map((r) => r.id);
+  info('Search result', { searchId: result?.id, trackHits: ids.length });
+  ids = ids.slice(0, 3);
   info('Top track IDs', ids);
   if (!ids.length) { $('results').innerHTML = '<li>No results</li>'; return; }
 
-  const t = await api.GET('/tracks', {
-    params: { query: { 'filter[id]': ids, include: ['albums', 'artists'], countryCode } },
+  const docs = await Promise.all(ids.map((id) => api.GET('/tracks/{id}', {
+    params: { path: { id }, query: { include: ['albums', 'artists'], countryCode } },
+  })));
+  const inc = new Map();
+  const byId = new Map();
+  docs.forEach((t, i) => {
+    if (t.error) return error('Track details failed', ids[i], t.response?.status, t.error);
+    byId.set(t.data.data.id, t.data.data);
+    for (const r of t.data.included ?? []) inc.set(r.type + ':' + r.id, r);
   });
-  if (t.error) {
-    error('Track details failed', t.response?.status, t.error);
-    return;
-  }
-  const inc = new Map((t.data.included ?? []).map((r) => [r.type + ':' + r.id, r]));
-  const byId = new Map(t.data.data.map((r) => [r.id, r]));
   const tracks = ids.map((id) => byId.get(id)).filter(Boolean).map((tr) => {
     const artists = (tr.relationships?.artists?.data ?? []).map((r) => inc.get('artists:' + r.id)?.attributes?.name).filter(Boolean);
     const album = inc.get('albums:' + tr.relationships?.albums?.data?.[0]?.id)?.attributes;
