@@ -9,6 +9,21 @@ table between two teams. Static site on GitHub Pages (Vite), no backend, free on
   `@tidal-music/player` (30 s start, 15 s clip, no restart), on-screen debug log, home-screen web app
   with a Safari→app login hand-off fallback.
 
+## Verified facts about TIDAL (tested on the owner's iPad, Dec 2026)
+- Login: Auth SDK PKCE works in Safari and in the home-screen app (redirect returned into the app;
+  the Safari copy/paste hand-off fallback exists but wasn't needed). Login persists across restarts.
+- Scopes `user.read search.read playback`; account is `developerAccessTier: THIRD_PARTY`.
+- **Previews only**: every track plays as a 29.955 s PREVIEW, `previewReason: FULL_REQUIRES_HIGHER_ACCESS_TIER`.
+  The 30 s start offset is therefore impossible; clips play 0–15 s of the preview. Full tracks would need
+  TIDAL to grant a higher tier.
+- Search: use `GET /searchResults?filter[query]=…&include=tracks` (the old `/searchResults/{query}/…` path
+  now returns 400 INVALID_RESOURCE_ID). Details via `GET /tracks/{id}?include=albums,artists`.
+- **Safari playback bug + workaround**: the player's hidden `<video>` elements get
+  `crossorigin="anonymous"`, but TIDAL's audio CDN (`sp-ad-fa.audio.tidal.com`) sends no CORS headers,
+  so playback silently stalls. Removing the attribute before each `Player.load` fixes it
+  (`stripCrossOrigin()` in `src/main.js`). Re-check this when upgrading `@tidal-music/player`.
+- iPadOS needs no extra user-gesture handling: `Player.play()` after an async `load` worked.
+
 ## Next: the game (not built yet)
 - The game already exists as a **single-file HTML prototype**: two teams facing each other, a center
   deck, timelines with spring physics, double-tap to flip, tokens with ownership and stealing,

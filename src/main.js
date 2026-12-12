@@ -251,7 +251,6 @@ function wirePlayerEvents() {
   $('pauseBtn').onclick = onPauseButton;
   $('beepBtn').onclick = testTone;
   $('searchBtn').onclick = () => { info('User: search again (already-played clips stay locked)'); runSearch(); };
-  $('expBtn').onclick = experiment;
 
   // Media events don't bubble, but they can be captured at document level.
   // This shows what the player's hidden <video> elements are really doing.
@@ -265,68 +264,7 @@ function wirePlayerEvents() {
       if (!(el instanceof HTMLMediaElement) || el.id === 'beep' || el.id === 'exp') return;
       if (quiet.has(type) && ++n > 3) return; // only the first few
       (type === 'error' ? error : info)(`media ${el.id}: ${type}`, mediaState(el));
-      if (type === 'loadedmetadata') inspectManifest(el.currentSrc || el.src);
     }, true);
-  }
-}
-
-// Diagnostics: decode the HLS manifest the player handed to Safari and test-fetch
-// what it points to, to see why no audio data ever buffers.
-const inspected = new Set();
-let lastManifest = null;
-
-// Experiment: play the same manifest in a plain <audio> WITHOUT crossorigin,
-// to test whether the CDN's missing CORS headers are what blocks playback.
-async function experiment() {
-  if (!lastManifest) return warn('Play a track first');
-  if (clip && clip.state !== 'done') await endClip('experiment');
-  const a = $('exp');
-  for (const t of ['loadedmetadata', 'canplay', 'playing', 'waiting', 'stalled', 'error', 'timeupdate']) {
-    a.addEventListener(t, () => (t === 'error' ? error : info)('exp audio: ' + t, mediaState(a)), { once: true });
-  }
-  a.src = lastManifest;
-  try { await a.play(); info('exp audio play() resolved — do you hear music?'); }
-  catch (e) { error('exp audio play() failed', e); }
-  setTimeout(() => { info('exp audio after 5 s', mediaState(a)); a.pause(); }, 5000);
-}
-async function inspectManifest(src) {
-  if (!src.startsWith('data:') || inspected.has(src)) return;
-  inspected.add(src);
-  lastManifest = src;
-  $('expBtn').disabled = false;
-  try {
-    const comma = src.indexOf(',');
-    const meta = src.slice(0, comma);
-    const body = src.slice(comma + 1);
-    const text = meta.endsWith(';base64') ? new TextDecoder().decode(Uint8Array.from(atob(body), (c) => c.charCodeAt(0))) : decodeURIComponent(body);
-    info('Manifest (decoded, ' + text.length + ' chars):\n' + text.slice(0, 1500));
-    await probe(text, src, 0);
-  } catch (e) {
-    error('Manifest inspect failed', e);
-  }
-}
-async function probe(playlist, baseUrl, depth) {
-  const lines = playlist.split('\n').map((l) => l.trim());
-  const keyLine = lines.find((l) => l.startsWith('#EXT-X-KEY') || l.startsWith('#EXT-X-SESSION-KEY'));
-  if (keyLine) info('Encryption line:', keyLine.slice(0, 200));
-  const mapUri = lines.find((l) => l.startsWith('#EXT-X-MAP'))?.match(/URI="([^"]+)"/)?.[1];
-  const first = lines.find((l) => l && !l.startsWith('#'));
-  for (const u of [mapUri, first].filter(Boolean)) {
-    let url;
-    try { url = new URL(u, baseUrl.startsWith('data:') ? undefined : baseUrl).href; }
-    catch { warn('Relative URI inside a data: manifest (Safari cannot resolve it):', u.slice(0, 120)); continue; }
-    try {
-      const r = await fetch(url, { mode: 'cors' });
-      const ct = r.headers.get('content-type') || '';
-      info(`Probe fetch ${r.status} ${ct}`, url.slice(0, 120), 'ACAO=' + r.headers.get('access-control-allow-origin'));
-      if (depth < 1 && (ct.includes('mpegurl') || url.includes('.m3u8'))) {
-        const sub = await r.text();
-        info('Sub-playlist:\n' + sub.slice(0, 1000));
-        await probe(sub, url, depth + 1);
-      }
-    } catch (e) {
-      error('Probe fetch FAILED (likely CORS or network block)', url.slice(0, 120), e);
-    }
   }
 }
 
