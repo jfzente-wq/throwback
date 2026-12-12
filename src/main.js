@@ -250,6 +250,48 @@ function wirePlayerEvents() {
     });
   }
   $('pauseBtn').onclick = onPauseButton;
+  $('beepBtn').onclick = testTone;
+
+  // Media events don't bubble, but they can be captured at document level.
+  // This shows what the player's hidden <video> elements are really doing.
+  const quiet = new Set(['timeupdate', 'progress']);
+  for (const type of ['loadstart', 'loadedmetadata', 'loadeddata', 'canplay', 'canplaythrough', 'play', 'playing',
+    'pause', 'waiting', 'stalled', 'suspend', 'seeking', 'seeked', 'error', 'abort', 'emptied', 'ended',
+    'volumechange', 'timeupdate', 'encrypted', 'webkitneedkey']) {
+    let n = 0;
+    document.addEventListener(type, (e) => {
+      const el = e.target;
+      if (!(el instanceof HTMLMediaElement) || el.id === 'beep') return;
+      if (quiet.has(type) && ++n > 3) return; // only the first few
+      (type === 'error' ? error : info)(`media ${el.id}: ${type}`, mediaState(el));
+    }, true);
+  }
+}
+
+function mediaState(el = Player.getMediaElement()) {
+  if (!el) return 'no media element';
+  const b = el.buffered;
+  const ranges = Array.from({ length: b.length }, (_, i) => `${b.start(i).toFixed(1)}-${b.end(i).toFixed(1)}`).join(',');
+  return {
+    id: el.id, readyState: el.readyState, networkState: el.networkState, paused: el.paused,
+    t: +el.currentTime.toFixed(2), dur: el.duration, muted: el.muted, vol: el.volume, buffered: ranges || 'none',
+    err: el.error ? `${el.error.code} ${el.error.message}` : null, src: (el.currentSrc || el.src || '').slice(0, 40),
+  };
+}
+
+// Plays a short generated tone through a plain <audio>: proves the iPad's sound works at all.
+function testTone() {
+  const rate = 22050, secs = 0.6, n = rate * secs;
+  const buf = new DataView(new ArrayBuffer(44 + n * 2));
+  const w = (o, str) => [...str].forEach((c, i) => buf.setUint8(o + i, c.charCodeAt(0)));
+  w(0, 'RIFF'); buf.setUint32(4, 36 + n * 2, true); w(8, 'WAVEfmt ');
+  buf.setUint32(16, 16, true); buf.setUint16(20, 1, true); buf.setUint16(22, 1, true);
+  buf.setUint32(24, rate, true); buf.setUint32(28, rate * 2, true); buf.setUint16(32, 2, true); buf.setUint16(34, 16, true);
+  w(36, 'data'); buf.setUint32(40, n * 2, true);
+  for (let i = 0; i < n; i++) buf.setInt16(44 + i * 2, Math.sin(i / rate * 2 * Math.PI * 660) * 12000 * Math.min(1, (n - i) / 2000), true);
+  const a = $('beep');
+  a.src = URL.createObjectURL(new Blob([buf], { type: 'audio/wav' }));
+  a.play().then(() => info('Test tone playing — did you hear a beep?')).catch((e) => error('Test tone failed', e));
 }
 
 async function startClip(track, btn) {
@@ -289,8 +331,9 @@ async function tryPlay() {
   try {
     info('Player.play');
     await Player.play();
+    info('Player.play resolved', mediaState());
   } catch (e) {
-    error('Player.play failed', e);
+    (e?.name === 'AbortError' ? info : error)('Player.play ended early', e);
   }
   // iPadOS may block audio that doesn't start directly from a tap; offer a tap.
   setTimeout(() => {
@@ -331,7 +374,12 @@ function onState(state) {
 
 function tick() {
   if (!clip || clip.startPos === null) return;
-  const played = Player.getAssetPosition() - clip.startPos;
+  const pos = Player.getAssetPosition();
+  if (clip.state === 'playing') {
+    clip.ticks = (clip.ticks || 0) + 1;
+    if (clip.ticks % 10 === 0) info('pos', pos.toFixed(2), mediaState()); // every 2 s
+  }
+  const played = pos - clip.startPos;
   setProgress(played / CLIP_LENGTH_S);
   if (played >= CLIP_LENGTH_S) endClip('15 s reached');
 }
@@ -343,7 +391,7 @@ async function onPauseButton() {
     Player.pause();
   } else {
     info('User: play/resume');
-    try { await Player.play(); } catch (e) { error('play failed', e); }
+    try { await Player.play(); } catch (e) { (e?.name === 'AbortError' ? info : error)('play ended early', e); }
   }
 }
 
@@ -352,7 +400,7 @@ async function endClip(reason) {
   const c = clip;
   c.state = 'done';
   clearInterval(c.timer);
-  info('Clip finished:', reason, 'at position', Player.getAssetPosition().toFixed(2));
+  info('Clip finished:', reason, 'at position', Player.getAssetPosition().toFixed(2), mediaState());
   try { Player.pause(); await Player.reset(); } catch (e) { error('stop failed', e); }
   setPauseButton('Clip finished', true);
   $('clipStatus').textContent = `Stopped (${reason}). This clip can't be replayed.`;
