@@ -1,0 +1,382 @@
+import { init, initializeLogin, finalizeLogin, logout, credentialsProvider } from '@tidal-music/auth';
+import { createAPIClient } from '@tidal-music/api';
+import * as Player from '@tidal-music/player';
+import { TIDAL_CLIENT_ID, REDIRECT_URI, SCOPES, SEARCH_QUERY, CLIP_START_S, CLIP_LENGTH_S } from './config.js';
+import { info, warn, error, installGlobalHandlers } from './log.js';
+
+const $ = (id) => document.getElementById(id);
+const show = (id, on = true) => { $(id).hidden = !on; };
+
+const isStandalone = window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
+const CLIENT_ID_KEY = 'throwback.clientId';
+
+let api;
+let countryCode = 'US';
+
+// ---------- boot ----------
+installGlobalHandlers();
+boot().catch((e) => error('Boot failed', e));
+
+async function boot() {
+  $('mode').textContent = isStandalone ? 'Running as home-screen app' : 'Running in a Safari tab';
+  $('queryLabel').textContent = SEARCH_QUERY;
+  info('Boot', { standalone: isStandalone, url: location.href, redirectUri: REDIRECT_URI, ua: navigator.userAgent });
+  info('SDK versions', { player: Player.getPlayerVersion() });
+
+  const clientId = TIDAL_CLIENT_ID || localStorage.getItem(CLIENT_ID_KEY) || '';
+  if (!clientId) {
+    warn('No Client ID configured');
+    show('setup'); show('auth', false);
+    $('saveClientId').onclick = () => {
+      const v = $('clientIdInput').value.trim();
+      if (!v) return;
+      localStorage.setItem(CLIENT_ID_KEY, v);
+      location.reload();
+    };
+    return;
+  }
+  info('Client ID', clientId.slice(0, 4) + '…', TIDAL_CLIENT_ID ? '(built in)' : '(from this device)');
+
+  await init({ clientId, credentialsStorageKey: 'throwback', scopes: SCOPES });
+  info('Auth SDK initialised', { scopes: SCOPES });
+
+  Player.setCredentialsProvider(credentialsProvider);
+  // Same as TIDAL's own player demo: no analytics event batching in this test.
+  Player.setEventSender({ sendEvent() {} });
+  wirePlayerEvents();
+  api = createAPIClient(credentialsProvider);
+
+  wireAuthButtons();
+
+  const params = new URLSearchParams(location.search);
+  if (params.has('code') || params.has('error')) {
+    await handleRedirect(location.search);
+  }
+
+  await refreshLoginState();
+}
+
+// ---------- auth ----------
+function wireAuthButtons() {
+  $('loginBtn').onclick = startLogin;
+  $('useHere').onclick = startLogin;
+  $('logoutBtn').onclick = async () => {
+    info('Logging out');
+    try { await Player.reset(); } catch {}
+    logout();
+    location.replace(import.meta.env.BASE_URL);
+  };
+  $('pasteCode').onclick = async () => {
+    try {
+      const text = await navigator.clipboard.readText();
+      info('Read clipboard', `(${text.length} chars)`);
+      await usePastedCode(text);
+    } catch (e) {
+      error('Clipboard read failed — paste into the text box instead', e);
+    }
+  };
+  $('useCode').onclick = () => usePastedCode($('codeInput').value);
+}
+
+async function startLogin() {
+  try {
+    const url = await initializeLogin({ redirectUri: REDIRECT_URI });
+    info('Redirecting to TIDAL login', url.split('?')[0]);
+    location.assign(url);
+  } catch (e) {
+    error('initializeLogin failed', e);
+  }
+}
+
+async function handleRedirect(query) {
+  const params = new URLSearchParams(query);
+  if (params.has('error')) {
+    error('TIDAL login returned an error', Object.fromEntries(params));
+    history.replaceState(null, '', import.meta.env.BASE_URL);
+    return;
+  }
+  info('Back from TIDAL login, exchanging code…');
+  try {
+    await finalizeLogin(query);
+    info('Login finalised');
+    history.replaceState(null, '', import.meta.env.BASE_URL);
+  } catch (e) {
+    if (e?.errorCode === 'A0001') {
+      // No PKCE verifier in this browser's storage: login was started in the
+      // home-screen app (separate storage) but came back here in Safari.
+      warn('No pending login in this context → showing hand-off to home-screen app');
+      showHandoff(query);
+    } else {
+      error('finalizeLogin failed', e);
+      history.replaceState(null, '', import.meta.env.BASE_URL);
+    }
+  }
+}
+
+function showHandoff(query) {
+  show('handoff'); show('auth', false);
+  $('copyCode').onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(location.origin + import.meta.env.BASE_URL + query);
+      $('copyCode').textContent = 'Copied ✓ — now open the home-screen app';
+      info('Login code copied');
+    } catch (e) {
+      error('Copy failed', e);
+    }
+  };
+}
+
+async function usePastedCode(text) {
+  text = (text || '').trim();
+  if (!text) return warn('Nothing to paste');
+  const q = text.includes('?') ? text.slice(text.indexOf('?')) : text.startsWith('code=') ? '?' + text : '?code=' + text;
+  await handleRedirect(q);
+  await refreshLoginState();
+}
+
+async function refreshLoginState() {
+  let creds;
+  try {
+    creds = await credentialsProvider.getCredentials();
+  } catch (e) {
+    info('Not logged in', e?.errorCode ?? e?.message ?? e);
+  }
+  const loggedIn = Boolean(creds?.token && creds?.userId);
+  show('loggedOut', !loggedIn);
+  show('loggedIn', loggedIn);
+  show('searchSec', loggedIn);
+  if (!loggedIn) return;
+
+  info('Logged in', { userId: creds.userId, grantedScopes: creds.grantedScopes, expires: creds.expires && new Date(creds.expires).toISOString() });
+  await loadUser(creds.userId);
+  $('searchBtn').onclick = runSearch;
+  await runSearch();
+}
+
+async function loadUser(userId) {
+  const { data, error: err, response } = await api.GET('/users/{id}', { params: { path: { id: 'me' } } });
+  if (err) {
+    error('GET /users/me failed', response?.status, err);
+    $('userInfo').textContent = `User ID ${userId} (profile unavailable, see log)`;
+    return;
+  }
+  const a = data.data.attributes ?? {};
+  countryCode = a.country || countryCode;
+  info('User', { username: a.username, country: a.country, developerAccessTier: a.developerAccessTier });
+  $('userInfo').innerHTML = '';
+  $('userInfo').append(
+    line('User', a.username ?? '(none)'),
+    line('Country', a.country ?? '?'),
+    line('User ID', userId),
+  );
+}
+
+// ---------- search ----------
+async function runSearch() {
+  $('results').innerHTML = '<li class="muted">Searching…</li>';
+  info('Search', SEARCH_QUERY, { countryCode });
+  const s = await api.GET('/searchResults/{id}/relationships/tracks', {
+    params: { path: { id: SEARCH_QUERY }, query: { countryCode, explicitFilter: 'INCLUDE' } },
+  });
+  if (s.error) {
+    error('Search failed', s.response?.status, s.error);
+    $('results').innerHTML = '<li class="err">Search failed (see log)</li>';
+    return;
+  }
+  const ids = (s.data.data ?? []).slice(0, 3).map((x) => x.id);
+  info('Top track IDs', ids);
+  if (!ids.length) { $('results').innerHTML = '<li>No results</li>'; return; }
+
+  const t = await api.GET('/tracks', {
+    params: { query: { 'filter[id]': ids, include: ['albums', 'artists'], countryCode } },
+  });
+  if (t.error) {
+    error('Track details failed', t.response?.status, t.error);
+    return;
+  }
+  const inc = new Map((t.data.included ?? []).map((r) => [r.type + ':' + r.id, r]));
+  const byId = new Map(t.data.data.map((r) => [r.id, r]));
+  const tracks = ids.map((id) => byId.get(id)).filter(Boolean).map((tr) => {
+    const artists = (tr.relationships?.artists?.data ?? []).map((r) => inc.get('artists:' + r.id)?.attributes?.name).filter(Boolean);
+    const album = inc.get('albums:' + tr.relationships?.albums?.data?.[0]?.id)?.attributes;
+    return {
+      id: tr.id,
+      title: tr.attributes.title + (tr.attributes.version ? ` (${tr.attributes.version})` : ''),
+      artist: artists.join(', ') || '?',
+      album: album?.title ?? '?',
+      releaseDate: album?.releaseDate ?? '?',
+      duration: tr.attributes.duration,
+    };
+  });
+  info('Results', tracks);
+
+  $('results').innerHTML = '';
+  for (const tr of tracks) {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.className = 'result';
+    b.dataset.id = tr.id;
+    b.innerHTML = `<b></b><span></span><span class="muted"></span>`;
+    b.children[0].textContent = tr.title;
+    b.children[1].textContent = `${tr.artist} — ${tr.album}`;
+    b.children[2].textContent = `Released ${tr.releaseDate} · ${isoDur(tr.duration)} · ID ${tr.id}`;
+    if (usedTracks.has(tr.id)) markUsed(b);
+    b.onclick = () => startClip(tr, b);
+    li.append(b);
+    $('results').append(li);
+  }
+}
+
+// ---------- player / clip ----------
+const usedTracks = new Set(); // game rule: a clip plays once, no restart
+let clip = null; // { id, state, startPos, timer }
+
+function wirePlayerEvents() {
+  for (const type of ['playback-state-change', 'media-product-transition', 'ended', 'error',
+    'streaming-privileges-revoked', 'playback-quality-changed', 'preload-request', 'device-change']) {
+    Player.events.addEventListener(type, (e) => {
+      (type === 'error' ? error : info)('Player event: ' + type, e.detail ?? '');
+      if (type === 'playback-state-change') onState(e.detail.state);
+      if (type === 'media-product-transition') showContext(e.detail.playbackContext);
+      if ((type === 'ended' || type === 'streaming-privileges-revoked') && clip) endClip(type);
+      if (type === 'error' && clip && clip.state === 'loading') endClip('player error');
+    });
+  }
+  $('pauseBtn').onclick = onPauseButton;
+}
+
+async function startClip(track, btn) {
+  if (usedTracks.has(track.id)) return warn('Clip already used — no restarts (game rule)');
+  if (clip && clip.state !== 'done') await endClip('switched to another track');
+  usedTracks.add(track.id);
+  markUsed(btn);
+  clip = { id: track.id, state: 'loading', startPos: null, timer: null };
+
+  show('playerSec');
+  $('nowPlaying').textContent = `${track.title} — ${track.artist}`;
+  $('streamInfo').textContent = 'Loading…';
+  $('clipStatus').textContent = 'Loading stream…';
+  setPauseButton('Loading…', true);
+  setProgress(0);
+
+  const product = { productId: track.id, productType: 'track', sourceId: 'throwback-poc', sourceType: 'SEARCH' };
+  let target = CLIP_START_S;
+  try {
+    info('Player.load', product.productId, 'at', target, 's');
+    await Player.load(product, target);
+    const ctx = Player.getPlaybackContext();
+    if (ctx?.actualAssetPresentation === 'PREVIEW' && ctx.actualDuration < CLIP_START_S + CLIP_LENGTH_S) {
+      warn(`Got a PREVIEW of ${ctx.actualDuration}s — too short to start at ${CLIP_START_S}s, reloading from 0s`);
+      target = 0;
+      await Player.load(product, 0);
+    }
+    clip.target = target;
+  } catch (e) {
+    error('Player.load failed', e);
+    return endClip('load failed');
+  }
+  await tryPlay();
+}
+
+async function tryPlay() {
+  try {
+    info('Player.play');
+    await Player.play();
+  } catch (e) {
+    error('Player.play failed', e);
+  }
+  // iPadOS may block audio that doesn't start directly from a tap; offer a tap.
+  setTimeout(() => {
+    if (clip && clip.state === 'loading' && Player.getPlaybackState() !== 'PLAYING') {
+      warn('Playback did not start automatically (autoplay block?) → tap "Start clip"');
+      $('clipStatus').textContent = 'Tap the big button to start';
+      setPauseButton('▶ Start clip', false);
+    }
+  }, 2500);
+}
+
+function onState(state) {
+  if (!clip || clip.state === 'done') return;
+  if (state === 'PLAYING') {
+    const pos = Player.getAssetPosition();
+    if (clip.startPos === null) {
+      info('Playback started at position', pos.toFixed(2), 's (wanted', clip.target, ')');
+      if (Math.abs(pos - clip.target) > 2) {
+        warn('Start position ignored by player → seeking to', clip.target);
+        Player.seek(clip.target).catch((e) => error('seek failed', e));
+        clip.startPos = clip.target;
+      } else {
+        clip.startPos = pos;
+      }
+      clip.timer = setInterval(tick, 200);
+    }
+    clip.state = 'playing';
+    setPauseButton('Pause', false);
+    $('clipStatus').textContent = 'Playing';
+  } else if (state === 'NOT_PLAYING' && clip.state === 'playing') {
+    clip.state = 'paused';
+    setPauseButton('Resume', false);
+    $('clipStatus').textContent = 'Paused';
+  } else if (state === 'STALLED') {
+    $('clipStatus').textContent = 'Buffering…';
+  }
+}
+
+function tick() {
+  if (!clip || clip.startPos === null) return;
+  const played = Player.getAssetPosition() - clip.startPos;
+  setProgress(played / CLIP_LENGTH_S);
+  if (played >= CLIP_LENGTH_S) endClip('15 s reached');
+}
+
+async function onPauseButton() {
+  if (!clip || clip.state === 'done') return;
+  if (clip.state === 'playing') {
+    info('User: pause');
+    Player.pause();
+  } else {
+    info('User: play/resume');
+    try { await Player.play(); } catch (e) { error('play failed', e); }
+  }
+}
+
+async function endClip(reason) {
+  if (!clip || clip.state === 'done') return;
+  const c = clip;
+  c.state = 'done';
+  clearInterval(c.timer);
+  info('Clip finished:', reason, 'at position', Player.getAssetPosition().toFixed(2));
+  try { Player.pause(); await Player.reset(); } catch (e) { error('stop failed', e); }
+  setPauseButton('Clip finished', true);
+  $('clipStatus').textContent = `Stopped (${reason}). This clip can't be replayed.`;
+  if (reason === '15 s reached') setProgress(1);
+}
+
+function showContext(ctx) {
+  if (!ctx) return;
+  const full = ctx.actualAssetPresentation === 'FULL';
+  $('streamInfo').innerHTML = '';
+  $('streamInfo').append(
+    line('Stream', full ? 'FULL TRACK ✓' : 'PREVIEW only' + (ctx.previewReason ? ` (${ctx.previewReason})` : '')),
+    line('Duration', `${Math.round(ctx.actualDuration)} s (${fmtSec(ctx.actualDuration)})`),
+    line('Quality', [ctx.actualAudioQuality, ctx.codec, ctx.actualAudioMode].filter(Boolean).join(' · ')),
+  );
+  $('streamInfo').className = 'card mono ' + (full ? 'ok' : 'warnbox');
+}
+
+// ---------- helpers ----------
+function markUsed(btn) { btn.classList.add('used'); btn.disabled = true; }
+function setPauseButton(text, disabled) { $('pauseBtn').textContent = text; $('pauseBtn').disabled = disabled; }
+function setProgress(f) { $('progressBar').style.width = Math.max(0, Math.min(1, f)) * 100 + '%'; }
+function line(k, v) {
+  const d = document.createElement('div');
+  d.innerHTML = '<span class="k"></span> <span></span>';
+  d.children[0].textContent = k + ':';
+  d.children[1].textContent = String(v);
+  return d;
+}
+function fmtSec(s) { s = Math.round(s); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }
+function isoDur(iso) {
+  const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?/.exec(iso || '');
+  return m ? fmtSec((+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0)) : '?';
+}
