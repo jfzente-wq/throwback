@@ -2,8 +2,9 @@
 
 Hitster-style music timeline party game for one iPad on a table. See [ROADMAP.md](ROADMAP.md).
 
-Current state: TIDAL playback proof of concept, live at https://jfzente-wq.github.io/throwback/
+Live game: https://jfzente-wq.github.io/throwback/ · TIDAL test page: https://jfzente-wq.github.io/throwback/test/
 
+- `index.html` + `src/game.js`: the game · `src/tidal.js`: TIDAL login/search/playback · `test/` + `src/test.js`: test page.
 - `src/config.js`: TIDAL Client ID (public, PKCE, no secret), scopes, clip timing.
 - Deploys automatically to GitHub Pages on every push to `main` (`.github/workflows/deploy.yml`).
 - TIDAL app redirect URI: `https://jfzente-wq.github.io/throwback/`; scopes `user.read search.read playback`.

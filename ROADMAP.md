@@ -24,11 +24,17 @@ table between two teams. Static site on GitHub Pages (Vite), no backend, free on
   (`stripCrossOrigin()` in `src/main.js`). Re-check this when upgrading `@tidal-music/player`.
 - iPadOS needs no extra user-gesture handling: `Player.play()` after an async `load` worked.
 
-## Next: the game (not built yet)
-- The game already exists as a **single-file HTML prototype**: two teams facing each other, a center
-  deck, timelines with spring physics, double-tap to flip, tokens with ownership and stealing,
-  15 table styles, developer mode. The owner will paste it in a later session.
-- TIDAL playback from this PoC replaces the prototype's placeholder audio.
+## Done: game merged (Dec 2026)
+- `index.html` + `src/game.js` = the prototype (`throwback-prototype.html`, kept as reference) with gameplay,
+  physics, 15 tables, token stealing and developer mode unchanged. Only audio, deck building and the menu changed.
+- Audio priority: ≥6 dropped-in MP3s (offline fallback) → TIDAL (`src/tidal.js`) → generated stand-in tunes.
+- TIDAL clip: starts at the menu's "Clip starts at" second, plays "Clip length" seconds, pause/resume, no restart.
+  Clip timer/ring start when audio actually plays. Previews (~30 s) move the start earlier so the clip fits.
+- Temporary song list: 30 hard-coded songs in `src/game.js`; TIDAL IDs found at runtime by search
+  (title + artist match), cached in localStorage per country (`throwback.tidalIds.v1`).
+- Deck rule: max 2 songs per year per game (starting cards included), applied when the deck is built.
+- Login screen before the menu; TIDAL test page lives at `/test/` (login there returns via `throwback.returnTo`).
+- Not done: real offline support. There is no service worker, so the app needs internet to open, even with MP3s.
 
 ## Song database (not built yet)
 - Source: Wikipedia year-end chart pages, about **50 songs per year**.

@@ -64,7 +64,7 @@ function wireAuthButtons() {
     info('Logging out');
     try { await Player.reset(); } catch {}
     logout();
-    location.replace(import.meta.env.BASE_URL);
+    location.replace(location.pathname);
   };
   $('pasteCode').onclick = async () => {
     try {
@@ -82,6 +82,8 @@ async function startLogin() {
   try {
     const url = await initializeLogin({ redirectUri: REDIRECT_URI });
     info('Redirecting to TIDAL login', url.split('?')[0]);
+    // TIDAL always redirects to the app root (the registered URI); come back here afterwards.
+    localStorage.setItem('throwback.returnTo', 'test/');
     location.assign(url);
   } catch (e) {
     error('initializeLogin failed', e);
@@ -92,14 +94,14 @@ async function handleRedirect(query) {
   const params = new URLSearchParams(query);
   if (params.has('error')) {
     error('TIDAL login returned an error', Object.fromEntries(params));
-    history.replaceState(null, '', import.meta.env.BASE_URL);
+    history.replaceState(null, '', location.pathname);
     return;
   }
   info('Back from TIDAL login, exchanging code…');
   try {
     await finalizeLogin(query);
     info('Login finalised');
-    history.replaceState(null, '', import.meta.env.BASE_URL);
+    history.replaceState(null, '', location.pathname);
   } catch (e) {
     if (e?.errorCode === 'A0001') {
       // No PKCE verifier in this browser's storage: login was started in the
@@ -108,7 +110,7 @@ async function handleRedirect(query) {
       showHandoff(query);
     } else {
       error('finalizeLogin failed', e);
-      history.replaceState(null, '', import.meta.env.BASE_URL);
+      history.replaceState(null, '', location.pathname);
     }
   }
 }

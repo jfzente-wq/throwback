@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Throwback</title>
+  <meta name="theme-color" content="#14121f" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" href="/icon-192.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Throwback" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Throwback <small>TIDAL playback test</small></h1>
+      <div id="mode" class="muted"></div>
+    </header>
+
+    <section id="setup" hidden>
+      <h2>TIDAL Client ID</h2>
+      <p class="muted">Not built into this version yet. Paste it here (saved on this device only).</p>
+      <div class="row">
+        <input id="clientIdInput" placeholder="Client ID" autocomplete="off" autocapitalize="off" spellcheck="false" />
+        <button id="saveClientId">Save</button>
+      </div>
+    </section>
+
+    <section id="handoff" hidden>
+      <h2>Finish login in the home-screen app</h2>
+      <p>iPadOS opened the TIDAL login in Safari, which can't see the home-screen app's login data.</p>
+      <ol>
+        <li>Tap <b>Copy login code</b>.</li>
+        <li>Open the <b>Throwback</b> icon on your home screen.</li>
+        <li>Tap <b>Paste login code</b> there (within ~5 minutes).</li>
+      </ol>
+      <div class="row">
+        <button id="copyCode" class="big">Copy login code</button>
+        <button id="useHere">Log in in Safari instead</button>
+      </div>
+    </section>
+
+    <section id="auth">
+      <div id="loggedOut">
+        <button id="loginBtn" class="big primary">Log in with TIDAL</button>
+        <details id="pasteBox">
+          <summary>Login came back in Safari? Paste login code</summary>
+          <div class="row">
+            <button id="pasteCode">Paste from clipboard</button>
+          </div>
+          <textarea id="codeInput" rows="2" placeholder="…or paste the code here"></textarea>
+          <button id="useCode">Use pasted code</button>
+        </details>
+      </div>
+      <div id="loggedIn" hidden>
+        <div id="userInfo" class="card"></div>
+        <button id="logoutBtn">Log out</button>
+      </div>
+    </section>
+
+    <section id="searchSec" hidden>
+      <h2>Search: <span id="queryLabel"></span></h2>
+      <button id="searchBtn">Search again</button>
+      <ul id="results"></ul>
+    </section>
+
+    <section id="playerSec" hidden>
+      <div id="nowPlaying" class="card"></div>
+      <div id="streamInfo" class="card mono"></div>
+      <div class="progress"><div id="progressBar"></div></div>
+      <div id="clipStatus" class="muted"></div>
+      <button id="pauseBtn" class="huge" disabled>Pause</button>
+    </section>
+
+    <section>
+      <button id="beepBtn">🔊 Test tone (checks iPad sound)</button>
+      <audio id="beep" playsinline></audio>
+    </section>
+
+    <section id="debug">
+      <div class="row between">
+        <h2>Debug log</h2>
+        <div class="row">
+          <button id="copyLog">Copy log</button>
+          <button id="clearLog">Clear</button>
+        </div>
+      </div>
+      <pre id="log"></pre>
+    </section>
+  </main>
+  <script type="module" src="/src/test.js"></script>
+</body>
+</html>
