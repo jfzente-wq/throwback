@@ -2,7 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import crypto from "node:crypto";
 
-const USER_AGENT = "ThrowbackGameBot/0.3 (contact: jfzente-wq@users.noreply.github.com)";
+const USER_AGENT = "ThrowbackGameBot/0.4 (contact: jfzente-wq@users.noreply.github.com)";
 const CACHE_DIR = ".cache/throwback";
 const MAX_PER_YEAR = 50;
 
@@ -138,6 +138,68 @@ function decodeWikiTitleFromHref(href) {
   return title;
 }
 
+function normText(s = "") {
+  return s
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+}
+
+function stripWikiMarkup(wikitext = "") {
+  return wikitext
+    .replace(/<ref[\s\S]*?<\/ref>/gi, " ")
+    .replace(/<ref[^>]*\/>/gi, " ")
+    .replace(/\[\[(?:[^|\]]*\|)?([^\]]+)\]\]/g, "$1")
+    .replace(/\{\{[^{}]*\}\}/g, " ")
+    .replace(/''+/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function artistsCompatible(chartArtist, infoboxArtistRaw, leadTextRaw, wikiTitle) {
+  const primaryChart = chartArtist
+    .replace(/\b(feat\.|featuring|with|duet with|and|&|x)\b.*$/i, "")
+    .trim();
+  const chartNorm = normText(primaryChart);
+  if (!chartNorm) return true;
+
+  const chartTokens = chartNorm
+    .split(" ")
+    .filter((w) => w.length > 2 && !["the", "and", "los", "las"].includes(w));
+
+  const titleParen = wikiTitle.match(/\(([^)]+)\)/)?.[1] || "";
+  if (/\bsong\b/i.test(titleParen)) {
+    const titleArtistPart = normText(titleParen.replace(/\bsong\b/i, ""));
+    if (
+      titleArtistPart &&
+      !titleArtistPart.includes(chartNorm) &&
+      !chartTokens.some((t) => titleArtistPart.includes(t))
+    ) {
+      return false;
+    }
+  }
+
+  const ibArtist = normText(stripWikiMarkup(infoboxArtistRaw || ""));
+  if (ibArtist) {
+    if (ibArtist.includes(chartNorm) || chartNorm.includes(ibArtist)) return true;
+    if (chartTokens.length > 0 && chartTokens.every((t) => ibArtist.includes(t))) return true;
+    if (chartTokens.length >= 2 && chartTokens.filter((t) => ibArtist.includes(t)).length >= 2) {
+      return true;
+    }
+    return false;
+  }
+
+  const leadNorm = normText(stripWikiMarkup(leadTextRaw || "").slice(0, 500));
+  if (leadNorm) {
+    if (leadNorm.includes(chartNorm)) return true;
+    if (chartTokens.length > 0 && chartTokens.every((t) => leadNorm.includes(t))) return true;
+  }
+
+  return true;
+}
+
 async function collectYearEndChart(chartYear) {
   const pageTitle = `Billboard Year-End Hot 100 singles of ${chartYear}`;
   const params = new URLSearchParams({
@@ -229,6 +291,25 @@ async function resolveSongAndVerifyYear(entry) {
     return { status: "review", reason: "no_article" };
   }
 
+  if (/\b(medley|remix|live|version|cover)\b/i.test(entry.title)) {
+    return {
+      status: "review",
+      reason: "possible_cover_or_version",
+      wiki: { lang: "en", title: canonicalTitle, wikidata: qid },
+    };
+  }
+
+  // Cover-artist guardrail: ensure the article describes this artist's recording, not an earlier original
+  const artistFieldMatch = wikitext.match(/\|\s*artist\s*=\s*([^\n]+(?:\n(?!\s*\|)[^\n]+)*)/i);
+  const leadSection = wikitext.split(/\n==/)[0] || "";
+  if (!artistsCompatible(entry.artist, artistFieldMatch?.[1] || "", leadSection, canonicalTitle)) {
+    return {
+      status: "review",
+      reason: "possible_cover_or_version",
+      wiki: { lang: "en", title: canonicalTitle, wikidata: qid },
+    };
+  }
+
   const releasedMatch = wikitext.match(/\|\s*released\s*=\s*([^\n]+(?:\n(?!\s*\|)[^\n]+)*)/i);
   const infoboxYears = new Set();
   if (releasedMatch) {
@@ -272,14 +353,6 @@ async function resolveSongAndVerifyYear(entry) {
         if (typeof val === "string") youtubeIds.push(val);
       }
     }
-  }
-
-  if (/\b(medley|remix|live|version|cover)\b/i.test(entry.title)) {
-    return {
-      status: "review",
-      reason: "possible_cover_or_version",
-      wiki: { lang: "en", title: canonicalTitle, wikidata: qid },
-    };
   }
 
   const ibArr = [...infoboxYears].sort((a, b) => a - b);
@@ -342,8 +415,6 @@ function isUndesiredVersion(title = "", version = "") {
   );
 }
 
-let diagCount = 0;
-
 async function matchOnTidal(token, entry, verifiedYear, isrcs) {
   const headers = {
     Authorization: `Bearer ${token}`,
@@ -383,11 +454,7 @@ async function matchOnTidal(token, entry, verifiedYear, isrcs) {
   let res;
   try {
     res = await cachedFetchJson("tidal-search-v2", searchUrl, { headers }, 300);
-  } catch (err) {
-    if (diagCount < 5) {
-      diagCount++;
-      console.warn(`[tidal-diag] error for "${query}": ${err.message}`);
-    }
+  } catch {
     return { status: "review", reason: "not_on_tidal" };
   }
 
@@ -399,17 +466,6 @@ async function matchOnTidal(token, entry, verifiedYear, isrcs) {
   const albumsById = new Map(
     included.filter((i) => i.type === "albums").map((a) => [String(a.id), a.attributes || {}])
   );
-
-  if (diagCount < 5) {
-    diagCount++;
-    const sample = tracks.slice(0, 2).map((t) => ({
-      id: t.id,
-      title: t.attributes?.title,
-      version: t.attributes?.version,
-      artists: (t.relationships?.artists?.data || []).map((r) => artistsById.get(String(r.id))),
-    }));
-    console.log(`[tidal-diag] query="${query}" totalIncluded=${included.length} tracks=${tracks.length} sample=${JSON.stringify(sample)}`);
-  }
 
   const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const targetTitle = norm(entry.title);
@@ -555,7 +611,7 @@ async function main() {
   console.log(`Building Global database for years: ${years[0]}..${years[years.length - 1]} (${years.length} year(s))`);
 
   const tidalToken = await getTidalToken();
-  const verifiedSongs = [];
+  const verifiedByCanonKey = new Map();
   const reviewList = [];
   const seenIds = new Set();
 
@@ -584,6 +640,21 @@ async function main() {
         continue;
       }
 
+      // Cross-year duplicate guardrail
+      const canonKey = ver.wiki.wikidata || `wiki:${ver.wiki.title}`;
+      const existing = verifiedByCanonKey.get(canonKey);
+      if (existing) {
+        if (
+          entry.chartRank < existing.chartRank ||
+          (entry.chartRank === existing.chartRank && entry.chartYear < existing.chartYear)
+        ) {
+          existing.id = id;
+          existing.chartYear = entry.chartYear;
+          existing.chartRank = entry.chartRank;
+        }
+        continue;
+      }
+
       const tidalMatch = await matchOnTidal(tidalToken, entry, ver.year, ver.isrcs);
       if (tidalMatch.status !== "matched") {
         reviewList.push({
@@ -605,7 +676,7 @@ async function main() {
       const pageviews12m = await getPageviews12m(ver.wiki.title);
       const ytViews = await getYoutubeViews(ver.youtubeIds);
 
-      verifiedSongs.push({
+      verifiedByCanonKey.set(canonKey, {
         id,
         category: "global",
         artist: entry.artist,
@@ -629,6 +700,7 @@ async function main() {
     }
   }
 
+  const verifiedSongs = [...verifiedByCanonKey.values()];
   assignScoresAndBands(verifiedSongs);
   verifiedSongs.sort((a, b) => a.year - b.year || b.score - a.score);
 
