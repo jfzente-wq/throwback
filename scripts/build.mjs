@@ -30,6 +30,12 @@ async function chartRows(years) {
 
 // ---------- 2. song articles: release year, sitelinks ----------
 const yearIn = (s) => { const m = String(s ?? '').match(/\b(19[0-9]{2}|20[0-9]{2})\b/); return m ? +m[1] : null; };
+// Infobox "released" field: drop refs, comments and citation templates, then take the earliest year (first release).
+const infoboxYear = (s) => {
+  const t = String(s ?? '').replace(/<!--[\s\S]*?-->/g, '').replace(/<ref[^>]*\/>/gi, '').replace(/<ref[\s\S]*?(<\/ref>|$)/gi, '').replace(/\{\{\s*(cite|citation|efn|refn|sfn)[^}]*\}\}/gi, '');
+  const ys = [...t.matchAll(/\b(19[0-9]{2}|20[0-9]{2})\b/g)].map((m) => +m[1]);
+  return ys.length ? Math.min(...ys) : null;
+};
 
 function infobox(wikitext) {
   const start = wikitext.search(/\{\{\s*Infobox\s+(song|single|musical composition)/i);
@@ -39,7 +45,7 @@ function infobox(wikitext) {
     if (wikitext.startsWith('{{', i)) { depth++; i++; } else if (wikitext.startsWith('}}', i)) { depth--; i++; if (!depth) break; }
   }
   const box = wikitext.slice(start, i);
-  const rel = box.match(/\|\s*(released|release_date|published)\s*=([^\n]*)/i);
+  const rel = box.match(/\|\s*(released|release_date|published)\s*=([\s\S]*?)(?=\n\s*\|\s*[a-z_ ]+=|\}\}$|$)/i);
   return { type: box.match(/Infobox\s+([a-z ]+)/i)[1].trim().toLowerCase(), released: rel ? rel[2] : null };
 }
 
@@ -198,8 +204,9 @@ for (const [k, r] of bySong) {
   const base = { a: r.artist, t: r.title, cy: r.chartYear, cr: r.rank, wiki: ai?.title ?? k };
   if (!ai) { review.push({ ...base, reason: 'linked article does not exist' }); continue; }
   if (!ai.box) { review.push({ ...base, reason: ai.redirectFragment ? `song link redirects to a section (${ai.title}#${ai.redirectFragment}), no song infobox` : 'article has no song/single infobox' }); continue; }
-  const yi = yearIn(ai.box.released), yw = ai.wdYear;
-  if (yi && yw && yi !== yw) { review.push({ ...base, yInfobox: yi, yWikidata: yw, reason: `release year conflict: infobox ${yi}, Wikidata ${yw}` }); continue; }
+  const yi = infoboxYear(ai.box.released), yw = ai.wdYear;
+  // A 1-year gap is usually Wikidata holding the album date: trust the song infobox (single release).
+  if (yi && yw && Math.abs(yi - yw) > 1) { review.push({ ...base, yInfobox: yi, yWikidata: yw, reason: `release year conflict: infobox ${yi}, Wikidata ${yw}` }); continue; }
   const y = yi ?? yw;
   if (!y) { review.push({ ...base, reason: 'no release year in article or Wikidata' }); continue; }
   if (y > r.chartYear) { review.push({ ...base, y, reason: `release year ${y} is after chart year ${r.chartYear}` }); continue; }
