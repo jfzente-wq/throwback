@@ -1,0 +1,48 @@
+name: Song database
+
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: 'coverage | build'
+        required: true
+        default: coverage
+      category:
+        description: 'global | hungary'
+        default: global
+      years:
+        description: 'Years to build, e.g. 1985 or 1959-2025 (empty = all covered years)'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: songdb
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Run step
+        env:
+          TIDAL_CLIENT_SECRET: ${{ secrets.TIDAL_CLIENT_SECRET }}
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+        run: |
+          if [ "${{ inputs.step }}" = "coverage" ]; then node scripts/coverage.mjs
+          else node scripts/build.mjs "${{ inputs.category }}" "${{ inputs.years }}"; fi
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && exit 0
+          git commit -m "Song database: ${{ inputs.step }} ${{ inputs.category }} ${{ inputs.years }}"
+          git pull --rebase origin main && git push origin HEAD:main
