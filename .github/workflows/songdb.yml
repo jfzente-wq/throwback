@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: 'coverage | build'
+        description: 'coverage | probe | build'
         required: true
         default: coverage
       category:
@@ -37,6 +37,7 @@ jobs:
           LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
         run: |
           if [ "${{ inputs.step }}" = "coverage" ]; then node scripts/coverage.mjs
+          elif [ "${{ inputs.step }}" = "probe" ]; then node scripts/probe.mjs
           else node scripts/build.mjs "${{ inputs.category }}" "${{ inputs.years }}"; fi
       - name: Commit data
         run: |
