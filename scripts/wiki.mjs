@@ -3,13 +3,23 @@
 export const UA = 'ThrowbackSongDB/0.1 (open-source party game; data script)';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function getJSON(url, tries = 4) {
+// Be polite: at most ~4 requests per second per host, back off on 429 using Retry-After.
+const last = new Map();
+async function throttle(host, gap = 250) {
+  const now = Date.now(), t = Math.max(now, (last.get(host) ?? 0) + gap);
+  last.set(host, t);
+  if (t > now) await sleep(t - now);
+}
+export async function getJSON(url, tries = 8, headers = {}) {
+  const host = new URL(url).host;
   for (let i = 0; ; i++) {
-    const r = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA } });
+    await throttle(host);
+    const r = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA, ...headers } });
     if (r.ok) return r.json();
     if (r.status === 404) return null;
     if (i >= tries || ![429, 500, 502, 503, 504].includes(r.status)) throw new Error(`${r.status} ${url}`);
-    await sleep(1000 * 2 ** i);
+    const ra = +r.headers.get('retry-after');
+    await sleep(ra > 0 ? ra * 1000 : 2000 * 2 ** Math.min(i, 5));
   }
 }
 
