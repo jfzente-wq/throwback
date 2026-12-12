@@ -149,7 +149,6 @@ async function refreshLoginState() {
 
   info('Logged in', { userId: creds.userId, grantedScopes: creds.grantedScopes, expires: creds.expires && new Date(creds.expires).toISOString() });
   await loadUser(creds.userId);
-  $('searchBtn').onclick = runSearch;
   await runSearch();
 }
 
@@ -251,6 +250,7 @@ function wirePlayerEvents() {
   }
   $('pauseBtn').onclick = onPauseButton;
   $('beepBtn').onclick = testTone;
+  $('searchBtn').onclick = () => { info('User: search again (already-played clips stay locked)'); runSearch(); };
   $('expBtn').onclick = experiment;
 
   // Media events don't bubble, but they can be captured at document level.
@@ -330,6 +330,20 @@ async function probe(playlist, baseUrl, depth) {
   }
 }
 
+// WORKAROUND: the TIDAL player creates its <video> elements with crossorigin="anonymous",
+// but TIDAL's audio CDN (sp-ad-fa.audio.tidal.com) sends no CORS headers, so Safari
+// refuses every segment and playback stalls forever. Without the attribute it plays.
+// We only change the DOM attribute; the SDK itself is unmodified.
+function stripCrossOrigin() {
+  for (const id of ['video-one', 'video-two']) {
+    const el = document.getElementById(id);
+    if (el?.hasAttribute('crossorigin')) {
+      el.removeAttribute('crossorigin');
+      info(`Removed crossorigin from #${id} (CDN has no CORS headers)`);
+    }
+  }
+}
+
 function mediaState(el = Player.getMediaElement()) {
   if (!el) return 'no media element';
   const b = el.buffered;
@@ -370,6 +384,7 @@ async function startClip(track, btn) {
   setPauseButton('Loading…', true);
   setProgress(0);
 
+  stripCrossOrigin();
   const product = { productId: track.id, productType: 'track', sourceId: 'throwback-poc', sourceType: 'SEARCH' };
   let target = CLIP_START_S;
   try {
