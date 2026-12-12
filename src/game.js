@@ -2,7 +2,7 @@ import { info, warn, error, installGlobalHandlers } from './log.js';
 import { initTidal, startLogin, handleRedirect, pastedToQuery, isLoggedIn, loadUser, doLogout, tidalStart, tidalPause, tidalResume, tidalStop, user } from './tidal.js';
 
 // ===== Game (from throwback-prototype.html; gameplay unchanged, audio routed to TIDAL) =====
-// Songs come from the verified database (data/<category>.json, built by scripts/build.mjs).
+// Songs come from the verified database (data/songs_v1.json for global, or data/<category>.json).
 // Fallback stand-in list only for playing without TIDAL (generated tunes).
 const SONGS=[["Elvis Presley","Jailhouse Rock",1957],["Ben E. King","Stand by Me",1961],["The Beatles","Hey Jude",1968],["Omega","Gyöngyhajú lány",1969],["Don McLean","American Pie",1971],["Queen","Bohemian Rhapsody",1975],["ABBA","Dancing Queen",1976],["Fleetwood Mac","Dreams",1977],["Bee Gees","Stayin' Alive",1977],["Gloria Gaynor","I Will Survive",1978],["Survivor","Eye of the Tiger",1982],["Toto","Africa",1982],["Cyndi Lauper","Girls Just Want to Have Fun",1983],["Prince","Purple Rain",1984],["Kate Bush","Running Up That Hill",1985],["Bon Jovi","Livin' on a Prayer",1986],["Madonna","Like a Prayer",1989],["Nirvana","Smells Like Teen Spirit",1991],["Whitney Houston","I Will Always Love You",1992],["Oasis","Wonderwall",1995],["Spice Girls","Wannabe",1996],["Britney Spears","...Baby One More Time",1998],["Eminem","Lose Yourself",2002],["Beyoncé","Crazy in Love",2003],["Rihanna","Umbrella",2007],["Adele","Rolling in the Deep",2010],["Daft Punk","Get Lucky",2013],["Pharrell Williams","Happy",2013],["Avicii","Wake Me Up",2013],["The Weeknd","Blinding Lights",2019]];
 const MAX_PER_YEAR=2;
@@ -445,17 +445,27 @@ function tstat(){
   if(!resolving&&!dbInfo)$('#tstat').textContent+=` Deck per game: max 2 per year.`;
 }
 async function findSongs(){
-  // Verified songs only: data/<category>.json minus data/blocklist.json
+  // Verified songs only: songs_v1.json for global (or data/<category>.json) minus data/blocklist.json
   const cat=$('#cat').value;resolving=true;dbInfo='';updGo();tstat();
   try{
     const base=import.meta.env.BASE_URL+'data/',bust='?v='+Date.now();
-    const r=await fetch(base+cat+'.json'+bust);
+    const file=cat==='global'?'songs_v1.json':cat+'.json';
+    const r=await fetch(base+file+bust);
     if(!r.ok)throw new Error(r.status===404?'not built yet':'HTTP '+r.status);
     const db=await r.json();
+    const rawList=Array.isArray(db)?db:(db.songs||[]);
     const bl=await fetch(base+'blocklist.json'+bust).then(x=>x.ok?x.json():[]).catch(()=>[]);
-    const blocked=s=>bl.some(b=>(b.tid&&b.tid===s.tid)||(b.wiki&&b.wiki===s.wiki)||(b.a===s.a&&b.t===s.t));
-    tidalSongs=db.songs.filter(s=>s.tid&&!blocked(s)).map((s,i)=>({...s,seed:i+1}));
-    info('Song database',{category:cat,songs:db.songs.length,blocked:db.songs.length-tidalSongs.length,built:db.generated});
+    const blocked=s=>{
+      const tid=s.tidalId||s.tid;
+      const a=s.artist||s.a;
+      const t=s.title||s.t;
+      return bl.some(b=>(tid&&(b.tid===tid||b.tidalId===tid))||(s.wiki&&b.wiki===s.wiki)||(b.a===a&&b.t===t));
+    };
+    tidalSongs=rawList
+      .map(s=>({...s,tid:s.tidalId||s.tid,a:s.artist||s.a,t:s.title||s.t,y:s.year||s.y}))
+      .filter(s=>s.tid&&!blocked(s))
+      .map((s,i)=>({...s,seed:i+1}));
+    info('Song database',{category:cat,songs:rawList.length,blocked:rawList.length-tidalSongs.length,built:db.generated||'v1'});
   }catch(e){tidalSongs=[];dbInfo=`The ${$('#cat').selectedOptions[0].text} song database is ${String(e.message).includes('not built')?'not built yet':'unavailable'}.`;warn('Song database:',cat,e.message)}
   resolving=false;updGo();tstat();
 }
