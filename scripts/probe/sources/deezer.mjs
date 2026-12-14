@@ -15,7 +15,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, unlinkSync } from 'node:fs';
 import { join } from 'node:path';
 import { CACHE_DIR, normKey, UNWANTED } from '../common.mjs';
-import { GENRES } from '../genres.mjs';
+import { GENRES, queryPlan, balanced } from '../genres.mjs';
 
 export const name = 'deezer';
 export const needs = [];
@@ -95,32 +95,38 @@ export async function collect(genre, ctx) {
   // 1. playlist search per query. Search order favours fresh user playlists with ~0 fans; the editorial
   //    ones (Deezer editors, Digster, Topsify, ... with 1k-200k fans) sit further down, so read 100
   //    results per query and put curator-looking owners first before spending detail calls.
-  const cand = new Map();   // id -> { p, score }
-  for (const q of g.queries) {
+  //    Each search keeps its own list and picks are made round-robin across searches, so one search's big
+  //    playlists (pop: current hits with 100k+ fans) cannot take every slot; decade searches tag their playlists.
+  const plan = queryPlan(g);
+  const maxPl = Math.max(MAX_PLAYLISTS, 3 * plan.length);
+  const perQuery = [];
+  const decadeOf = new Map();
+  for (const { q, decade } of plan) {
     const res = await dz(ctx, `/search/playlist?q=${encodeURIComponent(q)}&limit=100`);
+    const list = [];
     (res?.data ?? []).forEach((p, i) => {
       if (!p.public || (p.nb_tracks ?? 0) < 10 || !matches(p.title)) return;
-      const curator = CURATOR.test(p.user?.name ?? '') ? 1000 : 0;
-      const score = curator - i;
-      const old = cand.get(p.id);
-      if (!old || old.score < score) cand.set(p.id, { p, score });
+      list.push({ p, score: (CURATOR.test(p.user?.name ?? '') ? 1000 : 0) - i });
+      if (decade && !decadeOf.has(p.id)) decadeOf.set(p.id, decade);
     });
+    perQuery.push(list.sort((a, b) => b.score - a.score).map((x) => x.p));
   }
-  const ordered = [...cand.values()].sort((a, b) => b.score - a.score).map((x) => x.p);
-  ctx.log(`${cand.size} candidate playlists (${ordered.filter((p) => CURATOR.test(p.user?.name ?? '')).length} from curators)`);
+  const ordered = balanced(perQuery, Math.max(DETAIL_CANDIDATES, 4 * plan.length));
+  ctx.log(`${ordered.length} candidate playlists from ${plan.length} searches`);
 
-  // 2. details (fans + up to 400 inline tracks), rank by fans then size
-  const details = [];
-  for (const p of ordered.slice(0, DETAIL_CANDIDATES)) {
+  // 2. details (fans + up to 400 inline tracks); per search ranked by fans then size, picked round-robin
+  const detail = new Map();
+  for (const p of ordered) {
     const d = await dz(ctx, `/playlist/${p.id}`);
-    if (d) details.push(d);
+    if (d) detail.set(p.id, d);
   }
-  details.sort((a, b) => (b.fans ?? 0) - (a.fans ?? 0) || (b.nb_tracks ?? 0) - (a.nb_tracks ?? 0));
+  const byFans = (a, b) => (b.fans ?? 0) - (a.fans ?? 0) || (b.nb_tracks ?? 0) - (a.nb_tracks ?? 0);
+  const details = balanced(perQuery.map((l) => l.map((p) => detail.get(p.id)).filter(Boolean).sort(byFans)), detail.size);
   // drop near-copies (users duplicating the same playlist would inflate cross-playlist counts)
   const chosen = [];
   const sets = [];
   for (const d of details) {
-    if (chosen.length >= MAX_PLAYLISTS) break;
+    if (chosen.length >= maxPl) break;
     const ids = new Set((d.tracks?.data ?? []).map((t) => t.id));
     const dup = sets.some((s) => {
       let n = 0; for (const id of ids) if (s.has(id)) n++;
@@ -143,7 +149,7 @@ export async function collect(genre, ctx) {
       list.push(...got.slice(0, want - list.length));
     }
     playlists.push({ id: String(d.id), title: d.title, url: d.link, owner: d.creator?.name ?? null,
-      trackCount: d.nb_tracks ?? list.length, fans: d.fans ?? null });
+      trackCount: d.nb_tracks ?? list.length, fans: d.fans ?? null, decade: decadeOf.get(d.id) ?? null });
     list.forEach((t, i) => raw.push({ t, playlistId: String(d.id), position: i + 1 }));
   }
 

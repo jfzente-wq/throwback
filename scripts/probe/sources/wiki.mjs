@@ -44,7 +44,7 @@ async function wdSearchStatement(ctx, prop, value) {
   return (j?.query?.search || []).map((s) => s.title).filter((t) => /^Q\d+$/.test(t));
 }
 
-async function getEntities(ctx, ids, props = 'labels|claims|sitelinks', langs = 'en') {
+async function getEntities(ctx, ids, props = 'labels|claims|sitelinks', langs = 'en|mul') {
   const out = {};
   for (let i = 0; i < ids.length; i += 50) {
     const u = `${WD_API}?action=wbgetentities&ids=${ids.slice(i, i + 50).join('|')}&props=${props}&languages=${langs}&format=json`;
@@ -55,7 +55,9 @@ async function getEntities(ctx, ids, props = 'labels|claims|sitelinks', langs = 
 }
 
 const claimIds = (ent, p) => (ent?.claims?.[p] || []).map((c) => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
-const enLabel = (ent) => ent?.labels?.en?.value || '';
+// Wikidata moved many names to the language-neutral 'mul' label (The Weeknd has no 'en' label at all, 2026-12)
+const enLabel = (ent) => ent?.labels?.en?.value || ent?.labels?.mul?.value || '';
+const enAliases = (ent) => [...(ent?.aliases?.en || []), ...(ent?.aliases?.mul || [])].map((a) => a.value);
 
 function earliestYear(ent, p) {
   let best = null;
@@ -75,7 +77,7 @@ function earliestYear(ent, p) {
 async function verify(ctx, song, ent, trusted) {
   if (!ent || ent.missing !== undefined) return false;
   const want = titleKey(song.artist, song.title);
-  const labels = [enLabel(ent), ...(ent.aliases?.en || []).map((a) => a.value)];
+  const labels = [enLabel(ent), ...enAliases(ent)];
   const sitelinkTitle = (ent.sitelinks?.enwiki?.title || '').replace(/\s*\([^)]*\)\s*$/, '');
   if (!labels.some((l) => titleKey(song.artist, l) === want) && titleKey(song.artist, sitelinkTitle) !== want) return false;
   if (trusted) return true;
@@ -86,7 +88,7 @@ async function verify(ctx, song, ent, trusted) {
   return perf.some((q) => {
     const p = pents[q];
     if (song.ids?.artistMbid && (p?.claims?.P434 || []).some((c) => c.mainsnak?.datavalue?.value === song.ids.artistMbid)) return true;
-    const names = [enLabel(p), ...(p?.aliases?.en || []).map((a) => a.value)];
+    const names = [enLabel(p), ...enAliases(p)];
     return names.some((n) => artistKey(n) === wantA);
   });
 }
@@ -106,7 +108,10 @@ async function findItem(ctx, song) {
     if (Object.keys(ent.sitelinks || {}).some((k) => /wiki$/.test(k) && !NON_WP.has(k))) return { q, ent, via: 'id' };
     for (const pq of [...claimIds(ent, 'P2550'), ...claimIds(ent, 'P361')]) {
       const pent = (await getEntities(ctx, [pq], 'labels|aliases|claims|sitelinks'))[pq];
-      if (await verify(ctx, song, pent, false)) return { q: pq, ent: pent, via: 'id-parent' };
+      if (!(await verify(ctx, song, pent, false))) continue;
+      // a parent without any Wikipedia article (Blinding Lights -> Q96264870) is only a fallback: keep searching
+      if (Object.keys(pent.sitelinks || {}).some((k) => /wiki$/.test(k) && !NON_WP.has(k))) return { q: pq, ent: pent, via: 'id-parent' };
+      fallback ??= { q: pq, ent: pent, via: 'id-parent-bare' };
     }
     fallback ??= { q, ent, via: 'id-bare' };
   }
@@ -114,7 +119,7 @@ async function findItem(ctx, song) {
   if (song.ids?.artistMbid) {
     const rows = await sparql(ctx, `SELECT DISTINCT ?item ?label WHERE {
       ?artist wdt:P434 ${sparqlStr(song.ids.artistMbid)} . ?item wdt:P175 ?artist .
-      ?item rdfs:label ?label . FILTER(LANG(?label) = "en") }`);
+      ?item rdfs:label ?label . FILTER(LANG(?label) = "en" || LANG(?label) = "mul") }`);
     const want = titleKey(song.artist, song.title);
     const hits = [...new Set(rows.filter((r) => titleKey(song.artist, r.label.value) === want).map((r) => qOf(r.item.value)))];
     if (hits.length) {
@@ -211,7 +216,10 @@ function infoboxYear(wt, song) {
   const wantA = artistKey(song.artist);
   const plain = (v) => cleanWikitext(v).replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, '$1').replace(/\{\{[^{}]*\|([^{}|]*)\}\}/g, '$1');
   let box = boxes.find((b) => b.artist && artistKey(plain(b.artist)) === wantA);
-  if (!box) box = boxes[0];
+  // Covers: the article's first infobox is the ORIGINAL (Dean Martin's "Let It Snow" -> 1945 song). Only use a box
+  // that names this artist, or a box with no artist field at all.
+  if (!box) box = boxes.find((b) => !b.artist);
+  if (!box) return null;
   const rel = box.released ?? box.published ?? null;
   if (!rel) return null;
   const years = [...cleanWikitext(rel).matchAll(/(?<![\d])(1[89]\d\d|20\d\d)(?![\d])/g)].map((x) => +x[1]);
@@ -226,8 +234,18 @@ export async function enrich(song, ctx) {
   const years = [];
   const tags = [];
   const metrics = {};
+  // P577 on an item about a SONG (composition) is the song's date, not this recording's: only trust it when the item's
+  // performers are just this artist (one or two performers, one of them matching). Standards list many performers.
+  const perf = claimIds(ent, 'P175');
+  let ownRecording = hit.via === 'id' || hit.via === 'id-bare';   // found by this recording's ISRC / MusicBrainz id
+  if (!ownRecording && perf.length && perf.length <= 2) {
+    const pents = await getEntities(ctx, perf, 'labels|aliases');
+    const wantA = artistKey(song.artist);
+    ownRecording = perf.some((p) => [enLabel(pents[p]), ...enAliases(pents[p])].some((n) => artistKey(n) === wantA));
+  }
   const y = earliestYear(ent, 'P577');
-  if (y) years.push({ year: y, kind: 'publication', ref: `wd:${q}` });
+  if (y && ownRecording) years.push({ year: y, kind: 'publication', ref: `wd:${q}` });
+  else if (y) metrics.wikiSongYear = y;   // kept for the report, not used as the recording year
 
   const genres = claimIds(ent, 'P136');
   if (genres.length) {

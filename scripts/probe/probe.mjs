@@ -4,7 +4,7 @@
 import { readdirSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { GENRES } from './genres.mjs';
+import { GENRES, decadesOf } from './genres.mjs';
 import { makeCtx, normKey, cleanTitle } from './common.mjs';
 import { stayAwake } from './stayawake.mjs';
 
@@ -55,6 +55,7 @@ const songs = new Map(); // key -> song
 const isrcKey = new Map();
 for (const [src, r] of Object.entries(raw)) {
   const nPl = Math.max(1, r.playlists?.length ?? 0);
+  const plDecade = new Map((r.playlists ?? []).filter((p) => p.decade).map((p) => [String(p.id), p.decade]));
   for (const t of r.tracks ?? []) {
     let k = (t.isrc && isrcKey.get(t.isrc)) || normKey(t.artist, t.title);
     if (!k || k.startsWith('|') || k.endsWith('|')) continue;
@@ -66,6 +67,9 @@ for (const [src, r] of Object.entries(raw)) {
     if (t.playlistId) b.playlists.add(t.playlistId);
     if (t.position) b.bestPos = Math.min(b.bestPos ?? 1e9, t.position);
     for (const [m, v] of Object.entries(t.metrics ?? {})) if (v != null) s.metrics[m] = Math.max(s.metrics[m] ?? -Infinity, v);
+    // decade hint: from a decade playlist ("80s pop hits") or a year the source already knows (Wikidata collect)
+    const d = t.year ? Math.floor(t.year / 10) * 10 : plDecade.get(String(t.playlistId));
+    if (d) (s.decadeHints ??= {})[d] = (s.decadeHints[d] ?? 0) + (t.year ? 3 : 1);
   }
 }
 // genre agreement: share of each source's playlists containing the song, summed over sources (0..#sources)
@@ -75,11 +79,46 @@ for (const s of songs.values()) {
   s.genreAgree = +Object.values(s.bySource).reduce((n, b) => n + (b.playlists.size ? b.playlists.size / b.nPl : 0.05), 0).toFixed(3);
   s.isrc = Object.entries(s.isrcs).sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
 }
-const ranked = [...songs.values()].sort((a, b) => b.genreAgree - a.genreAgree || b.sourceCount - a.sourceCount);
+let ranked = [...songs.values()].sort((a, b) => b.genreAgree - a.genreAgree || b.sourceCount - a.sourceCount);
 console.log(`merged ${songs.size} songs from ${Object.keys(raw).length} sources in ${secs(t0)}`);
 
-// ---------- 3. enrich the top songs ----------
-for (const s of ranked.slice(0, TOP)) {
+// Collect-time popularity, to pick the most popular version of a song (onePerSong) before anything is enriched.
+const collectPop = (s) => s.genreAgree * 2 + (s.metrics.deezerRank ?? 0) / 1e6 + (s.metrics.tidalPopularity ?? 0);
+const titleOnly = (s) => normKey('x', s.title).split('|')[1];
+const merged = [];   // [{ kept, dropped, via }] for the report
+if (genre.onePerSong) {
+  // pass 1 (before enrich): same cleaned title = same song; keep the most popular version. Pass 2 after enrich
+  // checks the survivors against MusicBrainz's song (work) id.
+  const best = new Map();
+  for (const s of ranked) {
+    const k = titleOnly(s);
+    const cur = best.get(k);
+    if (!cur) { best.set(k, s); continue; }
+    const [keep, drop] = collectPop(s) > collectPop(cur) ? [s, cur] : [cur, s];
+    best.set(k, keep);
+    (keep.versions ??= []).push(`${drop.artist}`, ...(drop.versions ?? []));
+    merged.push({ kept: keep, dropped: drop, via: 'title' });
+  }
+  ranked = ranked.filter((s) => best.get(titleOnly(s)) === s);
+  console.log(`one version per song: ${songs.size} -> ${ranked.length}`);
+}
+
+// Which songs to enrich. Decade genres: an equal share per decade (by the songs' decade hints), the rest by
+// overall agreement; otherwise pop is all 2019-2025 because the biggest pop playlists are current hits.
+let pick = ranked.slice(0, TOP);
+if (genre.decades) {
+  const decs = decadesOf(genre);
+  const per = Math.floor((TOP * 0.8) / decs.length);
+  const topDecade = (s) => +Object.entries(s.decadeHints ?? {}).sort((a, b) => b[1] - a[1])[0]?.[0] || null;
+  const chosen = new Set();
+  for (const d of decs) ranked.filter((s) => topDecade(s) === d).slice(0, per).forEach((s) => chosen.add(s));
+  for (const s of ranked) { if (chosen.size >= TOP) break; chosen.add(s); }
+  pick = ranked.filter((s) => chosen.has(s));
+  console.log(`decade quota ${per} x ${decs.length}: ${decs.map((d) => d + ':' + pick.filter((s) => topDecade(s) === d).length).join(' ')}`);
+}
+
+// ---------- 3. enrich the picked songs ----------
+for (const s of pick) {
   for (const a of adapters) {
     if (a.missing.length || !a.enrich) continue;
     const st = stats[a.name].enrich;
@@ -103,6 +142,23 @@ for (const s of ranked.slice(0, TOP)) {
   s.year = yearVerdict(s);
 }
 
+// onePerSong pass 2: survivors that MusicBrainz says perform the same song (work) -> keep the most popular.
+const fullPop = (s) => collectPop(s) + Math.log10(1 + (s.metrics.lbListens ?? 0)) / 7;
+if (genre.onePerSong) {
+  const byWork = new Map();
+  for (const s of pick) {
+    const w = s.ids.mbWork; if (!w) continue;
+    const cur = byWork.get(w);
+    if (!cur) { byWork.set(w, s); continue; }
+    const [keep, drop] = fullPop(s) > fullPop(cur) ? [s, cur] : [cur, s];
+    byWork.set(w, keep);
+    (keep.versions ??= []).push(drop.artist);
+    merged.push({ kept: keep, dropped: drop, via: 'MusicBrainz work' });
+    drop.droppedAsVersionOf = keep.key;
+  }
+  pick = pick.filter((s) => !s.droppedAsVersionOf);
+}
+
 // Release year rule (owner, 2026-12-14): the FIRST PUBLIC RELEASE of the exact recording that plays.
 // MusicBrainz gives the recording's first release; Wikidata/Wikipedia usually give the single date.
 //  - all agree                                  -> verified
@@ -119,7 +175,12 @@ export function yearVerdict(s) {
   if (mb == null) return others.length === 2 && others[0] === others[1]
     ? { status: 'verified', year: others[0], by, note: 'no MusicBrainz recording' }
     : { status: 'review', reason: others.length === 1 ? 'only one source has a year' : 'sources disagree', by };
-  if (!others.length) return { status: 'review', reason: 'only one source has a year', year: mb, by };
+  // Second recording-level source (covers, album tracks without an article): the album that Deezer/TIDAL play the
+  // track from. Album dates are often later (compilations, remasters), so only an EXACT match with MB confirms.
+  const albumYears = s.years.filter((y) => y.kind === 'album').map((y) => y.year);
+  if (!others.length) return albumYears.includes(mb)
+    ? { status: 'verified', year: mb, by, note: 'MusicBrainz + album date' }
+    : { status: 'review', reason: 'only one source has a year', year: mb, by };
   const lo = Math.min(...others), hi = Math.max(...others);
   if (lo === mb && hi === mb) return { status: 'verified', year: mb, by };
   if (lo === hi && lo - mb === 1) return { status: 'verified', year: mb, by, note: 'album before single' };
@@ -137,7 +198,7 @@ const ser = (s) => ({ ...s, bySource: Object.fromEntries(Object.entries(s.bySour
 writeFileSync(join(outDir, 'songs.json'), JSON.stringify(ranked.map(ser), null, 1));
 writeFileSync(join(outDir, 'playlists.json'), JSON.stringify(Object.fromEntries(Object.entries(raw).map(([k, r]) => [k, r.playlists ?? []])), null, 1));
 
-const top = ranked.slice(0, TOP);
+const top = pick;
 const fmt = (v) => (v == null || v === -Infinity ? '–' : typeof v === 'number' && v >= 1e4 ? (v / 1e6 >= 1 ? (v / 1e6).toFixed(1) + 'M' : Math.round(v / 1e3) + 'k') : v);
 let md = `# Probe: ${genre.label}\n\nGenerated ${new Date().toISOString()} · ${songs.size} songs merged · top ${top.length} enriched · total ${secs(t0)} · ran on ${process.env.GITHUB_ACTIONS ? 'GitHub Actions' : 'PC'}\n\n## Sources\n\n| Source | Collect | Playlists | Tracks | Enrich found / tried | Enrich time (per song) | Errors |\n|---|---|---|---|---|---|---|\n`;
 for (const [n, st] of Object.entries(stats)) {
@@ -151,8 +212,20 @@ md += `\nRelease year: ${Object.entries(yv).map(([k, v]) => `${v} ${k}`).join(',
 md += `\n## Top ${Math.min(60, top.length)} by genre agreement\n\n| # | Song | Year | Year evidence (MB / WD / WP) | Sources | Agree | TIDAL pop | Deezer rank | LB listens | YT views | WP views | Langs |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n`;
 top.slice(0, 60).forEach((s, i) => {
   const y = s.year ?? {};
-  md += `| ${i + 1} | ${s.artist} – ${s.title} | ${y.status === 'verified' ? y.year : '⚠ ' + (y.reason ?? '')} | ${y.by?.['first-release'] ?? '–'} / ${y.by?.publication ?? '–'} / ${y.by?.infobox ?? '–'} | ${Object.keys(s.bySource).join(', ')} | ${s.genreAgree} | ${fmt(s.metrics.tidalPopularity)} | ${fmt(s.metrics.deezerRank)} | ${fmt(s.metrics.lbListens)} | ${fmt(s.metrics.youtubeViews)} | ${fmt(s.metrics.pvEn12m)} | ${fmt(s.metrics.wikiLangs)} |\n`;
+  md += `| ${i + 1} | ${s.artist} – ${s.title} | ${y.status === 'verified' ? y.year : '⚠ ' + (y.reason ?? '')} | ${y.by?.['first-release'] ?? '–'} / ${y.by?.publication ?? '–'} / ${y.by?.infobox ?? '–'} | ${Object.keys(s.bySource).join(', ')} | ${s.genreAgree} | ${s.metrics.tidalPopularity != null ? s.metrics.tidalPopularity.toFixed(2) : '–'} | ${fmt(s.metrics.deezerRank)} | ${fmt(s.metrics.lbListens)} | ${fmt(s.metrics.youtubeViews)} | ${fmt(s.metrics.pvEn12m)} | ${fmt(s.metrics.wikiLangs)} |\n`;
 });
+// per decade, by the card year (verified) or, if not verified, the decade hint
+const decOf = (s) => (s.year?.status === 'verified' ? Math.floor(s.year.year / 10) * 10 : +Object.entries(s.decadeHints ?? {}).sort((a, b) => b[1] - a[1])[0]?.[0] || null);
+const decList = [...new Set(top.map(decOf))].sort((a, b) => (a ?? 9999) - (b ?? 9999));
+md += `\n## Per decade (${top.length} songs)\n\n| Decade | Songs | Verified | Top songs |\n|---|---|---|---|\n`;
+for (const d of decList) {
+  const inD = top.filter((s) => decOf(s) === d);
+  md += `| ${d ? d + 's' : 'unknown'} | ${inD.length} | ${inD.filter((s) => s.year?.status === 'verified').length} | ${inD.slice(0, 8).map((s) => `${s.artist} – ${s.title}`).join('; ')} |\n`;
+}
+if (merged.length) {
+  md += `\n## One version per song: ${merged.length} versions dropped\n\n| Kept | Dropped | Matched by |\n|---|---|---|\n`;
+  for (const m of merged.filter((m) => pick.includes(m.kept)).slice(0, 80)) md += `| ${m.kept.artist} – ${m.kept.title} | ${m.dropped.artist} – ${m.dropped.title} | ${m.via} |\n`;
+}
 for (const n of Object.keys(raw)) {
   const mine = ranked.filter((s) => s.bySource[n]).sort((a, b) => b.bySource[n].playlists.size - a.bySource[n].playlists.size || b.bySource[n].hits - a.bySource[n].hits).slice(0, 30);
   md += `\n### Top 30 in ${n} alone\n\n${mine.map((s, i) => `${i + 1}. ${s.artist} – ${s.title} (${s.bySource[n].playlists.size || s.bySource[n].hits})`).join('\n')}\n`;

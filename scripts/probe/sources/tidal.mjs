@@ -2,6 +2,7 @@
 // collect: public playlists found by search -> their tracks. enrich: the playable track for a song,
 // matched by ISRC first, else search + ARTIST CHECK (the old builder skipped the artist check -> wrong songs).
 import { normKey, UNWANTED } from '../common.mjs';
+import { queryPlan, balanced } from '../genres.mjs';
 
 export const name = 'tidal';
 export const needs = ['TIDAL_CLIENT_SECRET'];
@@ -52,18 +53,21 @@ const artistOk = (song, t) => {
 const titleOk = (song, t) => normKey('x', song.title).split('|')[1] === normKey('x', t.title).split('|')[1];
 
 export async function collect(genre, ctx) {
-  const playlists = [], tracks = [], seen = new Set();
-  for (const q of ctx.genre.queries) {
+  const tracks = [];
+  const plan = queryPlan(ctx.genre);
+  const perQuery = [];
+  for (const { q, decade } of plan) {
     const s = await get(ctx, '/searchResults', { 'filter[query]': q, include: 'playlists' });
-    if (!s) continue;
-    for (const p of (s.included ?? []).filter((x) => x.type === 'playlists')) {
-      if (seen.has(p.id) || playlists.length >= 20) continue;
+    const list = [];
+    for (const p of (s?.included ?? []).filter((x) => x.type === 'playlists')) {
       const title = p.attributes?.name || p.attributes?.title || '';
       if (UNWANTED.test(title)) continue;
-      seen.add(p.id);
-      playlists.push({ id: p.id, title, url: p.attributes?.externalLinks?.[0]?.href ?? null, owner: p.attributes?.playlistType ?? null, trackCount: p.attributes?.numberOfItems ?? null });
+      list.push({ id: p.id, title, url: p.attributes?.externalLinks?.[0]?.href ?? null, owner: p.attributes?.playlistType ?? null, trackCount: p.attributes?.numberOfItems ?? null, decade });
     }
+    perQuery.push(list);
   }
+  // round-robin across searches (see deezer.mjs): every decade search gets its share of the playlists
+  const playlists = balanced(perQuery, Math.max(20, 2 * plan.length));
   ctx.log(`${playlists.length} playlists`);
   for (const p of playlists) {
     const ids = [];

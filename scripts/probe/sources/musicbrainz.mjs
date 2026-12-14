@@ -116,7 +116,9 @@ export async function enrich(song, ctx) {
   if (!ranked.length) { ctx.log(`no recording for ${song.artist} - ${song.title}`); return null; }
   const best = ranked[0];
 
-  const full = await ctx.fetchJson(`${WS}/recording/${best.rec.id}?inc=artist-credits+genres+tags+ratings+isrcs&fmt=json`, OPTS) || best.rec;
+  const full = await ctx.fetchJson(`${WS}/recording/${best.rec.id}?inc=artist-credits+genres+tags+ratings+isrcs+work-rels&fmt=json`, OPTS) || best.rec;
+  // the song (work) this recording performs: groups covers of one song (Christmas: one card per song)
+  const perf = (full.relations || []).find((r) => r['target-type'] === 'work' && r.type === 'performance' && r.work?.id);
   const mainYear = yearOf(full['first-release-date'] || best.rec['first-release-date']);
   const mainLen = full.length || best.rec.length || 0;
   const artist = (full['artist-credit'] || [])[0]?.artist;
@@ -151,13 +153,14 @@ export async function enrich(song, ctx) {
   if (!tags.length && artist) tags = tagsOf(artist, 'artist:');
 
   const metrics = { mbOfficialReleases: best.good ?? 0 };
+  if (perf?.attributes?.includes('cover')) metrics.mbCover = 1;
   if (mainYear) metrics.mbMainRecordingYear = mainYear;
   if (full.rating?.value != null) { metrics.mbRecordingRating = full.rating.value; metrics.mbRatingVotes = full.rating['votes-count'] ?? 0; }
 
   return {
     // mbidAlt: other clean recordings of this title (duplicates/versions), best first; ListenBrainz uses them
     // because LB counts listens on its own canonical MBID, which is not always the one chosen here.
-    ids: { mbid: full.id, ...(artist?.id ? { artistMbid: artist.id } : {}),
+    ids: { mbid: full.id, ...(artist?.id ? { artistMbid: artist.id } : {}), ...(perf ? { mbWork: perf.work.id, mbWorkTitle: perf.work.title } : {}),
       mbidAlt: ranked.slice(1, 25).map((c) => c.rec.id) },
     years: year ? [{ year, kind: 'first-release', ref: `mb:recording:${yearRef}` }] : [],
     tags,

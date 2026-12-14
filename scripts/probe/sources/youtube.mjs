@@ -15,7 +15,7 @@
 // parsed confidently are dropped.
 
 import { normKey, UNWANTED } from '../common.mjs';
-import { GENRES } from '../genres.mjs';
+import { GENRES, queryPlan, balanced } from '../genres.mjs';
 import { genreMatcher } from './deezer.mjs';
 
 export const name = 'youtube';
@@ -23,7 +23,7 @@ export const needs = ['YOUTUBE_API_KEY'];
 
 const API = 'https://www.googleapis.com/youtube/v3';
 const GAP_MS = 200;
-const MAX_SEARCH_CALLS = 6;
+const MAX_SEARCH_CALLS = 10;   // search.list has its own 100/day bucket: 5 genres x 10 = 50
 const MAX_PLAYLISTS = 15;
 const MAX_PAGES = 4;
 
@@ -134,17 +134,19 @@ export async function collect(genre, ctx) {
   const playlists = [];
   const items = [];   // { videoId, artist, title, playlistId, position }
   try {
-    const found = new Map();
-    for (const q of g.queries.slice(0, MAX_SEARCH_CALLS)) {
+    // queryPlan interleaves decade searches, so the first MAX_SEARCH_CALLS still cover every decade;
+    // playlists are then picked round-robin across searches (see deezer.mjs)
+    const perQuery = [];
+    const plan = queryPlan(g);
+    for (const { q, decade } of plan.slice(0, MAX_SEARCH_CALLS)) {
       const res = await yt(ctx, 'search', { part: 'snippet', type: 'playlist', maxResults: '10', q });
-      for (const it of res?.items ?? []) {
-        const id = it.id?.playlistId;
-        if (id && !found.has(id) && matches(it.snippet?.title)) found.set(id, it.snippet);
-      }
+      perQuery.push((res?.items ?? []).filter((it) => it.id?.playlistId && matches(it.snippet?.title))
+        .map((it) => ({ id: it.id.playlistId, sn: it.snippet, decade })));
     }
-    ctx.log(`${found.size} matching playlists from search`);
+    const picked = balanced(perQuery, Math.max(MAX_PLAYLISTS, Math.min(plan.length, MAX_SEARCH_CALLS) * 2));
+    ctx.log(`${picked.length} matching playlists from search`);
 
-    for (const [pid, sn] of [...found].slice(0, MAX_PLAYLISTS)) {
+    for (const { id: pid, sn, decade } of picked) {
       let pageToken; let total = null; let n = 0;
       for (let page = 0; page < MAX_PAGES; page++) {
         const params = { part: 'snippet,contentDetails', playlistId: pid, maxResults: '50' };
@@ -164,7 +166,7 @@ export async function collect(genre, ctx) {
         if (!pageToken) break;
       }
       playlists.push({ id: pid, title: sn.title, url: `https://www.youtube.com/playlist?list=${pid}`,
-        owner: sn.channelTitle ?? null, trackCount: total ?? n });
+        owner: sn.channelTitle ?? null, trackCount: total ?? n, decade });
     }
   } catch (e) {
     if (!isQuotaError(e)) throw e;
