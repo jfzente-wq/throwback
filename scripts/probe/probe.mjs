@@ -97,17 +97,25 @@ for (const s of ranked.slice(0, TOP)) {
   s.year = yearVerdict(s);
 }
 
-// Release year: MusicBrainz first release, Wikidata publication, Wikipedia infobox. 2 of 3 must agree.
-function yearVerdict(s) {
+// Release year rule (owner, 2026-12-14): the FIRST PUBLIC RELEASE of the exact recording that plays.
+// MusicBrainz gives the recording's first release; Wikidata/Wikipedia usually give the single date.
+//  - all agree                                  -> verified
+//  - MusicBrainz exactly 1 year earlier         -> verified with MB year (album came out before the single)
+//  - MusicBrainz later than the others          -> review (the played recording may be a later re-recording)
+//  - anything else                              -> review
+export function yearVerdict(s) {
   const by = {};
   for (const y of s.years) if (['first-release', 'publication', 'infobox'].includes(y.kind)) by[y.kind] = Math.min(by[y.kind] ?? 9999, y.year);
-  const vals = Object.values(by);
-  const counts = {};
-  for (const v of vals) counts[v] = (counts[v] ?? 0) + 1;
-  const best = Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0] - b[0])[0];
-  if (!best) return { status: 'review', reason: 'no year from any source', by };
-  if (best[1] >= 2) return { status: 'verified', year: +best[0], by };
-  if (vals.length === 1) return { status: 'review', reason: 'only one source has a year', year: +best[0], by };
+  const mb = by['first-release'], others = [by.publication, by.infobox].filter((v) => v != null);
+  if (mb == null && !others.length) return { status: 'review', reason: 'no year from any source', by };
+  if (mb == null) return others.length === 2 && others[0] === others[1]
+    ? { status: 'verified', year: others[0], by, note: 'no MusicBrainz recording' }
+    : { status: 'review', reason: others.length === 1 ? 'only one source has a year' : 'sources disagree', by };
+  if (!others.length) return { status: 'review', reason: 'only one source has a year', year: mb, by };
+  const lo = Math.min(...others), hi = Math.max(...others);
+  if (lo === mb && hi === mb) return { status: 'verified', year: mb, by };
+  if (lo === hi && lo - mb === 1) return { status: 'verified', year: mb, by, note: 'album before single' };
+  if (mb > hi) return { status: 'review', reason: 'played recording may be a later re-recording', by };
   return { status: 'review', reason: 'sources disagree', by };
 }
 
