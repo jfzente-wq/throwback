@@ -150,7 +150,7 @@ function clearHot(){['#z0','#z1','#binz','#bankz'].forEach(s=>$(s).classList.rem
 /* cards */
 $('#deck').addEventListener('pointerdown',e=>{
   if(phase!=='play'||active)return;
-  if(!deck.length){const w=teams[0].cards.length>=teams[1].cards.length?0:1;return win(w,'The deck ran out.')}
+  if(!deck.length){const a=teams[0].cards.length,b=teams[1].cards.length;return win(a===b?-1:a>b?0:1,'The deck ran out.')}
   const s=deck.pop(),el=mkCard(s,false);
   el.classList.add('live');el.style.setProperty('--d',clip+'s');
   el.style.transition='none';place(el,deckP.x,deckP.y,0);el.offsetWidth;el.style.transition='';
@@ -293,11 +293,25 @@ function mkTok(owner,x,y){
   });
 }
 
+// t = winning team, or -1 for a draw
 function win(t,pre){
   phase='over';stop();
-  const fill=(id,i)=>{const p=$(id),w=i===t;p.className='plq '+(w?'win':'lose');p.querySelector('b').textContent=w?'WINNER!':'LOSER!';
-    p.querySelector('b').style.color=w?`var(--t${i})`:'';p.querySelector('small').textContent=`${teams[i].name} · ${teams[i].cards.length} cards${w&&pre?' · '+pre:''}`};
+  const fill=(id,i)=>{
+    const p=$(id),w=i===t,n=teams[i].cards.length;
+    p.className='plq '+(t<0?'draw':w?'win':'lose');p.style.setProperty('--tc',`var(--t${i})`);
+    p.querySelector('em').textContent=t<0?'Draw':w?'Winner':'Runner-up';
+    p.querySelector('b').textContent=teams[i].name;
+    p.querySelector('small').textContent=`${n} of ${target} cards`;
+    p.querySelector('.pips').innerHTML='<i class="on"></i>'.repeat(Math.min(n,target))+'<i></i>'.repeat(Math.max(0,target-n));
+    const b=p.querySelector('.burst');b.innerHTML='';
+    if(w)for(let k=0;k<40;k++){
+      const c=document.createElement('i'),ang=Math.random()*Math.PI*2,dist=140+Math.random()*260;
+      c.style.cssText=`--x:${Math.cos(ang)*dist}px;--y:${Math.sin(ang)*dist}px;--r:${Math.random()*900-450}deg;--d:${1.4+Math.random()*1.2}s;--w:${.25+Math.random()*.35}s;background:${['var(--tc)','var(--face)','var(--ink)'][k%3]}`;
+      b.appendChild(c);
+    }
+  };
   fill('#wb',0);fill('#wt',1);
+  $('#wnote').textContent=pre||'';
   $('#win').hidden=false;
 }
 
@@ -322,7 +336,16 @@ function start(keep){
 }
 $('#go').onclick=()=>start(false);$('#again').onclick=()=>start(true);
 $('#back').onclick=()=>{$('#win').hidden=true;showMenu()};
-$('#menu').onclick=()=>{stop();showMenu()};
+// Menu pauses the game instead of ending it; "Resume game" returns to the table.
+$('#menu').onclick=()=>{
+  const a=active;
+  if(a&&a.loading){stop();a.au='idle';a.el.classList.remove('play','paused')} // clip not started yet: let it be replayed
+  else pause();
+  showMenu();
+};
+$('#resume').onclick=()=>{show('#setup',false)};
+if(import.meta.env.DEV)window.__tb={win,start,teams:()=>teams}; // local testing only, not in the deployed build
+$('#th').addEventListener('change',e=>{const v=e.target.value;if(v==='random')return;$('#setup').dataset.theme=v;if(phase!=='play')T.dataset.theme=v});
 $('#peek').onclick=()=>{const b=$('#peekbox');b.hidden=!b.hidden;peekUpd()};
 // Developer mode: mark the card in play as too obscure (collected for the blocklist)
 $('#obsc').onclick=()=>{
@@ -433,9 +456,16 @@ const show=(s,on=true)=>{$(s).hidden=!on};
 function updGo(){
   const g=$('#go'),blocked=mine.length<6&&!!user&&(resolving||tidalSongs.length<6);
   g.disabled=blocked;g.style.opacity=blocked?.5:'';
-  g.textContent=resolving&&mine.length<6&&user?'Loading songs…':'Deal';
+  const ing=phase==='play';
+  g.textContent=resolving&&mine.length<6&&user?'Loading songs…':ing?'New game':'Deal';
+  g.classList.toggle('pri',!ing);
 }
-function showMenu(){show('#login',false);show('#setup');tstat();obsUpd()}
+function showMenu(){
+  const ing=phase==='play';
+  $('#setup').dataset.theme=T.dataset.theme;
+  show('#resume',ing);show('#ingame',ing);
+  show('#login',false);show('#setup');tstat();obsUpd();updGo();
+}
 function tstat(){
   const on=!!user;
   show('#tlogin',!on);show('#tlogout',on);

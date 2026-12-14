@@ -101,13 +101,25 @@ button,select,input{font:inherit}
 .done .pr{stroke-dashoffset:0;opacity:.45}.done .bk path{opacity:.3}
 /* win screen, styled by the table */
 #win{position:absolute;inset:0;z-index:150;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;padding:4vh 16px;background:color-mix(in srgb,#000 45%,transparent);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
-.plq{background:var(--face);color:var(--fink);border-radius:18px;padding:16px 36px 18px;text-align:center;box-shadow:0 2px 3px #0005,0 24px 50px #0009;animation:plq .7s cubic-bezier(.3,1.4,.5,1) both}
-.plq b{display:block;font-size:clamp(40px,9vw,80px);font-weight:800;letter-spacing:-.02em;line-height:1}
+.plq{position:relative;--tc:var(--ink);background:var(--face);color:var(--fink);border-radius:20px;border-top:10px solid var(--tc);padding:16px 40px 20px;min-width:min(420px,86vw);text-align:center;box-shadow:0 2px 3px #0005,0 24px 50px #0009;animation:plq .7s cubic-bezier(.3,1.4,.5,1) both}
+.plq em{display:block;font-style:normal;font-weight:800;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:color-mix(in srgb,var(--tc) 72%,var(--fink))}
+.plq b{display:block;margin-top:4px;font-size:clamp(34px,7vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1.05;overflow-wrap:anywhere}
 .plq small{display:block;margin-top:6px;font-size:15px;font-weight:600;color:var(--fsub)}
-.plq.lose b{color:var(--fsub)}
+.pips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.pips i{width:12px;height:17px;border-radius:3px;border:1.5px solid color-mix(in srgb,var(--fsub) 55%,transparent)}
+.pips i.on{background:var(--tc);border-color:var(--tc)}
+.plq.win{box-shadow:0 0 0 3px color-mix(in srgb,var(--tc) 70%,transparent),0 0 70px color-mix(in srgb,var(--tc) 45%,transparent),0 24px 50px #0009}
+.plq.lose{scale:.86}
+.plq.lose em{color:var(--fsub)}
+.plq{isolation:isolate}
+.burst{position:absolute;left:50%;top:50%;pointer-events:none;z-index:-1}
+.burst i{position:absolute;width:8px;height:13px;border-radius:2px;opacity:0;animation:burst var(--d) cubic-bezier(.12,.75,.3,1) var(--w) forwards}
+@keyframes burst{0%{opacity:1;translate:0 0;rotate:0deg}80%{opacity:1}100%{opacity:0;translate:var(--x) var(--y);rotate:var(--r)}}
 #wt{align-self:start;rotate:180deg}#wb{align-self:end}
 @keyframes plq{from{scale:.6;opacity:0}}
-.wbtns{display:flex;gap:14px;align-self:center}
+.wmid{display:grid;gap:12px;justify-items:center;align-self:center}
+#wnote{margin:0;font-weight:600;color:#fff;text-shadow:0 1px 3px #000a}
+.wbtns{display:flex;gap:14px}
 .wbtn{min-height:56px;padding:0 28px;border-radius:14px;background:var(--back);color:var(--icon);border:1px solid var(--bline);box-shadow:var(--binset,inset 0 0 0 0 #0000),0 2px 3px #0005,0 12px 24px #0007;font-weight:800;font-size:18px;cursor:pointer}
 </style>
 
@@ -130,51 +142,68 @@ button,select,input{font:inherit}
 <button id="obsc" class="mbtn abs" type="button" hidden>Too obscure</button>
 <div id="peekbox" class="abs" hidden></div>
 <section id="win" hidden>
-<div id="wt" class="plq"><b></b><small></small></div>
-<div class="wbtns"><button class="wbtn" id="again" type="button">Rematch</button><button class="wbtn" id="back" type="button">Menu</button></div>
-<div id="wb" class="plq"><b></b><small></small></div>
+<div id="wt" class="plq"><div class="burst"></div><em></em><b></b><small></small><div class="pips"></div></div>
+<div class="wmid"><p id="wnote"></p><div class="wbtns"><button class="wbtn" id="again" type="button">Rematch</button><button class="wbtn" id="back" type="button">Menu</button></div></div>
+<div id="wb" class="plq"><div class="burst"></div><em></em><b></b><small></small><div class="pips"></div></div>
 </section>
 </main>
 
-<section id="setup" hidden>
+<section id="setup" data-theme="midnight" hidden>
 <style>
-#setup{position:fixed;inset:0;display:grid;place-items:center;background:#000000b0;z-index:200;padding:16px;overflow:auto}
-.panel{width:min(560px,100%);background:#25262b;border:1px solid #ffffff1c;border-radius:20px;padding:24px;box-shadow:0 30px 80px #000c;display:grid;gap:14px;color:#eef0f4}
+#setup{position:fixed;inset:0;display:grid;place-items:center;background:#000000a8;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);z-index:200;padding:16px;overflow:auto}
+.panel{position:relative;isolation:isolate;width:min(600px,100%);background:var(--mat);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);border-radius:24px;padding:24px;box-shadow:0 2px 3px #0005,0 30px 80px #000c;display:grid;gap:14px;overflow:hidden}
+.panel::before{content:'';position:absolute;inset:0;z-index:-1;opacity:var(--noise);pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.ph{display:flex;align-items:center;gap:14px}
+.ph i{flex:none;width:42px;height:58px;border-radius:6px;background:var(--back);border:1px solid var(--bline);box-shadow:var(--binset,inset 0 0 0 0 #0000),0 1px 1px #0007,0 6px 14px #0005;rotate:-6deg}
 .panel h1{margin:0;font-size:clamp(32px,6vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
-.panel p{margin:0;color:#a3a8b3}
+.panel p{margin:0;color:var(--soft)}
+.panel h2{margin:6px 0 -4px;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .panel label{display:grid;gap:6px;font-weight:600;font-size:14px}
-.panel input[type=text],.panel select{height:44px;border:1px solid #ffffff22;border-radius:10px;padding:0 12px;background:#1a1b1f;color:#eef0f4;font-size:16px}
+.panel input[type=text],.panel select{height:46px;border:1px solid color-mix(in srgb,var(--ink) 24%,transparent);border-radius:12px;padding:0 12px;background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink);font-size:16px}
+.panel select option{color:#111;background:#fff}
 .chk{display:flex!important;align-items:center;gap:10px;font-weight:500!important}
-.chk input{width:22px;height:22px}
-.drop{border:1.5px dashed #ffffff35;border-radius:12px;padding:12px;display:grid;gap:6px}
-.drop input{color:#a3a8b3;font-size:14px}
-.panel small{color:#a3a8b3;font-size:13px}
+.chk input{width:22px;height:22px;accent-color:var(--t0)}
+.drop{border:1.5px dashed color-mix(in srgb,var(--ink) 28%,transparent);border-radius:14px;padding:12px;display:grid;gap:8px}
+.drop input{color:var(--soft);font-size:14px}
+.panel small{color:var(--soft);font-size:13px}
 .row{display:flex;gap:10px;flex-wrap:wrap}
-.btn{min-height:48px;padding:0 18px;border:0;border-radius:12px;font-weight:700;cursor:pointer;background:#ffffff16;color:#eef0f4}
-.btn.pri{background:#6cc3f5;color:#0d1a24;flex:1}
+.btn{min-height:48px;padding:0 18px;border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);border-radius:14px;font-weight:700;cursor:pointer;background:color-mix(in srgb,var(--ink) 10%,transparent);color:var(--ink)}
+.btn.pri{flex:1;min-height:56px;font-size:18px;font-weight:800;background:var(--back);color:var(--icon);border:1px solid var(--bline);box-shadow:var(--binset,inset 0 0 0 0 #0000),0 2px 3px #0005,0 12px 24px #0006}
+.btn:disabled{cursor:default}
+.panel details{border-top:1px solid color-mix(in srgb,var(--ink) 16%,transparent);padding-top:10px}
+.panel summary{cursor:pointer;font-weight:700;padding:4px 0;color:var(--soft)}
+.panel details[open]>div{display:grid;gap:12px;margin-top:10px}
+#ingame{margin:0;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--ink) 9%,transparent);font-weight:600;color:var(--ink)}
 </style>
 <div class="panel">
-<h1>Throwback</h1>
-<p>Lay the tablet flat between two teams. Drag a card from the deck to your side, listen, slot it into your timeline, double-tap to flip.</p>
+<div class="ph"><i></i><div><h1>Throwback</h1><p>Lay the tablet flat between two teams. Drag a card to your side, listen, slot it into your timeline, double-tap to flip.</p></div></div>
+<p id="ingame" hidden>Game paused. Settings you change here apply to the next game.</p>
+<h2>Teams</h2>
 <div class="two">
 <label>Bottom team<input type="text" id="n0" value="Team 1" maxlength="16"></label>
 <label>Top team<input type="text" id="n1" value="Team 2" maxlength="16"></label>
-<label>Cards to win<select id="tg"><option>5</option><option selected>10</option><option>15</option></select></label>
+</div>
+<h2>Songs</h2>
+<div class="two">
+<label>Category<select id="cat"><option value="global">Global (US Billboard year-end)</option><option value="hungary">Hungary</option></select></label>
+<label>Difficulty<select id="diff"><option value="easy">Easy: top 10 per year</option><option value="normal" selected>Normal: top 25 per year</option><option value="hard">Hard: all songs</option></select></label>
 <label>Clip length<select id="cl"><option value="8">8 seconds</option><option value="15" selected>15 seconds</option><option value="25">25 seconds</option></select></label>
 <label>Clip starts at<select id="ss"><option value="-1" selected>Random</option><option value="0">0 seconds</option><option value="15">15 seconds</option><option value="30">30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option></select></label>
 </div>
+<h2>Game</h2>
 <div class="two">
-<label>Songs<select id="cat"><option value="global">Global (US Billboard year-end)</option><option value="hungary">Hungary</option></select></label>
-<label>Difficulty<select id="diff"><option value="easy">Easy: top 10 per year</option><option value="normal" selected>Normal: top 25 per year</option><option value="hard">Hard: all songs</option></select></label>
-</div>
+<label>Cards to win<select id="tg"><option>5</option><option selected>10</option><option>15</option></select></label>
 <label>Table<select id="th"><option value="random">Surprise me</option><option value="midnight">Midnight acrylic</option><option value="walnut">Walnut and wooden chips</option><option value="casino">Casino felt and poker chips</option><option value="lounge">Velvet lounge and brass coins</option><option value="stone">Concrete and pebbles</option><option value="picnic">Gingham picnic and bottle caps</option><option value="study">Leather study and wax seals</option><option value="beach">Beach sand and sea glass</option><option value="cabin">Birch cabin and wool felt</option><option value="workshop">Steel workshop and hex nuts</option><option value="tatami">Tatami and lacquer discs</option><option value="diner">Retro diner and nickels</option><option value="deco">Marble deco and pearl</option><option value="frost">Frozen lake and ice cubes</option><option value="pub">Pub bar and pennies</option></select></label>
-<div class="drop" id="tbox">
-<b>TIDAL</b>
-<small id="tstat">Not logged in.</small>
-<div class="row"><button class="btn" id="tlogin" type="button" hidden>Log in with TIDAL</button><button class="btn" id="tlogout" type="button" hidden>Log out</button><button class="btn" id="dbgopen" type="button">Debug log</button></div>
 </div>
-<div class="drop">
+<small id="tstat">Not logged in.</small>
+<div class="row"><button class="btn" id="tlogin" type="button" hidden>Log in with TIDAL</button></div>
+<div class="row"><button class="btn pri" id="resume" type="button" hidden>Resume game</button><button class="btn pri" id="go" type="button">Deal</button></div>
+<details>
+<summary>More: account, own songs, developer</summary>
+<div>
+<div class="row"><button class="btn" id="fs" type="button">Full screen</button><button class="btn" id="tlogout" type="button" hidden>Log out of TIDAL</button><button class="btn" id="dbgopen" type="button">Debug log</button></div>
+<div class="drop" id="tbox">
 <b>Your own songs (optional, offline fallback)</b>
 <small>MP3 files named like <b>Artist - Title (1985).mp3</b>. They stay on this device.</small>
 <input type="file" id="files" accept="audio/*" multiple>
@@ -185,13 +214,14 @@ button,select,input{font:inherit}
 <small id="obsn"></small>
 <div class="row"><button class="btn" id="obscopy" type="button">Copy list</button><button class="btn" id="obsclear" type="button">Clear</button></div>
 </div>
-<label class="chk"><input type="checkbox" id="dev"> Developer mode: adds a Peek button that shows the card before it's flipped</label>
-<small>Stealing: once a team settles on a spot, the other team can stack two of their own tokens on a different gap in that timeline. Only verified songs are played (year-end charts, release year checked, matched on TIDAL). A deck never has more than 2 songs from the same year. TIDAL only gives this app 30-second previews; "Random" picks a different start inside the preview for each card.</small>
-<div class="row"><button class="btn" id="fs" type="button">Full screen</button><button class="btn pri" id="go" type="button">Deal</button></div>
+<label class="chk"><input type="checkbox" id="dev"> Developer mode: Peek and Too obscure buttons on the table</label>
+<small>Stealing: once a team settles on a spot, the other team can stack two of their own tokens on a different gap in that timeline. Only verified songs are played. A deck never has more than 2 songs from the same year. TIDAL only gives this app 30-second previews; "Random" picks a different start inside the preview for each card.</small>
+</div>
+</details>
 </div>
 </section>
 
-<section id="login">
+<section id="login" data-theme="midnight">
 <style>
 #login{position:fixed;inset:0;display:grid;place-items:center;background:#141518;z-index:210;padding:16px;overflow:auto}
 #login .panel{width:min(520px,100%)}
