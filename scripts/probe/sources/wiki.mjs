@@ -239,8 +239,11 @@ export async function enrich(song, ctx) {
 
   if (sl.enwiki) {
     ids.enwiki = sl.enwiki.title;
-    metrics.pvEn12m = await pageviews12m(ctx, 'en.wikipedia.org', sl.enwiki.title);
     const j = await ctx.fetchJson(`https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=content&rvslots=main&redirects=1&titles=${encodeURIComponent(sl.enwiki.title)}&format=json&formatversion=2`, OPTS);
+    // A sitelink that redirects into another article (e.g. "Smooth Criminal (Alien Ant Farm song)" -> Michael Jackson's
+    // "Smooth Criminal#Alien Ant Farm version") has meaningless pageviews: record them as unknown, not as low.
+    if (j?.query?.redirects?.length) metrics.wikiRedirect = 1;
+    else metrics.pvEn12m = await pageviews12m(ctx, 'en.wikipedia.org', sl.enwiki.title);
     const wt = j?.query?.pages?.[0]?.revisions?.[0]?.slots?.main?.content;
     const iy = wt ? infoboxYear(wt, song) : null;
     if (iy) years.push({ year: iy, kind: 'infobox', ref: `enwiki:${sl.enwiki.title}` });

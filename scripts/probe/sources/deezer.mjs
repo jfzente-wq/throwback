@@ -204,10 +204,11 @@ async function findTrack(song, ctx) {
   ];
   for (const q of queries) {
     const res = await dz(ctx, `/search?q=${encodeURIComponent(q)}&limit=25`);
-    const hits = (res?.data ?? []).filter((t) => byIsrc
-      ? t.isrc === byIsrc.isrc
-      : normKey(t.artist?.name, t.title) === key
-        && !UNWANTED.test(`${t.title} ${t.title_version ?? ''} ${t.album?.title ?? ''}`));
+    // Search results carry no ISRC, so "same recording" = same artist|title key, same length (±3 s), no version tag.
+    // (Filtering on t.isrc matched nothing and left the arbitrary ISRC copy: Duality rank 197k vs ~800k.)
+    const hits = (res?.data ?? []).filter((t) => normKey(t.artist?.name, t.title) === key
+      && !UNWANTED.test(`${t.title} ${t.title_version ?? ''} ${t.album?.title ?? ''}`)
+      && (!byIsrc?.duration || Math.abs((t.duration ?? 0) - byIsrc.duration) <= 3));
     if (byIsrc && !hits.some((h) => h.id === byIsrc.id)) hits.push(byIsrc);
     if (hits.length) {
       hits.sort((a, b) => (b.rank ?? 0) - (a.rank ?? 0));

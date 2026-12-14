@@ -5,7 +5,7 @@ import { readdirSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { GENRES } from './genres.mjs';
-import { makeCtx, normKey } from './common.mjs';
+import { makeCtx, normKey, cleanTitle } from './common.mjs';
 import { stayAwake } from './stayawake.mjs';
 
 const args = process.argv.slice(2);
@@ -20,6 +20,7 @@ stayAwake(); // the PC must not sleep mid-run (Windows only, ends with this proc
 const here = dirname(fileURLToPath(import.meta.url));
 // enrich order matters: later sources use ids found by earlier ones (ISRC -> MBID -> Wikidata ...)
 const ORDER = ['tidal', 'deezer', 'musicbrainz', 'listenbrainz', 'wiki', 'apple', 'youtube'];
+const NO_COLLECT = new Set(['musicbrainz']);
 const adapters = [];
 for (const f of readdirSync(join(here, 'sources')).filter((f) => f.endsWith('.mjs'))) {
   const m = await import(pathToFileURL(join(here, 'sources', f)).href);
@@ -36,7 +37,8 @@ const secs = (t) => ((Date.now() - t) / 1000).toFixed(0) + ' s';
 const raw = {};
 for (const a of adapters) {
   stats[a.name] = { missing: a.missing, collect: null, enrich: { tried: 0, found: 0, errors: 0, firstErrors: [] } };
-  if (a.missing.length || !a.collect) continue;
+  // MusicBrainz tag search added only obscure songs in the nu-metal test (3 of the top 120): used for years only.
+  if (a.missing.length || !a.collect || NO_COLLECT.has(a.name)) continue;
   const t = Date.now();
   try {
     const r = await a.collect(genreId, makeCtx(genre, a.name));
@@ -56,7 +58,7 @@ for (const [src, r] of Object.entries(raw)) {
   for (const t of r.tracks ?? []) {
     let k = (t.isrc && isrcKey.get(t.isrc)) || normKey(t.artist, t.title);
     if (!k || k.startsWith('|') || k.endsWith('|')) continue;
-    if (!songs.has(k)) songs.set(k, { key: k, artist: t.artist, title: t.title, isrcs: {}, bySource: {}, ids: {}, years: [], tags: {}, metrics: {} });
+    if (!songs.has(k)) songs.set(k, { key: k, artist: t.artist, title: cleanTitle(t.title), rawTitle: t.title, isrcs: {}, bySource: {}, ids: {}, years: [], tags: {}, metrics: {} });
     const s = songs.get(k);
     if (t.isrc) { s.isrcs[t.isrc] = (s.isrcs[t.isrc] ?? 0) + 1; isrcKey.set(t.isrc, k); }
     const b = (s.bySource[src] ??= { playlists: new Set(), hits: 0, bestPos: null, nPl });
@@ -82,6 +84,7 @@ for (const s of ranked.slice(0, TOP)) {
     if (a.missing.length || !a.enrich) continue;
     const st = stats[a.name].enrich;
     st.tried++;
+    const te = Date.now();
     try {
       const e = await a.enrich({ artist: s.artist, title: s.title, isrc: s.isrc, ids: { ...s.ids } }, makeCtx(genre, a.name));
       if (!e) continue;
@@ -90,11 +93,12 @@ for (const s of ranked.slice(0, TOP)) {
       if (!s.isrc && e.ids?.isrc) s.isrc = e.ids.isrc;
       for (const y of e.years ?? []) s.years.push({ ...y, source: a.name });
       for (const tg of e.tags ?? []) s.tags[tg] = (s.tags[tg] ?? 0) + 1;
-      for (const [m, v] of Object.entries(e.metrics ?? {})) if (v != null) s.metrics[m] = v;
+      // deezerRank: best copy wins (playlists may hold a compilation copy, the enrich search may too)
+      for (const [m, v] of Object.entries(e.metrics ?? {})) if (v != null) s.metrics[m] = m === 'deezerRank' ? Math.max(s.metrics[m] ?? 0, v) : v;
     } catch (err) {
       st.errors++;
       if (st.firstErrors.length < 3) st.firstErrors.push(`${s.artist} - ${s.title}: ${err.message}`);
-    }
+    } finally { st.ms = (st.ms ?? 0) + Date.now() - te; }
   }
   s.year = yearVerdict(s);
 }
@@ -135,10 +139,10 @@ writeFileSync(join(outDir, 'playlists.json'), JSON.stringify(Object.fromEntries(
 
 const top = ranked.slice(0, TOP);
 const fmt = (v) => (v == null || v === -Infinity ? '–' : typeof v === 'number' && v >= 1e4 ? (v / 1e6 >= 1 ? (v / 1e6).toFixed(1) + 'M' : Math.round(v / 1e3) + 'k') : v);
-let md = `# Probe: ${genre.label}\n\nGenerated ${new Date().toISOString()} · ${songs.size} songs merged · top ${top.length} enriched · total ${secs(t0)}\n\n## Sources\n\n| Source | Collect | Playlists | Tracks | Enrich found / tried | Errors |\n|---|---|---|---|---|---|\n`;
+let md = `# Probe: ${genre.label}\n\nGenerated ${new Date().toISOString()} · ${songs.size} songs merged · top ${top.length} enriched · total ${secs(t0)} · ran on ${process.env.GITHUB_ACTIONS ? 'GitHub Actions' : 'PC'}\n\n## Sources\n\n| Source | Collect | Playlists | Tracks | Enrich found / tried | Enrich time (per song) | Errors |\n|---|---|---|---|---|---|---|\n`;
 for (const [n, st] of Object.entries(stats)) {
   const c = st.collect;
-  md += `| ${n} | ${st.missing.length ? 'skipped (no ' + st.missing.join(', ') + ')' : c ? (c.error ? 'FAILED: ' + c.error.slice(0, 80) : c.time) : 'n/a'} | ${c?.playlists ?? '–'} | ${c?.tracks ?? '–'} | ${st.enrich.found} / ${st.enrich.tried} | ${st.enrich.errors}${st.enrich.firstErrors.length ? ': ' + st.enrich.firstErrors[0].slice(0, 100) : ''} |\n`;
+  md += `| ${n} | ${st.missing.length ? 'skipped (no ' + st.missing.join(', ') + ')' : c ? (c.error ? 'FAILED: ' + c.error.slice(0, 80) : c.time) : 'n/a'} | ${c?.playlists ?? '–'} | ${c?.tracks ?? '–'} | ${st.enrich.found} / ${st.enrich.tried} | ${st.enrich.tried ? Math.round((st.enrich.ms ?? 0) / 1000) + ' s (' + ((st.enrich.ms ?? 0) / st.enrich.tried / 1000).toFixed(1) + ' s)' : '–'} | ${st.enrich.errors}${st.enrich.firstErrors.length ? ': ' + st.enrich.firstErrors[0].slice(0, 100) : ''} |\n`;
 }
 md += `\n## How much the sources agree (top ${top.length})\n\n`;
 for (const n of Object.keys(raw)) md += `- ${n}: in ${top.filter((s) => s.bySource[n]).length} of the top ${top.length}\n`;

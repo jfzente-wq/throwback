@@ -82,7 +82,15 @@ export function normKey(artist, title) {
 }
 
 /** Titles that are not the original studio recording. */
-export const UNWANTED = /\b(live|remix|karaoke|instrumental|cover|re-?recorded|tribute|acoustic|sped up|slowed|nightcore|8-?bit|lullaby|made famous|in the style of)\b/i;
+// Title for the card: drop release/version tags that say nothing about the song, keep real subtitles
+// ("My Own Summer (Shove It)", "Rollin' (Air Raid Vehicle)"). "Alive (Chris Lord-Alge Mix)" -> "Alive".
+const VERSION_TAG = /\s*(?:[([]([^)\]]*\b(?:remaster(?:ed)?|mix|edit|version|mono|stereo|single|explicit|clean|bonus track|deluxe|anniversary)\b[^)\]]*)[)\]]|\s+-\s+.*\b(?:remaster(?:ed)?|mix|edit|version|mono|stereo|single)\b.*$)/gi;
+export function cleanTitle(t) {
+  const c = String(t ?? '').replace(VERSION_TAG, '').replace(/\s{2,}/g, ' ').trim();
+  return c || String(t ?? '').trim();
+}
+
+export const UNWANTED =/\b(live|remix|karaoke|instrumental|cover|re-?recorded|tribute|acoustic|sped up|slowed|nightcore|8-?bit|lullaby|made famous|in the style of)\b/i;
 
 export function makeCtx(genre, sourceName) {
   return {
