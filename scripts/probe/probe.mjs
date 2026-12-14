@@ -101,6 +101,8 @@ for (const s of ranked.slice(0, TOP)) {
 // MusicBrainz gives the recording's first release; Wikidata/Wikipedia usually give the single date.
 //  - all agree                                  -> verified
 //  - MusicBrainz exactly 1 year earlier         -> verified with MB year (album came out before the single)
+//  - MB + one other agree, third 1 year later   -> verified with MB year
+//  - MusicBrainz 2+ years earlier               -> review (e.g. Seether "Broken": 2002 original, 2004 duet re-recording)
 //  - MusicBrainz later than the others          -> review (the played recording may be a later re-recording)
 //  - anything else                              -> review
 export function yearVerdict(s) {
@@ -115,6 +117,8 @@ export function yearVerdict(s) {
   const lo = Math.min(...others), hi = Math.max(...others);
   if (lo === mb && hi === mb) return { status: 'verified', year: mb, by };
   if (lo === hi && lo - mb === 1) return { status: 'verified', year: mb, by, note: 'album before single' };
+  // MB's first release confirmed by another source, the third only 1 year later (the single): still the first release
+  if (lo === mb && hi - mb === 1) return { status: 'verified', year: mb, by, note: 'single a year later' };
   if (mb > hi) return { status: 'review', reason: 'played recording may be a later re-recording', by };
   return { status: 'review', reason: 'sources disagree', by };
 }
