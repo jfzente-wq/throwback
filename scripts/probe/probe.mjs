@@ -6,6 +6,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { GENRES } from './genres.mjs';
 import { makeCtx, normKey } from './common.mjs';
+import { stayAwake } from './stayawake.mjs';
 
 const args = process.argv.slice(2);
 const genreId = args[0];
@@ -15,6 +16,7 @@ const only = opt('sources', '') ? opt('sources').split(',') : null;
 const genre = GENRES[genreId];
 if (!genre) { console.error('unknown genre', genreId, 'choose from', Object.keys(GENRES).join(', ')); process.exit(1); }
 
+stayAwake(); // the PC must not sleep mid-run (Windows only, ends with this process)
 const here = dirname(fileURLToPath(import.meta.url));
 // enrich order matters: later sources use ids found by earlier ones (ISRC -> MBID -> Wikidata ...)
 const ORDER = ['tidal', 'deezer', 'musicbrainz', 'listenbrainz', 'wiki', 'apple', 'youtube'];
