@@ -1,6 +1,6 @@
 # Throwback
 
-**Throwback** is a *Hitster*-style music timeline party game built for two teams sitting around a single iPad lying flat on a table.
+**Throwback** is a music timeline party game built for two teams sitting around a single iPad lying flat on a table.
 
 Draw a card, listen to a short audio clip via **TIDAL**, and place the track into your team's timeline by its **original release year**. Get the year right to keep the card—build your timeline first to win.
 
