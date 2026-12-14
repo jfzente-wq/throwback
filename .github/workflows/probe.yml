@@ -1,0 +1,63 @@
+name: Source probe
+
+on:
+  workflow_dispatch:
+    inputs:
+      genre:
+        description: 'nu-metal | christmas | hip-hop | electronic | pop'
+        required: true
+        default: nu-metal
+      top:
+        description: 'How many top songs to enrich'
+        default: '120'
+      sources:
+        description: 'Comma list to limit sources (empty = all)'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe
+  cancel-in-progress: false
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Restore API cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/probe
+          key: probe-cache-${{ inputs.genre }}-${{ github.run_id }}
+          restore-keys: |
+            probe-cache-${{ inputs.genre }}-
+            probe-cache-
+      - name: Run probe
+        env:
+          TIDAL_CLIENT_ID: ${{ secrets.TIDAL_CLIENT_ID }}
+          TIDAL_CLIENT_SECRET: ${{ secrets.TIDAL_CLIENT_SECRET }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          if [ -n "${{ inputs.sources }}" ]; then S="--sources ${{ inputs.sources }}"; fi
+          node scripts/probe/probe.mjs "${{ inputs.genre }}" --top "${{ inputs.top }}" $S
+      - name: Upload full probe data
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: probe-${{ inputs.genre }}
+          path: probe-out/
+      - name: Commit report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/probe || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Probe report: ${{ inputs.genre }}"
+          git pull --rebase origin main && git push origin HEAD:main

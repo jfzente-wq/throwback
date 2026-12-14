@@ -1,0 +1,143 @@
+// Source probe: ask every source about one genre, merge into songs, enrich the top ones, report.
+//   node scripts/probe/probe.mjs <genre> [--top 120] [--sources deezer,tidal,...]
+// Writes probe-out/<genre>/ (full data, uploaded as an Actions artifact) and data/probe/report-<genre>.md (committed).
+import { readdirSync, mkdirSync, writeFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { GENRES } from './genres.mjs';
+import { makeCtx, normKey } from './common.mjs';
+
+const args = process.argv.slice(2);
+const genreId = args[0];
+const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1] : d; };
+const TOP = +opt('top', 120);
+const only = opt('sources', '') ? opt('sources').split(',') : null;
+const genre = GENRES[genreId];
+if (!genre) { console.error('unknown genre', genreId, 'choose from', Object.keys(GENRES).join(', ')); process.exit(1); }
+
+const here = dirname(fileURLToPath(import.meta.url));
+// enrich order matters: later sources use ids found by earlier ones (ISRC -> MBID -> Wikidata ...)
+const ORDER = ['tidal', 'deezer', 'musicbrainz', 'listenbrainz', 'wiki', 'apple', 'youtube'];
+const adapters = [];
+for (const f of readdirSync(join(here, 'sources')).filter((f) => f.endsWith('.mjs'))) {
+  const m = await import(pathToFileURL(join(here, 'sources', f)).href);
+  if (only && !only.includes(m.name)) continue;
+  const missing = (m.needs ?? []).filter((k) => !process.env[k]);
+  adapters.push({ ...m, missing });
+}
+adapters.sort((a, b) => ORDER.indexOf(a.name) - ORDER.indexOf(b.name));
+const stats = {};
+const t0 = Date.now();
+const secs = (t) => ((Date.now() - t) / 1000).toFixed(0) + ' s';
+
+// ---------- 1. collect ----------
+const raw = {};
+for (const a of adapters) {
+  stats[a.name] = { missing: a.missing, collect: null, enrich: { tried: 0, found: 0, errors: 0, firstErrors: [] } };
+  if (a.missing.length || !a.collect) continue;
+  const t = Date.now();
+  try {
+    const r = await a.collect(genreId, makeCtx(genre, a.name));
+    raw[a.name] = r;
+    stats[a.name].collect = { playlists: r.playlists?.length ?? 0, tracks: r.tracks?.length ?? 0, time: secs(t) };
+  } catch (e) {
+    stats[a.name].collect = { error: e.message, time: secs(t) };
+    console.log(`[${a.name}] collect failed:`, e.message);
+  }
+}
+
+// ---------- 2. merge into songs ----------
+const songs = new Map(); // key -> song
+const isrcKey = new Map();
+for (const [src, r] of Object.entries(raw)) {
+  const nPl = Math.max(1, r.playlists?.length ?? 0);
+  for (const t of r.tracks ?? []) {
+    let k = (t.isrc && isrcKey.get(t.isrc)) || normKey(t.artist, t.title);
+    if (!k || k.startsWith('|') || k.endsWith('|')) continue;
+    if (!songs.has(k)) songs.set(k, { key: k, artist: t.artist, title: t.title, isrcs: {}, bySource: {}, ids: {}, years: [], tags: {}, metrics: {} });
+    const s = songs.get(k);
+    if (t.isrc) { s.isrcs[t.isrc] = (s.isrcs[t.isrc] ?? 0) + 1; isrcKey.set(t.isrc, k); }
+    const b = (s.bySource[src] ??= { playlists: new Set(), hits: 0, bestPos: null, nPl });
+    b.hits++;
+    if (t.playlistId) b.playlists.add(t.playlistId);
+    if (t.position) b.bestPos = Math.min(b.bestPos ?? 1e9, t.position);
+    for (const [m, v] of Object.entries(t.metrics ?? {})) if (v != null) s.metrics[m] = Math.max(s.metrics[m] ?? -Infinity, v);
+  }
+}
+// genre agreement: share of each source's playlists containing the song, summed over sources (0..#sources)
+for (const s of songs.values()) {
+  s.sourceCount = Object.keys(s.bySource).length;
+  // playlist sources: share of that source's playlists containing the song; tag sources (MusicBrainz/Wikidata, no playlists): small fixed vote
+  s.genreAgree = +Object.values(s.bySource).reduce((n, b) => n + (b.playlists.size ? b.playlists.size / b.nPl : 0.05), 0).toFixed(3);
+  s.isrc = Object.entries(s.isrcs).sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
+}
+const ranked = [...songs.values()].sort((a, b) => b.genreAgree - a.genreAgree || b.sourceCount - a.sourceCount);
+console.log(`merged ${songs.size} songs from ${Object.keys(raw).length} sources in ${secs(t0)}`);
+
+// ---------- 3. enrich the top songs ----------
+for (const s of ranked.slice(0, TOP)) {
+  for (const a of adapters) {
+    if (a.missing.length || !a.enrich) continue;
+    const st = stats[a.name].enrich;
+    st.tried++;
+    try {
+      const e = await a.enrich({ artist: s.artist, title: s.title, isrc: s.isrc, ids: { ...s.ids } }, makeCtx(genre, a.name));
+      if (!e) continue;
+      st.found++;
+      for (const [k, v] of Object.entries(e.ids ?? {})) if (v != null && s.ids[k] == null) s.ids[k] = v;
+      if (!s.isrc && e.ids?.isrc) s.isrc = e.ids.isrc;
+      for (const y of e.years ?? []) s.years.push({ ...y, source: a.name });
+      for (const tg of e.tags ?? []) s.tags[tg] = (s.tags[tg] ?? 0) + 1;
+      for (const [m, v] of Object.entries(e.metrics ?? {})) if (v != null) s.metrics[m] = v;
+    } catch (err) {
+      st.errors++;
+      if (st.firstErrors.length < 3) st.firstErrors.push(`${s.artist} - ${s.title}: ${err.message}`);
+    }
+  }
+  s.year = yearVerdict(s);
+}
+
+// Release year: MusicBrainz first release, Wikidata publication, Wikipedia infobox. 2 of 3 must agree.
+function yearVerdict(s) {
+  const by = {};
+  for (const y of s.years) if (['first-release', 'publication', 'infobox'].includes(y.kind)) by[y.kind] = Math.min(by[y.kind] ?? 9999, y.year);
+  const vals = Object.values(by);
+  const counts = {};
+  for (const v of vals) counts[v] = (counts[v] ?? 0) + 1;
+  const best = Object.entries(counts).sort((a, b) => b[1] - a[1] || a[0] - b[0])[0];
+  if (!best) return { status: 'review', reason: 'no year from any source', by };
+  if (best[1] >= 2) return { status: 'verified', year: +best[0], by };
+  if (vals.length === 1) return { status: 'review', reason: 'only one source has a year', year: +best[0], by };
+  return { status: 'review', reason: 'sources disagree', by };
+}
+
+// ---------- 4. write output + report ----------
+const outDir = join('probe-out', genreId);
+mkdirSync(outDir, { recursive: true });
+mkdirSync('data/probe', { recursive: true });
+const ser = (s) => ({ ...s, bySource: Object.fromEntries(Object.entries(s.bySource).map(([k, b]) => [k, { ...b, playlists: [...b.playlists] }])) });
+writeFileSync(join(outDir, 'songs.json'), JSON.stringify(ranked.map(ser), null, 1));
+writeFileSync(join(outDir, 'playlists.json'), JSON.stringify(Object.fromEntries(Object.entries(raw).map(([k, r]) => [k, r.playlists ?? []])), null, 1));
+
+const top = ranked.slice(0, TOP);
+const fmt = (v) => (v == null || v === -Infinity ? '–' : typeof v === 'number' && v >= 1e4 ? (v / 1e6 >= 1 ? (v / 1e6).toFixed(1) + 'M' : Math.round(v / 1e3) + 'k') : v);
+let md = `# Probe: ${genre.label}\n\nGenerated ${new Date().toISOString()} · ${songs.size} songs merged · top ${top.length} enriched · total ${secs(t0)}\n\n## Sources\n\n| Source | Collect | Playlists | Tracks | Enrich found / tried | Errors |\n|---|---|---|---|---|---|\n`;
+for (const [n, st] of Object.entries(stats)) {
+  const c = st.collect;
+  md += `| ${n} | ${st.missing.length ? 'skipped (no ' + st.missing.join(', ') + ')' : c ? (c.error ? 'FAILED: ' + c.error.slice(0, 80) : c.time) : 'n/a'} | ${c?.playlists ?? '–'} | ${c?.tracks ?? '–'} | ${st.enrich.found} / ${st.enrich.tried} | ${st.enrich.errors}${st.enrich.firstErrors.length ? ': ' + st.enrich.firstErrors[0].slice(0, 100) : ''} |\n`;
+}
+md += `\n## How much the sources agree (top ${top.length})\n\n`;
+for (const n of Object.keys(raw)) md += `- ${n}: in ${top.filter((s) => s.bySource[n]).length} of the top ${top.length}\n`;
+const yv = top.reduce((m, s) => ((m[s.year?.status ?? 'none'] = (m[s.year?.status ?? 'none'] ?? 0) + 1), m), {});
+md += `\nRelease year: ${Object.entries(yv).map(([k, v]) => `${v} ${k}`).join(', ')}. Review reasons: ${Object.entries(top.filter((s) => s.year?.status === 'review').reduce((m, s) => ((m[s.year.reason] = (m[s.year.reason] ?? 0) + 1), m), {})).map(([k, v]) => `${v} × ${k}`).join(', ') || 'none'}\n`;
+md += `\n## Top ${Math.min(60, top.length)} by genre agreement\n\n| # | Song | Year | Year evidence (MB / WD / WP) | Sources | Agree | TIDAL pop | Deezer rank | LB listens | YT views | WP views | Langs |\n|---|---|---|---|---|---|---|---|---|---|---|---|\n`;
+top.slice(0, 60).forEach((s, i) => {
+  const y = s.year ?? {};
+  md += `| ${i + 1} | ${s.artist} – ${s.title} | ${y.status === 'verified' ? y.year : '⚠ ' + (y.reason ?? '')} | ${y.by?.['first-release'] ?? '–'} / ${y.by?.publication ?? '–'} / ${y.by?.infobox ?? '–'} | ${Object.keys(s.bySource).join(', ')} | ${s.genreAgree} | ${fmt(s.metrics.tidalPopularity)} | ${fmt(s.metrics.deezerRank)} | ${fmt(s.metrics.lbListens)} | ${fmt(s.metrics.youtubeViews)} | ${fmt(s.metrics.pvEn12m)} | ${fmt(s.metrics.wikiLangs)} |\n`;
+});
+for (const n of Object.keys(raw)) {
+  const mine = ranked.filter((s) => s.bySource[n]).sort((a, b) => b.bySource[n].playlists.size - a.bySource[n].playlists.size || b.bySource[n].hits - a.bySource[n].hits).slice(0, 30);
+  md += `\n### Top 30 in ${n} alone\n\n${mine.map((s, i) => `${i + 1}. ${s.artist} – ${s.title} (${s.bySource[n].playlists.size || s.bySource[n].hits})`).join('\n')}\n`;
+}
+writeFileSync(`data/probe/report-${genreId}.md`, md);
+console.log(md.slice(0, 4000));
