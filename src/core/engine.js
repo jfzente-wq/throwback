@@ -433,23 +433,14 @@ export function createGame(skin) {
     root.querySelector('#tidalAuth')?.remove();
     const box = h(`<section id="tidalAuth" role="dialog" aria-modal="true"><div class="ta-box"><h2>${mode === 'handoff' ? 'Almost done!' : 'Log in with TIDAL'}</h2>
       ${mode === 'handoff'
-        ? `<p>iPadOS finished the TIDAL login in Safari, which can't see the home-screen app's data.</p><ol><li>Tap <b>Copy login code</b>.</li><li>Open the <b>Throwback</b> icon on your home screen.</li><li>Tap <b>Log in with TIDAL</b> and paste the code.</li></ol><div class="ta-row"><button type="button" class="pri" data-ta="copy">Copy login code</button><button type="button" data-ta="start">Log in in Safari</button><button type="button" data-ta="close">Play without TIDAL</button></div>`
-        : `<p>Sign in with your TIDAL account to play real music clips.</p><p class="ta-err" hidden></p><div class="ta-row"><button type="button" class="pri" data-ta="start">Log in with TIDAL</button><button type="button" data-ta="close">Play without TIDAL</button></div><details><summary>Login came back in Safari? Paste login code</summary><div class="ta-paste"><textarea placeholder="Paste login code or URL here"></textarea><div class="ta-row"><button type="button" data-ta="paste">Paste from clipboard</button><button type="button" data-ta="use">Use pasted code</button></div></div></details>`}
+        ? `<p>iPadOS finished the TIDAL login in Safari, which can't see the home-screen app's data.</p><ol><li>Tap <b>Copy login code</b>.</li><li>Open the <b>Throwback</b> icon on your home screen.</li></ol><div class="ta-row"><button type="button" class="pri" data-ta="copy">Copy login code</button><button type="button" data-ta="start">Log in in Safari</button></div>`
+        : `<p>Sign in with your TIDAL account to play real music clips. No subscription is necessary.</p><div class="ta-row"><button type="button" class="pri" data-ta="start">Log in with TIDAL</button></div>`}
     </div></section>`);
     root.append(box);
     box.addEventListener('click', async ev => {
       const act = ev.target.closest('[data-ta]')?.dataset.ta; if (!act) return;
-      if (act === 'close') { try { sessionStorage.setItem('tb_skip_tidal', '1'); } catch {} box.remove(); return; }
       if (act === 'start') { tidalMod?.startLogin(skin.id === 'posterwar' ? '' : `designs/${skin.id}.html`); return; }
-      if (act === 'copy') { try { await navigator.clipboard.writeText(location.origin + location.pathname + location.search); ev.target.textContent = 'Copied ✓ Open home-screen app'; } catch {} return; }
-      const use = async txt => {
-        if (!tidalMod) return;
-        const r = await tidalMod.handleRedirect(tidalMod.pastedToQuery(txt));
-        if (r === 'ok' && await tidalMod.isLoggedIn()) { tidalUser = await tidalMod.loadUser(); if (tidalUser) source.tidal = tidalMod; syncMenu(); box.remove(); }
-        else { const er = box.querySelector('.ta-err'); if (er) { er.textContent = 'That code did not work (it may have expired). Try logging in again.'; er.hidden = false; } }
-      };
-      if (act === 'paste') { try { use(await navigator.clipboard.readText()); } catch {} }
-      if (act === 'use') use(box.querySelector('textarea')?.value || '');
+      if (act === 'copy') { try { await navigator.clipboard.writeText(location.origin + location.pathname + location.search); ev.target.textContent = 'Copied ✓ Open home-screen app'; } catch {} }
     });
   }
 
@@ -560,8 +551,7 @@ export function createGame(skin) {
         else if (r === 'ok') { const back = localStorage.getItem('throwback.returnTo'); if (back) { localStorage.removeItem('throwback.returnTo'); return location.replace(import.meta.env.BASE_URL + back); } }
         if (await tidalMod.isLoggedIn()) { tidalUser = await tidalMod.loadUser(); if (tidalUser) source.tidal = tidalMod; syncMenu(); }
       } catch (e) { console.warn('TIDAL not available', e); }
-      let skip = false; try { skip = !!sessionStorage.getItem('tb_skip_tidal'); } catch {}
-      if (!tidalUser && !root.querySelector('#tidalAuth') && !skip) showTidalAuth('login');
+      if (!tidalUser && !root.querySelector('#tidalAuth')) showTidalAuth('login');
     }
     try { cats = await loadCategories(); set.mix = set.mix.filter(id => cats.some(c => c.id === id)); if (!cats.some(c => c.id === set.cat)) set.cat = 'global'; } catch (e) { console.warn(e); } await loadCat();
   }
