@@ -1,14 +1,12 @@
 {
- "generatedAt": "2026-12-15T13:43:25.227Z",
+ "generatedAt": "2026-12-15T14:01:38.867Z",
  "songs": [
   {
    "artist": "Nirvana",
    "title": "Smells Like Teen Spirit",
    "genres": [
     "alt-rock",
-    "classic-rock",
     "metal",
-    "nu-metal",
     "pop",
     "rock"
    ],
@@ -80,7 +78,6 @@
    "genres": [
     "alt-rock",
     "indie-rock",
-    "pop",
     "rock"
    ],
    "reasons": [
@@ -99,8 +96,6 @@
    "title": "Kryptonite",
    "genres": [
     "alt-rock",
-    "classic-rock",
-    "nu-metal",
     "rock"
    ],
    "reasons": [
@@ -429,8 +424,7 @@
    "artist": "The Cranberries",
    "title": "Dreams",
    "genres": [
-    "alt-rock",
-    "pop"
+    "alt-rock"
    ],
    "reasons": [
     "sources disagree"
@@ -529,8 +523,7 @@
    "artist": "The Goo Goo Dolls",
    "title": "Slide",
    "genres": [
-    "alt-rock",
-    "pop"
+    "alt-rock"
    ],
    "reasons": [
     "played recording may be a later re-recording"
@@ -585,7 +578,6 @@
    "title": "One",
    "genres": [
     "alt-rock",
-    "pop",
     "rock"
    ],
    "reasons": [
@@ -616,6 +608,23 @@
    },
    "isrc": "USWU30400017",
    "tidal": "31848571"
+  },
+  {
+   "artist": "Sebadoh",
+   "title": "Beauty Of The Ride",
+   "genres": [
+    "alt-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1996,
+    "publication": 1996,
+    "infobox": 1996
+   },
+   "isrc": "USSUB0310872",
+   "tidal": "35263856"
   },
   {
    "artist": "Saint Etienne",
@@ -788,7 +797,6 @@
    "artist": "The Strokes",
    "title": "Someday",
    "genres": [
-    "alt-rock",
     "indie-rock"
    ],
    "reasons": [
@@ -921,6 +929,51 @@
    "tidal": "5120269"
   },
   {
+   "artist": "Zomboy",
+   "title": "Terror Squad",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "GB7YL1304501",
+   "tidal": "32349554"
+  },
+  {
+   "artist": "Skism",
+   "title": "Experts",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "GB7YL1203201",
+   "tidal": "86899915"
+  },
+  {
+   "artist": "Excision",
+   "title": "Neck Brace feat Messinian",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "UK7H21500108",
+   "tidal": "66396234"
+  },
+  {
    "artist": "Skream",
    "title": "Midnight Request Line",
    "genres": [
@@ -935,6 +988,126 @@
    },
    "isrc": "GBQGW0501000",
    "tidal": "411921715"
+  },
+  {
+   "artist": "pinch",
+   "title": "Qawwali",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "US78Q0910393",
+   "tidal": "52181678"
+  },
+  {
+   "artist": "Mt. Eden",
+   "title": "Sierra Leone (feat. Freshly Ground)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "USUS11201352",
+   "tidal": "19515108"
+  },
+  {
+   "artist": "Doctor P",
+   "title": "Sweet Shop",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "GBQZQ0901148",
+   "tidal": "468351933"
+  },
+  {
+   "artist": "N-Type",
+   "title": "Way of the Dub",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "GBZCL0800004",
+   "tidal": "37638007"
+  },
+  {
+   "artist": "Rusko",
+   "title": "Jahova",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBZCP0800007",
+   "tidal": "64040643"
+  },
+  {
+   "artist": "Zomboy",
+   "title": "Invaders",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "GB7YL1691601",
+   "tidal": "86900725"
+  },
+  {
+   "artist": "Barely Alive",
+   "title": "Cyber Bully (feat. Messinian)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "FR4GL1087907",
+   "tidal": "83287629"
+  },
+  {
+   "artist": "Getter",
+   "title": "Rip N Dip",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "USAT21600648",
+   "tidal": "58242455"
   },
   {
    "artist": "Different Heaven",
@@ -952,6 +1125,36 @@
    "tidal": "492419693"
   },
   {
+   "artist": "Rusko",
+   "title": "Woo Boost",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "USZ4V0700119",
+   "tidal": "3939836"
+  },
+  {
+   "artist": "Doctor P",
+   "title": "Big Boss",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "GBQZQ1000410",
+   "tidal": "468351938"
+  },
+  {
    "artist": "Mala",
    "title": "Anti War Dub",
    "genres": [
@@ -963,6 +1166,36 @@
    "years": {},
    "isrc": "UKHAU2000357",
    "tidal": "186985973"
+  },
+  {
+   "artist": "Rusko",
+   "title": "Cockney Thug",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBZCP0800005",
+   "tidal": "64040641"
+  },
+  {
+   "artist": "Coki",
+   "title": "Tortured",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "GBQGW0600069",
+   "tidal": "411921580"
   },
   {
    "artist": "The Bug",
@@ -1053,6 +1286,51 @@
    "tidal": null
   },
   {
+   "artist": "Virtual Riot",
+   "title": "Degenerates (NEW MUSIC)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "CA5KR1569889",
+   "tidal": "78733087"
+  },
+  {
+   "artist": "Excision",
+   "title": "The Paradox",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "UK7H21500123",
+   "tidal": "66396247"
+  },
+  {
+   "artist": "Zomboy",
+   "title": "Bad Intentions",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "GB7YL1350802",
+   "tidal": "32349557"
+  },
+  {
    "artist": "SKRILLEX + ALVIN RISK",
    "title": "TRY IT OUT",
    "genres": [
@@ -1066,6 +1344,51 @@
    "tidal": "27064573"
   },
   {
+   "artist": "Datsik",
+   "title": "Let 'em Know (feat. Armanni Reign)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "USYBL1600247",
+   "tidal": "58039838"
+  },
+  {
+   "artist": "Zomboy",
+   "title": "Get With The Program",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "GB7YL1608203",
+   "tidal": "86900749"
+  },
+  {
+   "artist": "Cookie Monsta",
+   "title": "Ginger Pubes",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "GBQZQ0901964",
+   "tidal": "380556650"
+  },
+  {
    "artist": "Jakes",
    "title": "3Klane",
    "genres": [
@@ -1077,6 +1400,66 @@
    "years": {},
    "isrc": "GBQSE0800013",
    "tidal": "61617965"
+  },
+  {
+   "artist": "Digital Mystikz",
+   "title": "Molten",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "GBGXC0600032",
+   "tidal": "78928888"
+  },
+  {
+   "artist": "Loefah",
+   "title": "System",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "GBGXC0600031",
+   "tidal": "78928887"
+  },
+  {
+   "artist": "pinch",
+   "title": "Broken",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "GBGXC1100001",
+   "tidal": "79554415"
+  },
+  {
+   "artist": "Hatcha",
+   "title": "Mmmmm",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2008
+   },
+   "isrc": "GBA2D1000006",
+   "tidal": "53963826"
   },
   {
    "artist": "Loefah",
@@ -1094,6 +1477,66 @@
    "tidal": "78928305"
   },
   {
+   "artist": "Caspa",
+   "title": "Big Headed Slags",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBZCP0800001",
+   "tidal": "64040614"
+  },
+  {
+   "artist": "Rusko",
+   "title": "Mr Chips",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2008
+   },
+   "isrc": "GBZCP0800015",
+   "tidal": "64040626"
+  },
+  {
+   "artist": "The Others",
+   "title": "Africa VIP",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2008
+   },
+   "isrc": "GBZCL0800050",
+   "tidal": "37638071"
+  },
+  {
+   "artist": "Jakes",
+   "title": "Rock Tha Bells",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "GBQSE0900008",
+   "tidal": "61617971"
+  },
+  {
    "artist": "Coki",
    "title": "Goblin",
    "genres": [
@@ -1107,6 +1550,21 @@
    },
    "isrc": "GB2LD2410309",
    "tidal": "374665525"
+  },
+  {
+   "artist": "Skream",
+   "title": "Chest Boxing",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBQGW0700084",
+   "tidal": "411921584"
   },
   {
    "artist": "Katy B",
@@ -1124,6 +1582,51 @@
    },
    "isrc": "GBARL1100096",
    "tidal": "5967542"
+  },
+  {
+   "artist": "Snails",
+   "title": "Shake the Ground",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "USA2P1840052",
+   "tidal": "238994425"
+  },
+  {
+   "artist": "Datsik",
+   "title": "Monster",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "USYBL1701171",
+   "tidal": "81376580"
+  },
+  {
+   "artist": "Virtual Riot",
+   "title": "Wallmonger",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "CA5KR1952601",
+   "tidal": "118336659"
   },
   {
    "artist": "Diplo & GTA",
@@ -1156,6 +1659,36 @@
    "tidal": "32350001"
   },
   {
+   "artist": "Dodge & Fuski",
+   "title": "Pornstep",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "GBDLM1090055",
+   "tidal": "61931333"
+  },
+  {
+   "artist": "Eptic",
+   "title": "The End",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "GB7YL1406405",
+   "tidal": "37203967"
+  },
+  {
    "artist": "Feed Me",
    "title": "Blood Red",
    "genres": [
@@ -1169,6 +1702,66 @@
    },
    "isrc": "GBTDG1000248",
    "tidal": "345609606"
+  },
+  {
+   "artist": "501",
+   "title": "Headrush",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "BG7YL1201801",
+   "tidal": "226496362"
+  },
+  {
+   "artist": "Happy Colors",
+   "title": "Con Ese Culazo",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "USUYG1090151",
+   "tidal": "186679419"
+  },
+  {
+   "artist": "Knife Party",
+   "title": "Sleaze (feat. Mistajam)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "GBAHT1200227",
+   "tidal": "15621646"
+  },
+  {
+   "artist": "Virtual Riot",
+   "title": "REDLINE (color bass doggo VIP)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "CA5KR2201984",
+   "tidal": "214714934"
   },
   {
    "artist": "Emalkay",
@@ -1214,6 +1807,21 @@
    "tidal": "36534658"
   },
   {
+   "artist": "Excision",
+   "title": "Vault",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "NLRD51831612",
+   "tidal": "93368163"
+  },
+  {
    "artist": "Far Too Loud",
    "title": "Lightbringer",
    "genres": [
@@ -1227,6 +1835,36 @@
    },
    "isrc": "TCABH1209353",
    "tidal": null
+  },
+  {
+   "artist": "Virtual Riot",
+   "title": "Throwback",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "FR10S1774882",
+   "tidal": "82309645"
+  },
+  {
+   "artist": "Different Heaven",
+   "title": "Pentakill",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "GB2LD0901836",
+   "tidal": "492362122"
   },
   {
    "artist": "Different Heaven",
@@ -1290,6 +1928,141 @@
    "tidal": "14723187"
   },
   {
+   "artist": "BARELY ALIVE",
+   "title": "Keyboard Killer (feat. SPLITBREED)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "FR4GL1069639",
+   "tidal": "82032629"
+  },
+  {
+   "artist": "Zomboy",
+   "title": "Lights Out",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "GB7YL1608201",
+   "tidal": "58241375"
+  },
+  {
+   "artist": "Zomboy",
+   "title": "Hide N' Seek",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "GB7YL1814501",
+   "tidal": "101032184"
+  },
+  {
+   "artist": "Marshmello",
+   "title": "Crusade",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "CA5KR2012602",
+   "tidal": "565864284"
+  },
+  {
+   "artist": "Disciple",
+   "title": "Get Lemon",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "CA5KR1822138",
+   "tidal": "100802758"
+  },
+  {
+   "artist": "Borgore",
+   "title": "BURN UP",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2024
+   },
+   "isrc": "QM24S2308636",
+   "tidal": "333906525"
+  },
+  {
+   "artist": "Evilwave",
+   "title": "Mutant",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "UKFZL1901003",
+   "tidal": "509265324"
+  },
+  {
+   "artist": "Spag Heddy",
+   "title": "Pink Koeks",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "USLZJ1395899",
+   "tidal": "23311388"
+  },
+  {
+   "artist": "Zomboy",
+   "title": "Bop It",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "GB7YL1712101",
+   "tidal": "86900391"
+  },
+  {
    "artist": "Borgore",
    "title": "Decisions (feat. Miley Cyrus)",
    "genres": [
@@ -1319,6 +2092,36 @@
    "years": {},
    "isrc": "CA5KR1946956",
    "tidal": null
+  },
+  {
+   "artist": "BARELY ALIVE",
+   "title": "Here We Go",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "CA5KR1946950",
+   "tidal": "115427134"
+  },
+  {
+   "artist": "Flux Pavilion",
+   "title": "Got 2 Know",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "GBQZQ0901673",
+   "tidal": "380556620"
   },
   {
    "artist": "Kill The Noise",
@@ -1412,6 +2215,36 @@
    },
    "isrc": "GB2LD0902040",
    "tidal": null
+  },
+  {
+   "artist": "Breakage",
+   "title": "Together",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "GBLAL0500043",
+   "tidal": "495919695"
+  },
+  {
+   "artist": "Kromestar",
+   "title": "Kalawanji",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "GBZSU0900001",
+   "tidal": "545809045"
   },
   {
    "artist": "Joker",
@@ -1577,6 +2410,21 @@
    "tidal": "95595110"
   },
   {
+   "artist": "Stonebank",
+   "title": "Drop Bombs",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "CA6D21900111",
+   "tidal": "108530731"
+  },
+  {
    "artist": "Flosstradamus",
    "title": "Tern It Up",
    "genres": [
@@ -1590,6 +2438,21 @@
    },
    "isrc": "USUS11700438",
    "tidal": null
+  },
+  {
+   "artist": "Zomboy",
+   "title": "Rotten",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "GB7YL1710701",
+   "tidal": "86900148"
   },
   {
    "artist": "LOUDPVCK",
@@ -1607,6 +2470,36 @@
    "tidal": null
   },
   {
+   "artist": "Borgore",
+   "title": "Domino",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "NLF711704398",
+   "tidal": "73579729"
+  },
+  {
+   "artist": "12th Planet",
+   "title": "Name Bran",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "QMBZ91589699",
+   "tidal": "55952971"
+  },
+  {
    "artist": "Doctor P",
    "title": "Tetris",
    "genres": [
@@ -1620,6 +2513,52 @@
    },
    "isrc": "GBQZQ1100632",
    "tidal": null
+  },
+  {
+   "artist": "Cookie Monsta",
+   "title": "Ruff",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "GBUM91600015",
+   "tidal": "370240530"
+  },
+  {
+   "artist": "Benga",
+   "title": "Forefather",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "GBARL1300170",
+   "tidal": "19842234"
+  },
+  {
+   "artist": "Flux Pavilion",
+   "title": "Lines in Wax",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010,
+    "publication": 2010
+   },
+   "isrc": "GBQZQ1000191",
+   "tidal": "468351935"
   },
   {
    "artist": "DJ Snake",
@@ -1637,10 +2576,69 @@
    "tidal": null
   },
   {
+   "artist": "Evilwave",
+   "title": "Tinnitus (feat. Antima)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "QZDA71861143",
+   "tidal": "509265455"
+  },
+  {
+   "artist": "Papa Khan",
+   "title": "Fall Apart (feat. Brave)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "CA5KR2038901",
+   "tidal": "138792361"
+  },
+  {
+   "artist": "Last Heroes",
+   "title": "Eclipse",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "GB2LD1800789",
+   "tidal": "492347277"
+  },
+  {
+   "artist": "WiDE AWAKE",
+   "title": "Ready",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "TCACR1602424",
+   "tidal": "233275488"
+  },
+  {
    "artist": "David Guetta",
    "title": "Shot Me Down (feat. Skylar Grey)",
    "genres": [
-    "bass-music",
     "edm",
     "electronic"
    ],
@@ -1744,6 +2742,21 @@
    "tidal": null
   },
   {
+   "artist": "Ramadanman",
+   "title": "Humber",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "GBYKQ0900001",
+   "tidal": "36102140"
+  },
+  {
    "artist": "Shackleton",
    "title": "I Want To Eat You",
    "genres": [
@@ -1773,6 +2786,51 @@
    },
    "isrc": "GBLZC0600007",
    "tidal": "53834448"
+  },
+  {
+   "artist": "Headhunter",
+   "title": "Drop the Waste",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBQGW0700097",
+   "tidal": "411921616"
+  },
+  {
+   "artist": "Skream",
+   "title": "Make Me",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBQGW0700085",
+   "tidal": "411921585"
+  },
+  {
+   "artist": "Benga",
+   "title": "Killers About",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "US78Q0910380",
+   "tidal": "111948687"
   },
   {
    "artist": "Distance",
@@ -1881,6 +2939,66 @@
    "tidal": null
   },
   {
+   "artist": "Eliminate",
+   "title": "Crystallize (feat. Leah Culver)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "CA5KR2046009",
+   "tidal": "140511012"
+  },
+  {
+   "artist": "Borgore",
+   "title": "Sad B*tch",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "QM24S2010918",
+   "tidal": "162090168"
+  },
+  {
+   "artist": "Borgore",
+   "title": "Body and Soul (feat. Yael)",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "USDM31400162",
+   "tidal": "285657420"
+  },
+  {
+   "artist": "ISOxo",
+   "title": "Nightrealm",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2021
+   },
+   "isrc": "QMUY42100221",
+   "tidal": "312954851"
+  },
+  {
    "artist": "RL Grime",
    "title": "Stinger",
    "genres": [
@@ -1959,7 +3077,6 @@
    "artist": "Spice",
    "title": "So Mi Like It",
    "genres": [
-    "bass-music",
     "reggae"
    ],
    "reasons": [
@@ -2196,6 +3313,21 @@
    },
    "isrc": "USDY41597649",
    "tidal": null
+  },
+  {
+   "artist": "Getter",
+   "title": "Stay A While",
+   "genres": [
+    "bass-music"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "USYBL1401577",
+   "tidal": "43614109"
   },
   {
    "artist": "NGHTMRE",
@@ -3384,6 +4516,21 @@
    "tidal": "537256318"
   },
   {
+   "artist": "Ryan Peter Murphy",
+   "title": "Christmas in New England",
+   "genres": [
+    "christmas"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2026
+   },
+   "isrc": "USWB12603700",
+   "tidal": "567406977"
+  },
+  {
    "artist": "Perry Como",
    "title": "There Is No Christmas Like a Home Christmas",
    "genres": [
@@ -3678,6 +4825,21 @@
    "tidal": "79381214"
   },
   {
+   "artist": "Harry Belafonte",
+   "title": "The Son Of Mary",
+   "genres": [
+    "christmas"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1962
+   },
+   "isrc": "USRC19004465",
+   "tidal": "24981790"
+  },
+  {
    "artist": "James Brown & The Famous Flames",
    "title": "Let's Make Christmas Mean Something This Year",
    "genres": [
@@ -3706,6 +4868,21 @@
    },
    "isrc": "USMO10111194",
    "tidal": "94446129"
+  },
+  {
+   "artist": "DINAH WASHINGTON",
+   "title": "Ole Santa",
+   "genres": [
+    "christmas"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1989
+   },
+   "isrc": "USUM72122381",
+   "tidal": "206514997"
   },
   {
    "artist": "Westlife",
@@ -4051,6 +5228,21 @@
    "tidal": "99599288"
   },
   {
+   "artist": "Lorrie Morgan",
+   "title": "Let It Snow! Let It Snow! (feat. New World Philharmonic)",
+   "genres": [
+    "christmas"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1993
+   },
+   "isrc": "USBN19300024",
+   "tidal": "159280660"
+  },
+  {
    "artist": "Perry Como",
    "title": "Toyland",
    "genres": [
@@ -4320,9 +5512,6 @@
    "genres": [
     "classic-rock",
     "hard-rock",
-    "heavy-metal",
-    "metal",
-    "pop",
     "rock"
    ],
    "reasons": [
@@ -4359,7 +5548,6 @@
    "title": "Sultans of Swing",
    "genres": [
     "classic-rock",
-    "pop",
     "rock"
    ],
    "reasons": [
@@ -4487,8 +5675,6 @@
    "genres": [
     "classic-rock",
     "hard-rock",
-    "heavy-metal",
-    "metal",
     "rock"
    ],
    "reasons": [
@@ -5554,6 +6740,23 @@
    "tidal": "561527923"
   },
   {
+   "artist": "Hank Williams jr",
+   "title": "Whiskey Bent And Hell Bound",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1979,
+    "publication": 1979,
+    "infobox": 1979
+   },
+   "isrc": "USCRB9900135",
+   "tidal": "46996162"
+  },
+  {
    "artist": "Loretta Lynn",
    "title": "You Ain't Woman Enough (feat. Tanya Tucker)",
    "genres": [
@@ -5699,7 +6902,8 @@
     "rnb"
    ],
    "reasons": [
-    "no year from any source"
+    "no year from any source",
+    "genre unclear"
    ],
    "years": {},
    "isrc": "GBMA22414958",
@@ -6067,6 +7271,21 @@
    "tidal": "43563"
   },
   {
+   "artist": "Ricky Van Shelton",
+   "title": "I'll Leave This World Loving You",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1988
+   },
+   "isrc": "USSM10002987",
+   "tidal": "543061"
+  },
+  {
    "artist": "Conway Twitty",
    "title": "Slow Hand",
    "genres": [
@@ -6112,6 +7331,23 @@
    },
    "isrc": "USSM16900835",
    "tidal": "646056"
+  },
+  {
+   "artist": "Lorrie Morgan",
+   "title": "Watch Me",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1992,
+    "publication": 1992,
+    "infobox": 1992
+   },
+   "isrc": "USBN19500017",
+   "tidal": "33980785"
   },
   {
    "artist": "Johnny Horton",
@@ -6180,6 +7416,23 @@
    "tidal": "39169090"
   },
   {
+   "artist": "Joe Diffie",
+   "title": "Honky Tonk Attitude",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1993,
+    "publication": 1993,
+    "infobox": 1993
+   },
+   "isrc": "USSM19921726",
+   "tidal": "13220847"
+  },
+  {
    "artist": "George Jones",
    "title": "Tennessee Whiskey",
    "genres": [
@@ -6214,6 +7467,23 @@
    "tidal": "9380632"
   },
   {
+   "artist": "Confederate Railroad",
+   "title": "Trashy Women",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1992,
+    "publication": 1993,
+    "infobox": 1993
+   },
+   "isrc": "USWB10800164",
+   "tidal": "42120773"
+  },
+  {
    "artist": "Dave Dudley",
    "title": "Six Days On The Road",
    "genres": [
@@ -6231,6 +7501,23 @@
    "tidal": "85920091"
   },
   {
+   "artist": "Shenandoah",
+   "title": "The Church On Cumberland Road",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1989,
+    "publication": 1989,
+    "infobox": 1989
+   },
+   "isrc": "USSM19913820",
+   "tidal": "37002785"
+  },
+  {
    "artist": "Love Ghost",
    "title": "Blood & Roses",
    "genres": [
@@ -6238,7 +7525,8 @@
     "rnb"
    ],
    "reasons": [
-    "no year from any source"
+    "no year from any source",
+    "genre unclear"
    ],
    "years": {},
    "isrc": "QZWDD2653935",
@@ -6274,6 +7562,23 @@
    "tidal": "280321965"
   },
   {
+   "artist": "Hank Williams jr",
+   "title": "Old Habits",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1980,
+    "publication": 1980,
+    "infobox": 1980
+   },
+   "isrc": "USCRB9900138",
+   "tidal": "46996166"
+  },
+  {
    "artist": "Ronnie Milsap",
    "title": "Any Day Now",
    "genres": [
@@ -6287,6 +7592,23 @@
    },
    "isrc": "USRN19400367",
    "tidal": "111790792"
+  },
+  {
+   "artist": "Hank Williams jr",
+   "title": "Women I've Never Had",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1979,
+    "publication": 1980,
+    "infobox": 1980
+   },
+   "isrc": "USCRB9900136",
+   "tidal": "46996163"
   },
   {
    "artist": "George Strait",
@@ -6306,6 +7628,23 @@
    "tidal": "35690612"
   },
   {
+   "artist": "Desmond Cheese",
+   "title": "Midnight Haze",
+   "genres": [
+    "country",
+    "hungarian",
+    "rnb"
+   ],
+   "reasons": [
+    "genre unclear"
+   ],
+   "years": {
+    "first-release": 2026
+   },
+   "isrc": "QZNJX2672813",
+   "tidal": "562978973"
+  },
+  {
    "artist": "Svetlana",
    "title": "Almost 25",
    "genres": [
@@ -6313,11 +7652,29 @@
     "hungarian"
    ],
    "reasons": [
-    "no year from any source"
+    "no year from any source",
+    "genre unclear"
    ],
    "years": {},
    "isrc": "DGA082556096",
    "tidal": "515521893"
+  },
+  {
+   "artist": "Bellamy Brothers",
+   "title": "I Need More Of You",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1984,
+    "publication": 1985,
+    "infobox": 1985
+   },
+   "isrc": "USASN0902214",
+   "tidal": "9550926"
   },
   {
    "artist": "Hank Snow",
@@ -6350,6 +7707,23 @@
    },
    "isrc": "USMC19239011",
    "tidal": "35654099"
+  },
+  {
+   "artist": "Don Williams",
+   "title": "Lord I Hope This Day Is Good",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1981,
+    "publication": 1981,
+    "infobox": 1981
+   },
+   "isrc": "USMC18111328",
+   "tidal": "13361972"
   },
   {
    "artist": "Johnny Cash",
@@ -6550,6 +7924,21 @@
    "tidal": "36299851"
   },
   {
+   "artist": "Chris LeDoux",
+   "title": "This Cowboy's Hat",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1991
+   },
+   "isrc": "USCN19100178",
+   "tidal": "1408681"
+  },
+  {
    "artist": "Randy Travis",
    "title": "1982",
    "genres": [
@@ -6597,6 +7986,39 @@
    },
    "isrc": "USMC19238753",
    "tidal": "36058584"
+  },
+  {
+   "artist": "Tanya Tucker",
+   "title": "If It Don't Come Easy",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1987,
+    "publication": 1988,
+    "infobox": 1988
+   },
+   "isrc": "USCN18600042",
+   "tidal": "103015211"
+  },
+  {
+   "artist": "Johnny Paycheck",
+   "title": "She's All I Got",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1971,
+    "publication": 1971
+   },
+   "isrc": "USSM10110984",
+   "tidal": "91021015"
   },
   {
    "artist": "Zac Brown Band",
@@ -6742,6 +8164,21 @@
    "tidal": null
   },
   {
+   "artist": "Mickey Guyton",
+   "title": "Nothing Compares To You",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2023
+   },
+   "isrc": "USUM72219773",
+   "tidal": "388498633"
+  },
+  {
    "artist": "Russell Dickerson",
    "title": "Yours",
    "genres": [
@@ -6807,6 +8244,36 @@
    "tidal": null
   },
   {
+   "artist": "Caitlyn Smith",
+   "title": "High",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "USQX92105984",
+   "tidal": "272165882"
+  },
+  {
+   "artist": "Muscadine Bloodline",
+   "title": "Cryin' in a GMC",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "US39N2201617",
+   "tidal": "251447293"
+  },
+  {
    "artist": "Conner Smith",
    "title": "Summer On Your Lips",
    "genres": [
@@ -6822,6 +8289,21 @@
    "tidal": null
   },
   {
+   "artist": "49 Winchester",
+   "title": "Yearnin' For You",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2024
+   },
+   "isrc": "US27Q2458103",
+   "tidal": "354192151"
+  },
+  {
    "artist": "Luke Bryan",
    "title": "Country On",
    "genres": [
@@ -6835,6 +8317,21 @@
    },
    "isrc": "USUG12204780",
    "tidal": null
+  },
+  {
+   "artist": "Shane Profitt",
+   "title": "How It Oughta Be",
+   "genres": [
+    "country"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "QZRD92201922",
+   "tidal": "240401629"
   },
   {
    "artist": "Robert Miles",
@@ -6860,7 +8357,6 @@
    "title": "Show Me Love",
    "genres": [
     "dance-classics",
-    "edm",
     "electronic",
     "house",
     "pop"
@@ -7089,8 +8585,7 @@
    "title": "Around the World (La La La La La)",
    "genres": [
     "dance-classics",
-    "electronic",
-    "techno-trance"
+    "electronic"
    ],
    "reasons": [
     "played recording may be a later re-recording"
@@ -7243,7 +8738,6 @@
    "title": "Castles In The Sky (featuring Marsha)",
    "genres": [
     "dance-classics",
-    "house",
     "techno-trance"
    ],
    "reasons": [
@@ -7260,7 +8754,6 @@
    "title": "It's Like That",
    "genres": [
     "dance-classics",
-    "electronic",
     "hip-hop"
    ],
    "reasons": [
@@ -7362,7 +8855,6 @@
    "artist": "Donna Summer",
    "title": "I Feel Love",
    "genres": [
-    "dance-classics",
     "disco-funk"
    ],
    "reasons": [
@@ -7388,6 +8880,22 @@
    "years": {},
    "isrc": "DED169600143",
    "tidal": "27521430"
+  },
+  {
+   "artist": "Modern Talking",
+   "title": "Brother Louie Mix '98 (feat. Eric Singleton)",
+   "genres": [
+    "dance-classics",
+    "electronic"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1998
+   },
+   "isrc": "DEC739800447",
+   "tidal": "497794"
   },
   {
    "artist": "N-Trance",
@@ -7790,7 +9298,6 @@
    "artist": "deadmau5",
    "title": "Ghosts 'N' Stuff",
    "genres": [
-    "dance-classics",
     "edm",
     "electronic"
    ],
@@ -7827,7 +9334,6 @@
    "artist": "Goldie",
    "title": "Inner City Life",
    "genres": [
-    "dance-classics",
     "drum-and-bass",
     "electronic"
    ],
@@ -7975,6 +9481,24 @@
    "tidal": "236098773"
   },
   {
+   "artist": "Webstar",
+   "title": "Chicken Noodle Soup",
+   "genres": [
+    "dance-classics",
+    "electronic"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006,
+    "publication": 2006,
+    "infobox": 2006
+   },
+   "isrc": "USUM70606254",
+   "tidal": "120273268"
+  },
+  {
    "artist": "Silentó",
    "title": "Watch Me (Whip / Nae Nae)",
    "genres": [
@@ -8005,6 +9529,21 @@
    },
    "isrc": "USAT21602928",
    "tidal": "65529897"
+  },
+  {
+   "artist": "Masters At Work",
+   "title": "To Be In Love",
+   "genres": [
+    "dance-classics"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "GBKQU2128804",
+   "tidal": "177190633"
   },
   {
    "artist": "Cassius",
@@ -8040,7 +9579,6 @@
    "artist": "Indeep",
    "title": "Last Night a D.J. Saved My Life",
    "genres": [
-    "dance-classics",
     "disco-funk"
    ],
    "reasons": [
@@ -8058,7 +9596,6 @@
    "artist": "Michael Jackson",
    "title": "Don't Stop 'Til You Get Enough",
    "genres": [
-    "dance-classics",
     "disco-funk",
     "pop"
    ],
@@ -8472,7 +10009,6 @@
    "title": "Best of My Love",
    "genres": [
     "disco-funk",
-    "pop",
     "rnb",
     "soul"
    ],
@@ -9164,6 +10700,21 @@
    "tidal": "4071590"
   },
   {
+   "artist": "The Blackbyrds",
+   "title": "Do It, Fluid",
+   "genres": [
+    "disco-funk"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1974
+   },
+   "isrc": "USC4R2004330",
+   "tidal": "158056429"
+  },
+  {
    "artist": "Laura Branigan",
    "title": "Gloria",
    "genres": [
@@ -9534,6 +11085,21 @@
    "tidal": "541446"
   },
   {
+   "artist": "Michael Wycoff",
+   "title": "Still Got the Magic (Sweet Delight)",
+   "genres": [
+    "disco-funk"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1982
+   },
+   "isrc": "USRC11100264",
+   "tidal": "88108699"
+  },
+  {
    "artist": "G.Q.",
    "title": "Disco Nights (Rock Freak)",
    "genres": [
@@ -9629,6 +11195,21 @@
    },
    "isrc": "USRHD0703012",
    "tidal": "70046664"
+  },
+  {
+   "artist": "War",
+   "title": "Heartbeat",
+   "genres": [
+    "disco-funk"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1975
+   },
+   "isrc": "USRHD0703030",
+   "tidal": "70046405"
   },
   {
    "artist": "Chuck Brown",
@@ -9731,8 +11312,7 @@
    "artist": "Lipps Inc.",
    "title": "Funky Town",
    "genres": [
-    "disco-funk",
-    "pop"
+    "disco-funk"
    ],
    "reasons": [
     "only one source has a year"
@@ -10014,6 +11594,21 @@
    "tidal": "219210197"
   },
   {
+   "artist": "Slave",
+   "title": "Stellar Fungk",
+   "genres": [
+    "disco-funk"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1978
+   },
+   "isrc": "USAT20504988",
+   "tidal": "2314661"
+  },
+  {
    "artist": "Steve Arrington's Hall Of Fame",
    "title": "Weak at the Knees",
    "genres": [
@@ -10030,6 +11625,21 @@
    "tidal": null
   },
   {
+   "artist": "Dillinja",
+   "title": "Sovereign Melody",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "GBBTQ1200102",
+   "tidal": "79324107"
+  },
+  {
    "artist": "Renegade",
    "title": "Terrorist",
    "genres": [
@@ -10043,6 +11653,21 @@
    },
    "isrc": "GBQZQ0900179",
    "tidal": "79556080"
+  },
+  {
+   "artist": "DJ Hype",
+   "title": "Peace, Love and Unity (feat. MC Fats)",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1996
+   },
+   "isrc": "GBDHZ9600001",
+   "tidal": "62926227"
   },
   {
    "artist": "DJ Marky",
@@ -10165,6 +11790,36 @@
    "tidal": "81502749"
   },
   {
+   "artist": "Top Cat",
+   "title": "Ruffest Gun Ark",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "GBQZQ0901035",
+   "tidal": "63017385"
+  },
+  {
+   "artist": "Foul Play",
+   "title": "Being with You",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1994
+   },
+   "isrc": "GBAGN9400068",
+   "tidal": "288486211"
+  },
+  {
    "artist": "Sub Focus",
    "title": "X-Ray",
    "genres": [
@@ -10193,6 +11848,21 @@
    },
    "isrc": "GBA2A1410002",
    "tidal": "379329806"
+  },
+  {
+   "artist": "Desired State",
+   "title": "Goes Around",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "GBBZH9501301",
+   "tidal": "480554569"
   },
   {
    "artist": "DJ SS",
@@ -10240,6 +11910,21 @@
    "tidal": "284755743"
   },
   {
+   "artist": "scorpio",
+   "title": "Li-Li",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1997
+   },
+   "isrc": "GBCEQ1210305",
+   "tidal": "78930093"
+  },
+  {
    "artist": "Adam F",
    "title": "Brand New Funk",
    "genres": [
@@ -10253,6 +11938,21 @@
    },
    "isrc": "GB2LD0900552",
    "tidal": "490744164"
+  },
+  {
+   "artist": "Bad Company UK",
+   "title": "Planet dust",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2001
+   },
+   "isrc": "GB9TP1700303",
+   "tidal": "251597280"
   },
   {
    "artist": "Dillinja",
@@ -10315,6 +12015,21 @@
    "tidal": "60758869"
   },
   {
+   "artist": "Shimon",
+   "title": "Quest",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1996
+   },
+   "isrc": "GBBZH9701701",
+   "tidal": "480219121"
+  },
+  {
    "artist": "New Blood",
    "title": "Worries in Da Dance",
    "genres": [
@@ -10330,6 +12045,21 @@
    "tidal": "470081233"
   },
   {
+   "artist": "Babylon 5",
+   "title": "Yes Yes",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "GBQZQ0900182",
+   "tidal": "79556083"
+  },
+  {
    "artist": "Andy C",
    "title": "Cool Down",
    "genres": [
@@ -10343,6 +12073,21 @@
    },
    "isrc": "GBBZH9501201",
    "tidal": "480213545"
+  },
+  {
+   "artist": "J Majik",
+   "title": "Arabian Nights",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "GBRD51900172",
+   "tidal": "129660974"
   },
   {
    "artist": "Tom",
@@ -10390,6 +12135,21 @@
    "tidal": "293968211"
   },
   {
+   "artist": "Dead Dred",
+   "title": "Dred Bass",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1994
+   },
+   "isrc": "GBAGN9400076",
+   "tidal": "288811739"
+  },
+  {
    "artist": "Boogie Times Tribe",
    "title": "The Dark Stranger",
    "genres": [
@@ -10403,6 +12163,66 @@
    },
    "isrc": "GBDLM1300373",
    "tidal": "398250753"
+  },
+  {
+   "artist": "J Majik",
+   "title": "Your Sound",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "GBRD51900173",
+   "tidal": "129660990"
+  },
+  {
+   "artist": "Studio Pressure",
+   "title": "Jump",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1993
+   },
+   "isrc": "GBCEL1700124",
+   "tidal": "70309155"
+  },
+  {
+   "artist": "DJ Die",
+   "title": "Play It for Me",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1997
+   },
+   "isrc": "GBCEQ1210308",
+   "tidal": "78930096"
+  },
+  {
+   "artist": "Dillinja",
+   "title": "Deadly Deep Subs",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "GBRD52000397",
+   "tidal": "162664212"
   },
   {
    "artist": "remarc",
@@ -10510,6 +12330,36 @@
    "tidal": "79171743"
   },
   {
+   "artist": "Marcus Intalex",
+   "title": "Temperance",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "GBZPZ0400008",
+   "tidal": "307755132"
+  },
+  {
+   "artist": "Ed Rush",
+   "title": "Watermelon",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "GBTKW9900041",
+   "tidal": "79384931"
+  },
+  {
    "artist": "LTJ Bukem",
    "title": "Atlantis (I Need You)",
    "genres": [
@@ -10555,6 +12405,21 @@
    "tidal": "67843039"
   },
   {
+   "artist": "L Double",
+   "title": "The Shit",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1996
+   },
+   "isrc": "UKBV21501201",
+   "tidal": "79468229"
+  },
+  {
    "artist": "Marvellous Cain",
    "title": "Dub Plate Style",
    "genres": [
@@ -10583,6 +12448,21 @@
    },
    "isrc": "GBBGH9922601",
    "tidal": "378037234"
+  },
+  {
+   "artist": "DJ pulse",
+   "title": "Kudos",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1994
+   },
+   "isrc": "GBAGN9400051",
+   "tidal": "280866140"
   },
   {
    "artist": "DJ Krome",
@@ -10628,6 +12508,81 @@
    },
    "isrc": "GBQLP1601110",
    "tidal": "73386164"
+  },
+  {
+   "artist": "Jonny L",
+   "title": "See Red",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1998
+   },
+   "isrc": "GBBKS9800211",
+   "tidal": "2215964"
+  },
+  {
+   "artist": "Future Cut",
+   "title": "Whiplash",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "GBQXF9930023",
+   "tidal": "79276979"
+  },
+  {
+   "artist": "Konflict",
+   "title": "Beckoning",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "GBQXF9930022",
+   "tidal": "79276980"
+  },
+  {
+   "artist": "Dillinja",
+   "title": "Hard Noize",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "GBBTQ1200107",
+   "tidal": "79324112"
+  },
+  {
+   "artist": "TC",
+   "title": "Tap Ho",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "GBZ7Z1100003",
+   "tidal": "241922244"
   },
   {
    "artist": "Omni Trio",
@@ -10712,6 +12667,21 @@
    "tidal": "571533016"
   },
   {
+   "artist": "Hoax",
+   "title": "Five Star Funk",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2026
+   },
+   "isrc": "GBCJY2601047",
+   "tidal": "565532298"
+  },
+  {
    "artist": "Mozey",
    "title": "Stupid",
    "genres": [
@@ -10738,6 +12708,51 @@
    "tidal": "559067357"
   },
   {
+   "artist": "Etherwood",
+   "title": "Haven",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2026
+   },
+   "isrc": "GBCJY2601040",
+   "tidal": "553373697"
+  },
+  {
+   "artist": "Workforce",
+   "title": "Surrender",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2026
+   },
+   "isrc": "GBKQU2687169",
+   "tidal": "561637539"
+  },
+  {
+   "artist": "M.I.S.T",
+   "title": "Outerspace",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2003
+   },
+   "isrc": "GBZPZ0300006",
+   "tidal": "307730094"
+  },
+  {
    "artist": "Taxman",
    "title": "Too Bad (VIP)",
    "genres": [
@@ -10751,6 +12766,36 @@
    },
    "isrc": "GBDLA0700182",
    "tidal": "115703935"
+  },
+  {
+   "artist": "Fierce",
+   "title": "Carrier",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2003
+   },
+   "isrc": "GBXPF0210201",
+   "tidal": "78888239"
+  },
+  {
+   "artist": "Dillinja",
+   "title": "It Ain't Too Loud",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2002
+   },
+   "isrc": "GBBTQ1200084",
+   "tidal": "79273061"
   },
   {
    "artist": "Concord Dawn",
@@ -10796,6 +12841,21 @@
    },
    "isrc": "GBCJY0474003",
    "tidal": "291286620"
+  },
+  {
+   "artist": "Dj Hazard",
+   "title": "Killers Don't Die",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2008
+   },
+   "isrc": "GBLSB0800142",
+   "tidal": "61413851"
   },
   {
    "artist": "Original Sin",
@@ -10958,6 +13018,21 @@
    },
    "isrc": "GBBHF1319571",
    "tidal": "549951255"
+  },
+  {
+   "artist": "Bru-C",
+   "title": "Wild",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2024
+   },
+   "isrc": "GBUM72400549",
+   "tidal": "367934445"
   },
   {
    "artist": "Chase & Status",
@@ -11132,6 +13207,21 @@
    "tidal": "251621056"
   },
   {
+   "artist": "RAM Trilogy",
+   "title": "Titan",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "GBBZH0002801",
+   "tidal": "492924548"
+  },
+  {
    "artist": "Photek",
    "title": "Consciousness",
    "genres": [
@@ -11160,6 +13250,21 @@
    },
    "isrc": "GBBHF1319504",
    "tidal": "550056459"
+  },
+  {
+   "artist": "DJ Krust",
+   "title": "Warhead",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1997
+   },
+   "isrc": "GBCEQ1210293",
+   "tidal": "78887225"
   },
   {
    "artist": "Moving Fusion",
@@ -11220,6 +13325,21 @@
    },
    "isrc": "GBTEL1400013",
    "tidal": "469818816"
+  },
+  {
+   "artist": "Fresh",
+   "title": "Signal",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2003
+   },
+   "isrc": "GBBZH0304601",
+   "tidal": "490835851"
   },
   {
    "artist": "Peshay",
@@ -11285,6 +13405,36 @@
    "tidal": null
   },
   {
+   "artist": "Nu:Logic",
+   "title": "Everlasting Days",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "GBCJY1300026",
+   "tidal": "291708947"
+  },
+  {
+   "artist": "Doc Scott",
+   "title": "Vip Drums",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "GBBHF0930045",
+   "tidal": "550056629"
+  },
+  {
    "artist": "Doc Scott",
    "title": "It's Yours",
    "genres": [
@@ -11342,6 +13492,21 @@
    },
    "isrc": "GBBZH9902501",
    "tidal": "494005350"
+  },
+  {
+   "artist": "Sound of the Future",
+   "title": "Lighter",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "GBCMZ0373743",
+   "tidal": "11109708"
   },
   {
    "artist": "D-Bridge",
@@ -11615,6 +13780,21 @@
    "tidal": "539134618"
   },
   {
+   "artist": "Total Science & S.P.Y Feat. Riya & DāM FunK",
+   "title": "Piano Funk",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "GBJAJ1101996",
+   "tidal": "67628592"
+  },
+  {
    "artist": "Various Artists",
    "title": "Let's Leave Tomorrow (feat. Bev Lee Harling)",
    "genres": [
@@ -11627,6 +13807,21 @@
    "years": {},
    "isrc": "GBCJY1016709",
    "tidal": null
+  },
+  {
+   "artist": "Chase & Status",
+   "title": "Duppy Man",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2005
+   },
+   "isrc": "GBKBH0512001",
+   "tidal": "323102434"
   },
   {
    "artist": "dBridge",
@@ -11642,6 +13837,51 @@
    },
    "isrc": "GBCEN1000788",
    "tidal": "550056639"
+  },
+  {
+   "artist": "Rameses B",
+   "title": "Stones",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "GBKQU1366078",
+   "tidal": "59016617"
+  },
+  {
+   "artist": "LSB",
+   "title": "About Tonight",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2015
+   },
+   "isrc": "GBRF51500078",
+   "tidal": "78924997"
+  },
+  {
+   "artist": "Krust",
+   "title": "Angles",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBCEQ1210361",
+   "tidal": "373994240"
   },
   {
    "artist": "Doc Scott",
@@ -11717,6 +13957,141 @@
    },
    "isrc": "GBANR9500073",
    "tidal": "82528930"
+  },
+  {
+   "artist": "Etherwood",
+   "title": "Roam",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2026
+   },
+   "isrc": "GB2LD2610182",
+   "tidal": "530718562"
+  },
+  {
+   "artist": "skantia",
+   "title": "Field Notes",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2023
+   },
+   "isrc": "GB2LD2310189",
+   "tidal": "298420952"
+  },
+  {
+   "artist": "Dawn Wall",
+   "title": "Movies",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2023
+   },
+   "isrc": "GB2LD2210413",
+   "tidal": "265044681"
+  },
+  {
+   "artist": "Mohican Sun",
+   "title": "Last Bastion",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2023
+   },
+   "isrc": "GB2LD2210412",
+   "tidal": "265037232"
+  },
+  {
+   "artist": "Ownglow",
+   "title": "Do U?",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "GB2LD2010272",
+   "tidal": "226482806"
+  },
+  {
+   "artist": "Ephyra",
+   "title": "Can't Forget Your Face",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "GB2LD2210028",
+   "tidal": "226484333"
+  },
+  {
+   "artist": "Emperor",
+   "title": "Still",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "GB2LD2010188",
+   "tidal": "226482829"
+  },
+  {
+   "artist": "IMANU",
+   "title": "A Taste of Hope",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2021
+   },
+   "isrc": "GB2LD2110033",
+   "tidal": "226482771"
+  },
+  {
+   "artist": "Alexa Harley",
+   "title": "Never Be Alone",
+   "genres": [
+    "drum-and-bass"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "GB2LD2010126",
+   "tidal": "226485785"
   },
   {
    "artist": "David Guetta",
@@ -11827,6 +14202,21 @@
    },
    "isrc": "GB28K1400016",
    "tidal": "31272527"
+  },
+  {
+   "artist": "DJ Heartstring",
+   "title": "Emotion Overload",
+   "genres": [
+    "edm"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2025
+   },
+   "isrc": "CBEFB2500033",
+   "tidal": "412967120"
   },
   {
    "artist": "Mr. Probz",
@@ -11943,6 +14333,21 @@
    "tidal": "48537288"
   },
   {
+   "artist": "KSHMR",
+   "title": "Kolkata",
+   "genres": [
+    "edm"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "NLZ541700968",
+   "tidal": "85225211"
+  },
+  {
    "artist": "Dimitri Vegas & Like Mike",
    "title": "Opa",
    "genres": [
@@ -11975,6 +14380,22 @@
    },
    "isrc": "DK4YA1609401",
    "tidal": "77776267"
+  },
+  {
+   "artist": "R3HAB",
+   "title": "Samurai (Go Hard )",
+   "genres": [
+    "edm",
+    "electronic"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "NLZ541301060",
+   "tidal": "83549078"
   },
   {
    "artist": "Dimitri Vegas & Like Mike & Timmy Trumpet & Sub Zero Project",
@@ -12122,6 +14543,52 @@
    },
    "isrc": "BEG852000002",
    "tidal": null
+  },
+  {
+   "artist": "Bassjackers",
+   "title": "Pillowfight",
+   "genres": [
+    "edm"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "NLZ541600789",
+   "tidal": "84404577"
+  },
+  {
+   "artist": "DVBBS",
+   "title": "Raveology",
+   "genres": [
+    "edm"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014,
+    "publication": 2014
+   },
+   "isrc": "NLZ541300830",
+   "tidal": "36215883"
+  },
+  {
+   "artist": "Blasterjaxx",
+   "title": "Big Bird",
+   "genres": [
+    "edm"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "NLZ541600517",
+   "tidal": "84404666"
   },
   {
    "artist": "Tiësto",
@@ -12315,7 +14782,6 @@
    "artist": "The B-52's",
    "title": "Love Shack",
    "genres": [
-    "electronic",
     "pop",
     "rock"
    ],
@@ -12413,6 +14879,21 @@
    },
    "isrc": "GBBPW9000017",
    "tidal": "16023045"
+  },
+  {
+   "artist": "DVBBS",
+   "title": "Deja Vu (feat. Delora)",
+   "genres": [
+    "electronic"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "NLZ541400642",
+   "tidal": "39196636"
   },
   {
    "artist": "Tommy Trash",
@@ -12522,6 +15003,21 @@
    },
    "isrc": "SEXMA1600042",
    "tidal": "64114568"
+  },
+  {
+   "artist": "3LAU",
+   "title": "How You Love Me",
+   "genres": [
+    "electronic"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "GBUM71401104",
+   "tidal": "349905020"
   },
   {
    "artist": "David Guetta",
@@ -13347,7 +15843,6 @@
    "artist": "UGK (Underground Kingz)",
    "title": "Int'l Players Anthem (I Choose You) (feat. Outkast)",
    "genres": [
-    "electronic",
     "hip-hop"
    ],
    "reasons": [
@@ -13895,6 +16390,51 @@
    "tidal": "1845411"
   },
   {
+   "artist": "Svalbard",
+   "title": "Open Wound",
+   "genres": [
+    "hard-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "GBMLT1501478",
+   "tidal": "146860724"
+  },
+  {
+   "artist": "A.A. Williams",
+   "title": "Melt",
+   "genres": [
+    "hard-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "GBBRP2000103",
+   "tidal": "146755099"
+  },
+  {
+   "artist": "Sylvaine",
+   "title": "Mono No Aware",
+   "genres": [
+    "hard-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "FR33T2164702",
+   "tidal": "199541621"
+  },
+  {
    "artist": "Iron Maiden",
    "title": "Hallowed Be Thy Name",
    "genres": [
@@ -14159,8 +16699,7 @@
    "artist": "The Notorious B.I.G.",
    "title": "Hypnotize",
    "genres": [
-    "hip-hop",
-    "rnb-classic"
+    "hip-hop"
    ],
    "reasons": [
     "sources disagree"
@@ -14373,6 +16912,22 @@
    "tidal": "390065"
   },
   {
+   "artist": "RUN DMC",
+   "title": "Run's House",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "publication": 1988,
+    "infobox": 1988
+   },
+   "isrc": "USAR10000621",
+   "tidal": "103664"
+  },
+  {
    "artist": "Run-DMC",
    "title": "King of Rock",
    "genres": [
@@ -14423,7 +16978,6 @@
    "title": "Killing Me Softly With His Song",
    "genres": [
     "hip-hop",
-    "pop",
     "rnb"
    ],
    "reasons": [
@@ -14708,6 +17262,21 @@
    "tidal": "1889516"
   },
   {
+   "artist": "Trick Daddy",
+   "title": "Shut Up (feat. Duece Poppito of 24 Karatz, Trina & Co of Tre +6)",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "USSNS9900082",
+   "tidal": "4075489"
+  },
+  {
    "artist": "DJ E-Z Rock",
    "title": "It Takes Two",
    "genres": [
@@ -14752,6 +17321,21 @@
    },
    "isrc": null,
    "tidal": null
+  },
+  {
+   "artist": "Trick Daddy",
+   "title": "Nann",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "USAT20201737",
+   "tidal": "249894549"
   },
   {
    "artist": "Grandmaster Melle Mel ‎",
@@ -14910,7 +17494,6 @@
    "title": "Whatta Man",
    "genres": [
     "hip-hop",
-    "pop",
     "rnb-classic"
    ],
    "reasons": [
@@ -14969,6 +17552,23 @@
    },
    "isrc": "USPR38400036",
    "tidal": "35712005"
+  },
+  {
+   "artist": "Cam'ron",
+   "title": "Horse & Carriage (feat. Mase)",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1998,
+    "publication": 1998,
+    "infobox": 1998
+   },
+   "isrc": "USSM19801233",
+   "tidal": "544115"
   },
   {
    "artist": "Boogie Down Productions",
@@ -15048,6 +17648,21 @@
    "tidal": "37710464"
   },
   {
+   "artist": "Special Ed",
+   "title": "I'm the Magnificent",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1989
+   },
+   "isrc": "USAR10800070",
+   "tidal": "45505742"
+  },
+  {
    "artist": "Too Short",
    "title": "Don't Fight the Feelin' (feat. Rappin' 4-Tay)",
    "genres": [
@@ -15110,6 +17725,22 @@
    "tidal": "138057"
   },
   {
+   "artist": "D-Nice",
+   "title": "Call Me D-Nice",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1990,
+    "publication": 1990
+   },
+   "isrc": "USJI10400416",
+   "tidal": "43653522"
+  },
+  {
    "artist": "Whodini",
    "title": "Big Mouth",
    "genres": [
@@ -15157,6 +17788,56 @@
    "tidal": "3095452"
   },
   {
+   "artist": "G. Dep",
+   "title": "Special Delivery",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2001,
+    "publication": 2001,
+    "infobox": 2001
+   },
+   "isrc": "USBB40580258",
+   "tidal": "2119618"
+  },
+  {
+   "artist": "De La Soul",
+   "title": "Ego Trippin' (Part Two)",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1993,
+    "publication": 1994,
+    "infobox": 1993
+   },
+   "isrc": "QMMEH2200178",
+   "tidal": "270936494"
+  },
+  {
+   "artist": "Leaders Of The New School",
+   "title": "What's Next",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1993,
+    "publication": 1993
+   },
+   "isrc": "USEE19300027",
+   "tidal": "3460378"
+  },
+  {
    "artist": "MC Lyte",
    "title": "Ruffneck",
    "genres": [
@@ -15178,7 +17859,6 @@
    "title": "Love Like This",
    "genres": [
     "hip-hop",
-    "pop",
     "rnb-classic",
     "rnb"
    ],
@@ -15267,6 +17947,21 @@
    "tidal": "78067537"
   },
   {
+   "artist": "Special Ed",
+   "title": "Think About It",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1989
+   },
+   "isrc": "USAR18900001",
+   "tidal": "310055277"
+  },
+  {
    "artist": "Three Times Dope",
    "title": "Funky Dividends",
    "genres": [
@@ -15280,6 +17975,21 @@
    },
    "isrc": "USAR12300028",
    "tidal": "274200311"
+  },
+  {
+   "artist": "Three Times Dope",
+   "title": "Greatest Man Alive",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1988
+   },
+   "isrc": "USAR12200659",
+   "tidal": "267504877"
   },
   {
    "artist": "Diddy",
@@ -15298,7 +18008,6 @@
    "artist": "Next",
    "title": "Too Close",
    "genres": [
-    "hip-hop",
     "rnb-classic",
     "rnb"
    ],
@@ -15331,6 +18040,53 @@
    "tidal": "6738969"
   },
   {
+   "artist": "3rd Bass",
+   "title": "The Gas Face",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1989
+   },
+   "isrc": "USDJ28900019",
+   "tidal": "98292681"
+  },
+  {
+   "artist": "Public Enemy",
+   "title": "Public Enemy Number Won",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "USUG12003238",
+   "tidal": "155719288"
+  },
+  {
+   "artist": "Doug E. Fresh",
+   "title": "The Show",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1985,
+    "publication": 1985,
+    "infobox": 1985
+   },
+   "isrc": "QZ9452100327",
+   "tidal": "344429884"
+  },
+  {
    "artist": "Gang Starr",
    "title": "Just To Get A Rep",
    "genres": [
@@ -15344,6 +18100,21 @@
    },
    "isrc": "USCH39000003",
    "tidal": "138059"
+  },
+  {
+   "artist": "Kid 'N Play",
+   "title": "Gittin' Funky",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1988
+   },
+   "isrc": "US39N0400286",
+   "tidal": "34365639"
   },
   {
    "artist": "Camp Lo",
@@ -15538,6 +18309,40 @@
    "tidal": "113850645"
   },
   {
+   "artist": "Young Gunz",
+   "title": "Can't Stop, Won't Stop",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2003,
+    "publication": 2003,
+    "infobox": 2003
+   },
+   "isrc": "USDJ20400130",
+   "tidal": "93165082"
+  },
+  {
+   "artist": "Juelz Santana",
+   "title": "Dipset (Santana's Town)",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2003,
+    "publication": 2003,
+    "infobox": 2003
+   },
+   "isrc": "USDJ20300499",
+   "tidal": "3603906"
+  },
+  {
    "artist": "Westside Connection",
    "title": "Gangsta Nation",
    "genres": [
@@ -15568,6 +18373,23 @@
    },
    "isrc": "USDJ20301515",
    "tidal": "215360256"
+  },
+  {
+   "artist": "Masta Ace Incorporated",
+   "title": "Born To Roll",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1993,
+    "publication": 1994,
+    "infobox": 1994
+   },
+   "isrc": "USA370513647",
+   "tidal": "35976778"
   },
   {
    "artist": "MC Shan",
@@ -15615,6 +18437,21 @@
    "tidal": "34365724"
   },
   {
+   "artist": "JAŸ-Z",
+   "title": "F*ckwithmeyouknowigotit",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "QMJMT1300028",
+   "tidal": "76465840"
+  },
+  {
    "artist": "2 Chainz",
    "title": "Spend It",
    "genres": [
@@ -15628,6 +18465,21 @@
    },
    "isrc": "USUYG1322747",
    "tidal": "202653269"
+  },
+  {
+   "artist": "DJ Khaled",
+   "title": "Hip Hop",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "USCM51200495",
+   "tidal": "16677116"
   },
   {
    "artist": "JAŸ-Z",
@@ -15723,6 +18575,23 @@
    },
    "isrc": "USSNS9900079",
    "tidal": "288306"
+  },
+  {
+   "artist": "Shawnna",
+   "title": "Gettin' Some",
+   "genres": [
+    "hip-hop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2005,
+    "publication": 2006,
+    "infobox": 2005
+   },
+   "isrc": "USUM70506899",
+   "tidal": "432068567"
   },
   {
    "artist": "Big Tymers",
@@ -15973,6 +18842,21 @@
    "tidal": "61813503"
   },
   {
+   "artist": "Kaylow",
+   "title": "The Soul Cafe",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "ZAG871400092",
+   "tidal": "76928300"
+  },
+  {
    "artist": "Liquideep",
    "title": "Fairytale",
    "genres": [
@@ -16157,6 +19041,21 @@
    "tidal": null
   },
   {
+   "artist": "Shisaboy",
+   "title": "Ngomso",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "ZAW781100077",
+   "tidal": "13345932"
+  },
+  {
    "artist": "Professor",
    "title": "Jazabel",
    "genres": [
@@ -16168,6 +19067,21 @@
    "years": {},
    "isrc": "ZAA641100010",
    "tidal": "285799120"
+  },
+  {
+   "artist": "Crazy White Boy",
+   "title": "Love You Better",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "ZAY591000387",
+   "tidal": "497489492"
   },
   {
    "artist": "Mafikizolo",
@@ -16242,6 +19156,21 @@
    "tidal": "284185495"
   },
   {
+   "artist": "Gregor Salto and Florian T",
+   "title": "Please Me",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "NLF541100348",
+   "tidal": "9113180"
+  },
+  {
    "artist": "Thebe",
    "title": "Ungawa Kum",
    "genres": [
@@ -16254,6 +19183,21 @@
    "years": {},
    "isrc": null,
    "tidal": null
+  },
+  {
+   "artist": "M'Du",
+   "title": "Siya Jola (Ok'Salayo)",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1998
+   },
+   "isrc": "ZAIC31800098",
+   "tidal": "92681791"
   },
   {
    "artist": "Mobi Dixon",
@@ -16297,6 +19241,21 @@
    "tidal": null
   },
   {
+   "artist": "Spiritchaser",
+   "title": "These Tears",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "GBGLY1203461",
+   "tidal": "60609401"
+  },
+  {
    "artist": "DJ Cleo",
    "title": "Ndiya Ndiya (feat. Zulunaja)",
    "genres": [
@@ -16310,6 +19269,21 @@
    },
    "isrc": "ZAE080600341",
    "tidal": "161953073"
+  },
+  {
+   "artist": "Black Motion",
+   "title": "Imali",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "ZA10C1600009",
+   "tidal": "200361917"
   },
   {
    "artist": "Black Motion",
@@ -16429,6 +19403,21 @@
    "tidal": "61813498"
   },
   {
+   "artist": "Ten City",
+   "title": "I Should Learn to Love You",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1990
+   },
+   "isrc": "USAT20705915",
+   "tidal": "93719954"
+  },
+  {
    "artist": "Robert Owens",
    "title": "I'll Be Your Friend",
    "genres": [
@@ -16457,6 +19446,21 @@
    },
    "isrc": "USBEM1100092",
    "tidal": "8190593"
+  },
+  {
+   "artist": "Kerri Chandler",
+   "title": "Where Is Love",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "GBBXG0920202",
+   "tidal": "305554834"
   },
   {
    "artist": "Prince Kaybee",
@@ -16502,6 +19506,21 @@
    },
    "isrc": "GBBRL0490020",
    "tidal": "11735014"
+  },
+  {
+   "artist": "Candi Staton",
+   "title": "Hallelujah Anyway",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "GBCPZ1206378",
+   "tidal": "407343933"
   },
   {
    "artist": "Masters At Work",
@@ -16580,6 +19599,36 @@
    },
    "isrc": "GBVVQ1302859",
    "tidal": "100940180"
+  },
+  {
+   "artist": "The Boss",
+   "title": "Congo",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1994
+   },
+   "isrc": "USSR39426503",
+   "tidal": "480394892"
+  },
+  {
+   "artist": "Louie Vega",
+   "title": "Diamond Life",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2002
+   },
+   "isrc": "GBHCD1159001",
+   "tidal": "103241820"
   },
   {
    "artist": "Soul Central",
@@ -16703,6 +19752,21 @@
    "tidal": "54063994"
   },
   {
+   "artist": "Soldiers of Twilight",
+   "title": "Believe",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2001
+   },
+   "isrc": "FRV600100021",
+   "tidal": "442154044"
+  },
+  {
    "artist": "Four7",
    "title": "J'adore",
    "genres": [
@@ -16759,6 +19823,36 @@
    },
    "isrc": "USWA19820024",
    "tidal": "8875633"
+  },
+  {
+   "artist": "Quentin Harris",
+   "title": "My Joy",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "GBDVG1134120",
+   "tidal": "15135231"
+  },
+  {
+   "artist": "Knee Deep",
+   "title": "Darlin",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2008
+   },
+   "isrc": "DEBL60728718",
+   "tidal": "16375052"
   },
   {
    "artist": "Quentin Harris",
@@ -16851,6 +19945,21 @@
    "tidal": "210244895"
   },
   {
+   "artist": "Lebo Mathosa",
+   "title": "I Love Music",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "ZAA020400404",
+   "tidal": "122763"
+  },
+  {
    "artist": "UPZ",
    "title": "Pure Surprise",
    "genres": [
@@ -16875,6 +19984,21 @@
    "years": {},
    "isrc": "USV291415011",
    "tidal": "473133987"
+  },
+  {
+   "artist": "Mi Casa",
+   "title": "La Vida",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "ZAY591101336",
+   "tidal": "257759408"
   },
   {
    "artist": "Feder",
@@ -16922,6 +20046,21 @@
    },
    "isrc": "DEUM71500510",
    "tidal": "184051098"
+  },
+  {
+   "artist": "Gotye",
+   "title": "Somebody (2024)",
+   "genres": [
+    "house"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2024
+   },
+   "isrc": "GBUM72311281",
+   "tidal": "343281537"
   },
   {
    "artist": "Solardo",
@@ -17077,7 +20216,8 @@
     "rnb"
    ],
    "reasons": [
-    "no year from any source"
+    "no year from any source",
+    "genre unclear"
    ],
    "years": {},
    "isrc": "GX3Q92445629",
@@ -17198,7 +20338,8 @@
     "rnb"
    ],
    "reasons": [
-    "no year from any source"
+    "no year from any source",
+    "genre unclear"
    ],
    "years": {},
    "isrc": "ROHPA2400022",
@@ -17605,6 +20746,21 @@
    "tidal": "65158120"
   },
   {
+   "artist": "Punnany Massif",
+   "title": "Szabadon (Na-Na-Na)",
+   "genres": [
+    "hu-pop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "HUB881303111",
+   "tidal": "285248475"
+  },
+  {
    "artist": "Oláh Gergő",
    "title": "Törj ki a csendböl! (X-Faktor 2012 Gyöztes dal)",
    "genres": [
@@ -17647,6 +20803,22 @@
    "years": {},
    "isrc": "HUA181625513",
    "tidal": "66821865"
+  },
+  {
+   "artist": "Happy Gang",
+   "title": "Sokáig Voltam Távol",
+   "genres": [
+    "hu-pop",
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "HUUM72100352",
+   "tidal": "191836596"
   },
   {
    "artist": "Heaven Street Seven",
@@ -17739,6 +20911,22 @@
    "years": {},
    "isrc": "QMDA61342372",
    "tidal": null
+  },
+  {
+   "artist": "UFO",
+   "title": "Szerelemdoktor",
+   "genres": [
+    "hu-pop",
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUUM71400025",
+   "tidal": "30045985"
   },
   {
    "artist": "TNT",
@@ -18128,6 +21316,21 @@
    "tidal": "224305175"
   },
   {
+   "artist": "Soulwave",
+   "title": "Mindent Elhittem",
+   "genres": [
+    "hu-pop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "HUUM71600031",
+   "tidal": "87763251"
+  },
+  {
    "artist": "Follow The Flow",
    "title": "Nem Fogadok Szót",
    "genres": [
@@ -18169,6 +21372,21 @@
    },
    "isrc": "HUA221000672",
    "tidal": "22911037"
+  },
+  {
+   "artist": "Zséda",
+   "title": "Dance",
+   "genres": [
+    "hu-pop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "HUMAG2012382",
+   "tidal": "300342411"
   },
   {
    "artist": "Vad Fruttik",
@@ -18289,6 +21507,22 @@
    },
    "isrc": "HUAC60502395",
    "tidal": "2824751"
+  },
+  {
+   "artist": "Wellhello",
+   "title": "A város szemei",
+   "genres": [
+    "hu-pop",
+    "hungarian"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "HUMAG1600074",
+   "tidal": "285727247"
   },
   {
    "artist": "Rúzsa Magdolna",
@@ -18426,6 +21660,22 @@
    },
    "isrc": "HUAC60700615",
    "tidal": "24251357"
+  },
+  {
+   "artist": "Shygys",
+   "title": "Hello",
+   "genres": [
+    "hu-pop",
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUUM71400033",
+   "tidal": "30045993"
   },
   {
    "artist": "Fekete Vonat",
@@ -19156,6 +22406,21 @@
    "tidal": "66729797"
   },
   {
+   "artist": "Bëlga",
+   "title": "Huszonkét Férfi",
+   "genres": [
+    "hu-pop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "HUA030400040",
+   "tidal": "285184083"
+  },
+  {
    "artist": "Zoohacker",
    "title": "Thankful",
    "genres": [
@@ -19516,6 +22781,22 @@
    "tidal": null
   },
   {
+   "artist": "Nagy Feró és a Beatrice",
+   "title": "Boldog szép napok",
+   "genres": [
+    "hu-rock",
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "HUMAG2013120",
+   "tidal": "285643091"
+  },
+  {
    "artist": "Pokolgép",
    "title": "A háború gyermeke",
    "genres": [
@@ -19575,6 +22856,22 @@
    "tidal": "283460868"
   },
   {
+   "artist": "Ossian",
+   "title": "A rock katonái",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1990,
+    "publication": 1990
+   },
+   "isrc": "HUA639800001",
+   "tidal": "21226753"
+  },
+  {
    "artist": "Edda Mûvek",
    "title": "Elhagyom a várost",
    "genres": [
@@ -19605,6 +22902,21 @@
    "tidal": "21226011"
   },
   {
+   "artist": "Tankcsapda",
+   "title": "Új Nap Vár",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "HUA611300847",
+   "tidal": "284947145"
+  },
+  {
    "artist": "Ossian",
    "title": "Rock 'n' Roll Lány",
    "genres": [
@@ -19633,6 +22945,36 @@
    },
    "isrc": "HUMAG9800430",
    "tidal": "299951921"
+  },
+  {
+   "artist": "Nova Prospect",
+   "title": "Egy Szó",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2015
+   },
+   "isrc": "HUA631500405",
+   "tidal": "50774697"
+  },
+  {
+   "artist": "Down for Whatever",
+   "title": "Nincs Helyed",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "USCGJ1803559",
+   "tidal": "154643147"
   },
   {
    "artist": "Road",
@@ -19782,6 +23124,37 @@
    "tidal": "56396216"
   },
   {
+   "artist": "ÁKOS",
+   "title": "IGAZÁN (2014)",
+   "genres": [
+    "hu-rock",
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUB131400034",
+   "tidal": "35793019"
+  },
+  {
+   "artist": "Kalapács",
+   "title": "Angyal",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2002
+   },
+   "isrc": "HUA630200057",
+   "tidal": "21225658"
+  },
+  {
    "artist": "Republic",
    "title": "Engedj közelebb",
    "genres": [
@@ -19795,6 +23168,21 @@
    },
    "isrc": "HUZ879500012",
    "tidal": "10643001"
+  },
+  {
+   "artist": "Kalapács",
+   "title": "A lángok évada",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "HUA631800040",
+   "tidal": "86612343"
   },
   {
    "artist": "Ossian",
@@ -19827,6 +23215,97 @@
    "tidal": null
   },
   {
+   "artist": "Ossian",
+   "title": "Hűség",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "HUA630000015",
+   "tidal": "21225472"
+  },
+  {
+   "artist": "Ossian",
+   "title": "Ha másnak születtem volna",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "HUA630000017",
+   "tidal": "21225474"
+  },
+  {
+   "artist": "Ossian",
+   "title": "Az újrakezdés súlya",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2005
+   },
+   "isrc": "HUA630500186",
+   "tidal": "87885965"
+  },
+  {
+   "artist": "Ossian",
+   "title": "Törékeny kép",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "HUA630400042",
+   "tidal": "87885966"
+  },
+  {
+   "artist": "Lord",
+   "title": "Ragadozók",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1989,
+    "publication": 1989
+   },
+   "isrc": "HUA631800386",
+   "tidal": "96129767"
+  },
+  {
+   "artist": "Kárpátia",
+   "title": "Férfiak vagyunk",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "HUB421800001",
+   "tidal": "88824474"
+  },
+  {
    "artist": "Tankcsapda",
    "title": "Vagyok Olyan Szemét",
    "genres": [
@@ -19838,6 +23317,21 @@
    "years": {},
    "isrc": "HUA611801494",
    "tidal": "277781722"
+  },
+  {
+   "artist": "Tankcsapda",
+   "title": "Kis Orosz Lány",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1990
+   },
+   "isrc": "HUA611300714",
+   "tidal": "284944867"
   },
   {
    "artist": "Road",
@@ -19924,6 +23418,21 @@
    "tidal": "21225583"
   },
   {
+   "artist": "Ossian",
+   "title": "Rock N' Roll Démon",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "HUA630000013",
+   "tidal": "21225470"
+  },
+  {
    "artist": "Kárpátia",
    "title": "Ó Bújdosó Székely",
    "genres": [
@@ -19969,6 +23478,36 @@
    "tidal": "285261295"
   },
   {
+   "artist": "Down for Whatever",
+   "title": "Visszaút",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "USHM91911653",
+   "tidal": "154643145"
+  },
+  {
+   "artist": "New Friend Request",
+   "title": "Félek, Ha Átölelsz",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "HUA611900690",
+   "tidal": "278127960"
+  },
+  {
    "artist": "AWS",
    "title": "Sorsforgató",
    "genres": [
@@ -19984,6 +23523,66 @@
    "tidal": "28079668"
   },
   {
+   "artist": "Down for Whatever",
+   "title": "Megfagytál",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "USCGJ2073157",
+   "tidal": "154643150"
+  },
+  {
+   "artist": "Down for Whatever",
+   "title": "Ide Szúrjatok",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "USL4Q2029977",
+   "tidal": "154643151"
+  },
+  {
+   "artist": "Leander Kills",
+   "title": "Ronthatatlan",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "HUA6V2000409",
+   "tidal": "158305915"
+  },
+  {
+   "artist": "Leander Kills",
+   "title": "Nyugtalan",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020
+   },
+   "isrc": "HUA6V2000416",
+   "tidal": "158305922"
+  },
+  {
    "artist": "Leander Kills",
    "title": "Lopott Könyvek",
    "genres": [
@@ -19997,6 +23596,21 @@
    },
    "isrc": "HUA6V1500153",
    "tidal": "78923291"
+  },
+  {
+   "artist": "Leander Kills",
+   "title": "Fraktálok",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "HUA6V1900277",
+   "tidal": "104648894"
   },
   {
    "artist": "AWS",
@@ -20157,6 +23771,66 @@
   },
   {
    "artist": "Pokolgép",
+   "title": "Farkasok dala",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "HUA630400047",
+   "tidal": "21227323"
+  },
+  {
+   "artist": "Pokolgép",
+   "title": "Kánaán",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "HUA630400048",
+   "tidal": "21227324"
+  },
+  {
+   "artist": "Pokolgép",
+   "title": "Elveszett percek",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "HUA630400049",
+   "tidal": "21227325"
+  },
+  {
+   "artist": "Pokolgép",
+   "title": "Nézz rám",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2002
+   },
+   "isrc": "HUA630200018",
+   "tidal": "21226089"
+  },
+  {
+   "artist": "Pokolgép",
    "title": "Itt és most",
    "genres": [
     "hu-rock"
@@ -20264,6 +23938,52 @@
   },
   {
    "artist": "Tankcsapda",
+   "title": "Köszönet Doktor",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "HUA611300845",
+   "tidal": "284947143"
+  },
+  {
+   "artist": "Tankcsapda",
+   "title": "Nincs Fék",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009
+   },
+   "isrc": "HUA611300848",
+   "tidal": "284947146"
+  },
+  {
+   "artist": "Tankcsapda",
+   "title": "Minden Jót",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2009,
+    "publication": 2009
+   },
+   "isrc": "HUA611300840",
+   "tidal": "284947138"
+  },
+  {
+   "artist": "Tankcsapda",
    "title": "Én Meg A Rock N Roll",
    "genres": [
     "hu-rock"
@@ -20274,6 +23994,21 @@
    "years": {},
    "isrc": "HUA611300857",
    "tidal": "284944369"
+  },
+  {
+   "artist": "Depresszió",
+   "title": "Nincs jobb kor (New song)",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "HUA631000025",
+   "tidal": "21230501"
   },
   {
    "artist": "Depresszió",
@@ -20319,6 +24054,21 @@
    },
    "isrc": "HUA630200123",
    "tidal": "21226502"
+  },
+  {
+   "artist": "Depresszió",
+   "title": "Itt benn",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "HUA630400110",
+   "tidal": "21225620"
   },
   {
    "artist": "Sing Sing",
@@ -20373,6 +24123,66 @@
    "years": {},
    "isrc": "HUAC60600098",
    "tidal": "34215254"
+  },
+  {
+   "artist": "Ossian",
+   "title": "Másik világ",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "HUA639900013",
+   "tidal": "21225248"
+  },
+  {
+   "artist": "Ossian",
+   "title": "Másnapos dal",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "HUA639900020",
+   "tidal": "21225255"
+  },
+  {
+   "artist": "Kalapács",
+   "title": "Igaz úton járj",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "HUA630600076",
+   "tidal": "21226863"
+  },
+  {
+   "artist": "Sex Action",
+   "title": "Vörös A Szád",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1992
+   },
+   "isrc": "HUB040400525",
+   "tidal": "277770498"
   },
   {
    "artist": "Kispál és a Borz",
@@ -20496,6 +24306,21 @@
    "tidal": "28079670"
   },
   {
+   "artist": "Fatal Error",
+   "title": "Kulcs",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "HUA611802207",
+   "tidal": "278195539"
+  },
+  {
    "artist": "New Friend Request",
    "title": "Hiányzik",
    "genres": [
@@ -20565,6 +24390,96 @@
    },
    "isrc": "HUA6V1500146",
    "tidal": null
+  },
+  {
+   "artist": "Leander Kills",
+   "title": "Fájdalom Elvitelre",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "HUA6V1500150",
+   "tidal": "78923288"
+  },
+  {
+   "artist": "Leander Rising",
+   "title": "Öngyötrő",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUC141300098",
+   "tidal": "36077439"
+  },
+  {
+   "artist": "Leander Rising",
+   "title": "Kés a szívben",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUC141300096",
+   "tidal": "36077442"
+  },
+  {
+   "artist": "Leander Kills",
+   "title": "Képtükör",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "HUA6V1900274",
+   "tidal": "104648891"
+  },
+  {
+   "artist": "Leander Kills",
+   "title": "Sötét Én",
+   "genres": [
+    "hu-rock"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "HUA6V1900278",
+   "tidal": "104648895"
+  },
+  {
+   "artist": "4F-Club",
+   "title": "Balatoni láz",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUUM71400023",
+   "tidal": "30045983"
   },
   {
    "artist": "Splash",
@@ -20640,6 +24555,21 @@
    },
    "isrc": "HUC271300158",
    "tidal": "283364496"
+  },
+  {
+   "artist": "UFO",
+   "title": "Karibi Party",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUUM71400035",
+   "tidal": "31787943"
   },
   {
    "artist": "Neoton Familia",
@@ -20732,6 +24662,21 @@
    "tidal": "23476411"
   },
   {
+   "artist": "4F-Club",
+   "title": "Tanga",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "HUUM71400039",
+   "tidal": "31787947"
+  },
+  {
    "artist": "Neoton Familia",
    "title": "Kétszázhúsz felett",
    "genres": [
@@ -20745,6 +24690,21 @@
    },
    "isrc": "HUMAG9800170",
    "tidal": "299951819"
+  },
+  {
+   "artist": "Nagy Feró és a Beatrice",
+   "title": "8 óra munka",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "HUMAG2013119",
+   "tidal": "285643090"
   },
   {
    "artist": "Neoton Familia",
@@ -20966,6 +24926,36 @@
    },
    "isrc": "HUC301500498",
    "tidal": "277316380"
+  },
+  {
+   "artist": "Fenyő Miklós",
+   "title": "Csókkirály",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2002
+   },
+   "isrc": "HUMAG2002184",
+   "tidal": "300696300"
+  },
+  {
+   "artist": "Fenyő Miklós",
+   "title": "Limbo hintó",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2002
+   },
+   "isrc": "HUMAG2002188",
+   "tidal": "300696304"
   },
   {
    "artist": "Fenyő Miklós",
@@ -21266,6 +25256,24 @@
    "tidal": "58479608"
   },
   {
+   "artist": "Zerrin Özer",
+   "title": "Basit Numaralar",
+   "genres": [
+    "hungarian",
+    "metal",
+    "pop"
+   ],
+   "reasons": [
+    "genre unclear"
+   ],
+   "years": {
+    "first-release": 2023,
+    "publication": 2023
+   },
+   "isrc": "TRBTU2300129",
+   "tidal": "559175189"
+  },
+  {
    "artist": "MIRA",
    "title": "Ladida",
    "genres": [
@@ -21274,7 +25282,8 @@
     "rnb"
    ],
    "reasons": [
-    "no year from any source"
+    "no year from any source",
+    "genre unclear"
    ],
    "years": {},
    "isrc": "GX3Q92467470",
@@ -22243,6 +26252,21 @@
    "tidal": "24385834"
   },
   {
+   "artist": "V-Tech",
+   "title": "Visszahúz A Szívem",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "HUZ879900205",
+   "tidal": "1428350"
+  },
+  {
    "artist": "Back II Black",
    "title": "Akár Péntek, Akár Szombat...",
    "genres": [
@@ -22310,6 +26334,21 @@
    },
    "isrc": "HUAC60402095",
    "tidal": "24206713"
+  },
+  {
+   "artist": "Taurus",
+   "title": "Akire szerelemmel nézhetek",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1994
+   },
+   "isrc": "HUA253770903",
+   "tidal": "283332159"
   },
   {
    "artist": "Marta Zaray",
@@ -22638,6 +26677,21 @@
    },
    "isrc": "HUC301400098",
    "tidal": "277480498"
+  },
+  {
+   "artist": "Korda György",
+   "title": "Reptér",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2023
+   },
+   "isrc": "HUA257120012",
+   "tidal": "283341025"
   },
   {
    "artist": "Fiesta",
@@ -23013,6 +27067,21 @@
    "tidal": "277533384"
   },
   {
+   "artist": "Pál Dénes",
+   "title": "Ott Van",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2018
+   },
+   "isrc": "HUUM71600039",
+   "tidal": "85306812"
+  },
+  {
    "artist": "Deniz",
    "title": "Veled",
    "genres": [
@@ -23117,6 +27186,21 @@
    "tidal": "277724719"
   },
   {
+   "artist": "Metro",
+   "title": "Kócos ördögök",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1994
+   },
+   "isrc": "HUA253770911",
+   "tidal": "283332168"
+  },
+  {
    "artist": "Bergendy",
    "title": "Iskolatáska",
    "genres": [
@@ -23216,6 +27300,21 @@
    },
    "isrc": "HUMAG9700098",
    "tidal": "300607202"
+  },
+  {
+   "artist": "Takats Tamas Blues Band",
+   "title": "Megöl A Vágy",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "HUAB81500014",
+   "tidal": "285274029"
   },
   {
    "artist": "Magna Cum Laude",
@@ -23547,6 +27646,21 @@
    "years": {},
    "isrc": "HUA791400615",
    "tidal": "61963991"
+  },
+  {
+   "artist": "USEME",
+   "title": "Felhővitorlás",
+   "genres": [
+    "hungarian"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "HUMMM1500001",
+   "tidal": "74476462"
   },
   {
    "artist": "Berkes Olivér",
@@ -24047,7 +28161,6 @@
    "artist": "Dido",
    "title": "White Flag",
    "genres": [
-    "indie-rock",
     "pop"
    ],
    "reasons": [
@@ -25229,6 +29342,22 @@
    "tidal": "201044807"
   },
   {
+   "artist": "Los Gatos",
+   "title": "Viento, Dile a la Lluvia",
+   "genres": [
+    "latin"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1968,
+    "publication": 1968
+   },
+   "isrc": "ARF036800032",
+   "tidal": "11504006"
+  },
+  {
    "artist": "El Gran Combo",
    "title": "Ojos Chinos",
    "genres": [
@@ -25450,6 +29579,21 @@
    "tidal": "42864282"
   },
   {
+   "artist": "Los Tíos Queridos",
+   "title": "Voy a Pintar las Paredes Con Tu Nombre",
+   "genres": [
+    "latin"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "ARF036900108",
+   "tidal": "11335003"
+  },
+  {
    "artist": "Los Iracundos",
    "title": "Chiquilina",
    "genres": [
@@ -25511,6 +29655,21 @@
    },
    "isrc": "ARF036800013",
    "tidal": "69146786"
+  },
+  {
+   "artist": "Los Tíos Queridos",
+   "title": "El Globo Rojo",
+   "genres": [
+    "latin"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1999
+   },
+   "isrc": "ARF036700056",
+   "tidal": "11334997"
   },
   {
    "artist": "Palito Ortega",
@@ -25583,6 +29742,22 @@
    },
    "isrc": "ES5089801969",
    "tidal": "1493885"
+  },
+  {
+   "artist": "Palito Ortega",
+   "title": "Corazón Contento",
+   "genres": [
+    "latin"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1968,
+    "publication": 1968
+   },
+   "isrc": "QMDA71303326",
+   "tidal": "428253755"
   },
   {
    "artist": "Modulos",
@@ -25671,6 +29846,21 @@
    "tidal": null
   },
   {
+   "artist": "Los Gatos",
+   "title": "Donde Está Esa Promesa",
+   "genres": [
+    "latin"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1968
+   },
+   "isrc": "ARF036800042",
+   "tidal": "70654545"
+  },
+  {
    "artist": "Los Mitos",
    "title": "Todos lo saben",
    "genres": [
@@ -25728,6 +29918,21 @@
    "years": {},
    "isrc": null,
    "tidal": null
+  },
+  {
+   "artist": "Palito Ortega",
+   "title": "Jenny",
+   "genres": [
+    "latin"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1968
+   },
+   "isrc": "ARF036800298",
+   "tidal": "18445064"
   },
   {
    "artist": "Rabito",
@@ -26270,6 +30475,21 @@
    "tidal": "4981122"
   },
   {
+   "artist": "Marc Anthony",
+   "title": "Te Amaré",
+   "genres": [
+    "latin"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "USUL10300700",
+   "tidal": "152330912"
+  },
+  {
    "artist": "Luis Enrique",
    "title": "Desesperado",
    "genres": [
@@ -26518,6 +30738,21 @@
    "tidal": "170732063"
   },
   {
+   "artist": "Hurricane On Saturn",
+   "title": "Back for More",
+   "genres": [
+    "metal"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2023
+   },
+   "isrc": "QMDA72208247",
+   "tidal": "347174945"
+  },
+  {
    "artist": "Led Zeppelin",
    "title": "When the Levee Breaks",
    "genres": [
@@ -26610,6 +30845,21 @@
    },
    "isrc": null,
    "tidal": null
+  },
+  {
+   "artist": "Hurricane On Saturn",
+   "title": "Monsters",
+   "genres": [
+    "metal"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "USHM22291561",
+   "tidal": "347033160"
   },
   {
    "artist": "UFO",
@@ -26901,6 +31151,21 @@
    "tidal": null
   },
   {
+   "artist": "Blackbriar",
+   "title": "Snow White and Rose Red (feat. Ulli Perhonen)",
+   "genres": [
+    "metal"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "NLP7Q1900001",
+   "tidal": "109659086"
+  },
+  {
    "artist": "Architects",
    "title": "Animals",
    "genres": [
@@ -26914,6 +31179,36 @@
    },
    "isrc": "USEP42058010",
    "tidal": "159462028"
+  },
+  {
+   "artist": "Volumes",
+   "title": "Feels Good",
+   "genres": [
+    "metalcore"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2017
+   },
+   "isrc": "US5261622469",
+   "tidal": "74606351"
+  },
+  {
+   "artist": "Defects",
+   "title": "Critic",
+   "genres": [
+    "metalcore"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2026
+   },
+   "isrc": "NLB932501906",
+   "tidal": "504036485"
   },
   {
    "artist": "Memphis May Fire",
@@ -26945,6 +31240,21 @@
    },
    "isrc": "GBNPA0700007",
    "tidal": "2352957"
+  },
+  {
+   "artist": "Darkest Hour",
+   "title": "Convalescence",
+   "genres": [
+    "metalcore"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2005
+   },
+   "isrc": "USVIC0524402",
+   "tidal": "551471629"
   },
   {
    "artist": "The Plot In You",
@@ -27081,6 +31391,21 @@
    "tidal": "65089286"
   },
   {
+   "artist": "A Day To Remember",
+   "title": "Exposed",
+   "genres": [
+    "metalcore"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2016
+   },
+   "isrc": "USEP41609015",
+   "tidal": "121046466"
+  },
+  {
    "artist": "Taking Back Sunday",
    "title": "Cute Without The 'E'",
    "genres": [
@@ -27129,6 +31454,51 @@
    },
    "isrc": "USVIC0632402",
    "tidal": "178388842"
+  },
+  {
+   "artist": "Crown The Empire",
+   "title": "Voices",
+   "genres": [
+    "metalcore"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "TCABC1105203",
+   "tidal": "25045325"
+  },
+  {
+   "artist": "Memphis May Fire",
+   "title": "No Ordinary Love",
+   "genres": [
+    "metalcore"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "USEK71423701",
+   "tidal": "490895825"
+  },
+  {
+   "artist": "Outline In Color",
+   "title": "Another Nightmare",
+   "genres": [
+    "metalcore"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "USHM91210330",
+   "tidal": "39666178"
   },
   {
    "artist": "Norma Jean",
@@ -27498,7 +31868,6 @@
    "artist": "blink-182",
    "title": "The Rock Show",
    "genres": [
-    "nu-metal",
     "punk"
    ],
    "reasons": [
@@ -27527,6 +31896,21 @@
    },
    "isrc": "USSM19200661",
    "tidal": "23653056"
+  },
+  {
+   "artist": "Dry Kill Logic",
+   "title": "Rot",
+   "genres": [
+    "nu-metal"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2001
+   },
+   "isrc": "NLA320119426",
+   "tidal": "704281"
   },
   {
    "artist": "Papa Roach",
@@ -29478,6 +33862,21 @@
    "tidal": "691735"
   },
   {
+   "artist": "Madonna",
+   "title": "Love Won't Wait",
+   "genres": [
+    "pop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2025
+   },
+   "isrc": "USWB12403223",
+   "tidal": "473825196"
+  },
+  {
    "artist": "Hellogoodbye",
    "title": "Here (In Your Arms)",
    "genres": [
@@ -29493,6 +33892,21 @@
    },
    "isrc": "USDTR0600111",
    "tidal": null
+  },
+  {
+   "artist": "Mariah Carey",
+   "title": "Rainbow's End",
+   "genres": [
+    "pop"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2024
+   },
+   "isrc": "USQX92401965",
+   "tidal": "368408151"
   },
   {
    "artist": "Prince",
@@ -31401,6 +35815,21 @@
    "tidal": "3992357"
   },
   {
+   "artist": "Misfits",
+   "title": "Last Caress",
+   "genres": [
+    "punk"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "USCN39500056",
+   "tidal": "1389419"
+  },
+  {
    "artist": "Agent Orange",
    "title": "Bloodstains",
    "genres": [
@@ -31654,6 +36083,22 @@
    },
    "isrc": "USJAY0500388",
    "tidal": "241889082"
+  },
+  {
+   "artist": "The Weirdos",
+   "title": "Destroy All Music",
+   "genres": [
+    "punk"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1977,
+    "publication": 1977
+   },
+   "isrc": "US4EQ0700005",
+   "tidal": "111710810"
   },
   {
    "artist": "The Germs",
@@ -32076,6 +36521,21 @@
    "tidal": "567333"
   },
   {
+   "artist": "Barrington Levy",
+   "title": "Black Roses",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1998
+   },
+   "isrc": "USVPR9806283",
+   "tidal": "78381380"
+  },
+  {
    "artist": "Bob Marley & The Wailers",
    "title": "Stir It Up",
    "genres": [
@@ -32381,6 +36841,21 @@
    "tidal": "34599240"
   },
   {
+   "artist": "The Heptones",
+   "title": "Book Of Rules",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1976
+   },
+   "isrc": "USUM70506296",
+   "tidal": "568356"
+  },
+  {
    "artist": "Augustus Pablo",
    "title": "King Tubby Meets Rockers Uptown",
    "genres": [
@@ -32521,6 +36996,23 @@
    },
    "isrc": "USAT20202579",
    "tidal": "258171528"
+  },
+  {
+   "artist": "Max Romeo",
+   "title": "Wet Dream",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1968,
+    "publication": 1968,
+    "infobox": 1968
+   },
+   "isrc": "GBVVQ1901745",
+   "tidal": "225448925"
   },
   {
    "artist": "Mr. Vegas",
@@ -32708,6 +37200,21 @@
    "tidal": "257996633"
   },
   {
+   "artist": "Bunny Wailer",
+   "title": "Dream Land",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1976
+   },
+   "isrc": "USIR20180507",
+   "tidal": "169909773"
+  },
+  {
    "artist": "Tarrus Riley",
    "title": "Gimme Likkle One Drop",
    "genres": [
@@ -32872,6 +37379,21 @@
    "tidal": "491279277"
   },
   {
+   "artist": "Sean Paul",
+   "title": "No Fear",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "GBUM72200961",
+   "tidal": "224841044"
+  },
+  {
    "artist": "Errol Dunkley",
    "title": "OK Fred",
    "genres": [
@@ -32947,6 +37469,21 @@
    "tidal": "51214943"
   },
   {
+   "artist": "The Skatalites",
+   "title": "Swing Easy",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1997
+   },
+   "isrc": "GBAPA9700079",
+   "tidal": "631265"
+  },
+  {
    "artist": "Max Romeo",
    "title": "One Step Forward",
    "genres": [
@@ -32988,6 +37525,21 @@
    "years": {},
    "isrc": "USA2P1464199",
    "tidal": "86056888"
+  },
+  {
+   "artist": "Gyptian",
+   "title": "Murderer",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "USVPR1200712",
+   "tidal": "23146572"
   },
   {
    "artist": "Beenie Man",
@@ -33227,6 +37779,36 @@
    "tidal": "90789262"
   },
   {
+   "artist": "Kranium",
+   "title": "Nobody Has to Know",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2015
+   },
+   "isrc": "USAT21501415",
+   "tidal": "52317161"
+  },
+  {
+   "artist": "Vybz Kartel",
+   "title": "Any Weather",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2019
+   },
+   "isrc": "QM4TX1997774",
+   "tidal": "107329652"
+  },
+  {
    "artist": "Half Pint",
    "title": "Greetings",
    "genres": [
@@ -33268,6 +37850,21 @@
    },
    "isrc": "GBAJE7300248",
    "tidal": "34620764"
+  },
+  {
+   "artist": "Wailing Souls",
+   "title": "Jah Give Us Life",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1990
+   },
+   "isrc": "GBBZV8704802",
+   "tidal": "4237104"
   },
   {
    "artist": "Half Pint",
@@ -33313,6 +37910,21 @@
    },
    "isrc": "GBUM70902794",
    "tidal": "35752808"
+  },
+  {
+   "artist": "Lord Tanamo with Dr. Ring-Ding & The Senior Allstars",
+   "title": "In the Mood For Ska",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "DEL230010016",
+   "tidal": "1988490"
   },
   {
    "artist": "Monty Morris",
@@ -33646,6 +38258,21 @@
    "tidal": "111222914"
   },
   {
+   "artist": "Barrington Levy",
+   "title": "Poor Man Style",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1982
+   },
+   "isrc": "GB5KW1801275",
+   "tidal": "491251214"
+  },
+  {
    "artist": "Tony Tuff",
    "title": "Mix Me Down",
    "genres": [
@@ -33732,6 +38359,21 @@
    "tidal": "245000076"
   },
   {
+   "artist": "Jada Kingdom",
+   "title": "Last Night",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "USUG12203253",
+   "tidal": "233218147"
+  },
+  {
    "artist": "Jah Cure",
    "title": "That Girl",
    "genres": [
@@ -33745,6 +38387,36 @@
    },
    "isrc": "USVPR1200431",
    "tidal": "18421248"
+  },
+  {
+   "artist": "Rappin' Noyd",
+   "title": "Deadly Zone [Street]",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1998
+   },
+   "isrc": "USTV19800117",
+   "tidal": "9663043"
+  },
+  {
+   "artist": "Sister Carol",
+   "title": "Black Cinderella",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1995
+   },
+   "isrc": "TCACP1601812",
+   "tidal": "61800588"
   },
   {
    "artist": "Lady G",
@@ -33792,6 +38464,21 @@
    "tidal": "10902055"
   },
   {
+   "artist": "Macka Diamond",
+   "title": "Dye Dye",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "USVPR1200746",
+   "tidal": "24125465"
+  },
+  {
    "artist": "Ishawna",
    "title": "Equal Rights",
    "genres": [
@@ -33833,6 +38520,21 @@
    },
    "isrc": "USVPR0916066",
    "tidal": "3125890"
+  },
+  {
+   "artist": "Tanya Stephens",
+   "title": "FIFTY",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2022
+   },
+   "isrc": "USA2P2230554",
+   "tidal": "236183226"
   },
   {
    "artist": "Peter Tosh",
@@ -33923,6 +38625,21 @@
    },
    "isrc": "USA2P1184885",
    "tidal": "146614832"
+  },
+  {
+   "artist": "Kreesha Turner",
+   "title": "Sexy Gal",
+   "genres": [
+    "reggae"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2015
+   },
+   "isrc": "USUM71503519",
+   "tidal": "43904062"
   },
   {
    "artist": "Seyi Shay",
@@ -34460,6 +39177,23 @@
    "tidal": "82266990"
   },
   {
+   "artist": "Ivy Queen",
+   "title": "Dile",
+   "genres": [
+    "reggaeton"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004,
+    "publication": 2004,
+    "infobox": 2004
+   },
+   "isrc": "QM6P41703972",
+   "tidal": "103311710"
+  },
+  {
    "artist": "Luny Tunes",
    "title": "Hay Algo en Ti",
    "genres": [
@@ -34685,6 +39419,21 @@
    },
    "isrc": "USUYG1044961",
    "tidal": "29676125"
+  },
+  {
+   "artist": "Randy",
+   "title": "Soy Una Gargola",
+   "genres": [
+    "reggaeton"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006
+   },
+   "isrc": "USUM70604970",
+   "tidal": "35698208"
   },
   {
    "artist": "Daddy Yankee",
@@ -35107,6 +39856,21 @@
   },
   {
    "artist": "Eddie Dee",
+   "title": "Si No Cuidas Tu Mujer",
+   "genres": [
+    "reggaeton"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "FR6V80960032",
+   "tidal": "14629844"
+  },
+  {
+   "artist": "Eddie Dee",
    "title": "Cuando Es/ Wao",
    "genres": [
     "reggaeton"
@@ -35117,6 +39881,39 @@
    "years": {},
    "isrc": "FR6V80960026",
    "tidal": "14629838"
+  },
+  {
+   "artist": "Ivy Queen",
+   "title": "Chika Ideal",
+   "genres": [
+    "reggaeton"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "publication": 2004,
+    "infobox": 2004
+   },
+   "isrc": "QM7281764001",
+   "tidal": "103311527"
+  },
+  {
+   "artist": "Glory",
+   "title": "La Popola",
+   "genres": [
+    "reggaeton"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004,
+    "publication": 2005,
+    "infobox": 2005
+   },
+   "isrc": "USUG10500154",
+   "tidal": "35700488"
   },
   {
    "artist": "Las Guanabanas",
@@ -35670,6 +40467,36 @@
    "tidal": "3098804"
   },
   {
+   "artist": "Ari Lennox",
+   "title": "Smoke",
+   "genres": [
+    "rnb-modern"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2024
+   },
+   "isrc": "USUM72411223",
+   "tidal": "392623406"
+  },
+  {
+   "artist": "Halle",
+   "title": "back and forth",
+   "genres": [
+    "rnb-modern"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2025
+   },
+   "isrc": "USSM12500561",
+   "tidal": "571252714"
+  },
+  {
    "artist": "Tone Stith",
    "title": "FLY",
    "genres": [
@@ -35711,6 +40538,22 @@
    },
    "isrc": "QZS7J2357291",
    "tidal": "452197393"
+  },
+  {
+   "artist": "Yung Bleu",
+   "title": "You're Mines Still",
+   "genres": [
+    "rnb-modern"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2020,
+    "infobox": 2020
+   },
+   "isrc": "USUYG1334341",
+   "tidal": "156768524"
   },
   {
    "artist": "Aretha Franklin",
@@ -35892,6 +40735,21 @@
    "tidal": "544243"
   },
   {
+   "artist": "Teddy Pendergrass",
+   "title": "It Don't Hurt Now",
+   "genres": [
+    "rnb"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1978
+   },
+   "isrc": "USPH87910002",
+   "tidal": "5107872"
+  },
+  {
    "artist": "The Isley Brothers",
    "title": "Hello It's Me",
    "genres": [
@@ -35953,6 +40811,22 @@
    },
    "isrc": "USMO17900490",
    "tidal": "77640994"
+  },
+  {
+   "artist": "The O'Jays",
+   "title": "Family Reunion",
+   "genres": [
+    "rnb"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1975,
+    "publication": 1975
+   },
+   "isrc": "USSM17500026",
+   "tidal": "544269"
   },
   {
    "artist": "Ms. Lauryn Hill",
@@ -36410,6 +41284,36 @@
    "tidal": "57755157"
   },
   {
+   "artist": "Luke James",
+   "title": "I Want You",
+   "genres": [
+    "rnb"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "USUM71115407",
+   "tidal": "36215998"
+  },
+  {
+   "artist": "August Alsina",
+   "title": "No Love",
+   "genres": [
+    "rnb"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "USUM71411315",
+   "tidal": "32822990"
+  },
+  {
    "artist": "Ms. Lauryn Hill",
    "title": "Can't Take My Eyes Off of You",
    "genres": [
@@ -36438,6 +41342,23 @@
    },
    "isrc": "USSM10205556",
    "tidal": "1290042"
+  },
+  {
+   "artist": "Luther Vandross",
+   "title": "For You to Love",
+   "genres": [
+    "rnb"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1988,
+    "publication": 1989,
+    "infobox": 1989
+   },
+   "isrc": "USSM18800647",
+   "tidal": "516528713"
   },
   {
    "artist": "Mira",
@@ -36843,6 +41764,21 @@
    },
    "isrc": "GBAAN7000041",
    "tidal": "77647231"
+  },
+  {
+   "artist": "T. Rex",
+   "title": "Bang a Gong (Get It On)",
+   "genres": [
+    "rock"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2010
+   },
+   "isrc": "USRE10301724",
+   "tidal": "68710872"
   },
   {
    "artist": "The Beatles",
@@ -38791,6 +43727,36 @@
    "tidal": "373057487"
   },
   {
+   "artist": "Carl Craig",
+   "title": "Falling Up",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2013
+   },
+   "isrc": "GBGXG1300439",
+   "tidal": "87237901"
+  },
+  {
+   "artist": "K Hand",
+   "title": "Global Warning",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1994
+   },
+   "isrc": "GBBPW9400134",
+   "tidal": "16023409"
+  },
+  {
    "artist": "Icykof",
    "title": "PAYDAY",
    "genres": [
@@ -38815,6 +43781,36 @@
    "years": {},
    "isrc": "GBV8E1805261",
    "tidal": "284265906"
+  },
+  {
+   "artist": "Kevin Saunderson",
+   "title": "The Sound",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1988
+   },
+   "isrc": "QMVZM8801401",
+   "tidal": "315642105"
+  },
+  {
+   "artist": "Jeff Mills",
+   "title": "Keaton's theme",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2004
+   },
+   "isrc": "FR13V0400050",
+   "tidal": "6515998"
   },
   {
    "artist": "REESE",
@@ -38862,6 +43858,21 @@
    "tidal": "159475551"
   },
   {
+   "artist": "Paperclip People",
+   "title": "The Climax",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1996
+   },
+   "isrc": "USPC80601059",
+   "tidal": "184827305"
+  },
+  {
    "artist": "Cybotron",
    "title": "Alleys Of Your Mind",
    "genres": [
@@ -38875,6 +43886,21 @@
    },
    "isrc": "USFI88300054",
    "tidal": "330112787"
+  },
+  {
+   "artist": "Paperclip People",
+   "title": "Throw",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 1996
+   },
+   "isrc": "USPC80601058",
+   "tidal": "184827304"
   },
   {
    "artist": "Kenny Larkin",
@@ -38920,6 +43946,21 @@
    },
    "isrc": "NLF710500346",
    "tidal": "16337875"
+  },
+  {
+   "artist": "Mauro Picotto",
+   "title": "Lizard",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "held: later re-recording or reissue of an older song"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "DEA310908813",
+   "tidal": "64130850"
   },
   {
    "artist": "Grace",
@@ -39087,6 +44128,21 @@
    "tidal": "14880097"
   },
   {
+   "artist": "Alignment",
+   "title": "Mystical Energy",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2025
+   },
+   "isrc": "BE4JP2500012",
+   "tidal": "425977894"
+  },
+  {
    "artist": "Nico Moreno",
    "title": "Dance In The Light",
    "genres": [
@@ -39158,6 +44214,23 @@
    "tidal": "49644816"
   },
   {
+   "artist": "Solarstone",
+   "title": "Seven Cities",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1999,
+    "publication": 1999,
+    "infobox": 1999
+   },
+   "isrc": "NLF711302736",
+   "tidal": "80665991"
+  },
+  {
    "artist": "Paul van Dyk",
    "title": "Music Rescues Me",
    "genres": [
@@ -39221,6 +44294,36 @@
    "tidal": "415040111"
   },
   {
+   "artist": "Paul van Dyk",
+   "title": "The Ocean",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2012
+   },
+   "isrc": "DEQ691200093",
+   "tidal": "16694945"
+  },
+  {
+   "artist": "Svenson",
+   "title": "Twisted",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2001
+   },
+   "isrc": "NLE800510073",
+   "tidal": "270768816"
+  },
+  {
    "artist": "Super3",
    "title": "Forever",
    "genres": [
@@ -39250,6 +44353,21 @@
    "tidal": "79930374"
   },
   {
+   "artist": "Vincent de Moor",
+   "title": "Fly Away",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2000
+   },
+   "isrc": "NLS240600234",
+   "tidal": "89038559"
+  },
+  {
    "artist": "Dr. Motte and Westbam present",
    "title": "Love Parade 1998 One World One Future",
    "genres": [
@@ -39261,6 +44379,23 @@
    "years": {},
    "isrc": "DEE199800142",
    "tidal": "252371925"
+  },
+  {
+   "artist": "Sean Tyas",
+   "title": "Lift",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2006,
+    "publication": 2006,
+    "infobox": 2006
+   },
+   "isrc": "GBJAL0600022",
+   "tidal": "43711748"
   },
   {
    "artist": "Tomcraft",
@@ -39354,6 +44489,21 @@
    "tidal": "78325504"
   },
   {
+   "artist": "Steve Aoki",
+   "title": "Cry Me A River",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2025
+   },
+   "isrc": "USDM32579701",
+   "tidal": "449915773"
+  },
+  {
    "artist": "Gouryella",
    "title": "Tenshi",
    "genres": [
@@ -39444,6 +44594,21 @@
    "tidal": "88803107"
   },
   {
+   "artist": "Lemon & Einar K",
+   "title": "Anticipation",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2008
+   },
+   "isrc": "NLQ880700120",
+   "tidal": "170573838"
+  },
+  {
    "artist": "Various Artists / Mixed By Lange",
    "title": "Jose Amnesia",
    "genres": [
@@ -39473,6 +44638,21 @@
    "tidal": "65170134"
   },
   {
+   "artist": "Darren Tate",
+   "title": "Let The Light Shine In",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2003
+   },
+   "isrc": "NLF711402419",
+   "tidal": "29988942"
+  },
+  {
    "artist": "Arksun",
    "title": "Arisen",
    "genres": [
@@ -39486,6 +44666,21 @@
    },
    "isrc": "NLF710600848",
    "tidal": "458827886"
+  },
+  {
+   "artist": "Breakfast",
+   "title": "The Sunlight",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2007
+   },
+   "isrc": "NLQ880700088",
+   "tidal": "144375282"
   },
   {
    "artist": "Legend B",
@@ -39578,6 +44773,21 @@
    },
    "isrc": "NLF710903497",
    "tidal": null
+  },
+  {
+   "artist": "Aly & Fila feat. Jwaydan",
+   "title": "We Control The Sunlight",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2011
+   },
+   "isrc": "NLF711100757",
+   "tidal": "65170122"
   },
   {
    "artist": "Quench",
@@ -39685,6 +44895,21 @@
    "tidal": "16480548"
   },
   {
+   "artist": "Jonas Steur",
+   "title": "Silent Waves",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2005
+   },
+   "isrc": "NLF711504868",
+   "tidal": "92347307"
+  },
+  {
    "artist": "Andain",
    "title": "Summer Calling",
    "genres": [
@@ -39713,6 +44938,21 @@
    },
    "isrc": "NLF711311437",
    "tidal": "66147938"
+  },
+  {
+   "artist": "Solid Globe",
+   "title": "Sahara",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2021
+   },
+   "isrc": "NLC731310044",
+   "tidal": "192172619"
   },
   {
    "artist": "Masters & Nickson",
@@ -39794,6 +45034,21 @@
    "tidal": null
   },
   {
+   "artist": "Aly & Fila",
+   "title": "Nubia",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2014
+   },
+   "isrc": "NLF711403858",
+   "tidal": "37802046"
+  },
+  {
    "artist": "Plastic Boy",
    "title": "Silver Bath",
    "genres": [
@@ -39807,6 +45062,21 @@
    },
    "isrc": "BEZ450200712",
    "tidal": "72718502"
+  },
+  {
+   "artist": "Kosmonova",
+   "title": "Celebrate",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 1998
+   },
+   "isrc": "DEZY62100017",
+   "tidal": "458879418"
   },
   {
    "artist": "MOGUAI",
@@ -40112,6 +45382,21 @@
    },
    "isrc": "NLCY30801991",
    "tidal": "16534284"
+  },
+  {
+   "artist": "Pulser",
+   "title": "My Religion",
+   "genres": [
+    "techno-trance"
+   ],
+   "reasons": [
+    "too obscure"
+   ],
+   "years": {
+    "first-release": 2003
+   },
+   "isrc": "NLF710300008",
+   "tidal": "16095819"
   },
   {
    "artist": "Solarstone",
