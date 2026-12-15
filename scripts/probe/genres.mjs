@@ -40,7 +40,21 @@ export const GENRES = {
     decades: true,
     tags: ['pop', 'pop music', 'dance-pop', 'teen pop', 'synth-pop'],
   },
+  // Not in the first full run (2026-12-15); defined so a sixth genre can be added on top of the database.
+  'rock': {
+    label: 'Rock',
+    years: [1960, 2026],
+    queries: ['rock classics', 'best rock songs', 'rock hits', 'classic rock', 'rock anthems'],
+    decadeWord: 'rock',
+    decades: true,
+    tags: ['rock', 'rock music', 'hard rock', 'alternative rock'],
+  },
 };
+
+// How many candidate songs the full run looks up per genre (it keeps only songs found in 2+ playlists, so a genre
+// may end up with fewer). The first full run (2026-12-15) covers these five genres.
+export const FULL_RUN = { 'nu-metal': 400, christmas: 500, 'hip-hop': 900, electronic: 900, pop: 1400 };
+export const DEFAULT_CANDIDATES = 600;
 
 const decName = (d) => (d < 2000 ? String(d).slice(2) : String(d)) + 's';
 

@@ -1,0 +1,277 @@
+// Full song database run. Three steps, each resumable, each safe to repeat:
+//
+//   node scripts/db/run.mjs collect <genre,...|full> [--max N]
+//       GitHub (needs the TIDAL / YouTube keys): every source's playlists for the genre -> merged, one version per
+//       song (Christmas), decade-balanced candidate list -> data/db/candidates/<genre>.json
+//   node scripts/db/run.mjs enrich --worker pc|gh|tidal [--part i/n] [--sources a,b] [--hours H] [--limit N] [--commit]
+//       Looks up every candidate song once (a song in three genres is looked up once). One line per song is appended
+//       to data/db/enriched/<worker>.jsonl the moment it is done, so a crash or reboot loses at most one song; a
+//       restart skips everything already in any enriched file. --part splits the songs between workers by key hash
+//       (PC = 0/2 without keys, GitHub = 1/2 with all sources, "tidal" = TIDAL-only pass over the PC's half).
+//   node scripts/db/run.mjs build
+//       Merges candidates + lookups -> data/db/songs.json (playable, verified songs with per-genre popularity and
+//       band), data/db/review.json (everything uncertain: never in the game) and data/db/report.md.
+//
+// Adding a genre later: `collect <new genre>`, `enrich` (only its new songs are looked up; songs already in the
+// database just gain the new genre tag), `build`.
+// DB_DIR (default data/db) lets a test run write somewhere else.
+import { readFileSync, writeFileSync, appendFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+import { GENRES, FULL_RUN, DEFAULT_CANDIDATES, decadesOf } from '../probe/genres.mjs';
+import { stayAwake } from '../probe/stayawake.mjs';
+import { loadAdapters, newStats, collectAll, mergeTracks, onePerSongByTitle, onePerSongByWork, pickSongs, enrichSong, yearVerdict, ser } from '../probe/lib.mjs';
+
+const DB = process.env.DB_DIR || 'data/db';
+const args = process.argv.slice(2);
+const cmd = args[0];
+const opt = (k, d) => { const i = args.indexOf('--' + k); return i >= 0 ? args[i + 1] : d; };
+const flag = (k) => args.includes('--' + k);
+const readJson = (f, d) => { try { return JSON.parse(readFileSync(f, 'utf8')); } catch { return d; } };
+const writeJson = (f, o) => { mkdirSync(join(f, '..'), { recursive: true }); writeFileSync(f, JSON.stringify(o, null, 1)); };
+const hashPart = (key, n) => parseInt(createHash('sha1').update(key).digest('hex').slice(0, 8), 16) % n;
+const now = () => new Date().toISOString();
+
+function gitCommit(msg) {
+  try {
+    execFileSync('git', ['add', DB], { stdio: 'ignore' });
+    try { execFileSync('git', ['diff', '--cached', '--quiet']); return; } catch { /* something staged */ }
+    execFileSync('git', ['commit', '-q', '-m', msg + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'], { stdio: 'ignore' });
+    for (let i = 0; i < 3; i++) {
+      try { execFileSync('git', ['pull', '--rebase', '-q'], { stdio: 'ignore' }); execFileSync('git', ['push', '-q'], { stdio: 'ignore' }); console.log('committed + pushed:', msg); return; }
+      catch (e) { console.log('push failed, retrying:', e.message.split('\n')[0]); }
+    }
+  } catch (e) { console.log('commit failed (data is safe on disk, next commit retries):', e.message.split('\n')[0]); }
+}
+
+// ------------------------------------------------------------------ collect
+async function collect() {
+  const which = args[1] === 'full' ? Object.keys(FULL_RUN) : String(args[1] || '').split(',').filter(Boolean);
+  if (!which.length || which.some((g) => !GENRES[g])) { console.error('collect <genre,...|full>; genres:', Object.keys(GENRES).join(', ')); process.exit(1); }
+  stayAwake('throwback DB collect');
+  const adapters = await loadAdapters(opt('sources', '') ? opt('sources').split(',') : null);
+  for (const genreId of which) {
+    const genre = GENRES[genreId];
+    const max = +opt('max', FULL_RUN[genreId] ?? DEFAULT_CANDIDATES);
+    const stats = newStats(adapters);
+    const t = Date.now();
+    const raw = await collectAll(genreId, genre, adapters, stats);
+    const { songs, ranked: all } = mergeTracks(raw);
+    let ranked = all;
+    const merged = [];
+    if (genre.onePerSong) ranked = onePerSongByTitle(ranked, merged);
+    // 2+ playlists (or a song with 10+ Wikipedia languages): one playlist alone is too thin to call it the genre
+    const pick = pickSongs(ranked, genre, max, { minPlaylists: 2 });
+    const out = {
+      genre: genreId, generatedAt: now(), ranOn: process.env.GITHUB_ACTIONS ? 'GitHub Actions' : 'PC',
+      merged: songs.size, afterOnePerSong: ranked.length, candidates: pick.length, seconds: Math.round((Date.now() - t) / 1000),
+      sources: Object.fromEntries(Object.entries(stats).map(([k, v]) => [k, v.missing.length ? 'skipped' : v.collect])),
+      playlists: Object.fromEntries(Object.entries(raw).map(([k, r]) => [k, (r.playlists ?? []).map((p) => ({ id: p.id, title: p.title, decade: p.decade ?? null }))])),
+      songs: pick.map((s) => {
+        const j = ser(s);
+        // per source: how many of its playlists had the song (the playlist ids themselves are not needed later)
+        j.bySource = Object.fromEntries(Object.entries(j.bySource).map(([k, b]) => [k, { playlists: b.playlists.length, nPl: b.nPl, bestPos: b.bestPos }]));
+        delete j.isrcs; delete j.years; delete j.tags;
+        return j;
+      }),
+    };
+    writeJson(join(DB, 'candidates', genreId + '.json'), out);
+    console.log(`[${genreId}] ${songs.size} merged -> ${ranked.length} -> ${pick.length} candidates in ${out.seconds} s`);
+  }
+  if (flag('commit')) gitCommit(`DB collect: ${which.join(', ')}`);
+}
+
+// ------------------------------------------------------------------ enrich
+function loadCandidates(genres = null) {
+  const dir = join(DB, 'candidates');
+  const byKey = new Map();
+  if (!existsSync(dir)) return byKey;
+  for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+    const c = readJson(join(dir, f), null);
+    if (!c || (genres && !genres.includes(c.genre))) continue;
+    for (const s of c.songs) {
+      const cur = byKey.get(s.key);
+      if (cur) { cur.genres[c.genre] = s; continue; }
+      byKey.set(s.key, { key: s.key, artist: s.artist, title: s.title, isrc: s.isrc, ids: { ...s.ids }, genres: { [c.genre]: s } });
+    }
+  }
+  return byKey;
+}
+function loadEnriched() {
+  const dir = join(DB, 'enriched');
+  const out = {}; // worker -> Map(key -> record)
+  if (!existsSync(dir)) return out;
+  for (const f of readdirSync(dir).filter((f) => f.endsWith('.jsonl'))) {
+    const m = new Map();
+    for (const line of readFileSync(join(dir, f), 'utf8').split('\n')) { if (!line.trim()) continue; try { const r = JSON.parse(line); m.set(r.key, r); } catch { /* a half-written last line after a crash */ } }
+    out[f.replace(/\.jsonl$/, '')] = m;
+  }
+  return out;
+}
+
+async function enrich() {
+  const worker = opt('worker', 'pc');
+  const [pi, pn] = String(opt('part', '0/1')).split('/').map(Number);
+  const hours = +opt('hours', 1000);
+  const limit = +opt('limit', 1e9);
+  const only = opt('sources', '') ? opt('sources').split(',') : null;
+  const tidalOnly = worker === 'tidal';
+  stayAwake(`throwback DB enrich (${worker} ${pi}/${pn})`);
+  const adapters = await loadAdapters(tidalOnly ? ['tidal'] : only);
+  const usable = adapters.filter((a) => !a.missing.length && a.enrich).map((a) => a.name);
+  console.log(`worker ${worker}, part ${pi}/${pn}, sources: ${usable.join(', ')}`);
+  if (tidalOnly && !usable.includes('tidal')) { console.error('tidal worker needs TIDAL_CLIENT_SECRET'); process.exit(1); }
+
+  const cands = loadCandidates(opt('genres', '') ? opt('genres').split(',') : null);
+  const enriched = loadEnriched();
+  // done = in this worker's own file, or (full workers) in any other full worker's file
+  const done = new Set(enriched[worker]?.keys() ?? []);
+  if (!tidalOnly) for (const [w, m] of Object.entries(enriched)) if (w !== 'tidal') for (const k of m.keys()) done.add(k);
+  if (tidalOnly) for (const [w, m] of Object.entries(enriched)) for (const [k, r] of m) if (r.sources?.includes('tidal')) done.add(k);
+  const todo = [...cands.values()].filter((s) => hashPart(s.key, pn) === pi && !done.has(s.key));
+  // most agreed-on songs first, so a time-boxed run always finishes the important ones
+  const agreeOf = (s) => Math.max(...Object.values(s.genres).map((g) => g.genreAgree ?? 0));
+  todo.sort((a, b) => agreeOf(b) - agreeOf(a));
+  console.log(`${cands.size} candidate songs, ${[...cands.values()].filter((s) => hashPart(s.key, pn) === pi).length} in this part, ${todo.length} still to do`);
+
+  const file = join(DB, 'enriched', worker + '.jsonl');
+  mkdirSync(join(DB, 'enriched'), { recursive: true });
+  const stats = newStats(adapters);
+  const t0 = Date.now();
+  let n = 0, lastCommit = Date.now();
+  const stopAt = t0 + hours * 3600000;
+  for (const c of todo) {
+    if (Date.now() > stopAt || n >= limit) break;
+    const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, years: [], tags: {}, metrics: {} };
+    // one genre's settings are enough: lookups do not depend on the genre
+    await enrichSong(s, adapters, GENRES[Object.keys(c.genres)[0]], stats);
+    appendFileSync(file, JSON.stringify({ key: s.key, worker, sources: usable, at: now(), isrc: s.isrc, ids: s.ids, years: s.years, tags: s.tags, metrics: s.metrics }) + '\n');
+    n++;
+    if (n % 25 === 0) console.log(`${now()} ${n}/${todo.length} done (${((Date.now() - t0) / n / 1000).toFixed(1)} s/song)`);
+    if (flag('commit') && Date.now() - lastCommit > 20 * 60000) { gitCommit(`DB enrich ${worker}: ${n} more songs`); lastCommit = Date.now(); }
+  }
+  const remaining = todo.length - n;
+  console.log(`finished: ${n} songs in ${((Date.now() - t0) / 60000).toFixed(0)} min, ${remaining} remaining`);
+  for (const [k, st] of Object.entries(stats)) if (st.enrich.tried) console.log(`  ${k}: ${st.enrich.found}/${st.enrich.tried} found, ${st.enrich.errors} errors, ${(st.enrich.ms / st.enrich.tried / 1000).toFixed(1)} s/song${st.enrich.firstErrors[0] ? ' - ' + st.enrich.firstErrors[0].slice(0, 120) : ''}`);
+  if (flag('commit')) gitCommit(`DB enrich ${worker}: ${n} songs${remaining ? `, ${remaining} remaining` : ', part done'}`);
+  if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `remaining=${remaining}\n`);
+}
+
+// ------------------------------------------------------------------ build
+const PERCENTILE_METRICS = ['genreAgree', 'deezerRank', 'tidalPopularity', 'lbListens', 'youtubeViews', 'pvEn12m', 'wikiLangs'];
+function percentiles(values) { // value -> 0..1 rank among the list
+  const sorted = [...values].sort((a, b) => a - b);
+  return (v) => { let lo = 0, hi = sorted.length; while (lo < hi) { const m = (lo + hi) >> 1; if (sorted[m] < v) lo = m + 1; else hi = m; } return sorted.length > 1 ? lo / (sorted.length - 1) : 1; };
+}
+
+function build() {
+  const cands = loadCandidates();
+  const enriched = loadEnriched();
+  const songs = [];
+  const review = [];
+  for (const c of cands.values()) {
+    const recs = Object.values(enriched).map((m) => m.get(c.key)).filter(Boolean);
+    if (!recs.some((r) => r.worker !== 'tidal')) continue; // not looked up yet
+    const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, years: [], tags: {}, metrics: {}, sources: new Set() };
+    for (const g of Object.values(c.genres)) for (const [m, v] of Object.entries(g.metrics ?? {})) if (v != null && v !== -Infinity) s.metrics[m] = Math.max(s.metrics[m] ?? -Infinity, v);
+    for (const r of recs) {
+      for (const [k, v] of Object.entries(r.ids ?? {})) if (v != null && s.ids[k] == null) s.ids[k] = v;
+      if (!s.isrc && r.isrc) s.isrc = r.isrc;
+      for (const y of r.years ?? []) if (!s.years.some((x) => x.kind === y.kind && x.source === y.source && x.year === y.year)) s.years.push(y);
+      for (const [t, n] of Object.entries(r.tags ?? {})) s.tags[t] = (s.tags[t] ?? 0) + n;
+      for (const [m, v] of Object.entries(r.metrics ?? {})) if (v != null) s.metrics[m] = m === 'deezerRank' ? Math.max(s.metrics[m] ?? 0, v) : v;
+      for (const x of r.sources ?? []) s.sources.add(x);
+    }
+    s.year = yearVerdict(s);
+    s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount }]));
+    songs.push(s);
+  }
+
+  // One version per song (Christmas) by MusicBrainz work, within each such genre
+  for (const [gid, g] of Object.entries(GENRES)) {
+    if (!g.onePerSong) continue;
+    const inG = songs.filter((s) => s.genres[gid]);
+    const keep = new Set(onePerSongByWork(inG.map((s) => ({ ...s, metrics: { ...s.metrics, genreAgree: s.genres[gid].genreAgree }, genreAgree: s.genres[gid].genreAgree }))).map((s) => s.key));
+    for (const s of inG) if (!keep.has(s.key)) { s.genres[gid].droppedAsVersion = true; }
+  }
+
+  // Playable = verified year, on TIDAL, inside the genre's year range (1960 floor except where the genre says so)
+  const playable = [];
+  for (const s of songs) {
+    const reasons = [];
+    if (s.year.status !== 'verified') reasons.push(s.year.reason);
+    if (!s.ids.tidal) reasons.push(s.sources.has('tidal') ? 'not on TIDAL' : 'TIDAL not checked yet');
+    const okGenres = Object.keys(s.genres).filter((g) => {
+      if (s.genres[g].droppedAsVersion) return false;
+      const [y0, y1] = GENRES[g]?.years ?? [1960, 2026];
+      return s.year.status !== 'verified' || (s.year.year >= Math.max(y0, g === 'christmas' ? y0 : 1960) && s.year.year <= y1);
+    });
+    if (!okGenres.length) reasons.push('outside the genre years');
+    if (reasons.length) { review.push({ artist: s.artist, title: s.title, genres: Object.keys(s.genres), reasons, years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null }); continue; }
+    s.okGenres = okGenres;
+    playable.push(s);
+  }
+
+  // Popularity within each genre: mean percentile of the signals the song has (needs 2+), then band per genre and
+  // decade: easy = top 30 %, normal = top 70 %, hard = all.
+  const out = [];
+  const perGenre = {};
+  for (const gid of new Set(playable.flatMap((s) => s.okGenres))) {
+    const inG = playable.filter((s) => s.okGenres.includes(gid));
+    const val = (s, m) => (m === 'genreAgree' ? s.genres[gid].genreAgree : s.metrics[m]);
+    const pct = Object.fromEntries(PERCENTILE_METRICS.map((m) => [m, percentiles(inG.map((s) => val(s, m)).filter((v) => v != null && v > -Infinity))]));
+    for (const s of inG) {
+      const ps = PERCENTILE_METRICS.map((m) => val(s, m)).map((v, i) => (v != null && v > -Infinity ? pct[PERCENTILE_METRICS[i]](v) : null)).filter((v) => v != null);
+      s.genres[gid].score = ps.length >= 2 ? +(ps.reduce((a, b) => a + b, 0) / ps.length).toFixed(3) : 0;
+    }
+    for (const d of decadesOf({ years: [1900, 2030] })) {
+      const inD = inG.filter((s) => Math.floor(s.year.year / 10) * 10 === d).sort((a, b) => b.genres[gid].score - a.genres[gid].score);
+      inD.forEach((s, i) => { const q = i / inD.length; /* 0 = the decade's top song (always easy) */ s.genres[gid].band = q <= 0.3 ? 'easy' : q <= 0.7 ? 'normal' : 'hard'; });
+    }
+    perGenre[gid] = inG.length;
+  }
+  for (const s of playable) {
+    const dur = s.metrics.tidalDur ?? null;
+    out.push({
+      id: s.isrc || s.key, artist: s.artist, title: s.title, year: s.year.year, yearNote: s.year.note ?? null,
+      isrc: s.isrc, tidalId: s.ids.tidal, durationSec: dur, clipStartSec: dur ? Math.round(Math.min(45, dur * 0.3)) : 30,
+      genres: Object.fromEntries(s.okGenres.map((g) => [g, { score: s.genres[g].score, band: s.genres[g].band }])),
+      yearSources: s.year.by,
+    });
+  }
+  out.sort((a, b) => a.year - b.year || a.artist.localeCompare(b.artist));
+  writeJson(join(DB, 'songs.json'), { version: 2, generatedAt: now(), genres: Object.fromEntries(Object.keys(perGenre).map((g) => [g, { label: GENRES[g]?.label ?? g, years: GENRES[g]?.years, songs: perGenre[g] }])), songs: out });
+  writeJson(join(DB, 'review.json'), { generatedAt: now(), songs: review });
+
+  // report
+  const reasons = {};
+  for (const r of review) for (const x of r.reasons) reasons[x] = (reasons[x] ?? 0) + 1;
+  let md = `# Song database\n\nBuilt ${now()} from ${cands.size} candidate songs (${songs.length} looked up so far).\n\n- Playable: **${out.length}**\n- Review (never in the game): ${review.length}: ${Object.entries(reasons).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${v} × ${k}`).join(', ')}\n\n## Per genre and decade (playable songs)\n\n| Genre | Total | ${decadesOf({ years: [1940, 2026] }).map((d) => d + 's').join(' | ')} |\n|---|---|${decadesOf({ years: [1940, 2026] }).map(() => '---').join('|')}|\n`;
+  for (const g of Object.keys(perGenre)) md += `| ${GENRES[g]?.label ?? g} | ${perGenre[g]} | ${decadesOf({ years: [1940, 2026] }).map((d) => out.filter((s) => s.genres[g] && Math.floor(s.year / 10) * 10 === d).length || '').join(' | ')} |\n`;
+  const multi = out.filter((s) => Object.keys(s.genres).length > 1);
+  md += `\nSongs in more than one genre: ${multi.length}${multi.length ? ' (e.g. ' + multi.slice(0, 6).map((s) => `${s.artist} – ${s.title}: ${Object.keys(s.genres).join(' + ')}`).join('; ') + ')' : ''}\n`;
+  for (const g of Object.keys(perGenre)) {
+    md += `\n### ${GENRES[g]?.label ?? g}: top 15 by popularity in the genre\n\n${out.filter((s) => s.genres[g]).sort((a, b) => b.genres[g].score - a.genres[g].score).slice(0, 15).map((s, i) => `${i + 1}. ${s.artist} – ${s.title} (${s.year}, ${s.genres[g].band})`).join('\n')}\n`;
+  }
+  writeFileSync(join(DB, 'report.md'), md);
+  console.log(md.slice(0, 2500));
+  if (flag('commit')) gitCommit(`DB build: ${out.length} playable songs, ${review.length} to review`);
+}
+
+// ------------------------------------------------------------------ status (for the waiting script and the owner)
+function status() {
+  const cands = loadCandidates();
+  const enriched = loadEnriched();
+  const full = new Set(); for (const [w, m] of Object.entries(enriched)) if (w !== 'tidal') for (const k of m.keys()) full.add(k);
+  const genres = {};
+  for (const c of cands.values()) for (const g of Object.keys(c.genres)) { genres[g] ??= [0, 0]; genres[g][0]++; if (full.has(c.key)) genres[g][1]++; }
+  console.log(`${[...cands.keys()].filter((k) => full.has(k)).length}/${cands.size} songs looked up; ` + Object.entries(enriched).map(([w, m]) => `${w}: ${m.size}`).join(', '));
+  for (const [g, [a, b]] of Object.entries(genres)) console.log(`  ${g}: ${b}/${a}`);
+}
+
+if (cmd === 'collect') await collect();
+else if (cmd === 'enrich') await enrich();
+else if (cmd === 'build') build();
+else if (cmd === 'status') status();
+else { console.log('usage: run.mjs collect <genres|full> | enrich --worker pc|gh|tidal --part i/n | build | status'); process.exitCode = 1; }

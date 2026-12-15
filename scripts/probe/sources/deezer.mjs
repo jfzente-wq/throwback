@@ -98,7 +98,9 @@ export async function collect(genre, ctx) {
   //    Each search keeps its own list and picks are made round-robin across searches, so one search's big
   //    playlists (pop: current hits with 100k+ fans) cannot take every slot; decade searches tag their playlists.
   const plan = queryPlan(g);
-  const maxPl = Math.max(MAX_PLAYLISTS, 3 * plan.length);
+  // full database run (PROBE_WIDE=1): twice the playlists per search, for a deeper song pool
+  const wide = process.env.PROBE_WIDE === '1' ? 2 : 1;
+  const maxPl = Math.max(MAX_PLAYLISTS, 3 * wide * plan.length);
   const perQuery = [];
   const decadeOf = new Map();
   for (const { q, decade } of plan) {
@@ -111,7 +113,7 @@ export async function collect(genre, ctx) {
     });
     perQuery.push(list.sort((a, b) => b.score - a.score).map((x) => x.p));
   }
-  const ordered = balanced(perQuery, Math.max(DETAIL_CANDIDATES, 4 * plan.length));
+  const ordered = balanced(perQuery, Math.max(DETAIL_CANDIDATES, 4 * wide * plan.length));
   ctx.log(`${ordered.length} candidate playlists from ${plan.length} searches`);
 
   // 2. details (fans + up to 400 inline tracks); per search ranked by fans then size, picked round-robin

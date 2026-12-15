@@ -67,7 +67,7 @@ export async function collect(genre, ctx) {
     perQuery.push(list);
   }
   // round-robin across searches (see deezer.mjs): every decade search gets its share of the playlists
-  const playlists = balanced(perQuery, Math.max(20, 2 * plan.length));
+  const playlists = balanced(perQuery, Math.max(20, (process.env.PROBE_WIDE === '1' ? 4 : 2) * plan.length));
   ctx.log(`${playlists.length} playlists`);
   for (const p of playlists) {
     const ids = [];

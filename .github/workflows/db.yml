@@ -1,0 +1,76 @@
+name: Song database
+
+# Full song database run (scripts/db/run.mjs). Steps:
+#   collect  -> data/db/candidates/<genre>.json (needs the TIDAL / YouTube secrets)
+#   enrich   -> data/db/enriched/gh.jsonl, this runner's share of the lookups (part i/n); the PC does the other part
+#   tidal    -> data/db/enriched/tidal.jsonl, TIDAL ids for the PC's share (the PC has no TIDAL key)
+#   build    -> data/db/songs.json, review.json, report.md
+# enrich/tidal stop after `hours` and start a follow-up run themselves while songs remain (GitHub stops jobs at 6 h).
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: 'collect | enrich | tidal | build'
+        required: true
+        default: collect
+      genres:
+        description: 'collect: comma list of genres, or full (the five first-run genres)'
+        default: full
+      part:
+        description: 'enrich/tidal: which share of the songs, i/n'
+        default: '1/2'
+      hours:
+        description: 'enrich/tidal: stop after this many hours, then continue in a new run'
+        default: '5'
+      chain:
+        description: 'enrich/tidal: start a follow-up run while songs remain (yes/no)'
+        default: 'yes'
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: db-${{ inputs.step }}
+  cancel-in-progress: false
+
+jobs:
+  db:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Restore API cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/probe
+          key: db-cache-${{ inputs.step }}-${{ github.run_id }}
+          restore-keys: |
+            db-cache-${{ inputs.step }}-
+            db-cache-
+            probe-cache-
+      - name: Run
+        id: run
+        env:
+          TIDAL_CLIENT_ID: ${{ secrets.TIDAL_CLIENT_ID }}
+          TIDAL_CLIENT_SECRET: ${{ secrets.TIDAL_CLIENT_SECRET }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          PROBE_WIDE: '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          case "${{ inputs.step }}" in
+            collect) node scripts/db/run.mjs collect "${{ inputs.genres }}" --commit ;;
+            enrich)  node scripts/db/run.mjs enrich --worker gh --part "${{ inputs.part }}" --hours "${{ inputs.hours }}" --commit ;;
+            tidal)   node scripts/db/run.mjs enrich --worker tidal --part "${{ inputs.part }}" --hours "${{ inputs.hours }}" --commit ;;
+            build)   node scripts/db/run.mjs build --commit ;;
+            *) echo "unknown step ${{ inputs.step }}"; exit 1 ;;
+          esac
+      - name: Continue in a new run
+        if: inputs.chain == 'yes' && steps.run.outputs.remaining != '' && steps.run.outputs.remaining != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run db.yml --ref main -f step=${{ inputs.step }} -f part=${{ inputs.part }} -f hours=${{ inputs.hours }} -f chain=yes
