@@ -13,7 +13,7 @@ export const wait = ms => new Promise(r => setTimeout(r, ms));
 const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const fits = (cs, i, y) => (i === 0 || cs[i - 1].y <= y) && (i === cs.length || cs[i].y >= y);
 
-const DEF = { n0: 'Team 1', n1: 'Team 2', cats: ['pop'], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false };
+const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', mix: [], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false };
 const OPTS = {
   diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']],
   clip: [[8, '8 s'], [15, '15 s'], [25, '25 s']],
@@ -48,8 +48,12 @@ export function createGame(skin) {
 
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('tb_designs') || '{}'); } catch { /* private mode */ }
   const set = { ...DEF, ...saved };
-  if (!Array.isArray(saved.cats) || !saved.cats.length) set.cats = typeof saved.cat === 'string' && saved.cat ? [saved.cat] : [...DEF.cats];
-  delete set.cat;
+  if (Array.isArray(saved.mix)) set.mix = [...saved.mix];
+  else if (Array.isArray(saved.cats) && saved.cats.length > 1) { set.mix = [...saved.cats]; set.cat = saved.cats[0]; }
+  else if (Array.isArray(saved.cats) && saved.cats.length === 1) { set.cat = saved.cats[0]; set.mix = []; }
+  else { set.cat = saved.cat || DEF.cat; set.mix = []; }
+  delete set.cats;
+  const activeCats = () => set.mix.length ? set.mix : [set.cat];
   sfx.on = set.sound; root.dataset.controls = set.controls;
   let cats = [], songs = [], loading = true, loadErr = '', tidalMod = null, tidalUser = null;
 
@@ -358,9 +362,9 @@ export function createGame(skin) {
   // ---------- menu model ----------
   const m = {
     set, get cats() { return cats; }, get inGame() { return g.phase === 'play'; },
-    get cat() { return cats.find(c => c.id === set.cats[0]); },
+    get cat() { return cats.find(c => c.id === set.cat); },
     get catLabel() {
-      const ls = set.cats.map(id => cats.find(c => c.id === id)?.label).filter(Boolean);
+      const ls = activeCats().map(id => cats.find(c => c.id === id)?.label).filter(Boolean);
       return !ls.length ? '…' : ls.length === 1 ? ls[0] : ls.length === 2 ? `${ls[0]} + ${ls[1]}` : `${ls[0]} + ${ls[1]} +${ls.length - 2}`;
     },
     get span() { const ys = songs.map(s => s.y); return ys.length ? [Math.min(...ys), Math.max(...ys)] : [1960, 2026]; },
@@ -369,18 +373,24 @@ export function createGame(skin) {
     get count() { return pick(songs, set).length; }, get loading() { return loading; }, get ready() { return !loading && m.count >= 6; },
     get status() { return loading ? 'Loading songs…' : loadErr || `${m.count} songs`; },
     get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : __DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'; },
-    async change(key, val) { set[key] = val; if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val; try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ } if (key === 'cats') await loadCat(); syncMenu(); emit('setting', { key, val }); },
+    async change(key, val) {
+      set[key] = val; if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val;
+      try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ }
+      if (key === 'mix' || (key === 'cat' && !set.mix.length)) await loadCat();
+      syncMenu(); emit('setting', { key, val });
+    },
   };
   g.menu = m;
-  const catSig = () => [...set.cats].sort().join(',');
+  const catSig = () => [...activeCats()].sort().join(',');
   async function loadCat() {
     loading = true; loadErr = ''; syncMenu(); const sig = catSig();
-    try { const l = await loadSongs(set.cats); if (sig !== catSig()) return; songs = l; const [a, b] = m.span; if (set.yCat !== sig || set.y0 < a || set.y1 > b || !set.y0) { set.y0 = a; set.y1 = b; set.yCat = sig; } } catch (e) { songs = []; loadErr = 'Songs could not be loaded'; console.warn(e); }
+    try { const l = await loadSongs(activeCats()); if (sig !== catSig()) return; songs = l; const [a, b] = m.span; if (set.yCat !== sig || set.y0 < a || set.y1 > b || !set.y0) { set.y0 = a; set.y1 = b; set.yCat = sig; } } catch (e) { songs = []; loadErr = 'Songs could not be loaded'; console.warn(e); }
     loading = false; syncMenu();
   }
   // Generic bindings so every skin's menu works the same: see CONTRACT.md
   function buildMenu() {
     menuEl.innerHTML = skin.menuHTML(m);
+    menuEl.querySelectorAll('[data-cats]').forEach(e => { if (!e.parentElement?.querySelector('[data-mix]')) e.insertAdjacentElement('afterend', h('<div class="mix-bar" data-mix></div>')); });
     menuEl.querySelectorAll('[data-opts]').forEach(e => { const k = e.dataset.opts; e.setAttribute('role', 'group'); e.innerHTML = OPTS[k].map(([v, l], i) => `<button type="button" data-set="${k}" data-i="${i}">${skin.optHTML?.(k, v, l) ?? esc(l)}</button>`).join(''); });
     menuEl.querySelectorAll('[data-input]').forEach(e => { e.value = set[e.dataset.input]; e.addEventListener('input', () => { set[e.dataset.input] = e.value; m.change(e.dataset.input, e.value); }); });
     const lookBtns = list => list.map(([id, l]) => `<button type="button" data-look="${id}" aria-pressed="${id === skin.id}">${l}</button>`).join('');
@@ -390,10 +400,20 @@ export function createGame(skin) {
   }
   function syncMenu() {
     if (!menuEl.firstChild) return;
-    const sel = new Set(set.cats), selParents = new Set(set.cats.map(id => cats.find(c => c.id === id)?.parent).filter(Boolean));
+    const mixed = new Set(set.mix);
     menuEl.querySelectorAll('[data-cats]').forEach(e => {
       const sig = cats.length + ''; if (e.dataset.sig !== sig) { e.dataset.sig = sig; e.innerHTML = cats.map(c => `<button type="button" data-cat="${esc(c.id)}"${c.parent ? ` data-parent="${esc(c.parent)}"` : ''}>${skin.catHTML?.(c) ?? `${esc(c.label)}`}</button>`).join(''); }
-      e.querySelectorAll('[data-cat]').forEach(b => { b.setAttribute('aria-pressed', sel.has(b.dataset.cat)); const open = !b.dataset.parent || sel.has(b.dataset.parent) || selParents.has(b.dataset.parent); b.hidden = !open && !e.hasAttribute('data-all'); });
+      e.querySelectorAll('[data-cat]').forEach(b => {
+        b.setAttribute('aria-pressed', b.dataset.cat === set.cat);
+        const open = !b.dataset.parent || b.dataset.parent === set.cat || m.cat?.parent === b.dataset.parent;
+        b.hidden = mixed.has(b.dataset.cat) || (!open && !e.hasAttribute('data-all'));
+      });
+    });
+    menuEl.querySelectorAll('[data-mix]').forEach(box => {
+      box.dataset.active = set.mix.length > 0;
+      box.innerHTML = set.mix.length
+        ? set.mix.map(id => { const lb = cats.find(c => c.id === id)?.label || id; return `<span class="mix-chip" data-mix-id="${esc(id)}"><b>${esc(lb)}</b><button type="button" class="mix-x" data-unmix="${esc(id)}" aria-label="Remove ${esc(lb)}">×</button></span>`; }).join('')
+        : '<span class="mix-hint">Drag here to play with multiple genres</span>';
     });
     menuEl.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', OPTS[b.dataset.set][+b.dataset.i][0] === set[b.dataset.set]));
     menuEl.querySelectorAll('[data-years]').forEach(e => {
@@ -433,10 +453,50 @@ export function createGame(skin) {
     });
   }
 
-  // ---------- clicks ----------
-  let peek = false;
+  // ---------- genre dragging + clicks ----------
+  let peek = false, suppressCatClick = 0;
+  const mixTarget = (x, y) => {
+    for (const el of menuEl.querySelectorAll('[data-mix]')) {
+      const r = el.getBoundingClientRect();
+      if (x >= r.left - 18 && x <= r.right + 18 && y >= r.top - 18 && y <= r.bottom + 18) return el;
+    }
+    return null;
+  };
+  menuEl.addEventListener('pointerdown', e => {
+    if (e.button > 0) return;
+    const btn = e.target.closest('[data-cats] [data-cat]'); if (!btn) return;
+    const sx = e.clientX, sy = e.clientY, id = e.pointerId, cid = btn.dataset.cat;
+    let moved = false, ghost = null;
+    const mv = ev => {
+      if (ev.pointerId !== id) return;
+      if (!moved) {
+        if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 10) return;
+        moved = true;
+        btn.classList.add('cat-dragging');
+        ghost = h(`<div id="catGhost">${esc(cats.find(c => c.id === cid)?.label || btn.textContent.trim())}</div>`);
+        root.append(ghost);
+      }
+      ghost.style.left = ev.clientX + 'px'; ghost.style.top = ev.clientY + 'px';
+      const hit = mixTarget(ev.clientX, ev.clientY);
+      menuEl.querySelectorAll('[data-mix]').forEach(el => el.classList.toggle('hot', el === hit));
+    };
+    const up = ev => {
+      if (ev.pointerId !== id) return;
+      removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up);
+      btn.classList.remove('cat-dragging');
+      ghost?.remove();
+      menuEl.querySelectorAll('[data-mix]').forEach(el => el.classList.remove('hot'));
+      if (!moved) return;
+      suppressCatClick = performance.now() + 250;
+      if (ev.type === 'pointerup' && mixTarget(ev.clientX, ev.clientY) && !set.mix.includes(cid)) {
+        unlock(); emit('press', { el: btn });
+        m.change('mix', [...set.mix, cid]);
+      }
+    };
+    addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
+  });
   root.addEventListener('click', e => {
-    const b = e.target.closest('[data-act],[data-set],[data-cat],[data-look]'); if (!b || b.disabled) return; unlock();
+    const b = e.target.closest('[data-act],[data-set],[data-cat],[data-unmix],[data-look]'); if (!b || b.disabled) return; unlock();
     if (b.dataset.look) {
       if (b.dataset.look !== skin.id) {
         const id = b.dataset.look;
@@ -444,13 +504,8 @@ export function createGame(skin) {
       }
       return;
     }
-    if (b.dataset.cat) {
-      emit('press', { el: b });
-      const id = b.dataset.cat, has = set.cats.includes(id);
-      if (has && set.cats.length === 1) return;
-      const next = has ? set.cats.filter(c => c !== id) : [...set.cats, id];
-      return m.change('cats', next);
-    }
+    if (b.dataset.unmix) { emit('press', { el: b }); return m.change('mix', set.mix.filter(c => c !== b.dataset.unmix)); }
+    if (b.dataset.cat) { if (performance.now() < suppressCatClick) return; emit('press', { el: b }); return m.change('cat', b.dataset.cat); }
     if (b.dataset.set) { emit('press', { el: b }); return m.change(b.dataset.set, OPTS[b.dataset.set][+b.dataset.i][0]); }
     const t = +(b.closest('.seat')?.dataset.team ?? 0), act = b.dataset.act; emit('press', { el: b, act, team: t });
     ({
@@ -461,7 +516,7 @@ export function createGame(skin) {
       more: () => { const d = menuEl.querySelector('[data-more]'); if (d) d.hidden = !d.hidden; },
       dev: () => { if (set.dev) return m.change('dev', false); if (window.prompt('Developer password:') === '69420') m.change('dev', true); },
       peek: () => { peek = !peek; refresh(); },
-      obscure: () => { if (!g.active) return; const s = g.active.s, l = JSON.parse(localStorage.getItem('throwback.obscure') || '[]'); if (!l.some(x => x.tid === s.tid)) l.push({ cat: set.cats.join(','), a: s.a, t: s.t, y: s.y, tid: s.tid }); localStorage.setItem('throwback.obscure', JSON.stringify(l)); b.textContent = `${l.length} marked`; },
+      obscure: () => { if (!g.active) return; const s = g.active.s, l = JSON.parse(localStorage.getItem('throwback.obscure') || '[]'); if (!l.some(x => x.tid === s.tid)) l.push({ cat: activeCats().join(','), a: s.a, t: s.t, y: s.y, tid: s.tid }); localStorage.setItem('throwback.obscure', JSON.stringify(l)); b.textContent = `${l.length} marked`; },
     })[act]?.();
   });
   root.addEventListener('contextmenu', e => e.preventDefault());
@@ -504,7 +559,7 @@ export function createGame(skin) {
       else if (r === 'ok') { const back = localStorage.getItem('throwback.returnTo'); if (back) { localStorage.removeItem('throwback.returnTo'); return location.replace(import.meta.env.BASE_URL + back); } }
       if (await tidalMod.isLoggedIn()) { tidalUser = await tidalMod.loadUser(); if (tidalUser) source.tidal = tidalMod; syncMenu(); }
     } catch (e) { console.warn('TIDAL not available', e); }
-    try { cats = await loadCategories(); set.cats = set.cats.filter(id => cats.some(c => c.id === id)); if (!set.cats.length) set.cats = ['global']; } catch (e) { console.warn(e); } await loadCat();
+    try { cats = await loadCategories(); set.mix = set.mix.filter(id => cats.some(c => c.id === id)); if (!cats.some(c => c.id === set.cat)) set.cat = 'global'; } catch (e) { console.warn(e); } await loadCat();
   }
   g.ready = boot();
 
