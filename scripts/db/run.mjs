@@ -19,7 +19,8 @@ import { readFileSync, writeFileSync, appendFileSync, mkdirSync, readdirSync, ex
 import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { GENRES, FULL_RUN, DEFAULT_CANDIDATES, decadesOf } from '../probe/genres.mjs';
+import { GENRES, FULL_RUN, DEFAULT_CANDIDATES, decadesOf, childrenOf } from '../probe/genres.mjs';
+import { normKey } from '../probe/common.mjs';
 import { stayAwake } from '../probe/stayawake.mjs';
 import { loadAdapters, newStats, collectAll, mergeTracks, onePerSongByTitle, onePerSongByWork, pickSongs, enrichSong, yearVerdict, ser } from '../probe/lib.mjs';
 
@@ -165,6 +166,13 @@ function percentiles(values) { // value -> 0..1 rank among the list
   return (v) => { let lo = 0, hi = sorted.length; while (lo < hi) { const m = (lo + hi) >> 1; if (sorted[m] < v) lo = m + 1; else hi = m; } return sorted.length > 1 ? lo / (sorted.length - 1) : 1; };
 }
 
+// One spelling per artist for duplicate detection (normKey form: lower case, no punctuation, no leading "the")
+const ARTIST_ALIAS = { 'tupac': '2pac', 'tupac shakur': '2pac', '2 pac': '2pac', 'makaveli': '2pac', 'biggie': 'notorious b i g', 'biggie smalls': 'notorious b i g',
+  'puff daddy': 'diddy', 'p diddy': 'diddy', 'snoop doggy dogg': 'snoop dogg', 'snoop lion': 'snoop dogg', 'yasiin bey': 'mos def', 'ye': 'kanye west',
+  'p nk': 'pink', 'mark ronson': 'mark ronson', 'jay z': 'jay z', 'jayz': 'jay z', 'dr dre': 'dr dre', 'dre': 'dr dre', 'mc hammer': 'hammer' };
+const canonArtist = (a) => { const k = normKey(a, 'x').split('|')[0]; return ARTIST_ALIAS[k] ?? k; };
+const maxAgree = (s) => Math.max(0, ...Object.values(s.genres).map((g) => g.genreAgree ?? 0));
+
 function build() {
   const cands = loadCandidates();
   const enriched = loadEnriched();
@@ -203,14 +211,41 @@ function build() {
     if (s.year.status !== 'verified') reasons.push(s.year.reason);
     if (!s.ids.tidal) reasons.push(s.sources.has('tidal') ? 'not on TIDAL' : 'TIDAL not checked yet');
     const okGenres = Object.keys(s.genres).filter((g) => {
-      if (s.genres[g].droppedAsVersion) return false;
-      const [y0, y1] = GENRES[g]?.years ?? [1960, 2026];
-      return s.year.status !== 'verified' || (s.year.year >= Math.max(y0, g === 'christmas' ? y0 : 1960) && s.year.year <= y1);
+      if (s.genres[g].droppedAsVersion || !GENRES[g]) return false;
+      const [y0, y1] = GENRES[g].years ?? [1960, 2026];
+      return s.year.status !== 'verified' || (s.year.year >= (GENRES[g].pre1960 ? y0 : Math.max(y0, 1960)) && s.year.year <= y1);
     });
-    if (!okGenres.length) reasons.push('outside the genre years');
+    if (!okGenres.length) reasons.push(Object.values(s.genres).every((g) => g.droppedAsVersion) ? 'another version of this song is used' : 'outside the genre years');
     if (reasons.length) { review.push({ artist: s.artist, title: s.title, genres: Object.keys(s.genres), reasons, years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null }); continue; }
     s.okGenres = okGenres;
     playable.push(s);
+  }
+
+  // Same recording twice (same ISRC, or the same title under another spelling of the artist: 2Pac / Tupac) ->
+  // one card with every genre of both.
+  const seenKey = new Map();
+  for (const s of [...playable].sort((a, b) => b.year.by.length - a.year.by.length || maxAgree(b) - maxAgree(a))) {
+    const keys = [s.isrc && 'isrc:' + s.isrc, 'name:' + canonArtist(s.artist) + '|' + normKey('x', s.title).split('|')[1]].filter(Boolean);
+    const keep = keys.map((k) => seenKey.get(k)).find(Boolean);
+    if (!keep) { for (const k of keys) seenKey.set(k, s); continue; }
+    for (const g of s.okGenres) {
+      if (!keep.okGenres.includes(g)) { keep.okGenres.push(g); keep.genres[g] = s.genres[g]; }
+      else keep.genres[g].genreAgree = Math.max(keep.genres[g].genreAgree ?? 0, s.genres[g].genreAgree ?? 0);
+    }
+    for (const k of keys) if (!seenKey.has(k)) seenKey.set(k, keep);
+    s.duplicateOf = keep;
+    review.push({ artist: s.artist, title: s.title, genres: s.okGenres, reasons: [`duplicate of ${keep.artist} – ${keep.title}`], years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null });
+  }
+  for (let i = playable.length - 1; i >= 0; i--) if (playable[i].duplicateOf) playable.splice(i, 1);
+
+  // Subgenre songs also belong to the parent genre (picking "Electronic" in the game = all electronic subgenres)
+  for (const s of playable) {
+    for (const g of [...s.okGenres]) {
+      const p = GENRES[g]?.parent;
+      if (!p) continue;
+      if (!s.okGenres.includes(p)) { s.okGenres.push(p); s.genres[p] = { genreAgree: 0, playlists: 0, viaSubgenre: true }; }
+      if (s.genres[p].viaSubgenre) s.genres[p].genreAgree = Math.max(s.genres[p].genreAgree, s.genres[g].genreAgree ?? 0);
+    }
   }
 
   // Popularity within each genre: mean percentile of the signals the song has (needs 2+), then band per genre and
@@ -241,7 +276,12 @@ function build() {
     });
   }
   out.sort((a, b) => a.year - b.year || a.artist.localeCompare(b.artist));
-  writeJson(join(DB, 'songs.json'), { version: 2, generatedAt: now(), genres: Object.fromEntries(Object.keys(perGenre).map((g) => [g, { label: GENRES[g]?.label ?? g, years: GENRES[g]?.years, songs: perGenre[g] }])), songs: out });
+  writeJson(join(DB, 'songs.json'), { version: 2, generatedAt: now(), genres: Object.fromEntries(Object.keys(perGenre).map((g) => [g, {
+    label: GENRES[g]?.label ?? g, years: GENRES[g]?.years, songs: perGenre[g],
+    // shown in the game: the year span the playable songs actually cover
+    span: [Math.min(...out.filter((s) => s.genres[g]).map((s) => s.year)), Math.max(...out.filter((s) => s.genres[g]).map((s) => s.year))],
+    parent: GENRES[g]?.parent ?? null, children: childrenOf(g).filter((c) => perGenre[c]),
+  }])), songs: out });
   writeJson(join(DB, 'review.json'), { generatedAt: now(), songs: review });
 
   // report
@@ -249,7 +289,8 @@ function build() {
   for (const r of review) for (const x of r.reasons) reasons[x] = (reasons[x] ?? 0) + 1;
   let md = `# Song database\n\nBuilt ${now()} from ${cands.size} candidate songs (${songs.length} looked up so far).\n\n- Playable: **${out.length}**\n- Review (never in the game): ${review.length}: ${Object.entries(reasons).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${v} × ${k}`).join(', ')}\n\n## Per genre and decade (playable songs)\n\n| Genre | Total | ${decadesOf({ years: [1940, 2026] }).map((d) => d + 's').join(' | ')} |\n|---|---|${decadesOf({ years: [1940, 2026] }).map(() => '---').join('|')}|\n`;
   for (const g of Object.keys(perGenre)) md += `| ${GENRES[g]?.label ?? g} | ${perGenre[g]} | ${decadesOf({ years: [1940, 2026] }).map((d) => out.filter((s) => s.genres[g] && Math.floor(s.year / 10) * 10 === d).length || '').join(' | ')} |\n`;
-  const multi = out.filter((s) => Object.keys(s.genres).length > 1);
+  // overlap = two genres that are not parent and subgenre of each other
+  const multi = out.filter((s) => { const gs = Object.keys(s.genres); return gs.some((a) => gs.some((b) => a < b && GENRES[a]?.parent !== b && GENRES[b]?.parent !== a)); });
   md += `\nSongs in more than one genre: ${multi.length}${multi.length ? ' (e.g. ' + multi.slice(0, 6).map((s) => `${s.artist} – ${s.title}: ${Object.keys(s.genres).join(' + ')}`).join('; ') + ')' : ''}\n`;
   for (const g of Object.keys(perGenre)) {
     md += `\n### ${GENRES[g]?.label ?? g}: top 15 by popularity in the genre\n\n${out.filter((s) => s.genres[g]).sort((a, b) => b.genres[g].score - a.genres[g].score).slice(0, 15).map((s, i) => `${i + 1}. ${s.artist} – ${s.title} (${s.year}, ${s.genres[g].band})`).join('\n')}\n`;

@@ -1,59 +1,116 @@
 // What to ask each source for, per genre. Adapters read the fields they understand.
 //  decades: true -> one extra search per decade ("80s pop hits"), and the probe picks songs evenly per decade.
 //    Without it, pop came out as mostly 2019-2025 (the biggest pop playlists are current hits).
+//  decadeQuery(d) -> custom decade search text (Hungarian); default `${80s} ${decadeWord} hits`.
 //  onePerSong: true -> keep only the most popular version of each song (Christmas: hundreds of covers per song).
+//  parent: 'x' -> a subgenre. Picking the parent in the game means the parent's own songs plus every subgenre's
+//    (the build adds the parent tag to subgenre songs and ranks popularity within the parent too).
+//  pre1960: true -> songs before 1960 are allowed (everything else has a 1960 floor).
+//  tags: MusicBrainz / Wikidata genre labels (English).
+const G = (label, years, queries, tags, extra = {}) => ({ label, years, queries, tags, ...extra });
+
 export const GENRES = {
-  'nu-metal': {
-    label: 'Nu-metal',
-    years: [1994, 2012],
-    queries: ['nu metal', 'nu-metal', 'best of nu metal', 'nu metal classics', '2000s nu metal', 'nu metal hits'],
-    tags: ['nu metal', 'nu-metal'],          // MusicBrainz / Wikidata / Wikipedia genre labels
-  },
-  'christmas': {
-    label: 'Christmas',
-    years: [1940, 2026],                     // owner 2026-12-15: Christmas may go before 1960
-    queries: ['christmas hits', 'christmas classics', 'christmas songs', 'best christmas songs', 'christmas pop'],
-    tags: ['Christmas music', 'christmas music', 'Christmas song', 'christmas'],
-    onePerSong: true,
-  },
-  'hip-hop': {
-    label: 'Hip-hop',
-    years: [1979, 2026],
-    queries: ['hip hop classics', 'best hip hop songs', 'hip hop hits', 'rap classics', 'old school hip hop'],
-    decadeWord: 'hip hop',
-    decades: true,
-    tags: ['hip hop', 'hip-hop', 'rap', 'hip hop music'],
-  },
-  'electronic': {
-    label: 'Electronic',
-    years: [1977, 2026],
-    queries: ['electronic classics', 'best edm songs', 'dance hits', 'house classics', 'electronic music hits', 'eurodance'],
-    decadeWord: 'dance',
-    decades: true,
-    tags: ['electronic', 'electronic dance music', 'house', 'eurodance', 'trance', 'edm', 'electronic music', 'house music'],
-  },
-  'pop': {
-    label: 'Pop',
-    years: [1960, 2026],
-    queries: ['pop classics', 'best pop songs', 'pop hits'],
-    decadeWord: 'pop',
-    decades: true,
-    tags: ['pop', 'pop music', 'dance-pop', 'teen pop', 'synth-pop'],
-  },
-  // Not in the first full run (2026-12-15); defined so a sixth genre can be added on top of the database.
-  'rock': {
-    label: 'Rock',
-    years: [1960, 2026],
-    queries: ['rock classics', 'best rock songs', 'rock hits', 'classic rock', 'rock anthems'],
-    decadeWord: 'rock',
-    decades: true,
-    tags: ['rock', 'rock music', 'hard rock', 'alternative rock'],
-  },
+  // ---- first full run (2026-12-15) ----
+  'nu-metal': G('Nu-metal', [1994, 2012], ['nu metal', 'nu-metal', 'best of nu metal', 'nu metal classics', '2000s nu metal', 'nu metal hits'],
+    ['nu metal', 'nu-metal'], { parent: 'metal' }),
+  'christmas': G('Christmas', [1940, 2026], ['christmas hits', 'christmas classics', 'christmas songs', 'best christmas songs', 'christmas pop'],
+    ['Christmas music', 'christmas music', 'Christmas song', 'christmas'], { onePerSong: true, pre1960: true }),
+  'hip-hop': G('Hip-hop', [1979, 2026], ['hip hop classics', 'best hip hop songs', 'hip hop hits', 'rap classics', 'old school hip hop'],
+    ['hip hop', 'hip-hop', 'rap', 'hip hop music'], { decadeWord: 'hip hop', decades: true }),
+  'electronic': G('Electronic', [1977, 2026], ['electronic classics', 'best edm songs', 'dance hits', 'house classics', 'electronic music hits', 'eurodance'],
+    ['electronic', 'electronic dance music', 'house', 'eurodance', 'trance', 'edm', 'electronic music', 'house music'], { decadeWord: 'dance', decades: true }),
+  'pop': G('Pop', [1960, 2026], ['pop classics', 'best pop songs', 'pop hits'],
+    ['pop', 'pop music', 'dance-pop', 'teen pop', 'synth-pop'], { decadeWord: 'pop', decades: true }),
+
+  // ---- electronic subgenres (2026-12-15) ----
+  'house': G('House', [1985, 2026], ['house classics', 'house music', 'deep house', 'tech house', 'uk house', 'best house songs', 'house anthems'],
+    ['house', 'house music', 'deep house', 'tech house', 'uk garage'], { parent: 'electronic', decadeWord: 'house', decades: true }),
+  'bass-music': G('Dubstep & Bass', [2005, 2026], ['dubstep', 'dubstep classics', 'brostep', 'trap edm', 'moombahton', 'bass music', 'riddim', 'best dubstep songs', 'future bass'],
+    ['dubstep', 'brostep', 'electronic trap', 'trap edm', 'moombahton', 'bass music', 'future bass', 'riddim'], { parent: 'electronic' }),
+  'edm': G('EDM & Big room', [2005, 2026], ['edm hits', 'big room', 'edm classics', 'festival edm', 'electro house', 'edm anthems', 'mainstage edm'],
+    ['electro house', 'big room house', 'progressive house', 'edm', 'mainstage'], { parent: 'electronic' }),
+  'drum-and-bass': G('Drum & bass', [1992, 2026], ['drum and bass', 'drum & bass classics', 'liquid drum and bass', 'jungle classics', 'dnb anthems', 'best drum and bass', 'dnb'],
+    ['drum and bass', 'drum bass', 'jungle', 'liquid funk', 'neurofunk', 'dnb'], { parent: 'electronic' }),
+  'techno-trance': G('Techno & Trance', [1988, 2026], ['trance classics', 'techno', 'trance anthems', 'uplifting trance', 'techno classics', 'best trance songs', 'melodic techno', 'hard techno'],
+    ['trance', 'techno', 'uplifting trance', 'progressive trance', 'melodic techno', 'hard trance'], { parent: 'electronic' }),
+  'dance-classics': G('Dance classics', [1980, 2012], ['eurodance', '90s dance', 'dance classics', '2000s dance', 'eurodance classics', 'club classics', 'italo dance', '90s eurodance'],
+    ['eurodance', 'italo disco', 'hi-nrg', 'italo dance', 'europop'], { parent: 'electronic' }),
+
+  // ---- rock ----
+  'rock': G('Rock', [1960, 2026], ['rock classics', 'best rock songs', 'rock hits', 'classic rock', 'rock anthems'],
+    ['rock', 'rock music', 'hard rock', 'alternative rock'], { decadeWord: 'rock', decades: true }),
+  'classic-rock': G('Classic rock', [1960, 1989], ['classic rock', 'classic rock hits', '70s rock', '60s rock', '80s rock', 'rock legends', 'classic rock anthems'],
+    ['classic rock', 'rock and roll', 'blues rock', 'psychedelic rock', 'progressive rock'], { parent: 'rock' }),
+  'hard-rock': G('Hard rock & Glam', [1965, 2026], ['hard rock', 'hard rock classics', 'glam metal', '80s hair metal', 'arena rock', 'hard rock anthems', 'hair metal'],
+    ['hard rock', 'glam metal', 'glam rock', 'arena rock', 'hair metal'], { parent: 'rock' }),
+  'alt-rock': G('Grunge & Alternative', [1985, 2026], ['alternative rock', '90s alternative', 'grunge', 'alternative rock classics', 'alt rock', 'post grunge', 'grunge classics'],
+    ['alternative rock', 'grunge', 'post-grunge', 'alt rock'], { parent: 'rock' }),
+  'indie-rock': G('Indie', [1995, 2026], ['indie rock', 'indie classics', 'indie anthems', '2000s indie', 'indie rock hits', 'britpop', 'indie sleaze'],
+    ['indie rock', 'indie pop', 'britpop', 'garage rock revival', 'post-punk revival', 'indie'], { parent: 'rock' }),
+  'punk': G('Punk & Pop-punk', [1975, 2026], ['punk rock', 'pop punk', 'punk classics', 'pop punk anthems', 'emo classics', 'skate punk', '2000s pop punk'],
+    ['punk rock', 'pop punk', 'emo', 'skate punk', 'punk', 'pop-punk'], { parent: 'rock' }),
+
+  // ---- metal (nu-metal is one of its subgenres) ----
+  'metal': G('Metal', [1968, 2026], ['metal classics', 'heavy metal', 'best metal songs', 'metal anthems', 'metal hits'],
+    ['heavy metal', 'metal', 'thrash metal', 'metalcore', 'alternative metal', 'nu metal'], { decadeWord: 'metal', decades: true }),
+  'heavy-metal': G('Heavy & Thrash metal', [1968, 2026], ['heavy metal classics', 'thrash metal', '80s metal', 'power metal', 'thrash metal classics', 'nwobhm', 'heavy metal anthems'],
+    ['heavy metal', 'thrash metal', 'speed metal', 'power metal', 'new wave of british heavy metal', 'nwobhm'], { parent: 'metal' }),
+  'metalcore': G('Metalcore', [2000, 2026], ['metalcore', 'metalcore classics', 'post hardcore', 'metalcore anthems', '2000s metalcore', 'deathcore'],
+    ['metalcore', 'post-hardcore', 'post hardcore', 'melodic metalcore', 'deathcore'], { parent: 'metal' }),
+
+  // ---- R&B / soul ----
+  'rnb': G('R&B & Soul', [1960, 2026], ['r&b classics', 'rnb hits', 'soul classics', 'r&b hits', 'best r&b songs', 'rnb'],
+    ['rhythm and blues', 'contemporary r&b', 'soul', 'soul music', 'r&b', 'rnb'], { decadeWord: 'r&b', decades: true }),
+  'soul': G('Soul & Motown', [1960, 1985], ['soul classics', 'motown', 'motown classics', '60s soul', '70s soul', 'northern soul', 'classic soul'],
+    ['soul', 'soul music', 'motown', 'northern soul', 'southern soul'], { parent: 'rnb' }),
+  'rnb-classic': G('90s & 2000s R&B', [1988, 2012], ['90s r&b', '2000s r&b', 'r&b classics', 'new jack swing', '90s rnb', 'throwback r&b', '2000s rnb'],
+    ['contemporary r&b', 'new jack swing', 'r&b', 'rnb'], { parent: 'rnb' }),
+  'rnb-modern': G('Modern R&B', [2010, 2026], ['alternative r&b', 'modern rnb', '2010s r&b', 'r&b hits', 'rnb vibes', 'new r&b', '2020s r&b'],
+    ['alternative r&b', 'contemporary r&b', 'r&b', 'rnb'], { parent: 'rnb' }),
+
+  // ---- latin ----
+  'latin': G('Latin', [1960, 2026], ['latin hits', 'latin classics', 'musica latina', 'exitos latinos', 'latin pop', 'reggaeton'],
+    ['latin', 'latin pop', 'reggaeton', 'latin music', 'salsa', 'bachata', 'latino', 'latina'], { decadeWord: 'latin', decades: true }),
+  'reggaeton': G('Reggaeton', [2000, 2026], ['reggaeton', 'reggaeton classics', 'reggaeton old school', 'reggaeton hits', 'perreo', 'latin trap'],
+    ['reggaeton', 'latin trap', 'dembow', 'perreo'], { parent: 'latin' }),
+  'latin-pop': G('Latin pop', [1980, 2026], ['latin pop', 'pop latino', 'latin pop classics', 'pop en español', 'latin pop hits'],
+    ['latin pop', 'pop latino', 'pop en espanol'], { parent: 'latin' }),
+
+  // ---- single genres ----
+  'disco-funk': G('Disco & Funk', [1965, 1992], ['disco classics', 'funk classics', '70s disco', 'disco hits', 'funk', 'boogie funk', 'disco', '80s funk'],
+    ['disco', 'funk', 'post-disco', 'boogie']),
+  'country': G('Country', [1960, 2026], ['country classics', 'country hits', 'best country songs', 'classic country', 'modern country', 'country anthems'],
+    ['country', 'country music', 'country pop', 'contemporary country'], { decadeWord: 'country', decades: true }),
+  'reggae': G('Reggae', [1965, 2026], ['reggae classics', 'reggae hits', 'best reggae songs', 'roots reggae', 'dancehall classics', 'ska classics'],
+    ['reggae', 'roots reggae', 'dancehall', 'ska']),
+
+  // ---- Hungarian (searches in Hungarian; "magyar" in a playlist title is enough for the umbrella) ----
+  'hungarian': G('Magyar', [1960, 2026], ['magyar slágerek', 'magyar klasszikusok', 'magyar zene', 'magyar hits', 'retro magyar', 'legjobb magyar dalok'],
+    ['magyar', 'hungarian'], { decades: true, decadeQuery: (d) => `${huDecade(d)} évek magyar slágerei` }),
+  'hu-pop': G('Magyar pop', [1960, 2026], ['magyar pop', 'magyar pop slágerek', 'magyar popzene', 'magyar pop klasszikusok', 'magyar pop hits'],
+    ['magyar pop', 'hungarian pop'], { parent: 'hungarian' }),
+  'hu-rock': G('Magyar rock', [1960, 2026], ['magyar rock', 'magyar rock klasszikusok', 'magyar rockzene', 'magyar rock slágerek', 'magyar metal'],
+    ['magyar rock', 'hungarian rock', 'magyar metal'], { parent: 'hungarian' }),
 };
 
-// How many candidate songs the full run looks up per genre (it keeps only songs found in 2+ playlists, so a genre
-// may end up with fewer). The first full run (2026-12-15) covers these five genres.
-export const FULL_RUN = { 'nu-metal': 400, christmas: 500, 'hip-hop': 900, electronic: 900, pop: 1400 };
+const HU_SUFFIX = { 60: 'as', 70: 'es', 80: 'as', 90: 'es', 2000: 'es', 2010: 'es', 2020: 'as' };
+const huDecade = (d) => { const k = d < 2000 ? d % 100 : d; return `${k}-${HU_SUFFIX[k] ?? 'as'}`; };
+
+/** Subgenres of a genre. */
+export const childrenOf = (id) => Object.keys(GENRES).filter((k) => GENRES[k].parent === id);
+
+// How many candidate songs a collect looks up per genre (it keeps only songs found in 2+ playlists, so a genre
+// may end up with fewer). "full" = every genre in this list.
+export const FULL_RUN = {
+  'nu-metal': 400, christmas: 500, 'hip-hop': 900, electronic: 900, pop: 1400,
+  house: 350, 'bass-music': 300, edm: 300, 'drum-and-bass': 300, 'techno-trance': 300, 'dance-classics': 350,
+  rock: 900, 'classic-rock': 350, 'hard-rock': 300, 'alt-rock': 350, 'indie-rock': 350, punk: 300,
+  metal: 400, 'heavy-metal': 300, metalcore: 250,
+  rnb: 600, soul: 300, 'rnb-classic': 300, 'rnb-modern': 250,
+  latin: 500, reggaeton: 300, 'latin-pop': 250,
+  'disco-funk': 400, country: 500, reggae: 300,
+  hungarian: 500, 'hu-pop': 300, 'hu-rock': 300,
+};
 export const DEFAULT_CANDIDATES = 600;
 
 const decName = (d) => (d < 2000 ? String(d).slice(2) : String(d)) + 's';
@@ -71,7 +128,7 @@ export function decadesOf(g) {
 export function queryPlan(g) {
   const base = g.queries.map((q) => ({ q, decade: null }));
   if (!g.decades) return base;
-  const dec = decadesOf(g).map((d) => ({ q: `${decName(d)} ${g.decadeWord ?? g.label.toLowerCase()} hits`, decade: d }));
+  const dec = decadesOf(g).map((d) => ({ q: g.decadeQuery ? g.decadeQuery(d) : `${decName(d)} ${g.decadeWord ?? g.label.toLowerCase()} hits`, decade: d }));
   const out = [];
   for (let i = 0; i < Math.max(base.length, dec.length); i++) { if (dec[i]) out.push(dec[i]); if (base[i]) out.push(base[i]); }
   return out;

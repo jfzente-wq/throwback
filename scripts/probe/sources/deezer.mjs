@@ -75,8 +75,11 @@ export function genreMatcher(genreKey) {
     if (core) phrases.add(core);
   }
   const res = [...phrases].map((p) => new RegExp(`(^| )${p.replace(/ /g, ' ?')}( |$)`));
+  // a junk word that is the genre itself ("reggae" for Reggae) is not junk
+  const own = new Set([...phrases].join(' ').split(' '));
+  const junk = (title) => [...String(title).matchAll(new RegExp(JUNK.source, 'gi'))].some((m) => !own.has(normWords(m[0])));
   const fn = (title) => {
-    if (!title || JUNK.test(title) || UNWANTED.test(title)) return false;
+    if (!title || junk(title) || UNWANTED.test(title)) return false;
     const t = normWords(title);
     return res.some((re) => re.test(t));
   };

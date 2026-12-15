@@ -3,6 +3,7 @@
 // matched by ISRC first, else search + ARTIST CHECK (the old builder skipped the artist check -> wrong songs).
 import { normKey, UNWANTED } from '../common.mjs';
 import { queryPlan, balanced } from '../genres.mjs';
+import { genreMatcher } from './deezer.mjs';
 
 export const name = 'tidal';
 export const needs = ['TIDAL_CLIENT_SECRET'];
@@ -55,13 +56,15 @@ const titleOk = (song, t) => normKey('x', song.title).split('|')[1] === normKey(
 export async function collect(genre, ctx) {
   const tracks = [];
   const plan = queryPlan(ctx.genre);
+  const matches = genreMatcher(genre);
   const perQuery = [];
   for (const { q, decade } of plan) {
     const s = await get(ctx, '/searchResults', { 'filter[query]': q, include: 'playlists' });
     const list = [];
     for (const p of (s?.included ?? []).filter((x) => x.type === 'playlists')) {
       const title = p.attributes?.name || p.attributes?.title || '';
-      if (UNWANTED.test(title)) continue;
+      // same title check as Deezer / YouTube (missing until 2026-12-15: "2020 Hip-Hop Hits" fed electronic)
+      if (!matches(title)) continue;
       list.push({ id: p.id, title, url: p.attributes?.externalLinks?.[0]?.href ?? null, owner: p.attributes?.playlistType ?? null, trackCount: p.attributes?.numberOfItems ?? null, decade });
     }
     perQuery.push(list);

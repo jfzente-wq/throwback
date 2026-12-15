@@ -23,7 +23,8 @@ export const needs = ['YOUTUBE_API_KEY'];
 
 const API = 'https://www.googleapis.com/youtube/v3';
 const GAP_MS = 200;
-const MAX_SEARCH_CALLS = 10;   // search.list has its own 100/day bucket: 5 genres x 10 = 50
+// search.list costs 100 of the 10,000 daily units: run.mjs sets PROBE_YT_SEARCHES so a many-genre collect fits
+const MAX_SEARCH_CALLS = Math.max(1, +(process.env.PROBE_YT_SEARCHES || 10));
 const MAX_PLAYLISTS = 15;
 const MAX_PAGES = 4;
 

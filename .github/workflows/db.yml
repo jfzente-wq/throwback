@@ -31,7 +31,8 @@ permissions:
   actions: write
 
 concurrency:
-  group: db-${{ inputs.step }}
+  # one run per step and share: several enrich shares (own IPs, own MusicBrainz limit) and collect batches run side by side
+  group: db-${{ inputs.step }}-${{ inputs.part }}-${{ inputs.genres }}
   cancel-in-progress: false
 
 jobs:
@@ -59,12 +60,13 @@ jobs:
           TIDAL_CLIENT_SECRET: ${{ secrets.TIDAL_CLIENT_SECRET }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           PROBE_WIDE: '1'
+          PROBE_YT_SEARCHES: '3'   # 100 searches/day across every genre of a big collect
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           case "${{ inputs.step }}" in
             collect) node scripts/db/run.mjs collect "${{ inputs.genres }}" --commit ;;
-            enrich)  node scripts/db/run.mjs enrich --worker gh --part "${{ inputs.part }}" --hours "${{ inputs.hours }}" --commit ;;
+            enrich)  node scripts/db/run.mjs enrich --worker "gh-$(echo '${{ inputs.part }}' | tr / -)" --part "${{ inputs.part }}" --hours "${{ inputs.hours }}" --commit ;;
             tidal)   node scripts/db/run.mjs enrich --worker tidal --part "${{ inputs.part }}" --hours "${{ inputs.hours }}" --commit ;;
             build)   node scripts/db/run.mjs build --commit ;;
             *) echo "unknown step ${{ inputs.step }}"; exit 1 ;;
