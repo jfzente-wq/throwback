@@ -5,9 +5,20 @@ import { initTidal, startLogin, handleRedirect, pastedToQuery, isLoggedIn, loadU
 // Songs come from the verified database (data/songs_v1.json for global, or data/<category>.json).
 // Fallback stand-in list only for playing without TIDAL (generated tunes).
 const SONGS=[["Elvis Presley","Jailhouse Rock",1957],["Ben E. King","Stand by Me",1961],["The Beatles","Hey Jude",1968],["Omega","Gyöngyhajú lány",1969],["Don McLean","American Pie",1971],["Queen","Bohemian Rhapsody",1975],["ABBA","Dancing Queen",1976],["Fleetwood Mac","Dreams",1977],["Bee Gees","Stayin' Alive",1977],["Gloria Gaynor","I Will Survive",1978],["Survivor","Eye of the Tiger",1982],["Toto","Africa",1982],["Cyndi Lauper","Girls Just Want to Have Fun",1983],["Prince","Purple Rain",1984],["Kate Bush","Running Up That Hill",1985],["Bon Jovi","Livin' on a Prayer",1986],["Madonna","Like a Prayer",1989],["Nirvana","Smells Like Teen Spirit",1991],["Whitney Houston","I Will Always Love You",1992],["Oasis","Wonderwall",1995],["Spice Girls","Wannabe",1996],["Britney Spears","...Baby One More Time",1998],["Eminem","Lose Yourself",2002],["Beyoncé","Crazy in Love",2003],["Rihanna","Umbrella",2007],["Adele","Rolling in the Deep",2010],["Daft Punk","Get Lucky",2013],["Pharrell Williams","Happy",2013],["Avicii","Wake Me Up",2013],["The Weeknd","Blinding Lights",2019]];
-const MAX_PER_YEAR=2;
-// Rule: one game's deck (starting cards included) holds at most MAX_PER_YEAR songs per year.
-const capYears=list=>{const n={};return list.filter(s=>(n[s.y]=(n[s.y]||0)+1)<=MAX_PER_YEAR)};
+const MAX_PER_YEAR=2,MAX_PER_ARTIST=12,MAX_ARTIST_PER_DECK=3;
+const artistKey=s=>String(s.a||'').trim().toLowerCase();
+const capCount=(list,key,max)=>{const n={};return list.filter(s=>(n[key(s)]=(n[key(s)]||0)+1)<=max)};
+const capPoolArtists=list=>{
+  if(!list.some(s=>typeof s.sc==='number'))return list.map(s=>({...s}));
+  const by=new Map();
+  for(const s of list){const k=artistKey(s);if(!by.has(k))by.set(k,[]);by.get(k).push({...s})}
+  const out=[];
+  for(const g of by.values()){if(g.length>MAX_PER_ARTIST)g.sort((a,b)=>(b.sc??-1)-(a.sc??-1));out.push(...g.slice(0,MAX_PER_ARTIST))}
+  return out;
+};
+
+// Rule: one game's deck holds at most MAX_PER_YEAR songs per year and MAX_ARTIST_PER_DECK per artist (from top MAX_PER_ARTIST per artist in genre pools).
+const buildDeck=pool=>shuffle(capCount(capCount(shuffle(capPoolArtists(pool)),s=>s.y,MAX_PER_YEAR),artistKey,MAX_ARTIST_PER_DECK));
 let tidalSongs=[],resolving=false,startSec=-1,kind=null,dbInfo='';
 const BANDS={easy:['easy'],normal:['easy','normal'],hard:['easy','normal','hard']};
 // songs a new deck may use: difficulty band and the chosen year range
@@ -322,7 +333,7 @@ function start(keep){
   target=+$('#tg').value;clip=+$('#cl').value;startSec=+$('#ss').value;dev=$('#dev').checked;
   $('#peek').hidden=!dev;$('#obsc').hidden=!dev;$('#peekbox').hidden=true;
   const pool=mine.length>=6?mine:user?pickable():SONGS.map(([a,t,y],i)=>({a,t,y,seed:i+1}));
-  deck=capYears(shuffle(pool.map(s=>({...s}))));
+  deck=buildDeck(pool);
   info('Deck built',{source:mine.length>=6?'MP3':user?`TIDAL ${$('#cat').value} ${$('#diff').value}`:'stand-in tunes',cards:deck.length,from:pool.length,maxPerYear:MAX_PER_YEAR});
   bin=[];tokens=[];active=null;hover=null;steal=null;
   teams=[0,1].map(i=>({name:$('#n'+i).value.trim()||'Team '+(i+1),cards:[]}));
@@ -528,7 +539,7 @@ async function findSongs(){
       return bl.some(b=>(tid&&(b.tid===tid||b.tidalId===tid))||(s.wiki&&b.wiki===s.wiki)||(b.a===a&&b.t===t));
     };
     tidalSongs=rawList
-      .map(s=>({...s,tid:s.tidalId||s.tid,a:s.artist||s.a,t:s.title||s.t,y:s.year||s.y}))
+      .map(s=>({...s,tid:s.tidalId||s.tid,a:s.artist||s.a,t:s.title||s.t,y:s.year||s.y,sc:s.score}))
       .filter(s=>s.tid&&!blocked(s))
       .map((s,i)=>({...s,seed:i+1}));
     fillYears(tidalSongs);
