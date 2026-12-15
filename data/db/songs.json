@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-15T14:01:38.752Z",
+ "generatedAt": "2026-12-15T21:06:11.865Z",
  "genres": {
   "alt-rock": {
    "label": "Grunge & Alternative",
@@ -452,9 +452,9 @@
     1960,
     2026
    ],
-   "songs": 133,
+   "songs": 143,
    "span": [
-    1992,
+    1979,
     2026
    ],
    "parent": "hungarian",
@@ -466,7 +466,7 @@
     1960,
     2026
    ],
-   "songs": 373,
+   "songs": 415,
    "span": [
     1969,
     2026
@@ -483,7 +483,7 @@
     1960,
     2026
    ],
-   "songs": 161,
+   "songs": 170,
    "span": [
     1969,
     2025
@@ -7402,6 +7402,27 @@
    }
   },
   {
+   "id": "HUA253758501",
+   "artist": "Omega",
+   "title": "Petróleum lámpa",
+   "year": 1969,
+   "yearNote": null,
+   "isrc": "HUA253758501",
+   "tidalId": "283332199",
+   "durationSec": 195,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.426,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1969,
+    "publication": 1969
+   }
+  },
+  {
    "id": "USAT20000319",
    "artist": "Otis Redding",
    "title": "Love Man",
@@ -12614,6 +12635,27 @@
    }
   },
   {
+   "id": "HUC301500498",
+   "artist": "Szécsi Pál",
+   "title": "Egy Szál Harangvirág",
+   "year": 1973,
+   "yearNote": null,
+   "isrc": "HUC301500498",
+   "tidalId": "277316380",
+   "durationSec": 129,
+   "clipStartSec": 39,
+   "genres": {
+    "hungarian": {
+     "score": 0.334,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1973,
+    "publication": 1973
+   }
+  },
+  {
    "id": "USAR17400171",
    "artist": "Terry Jacks",
    "title": "Seasons in the Sun",
@@ -14628,6 +14670,48 @@
     "first-release": 1975,
     "publication": 1975,
     "infobox": 1975
+   }
+  },
+  {
+   "id": "HUA253753109",
+   "artist": "Locomotiv GT",
+   "title": "Egy elfelejtett szó",
+   "year": 1975,
+   "yearNote": null,
+   "isrc": "HUA253753109",
+   "tidalId": "283278730",
+   "durationSec": 246,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.565,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1975,
+    "publication": 1975
+   }
+  },
+  {
+   "id": "HUA253753106",
+   "artist": "Locomotiv GT",
+   "title": "Neked írom a dalt",
+   "year": 1975,
+   "yearNote": null,
+   "isrc": "HUA253753106",
+   "tidalId": "283278723",
+   "durationSec": 321,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.31,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1975,
+    "publication": 1975
    }
   },
   {
@@ -18422,6 +18506,31 @@
    }
   },
   {
+   "id": "HUMAG9500202",
+   "artist": "Piramis",
+   "title": "Ha volna két életem",
+   "year": 1977,
+   "yearNote": null,
+   "isrc": "HUMAG9500202",
+   "tidalId": "300255154",
+   "durationSec": 339,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.624,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.644,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1977,
+    "publication": 1977
+   }
+  },
+  {
    "id": "GBUM71029619",
    "artist": "Queen",
    "title": "We Are The Champions",
@@ -19102,6 +19211,27 @@
    "yearSources": {
     "first-release": 1977,
     "infobox": 1978
+   }
+  },
+  {
+   "id": "HUUM70800013",
+   "artist": "Zorán",
+   "title": "APÁM HITTE",
+   "year": 1977,
+   "yearNote": null,
+   "isrc": "HUUM70800013",
+   "tidalId": "7602212",
+   "durationSec": 364,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.513,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1977,
+    "publication": 1977
    }
   },
   {
@@ -20428,6 +20558,31 @@
    },
    "yearSources": {
     "first-release": 1978
+   }
+  },
+  {
+   "id": "HUMAG9700414",
+   "artist": "Piramis",
+   "title": "Ajándék",
+   "year": 1978,
+   "yearNote": null,
+   "isrc": "HUMAG9700414",
+   "tidalId": "300606580",
+   "durationSec": 171,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.402,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.409,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1978,
+    "publication": 1978
    }
   },
   {
@@ -22447,6 +22602,73 @@
    }
   },
   {
+   "id": "HUMAG2009249",
+   "artist": "Neoton",
+   "title": "Santa Maria",
+   "year": 1979,
+   "yearNote": null,
+   "isrc": "HUMAG2009249",
+   "tidalId": "300607434",
+   "durationSec": 204,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.391,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1979,
+    "publication": 1979
+   }
+  },
+  {
+   "id": "HUMAG2009255",
+   "artist": "Neoton",
+   "title": "Ha szombat este tancol",
+   "year": 1979,
+   "yearNote": null,
+   "isrc": "HUMAG2009255",
+   "tidalId": "300607441",
+   "durationSec": 209,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.078,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1979,
+    "publication": 1979
+   }
+  },
+  {
+   "id": "HUMAG9800166",
+   "artist": "Neoton Familia",
+   "title": "Santa Maria",
+   "year": 1979,
+   "yearNote": null,
+   "isrc": "HUMAG9800166",
+   "tidalId": "299951813",
+   "durationSec": 295,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.602,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.76,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1979,
+    "publication": 1979
+   }
+  },
+  {
    "id": "FR58F7900100",
    "artist": "Ottawan",
    "title": "D.I.S.C.O.",
@@ -24190,6 +24412,31 @@
    }
   },
   {
+   "id": "HUMAG9500390",
+   "artist": "Edda Mûvek",
+   "title": "Elhagyom a várost",
+   "year": 1980,
+   "yearNote": null,
+   "isrc": "HUMAG9500390",
+   "tidalId": "300607025",
+   "durationSec": 364,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.667,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.586,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1980,
+    "publication": 1980
+   }
+  },
+  {
    "id": "USWB10902424",
    "artist": "George Benson",
    "title": "Give Me the Night",
@@ -24261,6 +24508,27 @@
     "first-release": 1980,
     "publication": 1981,
     "infobox": 1981
+   }
+  },
+  {
+   "id": "HUA251764509",
+   "artist": "Hungaria",
+   "title": "Csókkirály",
+   "year": 1980,
+   "yearNote": null,
+   "isrc": "HUA251764509",
+   "tidalId": "283256115",
+   "durationSec": 209,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.486,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1980,
+    "publication": 1980
    }
   },
   {
@@ -24629,8 +24897,8 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.45,
-     "band": "easy"
+     "score": 0.449,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -25974,6 +26242,27 @@
    }
   },
   {
+   "id": "HUA251766401",
+   "artist": "Edda Mûvek",
+   "title": "Kölyköd voltam",
+   "year": 1981,
+   "yearNote": null,
+   "isrc": "HUA251766401",
+   "tidalId": "283247765",
+   "durationSec": 271,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.517,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1981,
+    "publication": 1981
+   }
+  },
+  {
    "id": "USRC18108191",
    "artist": "Evelyn \"Champagne\" King",
    "title": "I'm In Love",
@@ -26301,6 +26590,31 @@
    }
   },
   {
+   "id": "HUA253773202",
+   "artist": "Karthago",
+   "title": "Apáink útján",
+   "year": 1981,
+   "yearNote": null,
+   "isrc": "HUA253773202",
+   "tidalId": "283287630",
+   "durationSec": 320,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.479,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.441,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1981,
+    "publication": 1981
+   }
+  },
+  {
    "id": "USDJ20110815",
    "artist": "Kool & The Gang",
    "title": "Get Down On It",
@@ -26463,6 +26777,27 @@
     "rock": {
      "score": 0.138,
      "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1981,
+    "publication": 1981
+   }
+  },
+  {
+   "id": "HUMAG9800170",
+   "artist": "Neoton Familia",
+   "title": "Kétszázhúsz felett",
+   "year": 1981,
+   "yearNote": null,
+   "isrc": "HUMAG9800170",
+   "tidalId": "299951819",
+   "durationSec": 310,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.803,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29696,6 +30031,27 @@
    }
   },
   {
+   "id": "FR6V80229545",
+   "artist": "Dolly Roll",
+   "title": "Arrivederci amore",
+   "year": 1983,
+   "yearNote": null,
+   "isrc": "FR6V80229545",
+   "tidalId": "14967305",
+   "durationSec": 181,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.46,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1983,
+    "publication": 1983
+   }
+  },
+  {
    "id": "GBALX8300190",
    "artist": "Elton John",
    "title": "I'm Still Standing",
@@ -30727,6 +31083,48 @@
     "first-release": 1983,
     "publication": 1983,
     "infobox": 1983
+   }
+  },
+  {
+   "id": "HUMAG2006313",
+   "artist": "R Go",
+   "title": "Bombazo",
+   "year": 1983,
+   "yearNote": null,
+   "isrc": "HUMAG2006313",
+   "tidalId": "300593002",
+   "durationSec": 262,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.243,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1983,
+    "publication": 1983
+   }
+  },
+  {
+   "id": "HUA251778901",
+   "artist": "R!GO",
+   "title": "Ergo: létezem",
+   "year": 1983,
+   "yearNote": null,
+   "isrc": "HUA251778901",
+   "tidalId": "315931751",
+   "durationSec": 247,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.477,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1983,
+    "publication": 1983
    }
   },
   {
@@ -32333,6 +32731,31 @@
     "first-release": 1984,
     "publication": 1984,
     "infobox": 1984
+   }
+  },
+  {
+   "id": "HUAC61300593",
+   "artist": "Kft",
+   "title": "Afrika",
+   "year": 1984,
+   "yearNote": null,
+   "isrc": "HUAC61300593",
+   "tidalId": "24606466",
+   "durationSec": 415,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.415,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.625,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1984,
+    "publication": 1984
    }
   },
   {
@@ -34629,6 +35052,27 @@
    }
   },
   {
+   "id": "HUMAG9800169",
+   "artist": "Neoton Familia",
+   "title": "Nyár van",
+   "year": 1985,
+   "yearNote": null,
+   "isrc": "HUMAG9800169",
+   "tidalId": "299951818",
+   "durationSec": 251,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.755,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1985,
+    "publication": 1985
+   }
+  },
+  {
    "id": "USSM11501492",
    "artist": "Possessed",
    "title": "The Exorcist",
@@ -34672,6 +35116,27 @@
     "first-release": 1985,
     "publication": 1985,
     "infobox": 1985
+   }
+  },
+  {
+   "id": "HUMAG2006318",
+   "artist": "R Go",
+   "title": "Ballag a katona",
+   "year": 1985,
+   "yearNote": null,
+   "isrc": "HUMAG2006318",
+   "tidalId": "300593007",
+   "durationSec": 184,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.653,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1985,
+    "publication": 1985
    }
   },
   {
@@ -34884,7 +35349,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.217,
+     "score": 0.228,
      "band": "hard"
     }
    },
@@ -36015,6 +36480,102 @@
    }
   },
   {
+   "id": "HUMAG9200064",
+   "artist": "Edda",
+   "title": "Éjjel érkezem",
+   "year": 1986,
+   "yearNote": null,
+   "isrc": "HUMAG9200064",
+   "tidalId": "285643036",
+   "durationSec": 373,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.558,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.434,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1986,
+    "publication": 1986
+   }
+  },
+  {
+   "id": "HUMAG9200075",
+   "artist": "Edda",
+   "title": "Gyere õrült",
+   "year": 1986,
+   "yearNote": null,
+   "isrc": "HUMAG9200075",
+   "tidalId": "285643047",
+   "durationSec": 221,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.575,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1986,
+    "publication": 1986
+   }
+  },
+  {
+   "id": "HUA253703101",
+   "artist": "Edda Mûvek",
+   "title": "Gyere õrült",
+   "year": 1986,
+   "yearNote": null,
+   "isrc": "HUA253703101",
+   "tidalId": "283273990",
+   "durationSec": 243,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.324,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.589,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1986,
+    "publication": 1986
+   }
+  },
+  {
+   "id": "HUA253787809",
+   "artist": "Első Emelet",
+   "title": "Állj, Vagy Lövök!",
+   "year": 1986,
+   "yearNote": null,
+   "isrc": "HUA253787809",
+   "tidalId": "339274759",
+   "durationSec": 202,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.303,
+     "band": "hard"
+    },
+    "hungarian": {
+     "score": 0.502,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1986,
+    "publication": 1986
+   }
+  },
+  {
    "id": "USSM18600196",
    "artist": "Europe",
    "title": "The Final Countdown",
@@ -36446,6 +37007,31 @@
    }
   },
   {
+   "id": "HUA251799607",
+   "artist": "Kft",
+   "title": "Balatoni nyár",
+   "year": 1986,
+   "yearNote": null,
+   "isrc": "HUA251799607",
+   "tidalId": "296843797",
+   "durationSec": 280,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.581,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.504,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1986,
+    "publication": 1986
+   }
+  },
+  {
    "id": "GBUM71304908",
    "artist": "Kim Wilde",
    "title": "You Keep Me Hangin On",
@@ -36721,6 +37307,27 @@
    }
   },
   {
+   "id": "HUMAG9800180",
+   "artist": "Neoton Familia",
+   "title": "Yo-yo",
+   "year": 1986,
+   "yearNote": null,
+   "isrc": "HUMAG9800180",
+   "tidalId": "299951832",
+   "durationSec": 248,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.283,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1986,
+    "publication": 1986
+   }
+  },
+  {
    "id": "USUMG9900621",
    "artist": "Oran \"Juice\" Jones",
    "title": "The Rain",
@@ -36907,6 +37514,31 @@
     "first-release": 1986,
     "publication": 1987,
     "infobox": 1987
+   }
+  },
+  {
+   "id": "HUA630600091",
+   "artist": "Pokolgép",
+   "title": "A jel",
+   "year": 1986,
+   "yearNote": null,
+   "isrc": "HUA630600091",
+   "tidalId": "21229310",
+   "durationSec": 210,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.578,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.536,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1986,
+    "publication": 1986
    }
   },
   {
@@ -37479,6 +38111,48 @@
    }
   },
   {
+   "id": "HUA320900597",
+   "artist": "Bikini",
+   "title": "Adj helyet",
+   "year": 1987,
+   "yearNote": null,
+   "isrc": "HUA320900597",
+   "tidalId": "15359092",
+   "durationSec": 223,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.773,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1987,
+    "publication": 1987
+   }
+  },
+  {
+   "id": "HUA253791408",
+   "artist": "Bikini",
+   "title": "Fagyi",
+   "year": 1987,
+   "yearNote": null,
+   "isrc": "HUA253791408",
+   "tidalId": "283292521",
+   "durationSec": 180,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.5,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1987,
+    "publication": 1987
+   }
+  },
+  {
    "id": "USRC10300895",
    "artist": "Bill Medley",
    "title": "(I've Had) The Time Of My Life",
@@ -37799,6 +38473,27 @@
    }
   },
   {
+   "id": "FR6V80229550",
+   "artist": "Dolly Roll",
+   "title": "Elpattant egy húr",
+   "year": 1987,
+   "yearNote": null,
+   "isrc": "FR6V80229550",
+   "tidalId": "14967310",
+   "durationSec": 228,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.317,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1987,
+    "publication": 1987
+   }
+  },
+  {
    "id": "USPO18700101",
    "artist": "Eazy-E",
    "title": "Boyz-N-The-Hood",
@@ -37818,6 +38513,31 @@
     "first-release": 1987,
     "publication": 1987,
     "infobox": 1987
+   }
+  },
+  {
+   "id": "HUA253787811",
+   "artist": "Első Emelet",
+   "title": "Csakazértis Szerelem",
+   "year": 1987,
+   "yearNote": null,
+   "isrc": "HUA253787811",
+   "tidalId": "315931750",
+   "durationSec": 221,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.384,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.582,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1987,
+    "publication": 1987
    }
   },
   {
@@ -38854,6 +39574,27 @@
    }
   },
   {
+   "id": "HUA253720417",
+   "artist": "Napoleon Boulevard",
+   "title": "Júlia nem akar a földön járni",
+   "year": 1987,
+   "yearNote": "album before single",
+   "isrc": "HUA253720417",
+   "tidalId": "283332451",
+   "durationSec": 211,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.718,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1987,
+    "publication": 1988
+   }
+  },
+  {
    "id": "USWB10101477",
    "artist": "Nitty Gritty Dirt Band",
    "title": "Fishin' in the Dark",
@@ -39522,6 +40263,27 @@
    }
   },
   {
+   "id": "HUMAG9800514",
+   "artist": "Zoltán Erika",
+   "title": "Szerelemre születtem",
+   "year": 1987,
+   "yearNote": null,
+   "isrc": "HUMAG9800514",
+   "tidalId": "299951844",
+   "durationSec": 315,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.467,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1987,
+    "publication": 1987
+   }
+  },
+  {
    "id": "GBGWW0400001",
    "artist": "A Guy Called Gerald",
    "title": "Voodoo Ray",
@@ -39695,6 +40457,27 @@
     "first-release": 1988,
     "publication": 1988,
     "infobox": 1988
+   }
+  },
+  {
+   "id": "HUA320900592",
+   "artist": "Bikini",
+   "title": "Legyek jó",
+   "year": 1988,
+   "yearNote": null,
+   "isrc": "HUA320900592",
+   "tidalId": "15359087",
+   "durationSec": 191,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.472,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1988,
+    "publication": 1988
    }
   },
   {
@@ -41199,12 +41982,37 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.434,
-     "band": "normal"
+     "score": 0.437,
+     "band": "hard"
     },
     "hungarian": {
-     "score": 0.399,
-     "band": "normal"
+     "score": 0.409,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1988,
+    "publication": 1988
+   }
+  },
+  {
+   "id": "HUA253718903",
+   "artist": "Ossian",
+   "title": "A Sátán Képében",
+   "year": 1988,
+   "yearNote": null,
+   "isrc": "HUA253718903",
+   "tidalId": "283331951",
+   "durationSec": 229,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.327,
+     "band": "hard"
+    },
+    "hungarian": {
+     "score": 0.344,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -42241,6 +43049,31 @@
    }
   },
   {
+   "id": "HUMAG9900253",
+   "artist": "Zoltán Erika",
+   "title": "Casanova",
+   "year": 1988,
+   "yearNote": null,
+   "isrc": "HUMAG9900253",
+   "tidalId": "304865309",
+   "durationSec": 292,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.382,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.569,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1988,
+    "publication": 1988
+   }
+  },
+  {
    "id": "USDJ20010123",
    "artist": "3rd Bass",
    "title": "Brooklyn-Queens",
@@ -42457,7 +43290,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.809,
+     "score": 0.828,
      "band": "easy"
     }
    },
@@ -42647,6 +43480,56 @@
    }
   },
   {
+   "id": "HUB519600011",
+   "artist": "Demjén Ferenc",
+   "title": "Szabadság vándorai",
+   "year": 1989,
+   "yearNote": null,
+   "isrc": "HUB519600011",
+   "tidalId": "24097796",
+   "durationSec": 197,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.697,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.854,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1989,
+    "publication": 1989
+   }
+  },
+  {
+   "id": "HUB519600012",
+   "artist": "Demjén Ferenc",
+   "title": "Szerelemvonat",
+   "year": 1989,
+   "yearNote": null,
+   "isrc": "HUB519600012",
+   "tidalId": "24097797",
+   "durationSec": 255,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.63,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.85,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1989,
+    "publication": 1989
+   }
+  },
+  {
    "id": "GBAJH0602195",
    "artist": "Depeche Mode",
    "title": "Personal Jesus",
@@ -42692,6 +43575,31 @@
     "first-release": 1989,
     "publication": 1990,
     "infobox": 1990
+   }
+  },
+  {
+   "id": "FR6V80229531",
+   "artist": "Dolly Roll",
+   "title": "Ábrándos szép napok",
+   "year": 1989,
+   "yearNote": null,
+   "isrc": "FR6V80229531",
+   "tidalId": "14967291",
+   "durationSec": 249,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.197,
+     "band": "hard"
+    },
+    "hungarian": {
+     "score": 0.418,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1989,
+    "publication": 1989
    }
   },
   {
@@ -43570,6 +44478,31 @@
    }
   },
   {
+   "id": "HUA630600087",
+   "artist": "Pokolgép",
+   "title": "A háború gyermeke",
+   "year": 1989,
+   "yearNote": null,
+   "isrc": "HUA630600087",
+   "tidalId": "21229306",
+   "durationSec": 318,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.472,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.433,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1989,
+    "publication": 1989
+   }
+  },
+  {
    "id": "HUA253719801",
    "artist": "Pokolgép",
    "title": "Gép-induló",
@@ -43582,15 +44515,40 @@
    "genres": {
     "hu-rock": {
      "score": 0.468,
-     "band": "easy"
+     "band": "normal"
     },
     "hungarian": {
-     "score": 0.419,
-     "band": "normal"
+     "score": 0.425,
+     "band": "hard"
     }
    },
    "yearSources": {
     "first-release": 1989
+   }
+  },
+  {
+   "id": "HUA630200081",
+   "artist": "Pokolgép",
+   "title": "Itt és most",
+   "year": 1989,
+   "yearNote": null,
+   "isrc": "HUA630200081",
+   "tidalId": "21226016",
+   "durationSec": 319,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.457,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.444,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1989,
+    "publication": 1989
    }
   },
   {
@@ -52299,11 +53257,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.447,
+     "score": 0.445,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.556,
+     "score": 0.543,
      "band": "normal"
     }
    },
@@ -52323,11 +53281,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.407,
+     "score": 0.403,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.606,
+     "score": 0.597,
      "band": "easy"
     }
    },
@@ -52347,11 +53305,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.413,
+     "score": 0.407,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.651,
+     "score": 0.654,
      "band": "easy"
     }
    },
@@ -52829,11 +53787,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.699,
+     "score": 0.702,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.61,
+     "score": 0.622,
      "band": "easy"
     }
    },
@@ -52854,11 +53812,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.47,
+     "score": 0.469,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.446,
+     "score": 0.447,
      "band": "normal"
     }
    },
@@ -52878,11 +53836,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.483,
+     "score": 0.482,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.435,
+     "score": 0.438,
      "band": "normal"
     }
    },
@@ -52906,7 +53864,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.429,
+     "score": 0.431,
      "band": "normal"
     }
    },
@@ -54457,11 +55415,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.342,
+     "score": 0.336,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.298,
+     "score": 0.29,
      "band": "hard"
     }
    },
@@ -55431,11 +56389,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.307,
+     "score": 0.298,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.316,
+     "score": 0.315,
      "band": "hard"
     }
    },
@@ -57171,7 +58129,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.737,
+     "score": 0.74,
      "band": "easy"
     }
    },
@@ -57191,7 +58149,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.421,
+     "score": 0.417,
      "band": "normal"
     }
    },
@@ -59845,15 +60803,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.651,
+     "score": 0.661,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.763,
+     "score": 0.762,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.835,
+     "score": 0.85,
      "band": "easy"
     }
    },
@@ -60072,7 +61030,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.394,
+     "score": 0.389,
      "band": "hard"
     }
    },
@@ -60323,11 +61281,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.6,
+     "score": 0.602,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.498,
+     "score": 0.504,
      "band": "normal"
     }
    },
@@ -61009,11 +61967,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.424,
+     "score": 0.423,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.692,
+     "score": 0.682,
      "band": "easy"
     }
    },
@@ -61666,7 +62624,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.501,
+     "score": 0.498,
      "band": "normal"
     }
    },
@@ -61942,11 +62900,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.244,
+     "score": 0.234,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.372,
+     "score": 0.359,
      "band": "hard"
     }
    },
@@ -61966,7 +62924,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.361,
+     "score": 0.352,
      "band": "hard"
     }
    },
@@ -61986,11 +62944,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.318,
+     "score": 0.322,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.612,
+     "score": 0.618,
      "band": "easy"
     }
    },
@@ -63909,7 +64867,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.453,
+     "score": 0.441,
      "band": "normal"
     }
    },
@@ -64038,11 +64996,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.835,
+     "score": 0.837,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.722,
+     "score": 0.732,
      "band": "easy"
     }
    },
@@ -64062,11 +65020,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.667,
+     "score": 0.67,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.577,
+     "score": 0.579,
      "band": "easy"
     }
    },
@@ -64731,7 +65689,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.421,
+     "score": 0.411,
      "band": "normal"
     }
    },
@@ -68061,7 +69019,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.628,
+     "score": 0.615,
      "band": "easy"
     }
    },
@@ -68081,7 +69039,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.1,
+     "score": 0.101,
      "band": "hard"
     }
    },
@@ -68800,7 +69758,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.518,
+     "score": 0.511,
      "band": "normal"
     }
    },
@@ -70340,11 +71298,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.611,
+     "score": 0.612,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.544,
+     "score": 0.548,
      "band": "normal"
     }
    },
@@ -71222,11 +72180,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.36,
+     "score": 0.363,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.573,
+     "score": 0.568,
      "band": "easy"
     }
    },
@@ -71414,11 +72372,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.277,
+     "score": 0.276,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.44,
+     "score": 0.428,
      "band": "normal"
     }
    },
@@ -72018,11 +72976,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.275,
+     "score": 0.273,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.489,
+     "score": 0.488,
      "band": "normal"
     }
    },
@@ -73440,11 +74398,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.4,
+     "score": 0.394,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.593,
+     "score": 0.586,
      "band": "easy"
     }
    },
@@ -74064,7 +75022,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.288,
+     "score": 0.282,
      "band": "normal"
     },
     "hungarian": {
@@ -74088,7 +75046,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.282,
+     "score": 0.278,
      "band": "hard"
     }
    },
@@ -74336,11 +75294,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.241,
+     "score": 0.227,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.39,
+     "score": 0.378,
      "band": "hard"
     }
    },
@@ -74360,7 +75318,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.384,
+     "score": 0.382,
      "band": "hard"
     }
    },
@@ -74542,7 +75500,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.408,
+     "score": 0.399,
      "band": "normal"
     }
    },
@@ -77394,11 +78352,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.264,
+     "score": 0.257,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.311,
+     "score": 0.303,
      "band": "hard"
     }
    },
@@ -78340,11 +79298,11 @@
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.767,
+     "score": 0.769,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.719,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -78676,7 +79634,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.562,
+     "score": 0.565,
      "band": "normal"
     }
    },
@@ -78696,7 +79654,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.19,
+     "score": 0.196,
      "band": "hard"
     }
    },
@@ -79020,11 +79978,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.188,
+     "score": 0.187,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.471,
+     "score": 0.468,
      "band": "normal"
     }
    },
@@ -80788,7 +81746,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.671,
+     "score": 0.659,
      "band": "easy"
     }
    },
@@ -80808,7 +81766,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.55,
+     "score": 0.536,
      "band": "normal"
     }
    },
@@ -81927,11 +82885,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.35,
+     "score": 0.34,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.349,
+     "score": 0.338,
      "band": "hard"
     }
    },
@@ -82387,11 +83345,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.091,
+     "score": 0.086,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.14,
+     "score": 0.133,
      "band": "hard"
     }
    },
@@ -83174,11 +84132,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.331,
+     "score": 0.329,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.503,
+     "score": 0.489,
      "band": "normal"
     }
    },
@@ -83312,11 +84270,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.589,
+     "score": 0.592,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.679,
+     "score": 0.681,
      "band": "easy"
     }
    },
@@ -83480,7 +84438,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.278,
+     "score": 0.284,
      "band": "hard"
     }
    },
@@ -83782,11 +84740,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.229,
+     "score": 0.234,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.222,
+     "score": 0.226,
      "band": "hard"
     }
    },
@@ -86148,11 +87106,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.336,
+     "score": 0.328,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.317,
+     "score": 0.306,
      "band": "hard"
     }
    },
@@ -86172,11 +87130,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.294,
+     "score": 0.286,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.298,
+     "score": 0.291,
      "band": "hard"
     }
    },
@@ -86653,7 +87611,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.541,
+     "score": 0.533,
      "band": "normal"
     }
    },
@@ -87687,11 +88645,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.806,
+     "score": 0.811,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.722,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -87711,7 +88669,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.622,
+     "score": 0.621,
      "band": "normal"
     },
     "hungarian": {
@@ -87735,11 +88693,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.484,
+     "score": 0.48,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.421,
+     "score": 0.422,
      "band": "normal"
     }
    },
@@ -87763,7 +88721,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.452,
+     "score": 0.453,
      "band": "normal"
     }
    },
@@ -88189,7 +89147,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.384,
+     "score": 0.375,
      "band": "normal"
     }
    },
@@ -88409,7 +89367,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.587,
+     "score": 0.586,
      "band": "normal"
     }
    },
@@ -88885,11 +89843,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.566,
+     "score": 0.57,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.624,
+     "score": 0.63,
      "band": "easy"
     }
    },
@@ -89909,7 +90867,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.45,
+     "score": 0.438,
      "band": "normal"
     }
    },
@@ -91285,11 +92243,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.342,
+     "score": 0.339,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.344,
+     "score": 0.339,
      "band": "hard"
     }
    },
@@ -91406,11 +92364,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.573,
+     "score": 0.575,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.456,
+     "score": 0.461,
      "band": "normal"
     }
    },
@@ -91430,11 +92388,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.264,
+     "score": 0.256,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.305,
+     "score": 0.295,
      "band": "hard"
     }
    },
@@ -93613,7 +94571,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.451,
+     "score": 0.454,
      "band": "normal"
     },
     "hungarian": {
@@ -95032,7 +95990,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.511,
+     "score": 0.509,
      "band": "normal"
     }
    },
@@ -95280,11 +96238,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.69,
+     "score": 0.689,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.596,
+     "score": 0.602,
      "band": "easy"
     }
    },
@@ -95304,11 +96262,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.708,
+     "score": 0.713,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.609,
+     "score": 0.624,
      "band": "easy"
     }
    },
@@ -95328,11 +96286,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.403,
+     "score": 0.396,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.344,
+     "score": 0.334,
      "band": "hard"
     }
    },
@@ -96281,11 +97239,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.597,
+     "score": 0.604,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.717,
+     "score": 0.72,
      "band": "easy"
     }
    },
@@ -96331,11 +97289,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.257,
+     "score": 0.25,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.27,
+     "score": 0.264,
      "band": "hard"
     }
    },
@@ -96467,11 +97425,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.583,
+     "score": 0.58,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.472,
+     "score": 0.471,
      "band": "normal"
     }
    },
@@ -97055,15 +98013,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.642,
+     "score": 0.648,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.935,
+     "score": 0.937,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.836,
+     "score": 0.846,
      "band": "easy"
     }
    },
@@ -97083,11 +98041,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.38,
+     "score": 0.382,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.359,
+     "score": 0.361,
      "band": "normal"
     }
    },
@@ -97107,11 +98065,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.777,
+     "score": 0.783,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.685,
+     "score": 0.692,
      "band": "easy"
     }
    },
@@ -97135,7 +98093,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.391,
+     "score": 0.393,
      "band": "normal"
     }
    },
@@ -97156,11 +98114,11 @@
    "clipStartSec": 40,
    "genres": {
     "hu-rock": {
-     "score": 0.302,
+     "score": 0.3,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.308,
+     "score": 0.309,
      "band": "hard"
     }
    },
@@ -97180,11 +98138,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.397,
+     "score": 0.398,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.366,
+     "score": 0.37,
      "band": "normal"
     }
    },
@@ -98297,7 +99255,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.33,
+     "score": 0.327,
      "band": "hard"
     }
    },
@@ -98388,7 +99346,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.585,
+     "score": 0.594,
      "band": "normal"
     }
    },
@@ -98964,11 +99922,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.819,
+     "score": 0.818,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.708,
+     "score": 0.707,
      "band": "easy"
     }
    },
@@ -98988,11 +99946,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.378,
+     "score": 0.379,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.382,
+     "score": 0.385,
      "band": "normal"
     }
    },
@@ -99012,7 +99970,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.272,
+     "score": 0.269,
      "band": "hard"
     },
     "hungarian": {
@@ -100650,7 +101608,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.512,
+     "score": 0.514,
      "band": "normal"
     }
    },
@@ -100862,11 +101820,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.195,
+     "score": 0.199,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.368,
+     "score": 0.369,
      "band": "normal"
     }
    },
@@ -101410,11 +102368,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.17,
+     "score": 0.163,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.177,
+     "score": 0.167,
      "band": "hard"
     }
    },
@@ -101762,11 +102720,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.82,
+     "score": 0.824,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.702,
+     "score": 0.705,
      "band": "easy"
     }
    },
@@ -101786,11 +102744,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.303,
+     "score": 0.302,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.311,
+     "score": 0.31,
      "band": "hard"
     }
    },
@@ -101810,11 +102768,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.386,
+     "score": 0.388,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.364,
+     "score": 0.367,
      "band": "normal"
     }
    },
@@ -103661,7 +104619,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.604,
+     "score": 0.606,
      "band": "easy"
     }
    },
@@ -104925,7 +105883,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.466,
+     "score": 0.457,
      "band": "normal"
     }
    },
@@ -105148,11 +106106,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.583,
+     "score": 0.585,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.504,
+     "score": 0.517,
      "band": "normal"
     }
    },
@@ -105172,11 +106130,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.412,
+     "score": 0.414,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.377,
+     "score": 0.385,
      "band": "normal"
     }
    },
@@ -105278,7 +106236,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.712,
+     "score": 0.702,
      "band": "easy"
     }
    },
@@ -105298,7 +106256,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.292,
+     "score": 0.283,
      "band": "hard"
     }
    },
@@ -105630,11 +106588,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.112,
+     "score": 0.107,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.285,
+     "score": 0.286,
      "band": "hard"
     }
    },
@@ -105861,7 +106819,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.631,
+     "score": 0.635,
      "band": "easy"
     }
    },
@@ -106198,15 +107156,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.862,
+     "score": 0.87,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.739,
+     "score": 0.74,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.858,
+     "score": 0.856,
      "band": "easy"
     }
    },
@@ -106226,7 +107184,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.769,
+     "score": 0.78,
      "band": "easy"
     },
     "hu-rock": {
@@ -106234,7 +107192,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.735,
+     "score": 0.737,
      "band": "easy"
     }
    },
@@ -106254,11 +107212,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.335,
+     "score": 0.338,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.452,
+     "score": 0.454,
      "band": "normal"
     }
    },
@@ -106529,7 +107487,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.204,
+     "score": 0.207,
      "band": "hard"
     }
    },
@@ -108233,11 +109191,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.575,
+     "score": 0.578,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.494,
+     "score": 0.506,
      "band": "normal"
     }
    },
@@ -108407,7 +109365,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.146,
+     "score": 0.139,
      "band": "hard"
     }
    },
@@ -109116,7 +110074,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.534,
+     "score": 0.533,
      "band": "normal"
     }
    },
@@ -109261,11 +110219,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.38,
+     "score": 0.37,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.334,
+     "score": 0.323,
      "band": "hard"
     }
    },
@@ -109285,11 +110243,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.272,
+     "score": 0.269,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.244,
+     "score": 0.239,
      "band": "hard"
     }
    },
@@ -110437,11 +111395,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.439,
+     "score": 0.447,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.585,
+     "score": 0.592,
      "band": "normal"
     }
    },
@@ -110485,11 +111443,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.431,
+     "score": 0.43,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.386,
+     "score": 0.392,
      "band": "normal"
     }
    },
@@ -110776,11 +111734,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.805,
+     "score": 0.815,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.855,
+     "score": 0.857,
      "band": "easy"
     }
    },
@@ -111400,7 +112358,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.448,
+     "score": 0.452,
      "band": "normal"
     }
    },
@@ -112161,11 +113119,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.858,
+     "score": 0.862,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.735,
+     "score": 0.749,
      "band": "easy"
     }
    },
@@ -112185,11 +113143,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.809,
+     "score": 0.813,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.679,
+     "score": 0.694,
      "band": "easy"
     }
    },
@@ -112209,11 +113167,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.72,
+     "score": 0.726,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.627,
+     "score": 0.636,
      "band": "easy"
     }
    },
@@ -112233,11 +113191,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.323,
+     "score": 0.324,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.315,
+     "score": 0.317,
      "band": "hard"
     }
    },
@@ -112261,7 +113219,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.353,
+     "score": 0.356,
      "band": "hard"
     }
    },
@@ -112281,11 +113239,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.281,
+     "score": 0.286,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.298,
+     "score": 0.303,
      "band": "hard"
     }
    },
@@ -112305,11 +113263,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.381,
+     "score": 0.383,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.361,
+     "score": 0.366,
      "band": "normal"
     }
    },
@@ -112329,11 +113287,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.461,
+     "score": 0.459,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.414,
+     "score": 0.417,
      "band": "normal"
     }
    },
@@ -112357,7 +113315,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.377,
+     "score": 0.38,
      "band": "normal"
     }
    },
@@ -114671,7 +115629,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.311,
+     "score": 0.312,
      "band": "hard"
     }
    },
@@ -115406,7 +116364,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.923,
+     "score": 0.926,
      "band": "easy"
     }
    },
@@ -115740,11 +116698,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.722,
+     "score": 0.728,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.615,
+     "score": 0.632,
      "band": "easy"
     }
    },
@@ -116337,11 +117295,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.68,
+     "score": 0.683,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.77,
+     "score": 0.766,
      "band": "easy"
     }
    },
@@ -116900,11 +117858,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.839,
+     "score": 0.849,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.904,
+     "score": 0.906,
      "band": "easy"
     }
    },
@@ -116924,11 +117882,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.566,
+     "score": 0.57,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.724,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -117387,11 +118345,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.291,
+     "score": 0.289,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.393,
+     "score": 0.39,
      "band": "normal"
     }
    },
@@ -119081,11 +120039,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.324,
+     "score": 0.315,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.411,
+     "score": 0.404,
      "band": "normal"
     }
    },
@@ -119105,7 +120063,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.591,
+     "score": 0.599,
      "band": "easy"
     }
    },
@@ -119357,11 +120315,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.192,
+     "score": 0.189,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.176,
+     "score": 0.171,
      "band": "hard"
     }
    },
@@ -119381,11 +120339,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.159,
+     "score": 0.157,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.149,
+     "score": 0.146,
      "band": "hard"
     }
    },
@@ -119429,11 +120387,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.361,
+     "score": 0.364,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.32,
+     "score": 0.321,
      "band": "hard"
     }
    },
@@ -120925,11 +121883,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.636,
+     "score": 0.641,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.572,
+     "score": 0.581,
      "band": "normal"
     }
    },
@@ -122676,11 +123634,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.356,
+     "score": 0.357,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.482,
+     "score": 0.48,
      "band": "normal"
     }
    },
@@ -124314,11 +125272,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.797,
+     "score": 0.805,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.853,
+     "score": 0.851,
      "band": "easy"
     }
    },
@@ -124957,15 +125915,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.61,
+     "score": 0.609,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.661,
+     "score": 0.652,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.64,
+     "score": 0.63,
      "band": "easy"
     }
    },
@@ -126039,11 +126997,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.585,
+     "score": 0.597,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.728,
+     "score": 0.733,
      "band": "easy"
     }
    },
@@ -126235,11 +127193,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.479,
+     "score": 0.474,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.597,
+     "score": 0.587,
      "band": "easy"
     }
    },
@@ -126456,11 +127414,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.318,
+     "score": 0.319,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.397,
+     "score": 0.398,
      "band": "normal"
     }
    },
@@ -126844,11 +127802,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.078,
+     "score": 0.077,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.097,
+     "score": 0.094,
      "band": "hard"
     }
    },
@@ -127299,7 +128257,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.688,
+     "score": 0.694,
      "band": "easy"
     }
    },
@@ -127425,7 +128383,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.418,
+     "score": 0.421,
      "band": "normal"
     }
    },
@@ -129588,7 +130546,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.489,
+     "score": 0.495,
      "band": "normal"
     }
    },
@@ -129656,11 +130614,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.326,
+     "score": 0.33,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.456,
+     "score": 0.469,
      "band": "normal"
     }
    },
@@ -129768,15 +130726,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.572,
+     "score": 0.574,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.85,
+     "score": 0.853,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.767,
+     "score": 0.773,
      "band": "easy"
     }
    },
@@ -130261,11 +131219,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.394,
+     "score": 0.389,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.335,
+     "score": 0.324,
      "band": "normal"
     }
    },
@@ -130959,11 +131917,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.459,
+     "score": 0.453,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.398,
+     "score": 0.391,
      "band": "normal"
     }
    },
@@ -132665,11 +133623,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.818,
+     "score": 0.827,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.901,
+     "score": 0.902,
      "band": "easy"
     }
    },
@@ -132689,7 +133647,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.778,
+     "score": 0.779,
      "band": "easy"
     }
    },
@@ -133910,11 +134868,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.568,
+     "score": 0.57,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.719,
+     "score": 0.714,
      "band": "easy"
     }
    },
@@ -135298,11 +136256,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.38,
+     "score": 0.37,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.333,
+     "score": 0.322,
      "band": "normal"
     }
    },
@@ -135767,7 +136725,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.391,
+     "score": 0.388,
      "band": "normal"
     },
     "hungarian": {
@@ -136727,11 +137685,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.32,
+     "score": 0.326,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.417,
+     "score": 0.413,
      "band": "normal"
     }
    },
@@ -136941,11 +137899,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.492,
+     "score": 0.496,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.622,
+     "score": 0.615,
      "band": "easy"
     }
    },
@@ -136965,7 +137923,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.609,
+     "score": 0.607,
      "band": "easy"
     }
    },
@@ -137176,11 +138134,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.549,
+     "score": 0.551,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.694,
+     "score": 0.685,
      "band": "easy"
     }
    },
@@ -137826,7 +138784,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.151,
+     "score": 0.145,
      "band": "hard"
     }
    },
@@ -139443,11 +140401,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.259,
+     "score": 0.257,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.418,
+     "score": 0.413,
      "band": "normal"
     }
    },
@@ -139467,11 +140425,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.42,
+     "score": 0.417,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.5,
+     "score": 0.497,
      "band": "normal"
     }
    },
@@ -139595,12 +140553,12 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.242,
+     "score": 0.236,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.298,
-     "band": "normal"
+     "score": 0.291,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -139972,7 +140930,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.507,
+     "score": 0.512,
      "band": "easy"
     }
    },
@@ -139992,11 +140950,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.366,
+     "score": 0.364,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.319,
+     "score": 0.331,
      "band": "normal"
     }
    },
@@ -140017,11 +140975,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.413,
+     "score": 0.414,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.338,
+     "score": 0.344,
      "band": "normal"
     }
    },
@@ -140446,11 +141404,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.371,
+     "score": 0.368,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.538,
+     "score": 0.531,
      "band": "easy"
     }
    },
@@ -141095,11 +142053,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.728,
+     "score": 0.726,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.599,
+     "score": 0.603,
      "band": "easy"
     }
    },
@@ -141251,11 +142209,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.316,
+     "score": 0.313,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.501,
+     "score": 0.494,
      "band": "normal"
     }
    },
@@ -141299,7 +142257,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.631,
+     "score": 0.635,
      "band": "easy"
     }
    },
@@ -141717,11 +142675,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.172,
+     "score": 0.165,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.278,
+     "score": 0.27,
      "band": "hard"
     }
    },
@@ -142093,7 +143051,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.328,
+     "score": 0.324,
      "band": "normal"
     }
    },
@@ -142308,11 +143266,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.4,
+     "score": 0.388,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.371,
+     "score": 0.359,
      "band": "normal"
     }
    },
@@ -142332,11 +143290,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.266,
+     "score": 0.259,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.256,
+     "score": 0.248,
      "band": "hard"
     }
    },
@@ -142356,11 +143314,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.166,
+     "score": 0.163,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.161,
+     "score": 0.156,
      "band": "hard"
     }
    },
@@ -142816,11 +143774,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.283,
+     "score": 0.274,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.263,
+     "score": 0.253,
      "band": "hard"
     }
    },
@@ -142840,11 +143798,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.313,
+     "score": 0.324,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.39,
+     "score": 0.393,
      "band": "normal"
     }
    },
@@ -143327,11 +144285,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.741,
+     "score": 0.751,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.673,
+     "score": 0.677,
      "band": "easy"
     }
    },
@@ -143352,11 +144310,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.487,
+     "score": 0.486,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.638,
+     "score": 0.63,
      "band": "easy"
     }
    },
@@ -143418,7 +144376,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.631,
+     "score": 0.627,
      "band": "easy"
     },
     "hungarian": {
@@ -143577,11 +144535,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.534,
+     "score": 0.536,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.432,
+     "score": 0.437,
      "band": "normal"
     }
    },
@@ -143601,11 +144559,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.676,
+     "score": 0.68,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.798,
+     "score": 0.793,
      "band": "easy"
     }
    },
@@ -143721,11 +144679,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.676,
+     "score": 0.675,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.493,
+     "score": 0.489,
      "band": "normal"
     }
    },
@@ -143745,7 +144703,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.536,
+     "score": 0.527,
      "band": "easy"
     }
    },
@@ -143809,11 +144767,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.346,
+     "score": 0.341,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.305,
+     "score": 0.297,
      "band": "normal"
     }
    },
@@ -145223,7 +146181,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.542,
+     "score": 0.539,
      "band": "easy"
     }
    },
@@ -145243,11 +146201,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.517,
+     "score": 0.515,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.443,
+     "score": 0.44,
      "band": "normal"
     }
    },
@@ -145267,11 +146225,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.234,
+     "score": 0.229,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.22,
+     "score": 0.213,
      "band": "hard"
     }
    },
@@ -145295,7 +146253,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.128,
+     "score": 0.127,
      "band": "hard"
     }
    },
@@ -145315,11 +146273,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.175,
+     "score": 0.173,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.15,
+     "score": 0.148,
      "band": "hard"
     }
    },
@@ -145339,11 +146297,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.159,
+     "score": 0.157,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.143,
+     "score": 0.14,
      "band": "hard"
     }
    },
@@ -145783,11 +146741,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.826,
+     "score": 0.82,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.714,
+     "score": 0.704,
      "band": "easy"
     }
    },
@@ -145995,7 +146953,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.277,
+     "score": 0.274,
      "band": "hard"
     }
    },
@@ -147163,11 +148121,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.368,
+     "score": 0.363,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.439,
+     "score": 0.433,
      "band": "normal"
     }
    },
@@ -147188,7 +148146,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.399,
+     "score": 0.391,
      "band": "normal"
     }
    },
@@ -147673,11 +148631,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.161,
+     "score": 0.16,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.154,
+     "score": 0.159,
      "band": "hard"
     }
    },
@@ -147821,11 +148779,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.112,
+     "score": 0.116,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.17,
+     "score": 0.168,
      "band": "hard"
     }
    },
@@ -147845,11 +148803,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.261,
+     "score": 0.252,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.373,
+     "score": 0.367,
      "band": "normal"
     }
    },
@@ -148019,11 +148977,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.57,
+     "score": 0.572,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.548,
+     "score": 0.544,
      "band": "easy"
     }
    },
@@ -148240,11 +149198,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.458,
+     "score": 0.464,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.382,
+     "score": 0.396,
      "band": "normal"
     }
    },
@@ -148328,11 +149286,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.121,
+     "score": 0.114,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.228,
+     "score": 0.221,
      "band": "hard"
     }
    },
@@ -148470,7 +149428,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.539,
+     "score": 0.542,
      "band": "easy"
     }
    },
@@ -148490,11 +149448,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.402,
+     "score": 0.398,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.322,
+     "score": 0.316,
      "band": "normal"
     }
    },
@@ -148514,11 +149472,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.45,
+     "score": 0.448,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.364,
+     "score": 0.359,
      "band": "normal"
     }
    },
@@ -148616,11 +149574,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.553,
+     "score": 0.551,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.614,
+     "score": 0.604,
      "band": "easy"
     }
    },
@@ -149090,11 +150048,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.127,
+     "score": 0.121,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.226,
+     "score": 0.219,
      "band": "hard"
     }
    },
@@ -149114,11 +150072,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.303,
+     "score": 0.294,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.444,
+     "score": 0.436,
      "band": "normal"
     }
    },
@@ -149210,11 +150168,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.701,
+     "score": 0.699,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.794,
+     "score": 0.781,
      "band": "easy"
     }
    },
@@ -149234,11 +150192,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.134,
+     "score": 0.129,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.188,
+     "score": 0.182,
      "band": "hard"
     }
    },
@@ -149258,7 +150216,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.571,
+     "score": 0.562,
      "band": "easy"
     }
    },
@@ -149300,11 +150258,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.794,
+     "score": 0.79,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.597,
+     "score": 0.596,
      "band": "easy"
     }
    },
@@ -149589,11 +150547,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.47,
+     "score": 0.462,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.403,
+     "score": 0.39,
      "band": "normal"
     }
    },
@@ -149613,11 +150571,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.431,
+     "score": 0.419,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.399,
+     "score": 0.387,
      "band": "normal"
     }
    },
@@ -149637,11 +150595,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.445,
+     "score": 0.438,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.382,
+     "score": 0.371,
      "band": "normal"
     }
    },
@@ -149661,11 +150619,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.203,
+     "score": 0.2,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.193,
+     "score": 0.188,
      "band": "hard"
     }
    },
@@ -149947,7 +150905,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.2,
+     "score": 0.197,
      "band": "hard"
     }
    },
@@ -149967,7 +150925,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.2,
+     "score": 0.201,
      "band": "hard"
     }
    },
@@ -150692,7 +151650,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.193,
+     "score": 0.19,
      "band": "hard"
     },
     "hungarian": {
@@ -150843,11 +151801,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.636,
+     "score": 0.641,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.57,
+     "score": 0.566,
      "band": "easy"
     }
    },
@@ -150867,11 +151825,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.284,
+     "score": 0.283,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.457,
+     "score": 0.454,
      "band": "normal"
     }
    },
@@ -150891,11 +151849,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.443,
+     "score": 0.448,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.347,
+     "score": 0.356,
      "band": "normal"
     }
    },
@@ -151280,11 +152238,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.33,
+     "score": 0.332,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.282,
+     "score": 0.29,
      "band": "hard"
     }
    },
@@ -151304,11 +152262,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.709,
+     "score": 0.706,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.597,
+     "score": 0.589,
      "band": "easy"
     }
    },
@@ -151328,7 +152286,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.38,
+     "score": 0.377,
      "band": "normal"
     },
     "hungarian": {
@@ -151352,11 +152310,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.415,
+     "score": 0.416,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.327,
+     "score": 0.33,
      "band": "normal"
     }
    },
@@ -151376,11 +152334,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.414,
+     "score": 0.408,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.351,
+     "score": 0.345,
      "band": "normal"
     }
    },
@@ -151400,11 +152358,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.411,
+     "score": 0.41,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.352,
+     "score": 0.353,
      "band": "normal"
     }
    },
@@ -151424,11 +152382,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.189,
+     "score": 0.186,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.17,
+     "score": 0.167,
      "band": "hard"
     }
    },
@@ -151449,11 +152407,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.273,
+     "score": 0.274,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.22,
+     "score": 0.221,
      "band": "hard"
     }
    },
@@ -151473,11 +152431,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.37,
+     "score": 0.367,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.301,
+     "score": 0.296,
      "band": "normal"
     }
    },
@@ -151584,7 +152542,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.403,
+     "score": 0.399,
      "band": "normal"
     }
    },
@@ -151936,7 +152894,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.263,
+     "score": 0.264,
      "band": "hard"
     }
    },
@@ -152165,11 +153123,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.272,
+     "score": 0.266,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.418,
+     "score": 0.413,
      "band": "normal"
     }
    },
@@ -152393,11 +153351,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.603,
+     "score": 0.596,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.53,
+     "score": 0.521,
      "band": "easy"
     }
    },
@@ -152417,11 +153375,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.172,
+     "score": 0.166,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.177,
+     "score": 0.169,
      "band": "hard"
     }
    },
@@ -153130,15 +154088,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.524,
+     "score": 0.523,
      "band": "normal"
     },
     "hu-rock": {
-     "score": 0.737,
+     "score": 0.735,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.665,
+     "score": 0.661,
      "band": "easy"
     }
    },
@@ -153616,11 +154574,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.584,
+     "score": 0.581,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.506,
+     "score": 0.502,
      "band": "normal"
     }
    },
@@ -153640,11 +154598,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.402,
+     "score": 0.396,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.347,
+     "score": 0.343,
      "band": "normal"
     }
    },
@@ -153664,11 +154622,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.544,
+     "score": 0.537,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.489,
+     "score": 0.482,
      "band": "normal"
     }
    },
@@ -153976,8 +154934,8 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.29,
-     "band": "hard"
+     "score": 0.297,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -154192,7 +155150,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.632,
+     "score": 0.627,
      "band": "easy"
     }
    },
@@ -154646,7 +155604,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.145,
+     "score": 0.15,
      "band": "hard"
     }
    },
@@ -154738,11 +155696,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.594,
+     "score": 0.587,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.487,
+     "score": 0.475,
      "band": "normal"
     }
    },
@@ -154762,11 +155720,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.359,
+     "score": 0.348,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.31,
+     "score": 0.3,
      "band": "normal"
     }
    },
@@ -154786,11 +155744,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.275,
+     "score": 0.268,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.249,
+     "score": 0.241,
      "band": "hard"
     }
    },
@@ -154810,11 +155768,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.205,
+     "score": 0.2,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.202,
+     "score": 0.196,
      "band": "hard"
     }
    },
@@ -154834,11 +155792,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.169,
+     "score": 0.167,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.153,
+     "score": 0.151,
      "band": "hard"
     }
    },
@@ -155030,7 +155988,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.653,
+     "score": 0.642,
      "band": "easy"
     }
    },
@@ -155522,11 +156480,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.514,
+     "score": 0.515,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.42,
+     "score": 0.428,
      "band": "normal"
     }
    },
@@ -155878,11 +156836,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.309,
+     "score": 0.32,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.335,
+     "score": 0.341,
      "band": "normal"
     }
    },
@@ -155902,7 +156860,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.198,
+     "score": 0.199,
      "band": "hard"
     }
    },
@@ -156178,7 +157136,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.115,
+     "score": 0.114,
      "band": "hard"
     }
    },
@@ -156456,11 +157414,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.239,
+     "score": 0.243,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.34,
+     "score": 0.344,
      "band": "normal"
     }
    },
@@ -156480,11 +157438,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.131,
+     "score": 0.134,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.25,
+     "score": 0.254,
      "band": "hard"
     }
    },
@@ -156852,11 +157810,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.539,
+     "score": 0.533,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.445,
+     "score": 0.432,
      "band": "normal"
     }
    },
@@ -156876,11 +157834,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.664,
+     "score": 0.66,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.574,
+     "score": 0.565,
      "band": "easy"
     }
    },
@@ -156900,11 +157858,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.38,
+     "score": 0.377,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.321,
+     "score": 0.315,
      "band": "normal"
     }
    },
@@ -156924,11 +157882,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.345,
+     "score": 0.336,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.296,
+     "score": 0.286,
      "band": "hard"
     }
    },
@@ -156948,11 +157906,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.52,
+     "score": 0.515,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.467,
+     "score": 0.462,
      "band": "normal"
     }
    },
@@ -156973,11 +157931,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.448,
+     "score": 0.442,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.386,
+     "score": 0.379,
      "band": "normal"
     }
    },
@@ -157146,7 +158104,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.457,
+     "score": 0.453,
      "band": "normal"
     }
    },
@@ -157782,11 +158740,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.693,
+     "score": 0.691,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.749,
+     "score": 0.741,
      "band": "easy"
     }
    },
@@ -157806,11 +158764,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.178,
+     "score": 0.176,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.277,
+     "score": 0.274,
      "band": "hard"
     }
    },
@@ -157954,7 +158912,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.57,
+     "score": 0.563,
      "band": "easy"
     }
    },
@@ -158674,11 +159632,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.609,
+     "score": 0.61,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.631,
+     "score": 0.63,
      "band": "easy"
     }
    },
@@ -158986,7 +159944,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.189,
+     "score": 0.187,
      "band": "hard"
     },
     "hungarian": {
@@ -159184,7 +160142,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.055,
+     "score": 0.053,
      "band": "hard"
     },
     "hungarian": {
@@ -159228,11 +160186,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.068,
+     "score": 0.065,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.155,
+     "score": 0.149,
      "band": "hard"
     }
    },
@@ -159252,7 +160210,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.394,
+     "score": 0.395,
      "band": "normal"
     }
    },
@@ -159479,11 +160437,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.37,
+     "score": 0.359,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.348,
+     "score": 0.336,
      "band": "normal"
     }
    },
@@ -159529,11 +160487,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.873,
+     "score": 0.87,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.911,
+     "score": 0.904,
      "band": "easy"
     }
    },
@@ -159553,11 +160511,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.72,
+     "score": 0.718,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.593,
+     "score": 0.591,
      "band": "easy"
     }
    },
@@ -159697,7 +160655,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.514,
+     "score": 0.508,
      "band": "easy"
     }
    },
@@ -159737,7 +160695,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.591,
+     "score": 0.59,
      "band": "easy"
     }
    },
@@ -159942,11 +160900,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.486,
+     "score": 0.481,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.426,
+     "score": 0.424,
      "band": "normal"
     }
    },
@@ -160060,11 +161018,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.538,
+     "score": 0.536,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.687,
+     "score": 0.685,
      "band": "easy"
     }
    },
@@ -160127,11 +161085,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.447,
+     "score": 0.442,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.57,
+     "score": 0.562,
      "band": "easy"
     }
    },
@@ -160151,11 +161109,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.445,
+     "score": 0.44,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.572,
+     "score": 0.564,
      "band": "easy"
     }
    },
@@ -160247,11 +161205,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.778,
+     "score": 0.78,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.706,
+     "score": 0.695,
      "band": "easy"
     }
    },
@@ -160821,11 +161779,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.265,
+     "score": 0.257,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.241,
+     "score": 0.231,
      "band": "hard"
     }
    },
@@ -160846,11 +161804,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.242,
+     "score": 0.237,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.238,
+     "score": 0.231,
      "band": "hard"
     }
    },
@@ -160870,11 +161828,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.611,
+     "score": 0.604,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.539,
+     "score": 0.531,
      "band": "easy"
     }
    },
@@ -160894,11 +161852,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.156,
+     "score": 0.155,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.16,
+     "score": 0.157,
      "band": "hard"
     }
    },
@@ -160918,11 +161876,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.195,
+     "score": 0.192,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.188,
+     "score": 0.181,
      "band": "hard"
     }
    },
@@ -160942,11 +161900,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.184,
+     "score": 0.179,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.168,
+     "score": 0.162,
      "band": "hard"
     }
    },
@@ -161310,11 +162268,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.422,
+     "score": 0.42,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.365,
+     "score": 0.364,
      "band": "normal"
     }
    },
@@ -161334,11 +162292,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.434,
+     "score": 0.429,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.366,
+     "score": 0.364,
      "band": "normal"
     }
    },
@@ -161358,7 +162316,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.144,
+     "score": 0.143,
      "band": "hard"
     },
     "hungarian": {
@@ -161590,11 +162548,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.614,
+     "score": 0.613,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.635,
+     "score": 0.625,
      "band": "easy"
     }
    },
@@ -162314,11 +163272,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.051,
+     "score": 0.049,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.126,
+     "score": 0.123,
      "band": "hard"
     }
    },
@@ -162338,7 +163296,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.37,
+     "score": 0.371,
      "band": "normal"
     }
    },
@@ -162554,7 +163512,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.506,
+     "score": 0.5,
      "band": "hard"
     }
    },
@@ -162821,7 +163779,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.588,
+     "score": 0.582,
      "band": "normal"
     }
    },
@@ -163014,11 +163972,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.377,
+     "score": 0.373,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.329,
+     "score": 0.318,
      "band": "hard"
     }
    },
@@ -163042,7 +164000,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.269,
+     "score": 0.264,
      "band": "hard"
     }
    },
@@ -163062,11 +164020,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.184,
+     "score": 0.178,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.2,
+     "score": 0.19,
      "band": "hard"
     }
    },
@@ -163177,7 +164135,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.663,
+     "score": 0.659,
      "band": "normal"
     }
    },
@@ -163219,11 +164177,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.424,
+     "score": 0.428,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.593,
+     "score": 0.585,
      "band": "normal"
     }
    },
@@ -163243,11 +164201,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.609,
+     "score": 0.606,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.674,
+     "score": 0.669,
      "band": "normal"
     }
    },
@@ -163363,11 +164321,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.1,
+     "score": 0.095,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.2,
+     "score": 0.196,
      "band": "hard"
     }
    },
@@ -163685,11 +164643,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.464,
+     "score": 0.458,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.48,
+     "score": 0.474,
      "band": "hard"
     }
    },
@@ -163755,11 +164713,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.544,
+     "score": 0.542,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.444,
+     "score": 0.447,
      "band": "hard"
     }
    },
@@ -163779,11 +164737,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.269,
+     "score": 0.262,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.268,
+     "score": 0.258,
      "band": "hard"
     }
    },
@@ -163803,11 +164761,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.392,
+     "score": 0.388,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.342,
+     "score": 0.337,
      "band": "hard"
     }
    },
@@ -163827,11 +164785,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.191,
+     "score": 0.188,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.19,
+     "score": 0.186,
      "band": "hard"
     }
    },
@@ -163851,11 +164809,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.273,
+     "score": 0.266,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.236,
+     "score": 0.229,
      "band": "hard"
     }
    },
@@ -163875,11 +164833,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.217,
+     "score": 0.213,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.192,
+     "score": 0.187,
      "band": "hard"
     }
    },
@@ -164097,11 +165055,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.389,
+     "score": 0.388,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.334,
+     "score": 0.336,
      "band": "hard"
     }
    },
@@ -164189,7 +165147,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.459,
+     "score": 0.463,
      "band": "hard"
     }
    },
@@ -164652,7 +165610,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.844,
+     "score": 0.834,
      "band": "easy"
     }
    },
@@ -164676,7 +165634,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.368,
+     "score": 0.37,
      "band": "hard"
     }
    },
@@ -164905,11 +165863,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.728,
+     "score": 0.721,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.887,
+     "score": 0.877,
      "band": "easy"
     }
    },
@@ -165003,15 +165961,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.719,
+     "score": 0.714,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.825,
+     "score": 0.82,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.793,
+     "score": 0.784,
      "band": "easy"
     }
    },
@@ -165122,7 +166080,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.61,
+     "score": 0.609,
      "band": "normal"
     }
    },
@@ -166283,7 +167241,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.433,
+     "score": 0.431,
      "band": "hard"
     }
    },
@@ -166941,11 +167899,11 @@
    "clipStartSec": 44,
    "genres": {
     "hu-pop": {
-     "score": 0.278,
+     "score": 0.276,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.448,
+     "score": 0.443,
      "band": "hard"
     }
    },
@@ -166987,7 +167945,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.681,
+     "score": 0.674,
      "band": "normal"
     }
    },
@@ -167007,11 +167965,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.362,
+     "score": 0.363,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.519,
+     "score": 0.516,
      "band": "normal"
     }
    },
@@ -167201,7 +168159,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.623,
+     "score": 0.62,
      "band": "normal"
     },
     "hungarian": {
@@ -167225,11 +168183,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.597,
+     "score": 0.596,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.731,
+     "score": 0.732,
      "band": "easy"
     }
    },
@@ -167249,7 +168207,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.587,
+     "score": 0.586,
      "band": "normal"
     }
    },
@@ -167709,7 +168667,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.687,
+     "score": 0.691,
      "band": "normal"
     }
    },
@@ -167953,11 +168911,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.745,
+     "score": 0.743,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.689,
+     "score": 0.683,
      "band": "normal"
     }
    },
@@ -169574,11 +170532,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.789,
+     "score": 0.787,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.864,
+     "score": 0.861,
      "band": "easy"
     }
    },
@@ -169598,11 +170556,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.716,
+     "score": 0.718,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.731,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -169881,11 +170839,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.898,
+     "score": 0.893,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.878,
+     "score": 0.867,
      "band": "easy"
     }
    },
@@ -169905,11 +170863,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.646,
+     "score": 0.643,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.753,
+     "score": 0.754,
      "band": "easy"
     }
    },
@@ -169929,11 +170887,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.78,
+     "score": 0.777,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.789,
+     "score": 0.784,
      "band": "easy"
     }
    },
@@ -169953,11 +170911,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.71,
+     "score": 0.706,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.773,
+     "score": 0.766,
      "band": "easy"
     }
    },
@@ -170346,11 +171304,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.605,
+     "score": 0.601,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.546,
+     "score": 0.547,
      "band": "normal"
     }
    },
@@ -170747,11 +171705,11 @@
    "clipStartSec": 39,
    "genres": {
     "hu-pop": {
-     "score": 0.708,
+     "score": 0.705,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.713,
+     "score": 0.706,
      "band": "normal"
     }
    },
@@ -170771,11 +171729,11 @@
    "clipStartSec": 38,
    "genres": {
     "hu-pop": {
-     "score": 0.782,
+     "score": 0.78,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.766,
+     "score": 0.76,
      "band": "easy"
     }
    },
@@ -170795,7 +171753,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.613,
+     "score": 0.61,
      "band": "normal"
     },
     "hungarian": {
@@ -170819,11 +171777,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.47,
+     "score": 0.472,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.621,
+     "score": 0.624,
      "band": "normal"
     }
    },
@@ -170844,10 +171802,10 @@
    "genres": {
     "hu-pop": {
      "score": 0.506,
-     "band": "normal"
+     "band": "hard"
     },
     "hungarian": {
-     "score": 0.672,
+     "score": 0.673,
      "band": "normal"
     }
    },
@@ -170867,7 +171825,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.785,
+     "score": 0.778,
      "band": "easy"
     }
    },
@@ -170887,7 +171845,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.805,
+     "score": 0.797,
      "band": "easy"
     }
    },
@@ -170907,7 +171865,7 @@
    "clipStartSec": 41,
    "genres": {
     "hungarian": {
-     "score": 0.638,
+     "score": 0.635,
      "band": "normal"
     }
    },
@@ -170927,7 +171885,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.833,
+     "score": 0.824,
      "band": "easy"
     }
    },
@@ -171333,11 +172291,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.353,
+     "score": 0.359,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.515,
+     "score": 0.527,
      "band": "normal"
     }
    },
@@ -172299,7 +173257,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.698,
+     "score": 0.691,
      "band": "normal"
     }
    },
@@ -172658,11 +173616,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.269,
+     "score": 0.275,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.411,
+     "score": 0.425,
      "band": "hard"
     }
    },
@@ -172682,7 +173640,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.488,
+     "score": 0.487,
      "band": "hard"
     }
    },
@@ -172933,7 +173891,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.734,
+     "score": 0.728,
      "band": "easy"
     }
    },
@@ -173028,11 +173986,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.611,
+     "score": 0.614,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.695,
+     "score": 0.698,
      "band": "normal"
     }
    },
@@ -173607,11 +174565,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.574,
+     "score": 0.578,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.438,
+     "score": 0.444,
      "band": "hard"
     }
    },
@@ -173943,11 +174901,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.536,
+     "score": 0.539,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.637,
+     "score": 0.643,
      "band": "normal"
     }
    },
@@ -173967,11 +174925,11 @@
    "clipStartSec": 41,
    "genres": {
     "hu-pop": {
-     "score": 0.609,
+     "score": 0.611,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.7,
+     "score": 0.704,
      "band": "normal"
     }
    },
@@ -173991,11 +174949,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.506,
+     "score": 0.512,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.63,
+     "score": 0.636,
      "band": "normal"
     }
    },
@@ -174015,7 +174973,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.751,
+     "score": 0.744,
      "band": "easy"
     }
    },
@@ -174374,11 +175332,11 @@
    "clipStartSec": 44,
    "genres": {
     "hu-pop": {
-     "score": 0.962,
+     "score": 0.958,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.874,
+     "score": 0.866,
      "band": "easy"
     }
    },
@@ -174398,11 +175356,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.82,
+     "score": 0.815,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.799,
+     "score": 0.79,
      "band": "easy"
     }
    },
@@ -174422,7 +175380,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.767,
+     "score": 0.764,
      "band": "easy"
     }
    },
@@ -174442,7 +175400,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.818,
+     "score": 0.809,
      "band": "easy"
     }
    },
@@ -175844,7 +176802,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.659,
+     "score": 0.662,
      "band": "normal"
     }
    },
@@ -175864,7 +176822,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.722,
+     "score": 0.715,
      "band": "normal"
     }
    },
@@ -175884,7 +176842,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.69,
+     "score": 0.686,
      "band": "normal"
     }
    },
@@ -176806,11 +177764,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.625,
+     "score": 0.626,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.712,
+     "score": 0.715,
      "band": "normal"
     }
    },
@@ -176830,11 +177788,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.35,
+     "score": 0.354,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.457,
+     "score": 0.469,
      "band": "hard"
     }
    },
@@ -176854,7 +177812,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.475,
+     "score": 0.479,
      "band": "hard"
     }
    },
@@ -177983,7 +178941,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.448,
+     "score": 0.451,
      "band": "hard"
     }
    },
@@ -178374,11 +179332,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.761,
+     "score": 0.756,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.761,
+     "score": 0.752,
      "band": "easy"
     }
    },
@@ -179528,11 +180486,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.68,
+     "score": 0.679,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.599,
+     "score": 0.598,
      "band": "normal"
     }
    },
@@ -179746,7 +180704,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.534,
+     "score": 0.537,
      "band": "normal"
     }
    },
@@ -181638,11 +182596,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.505,
-     "band": "hard"
+     "score": 0.507,
+     "band": "normal"
     },
     "hungarian": {
-     "score": 0.625,
+     "score": 0.631,
      "band": "normal"
     }
    },
@@ -182129,11 +183087,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.436,
+     "score": 0.442,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.562,
+     "score": 0.573,
      "band": "normal"
     }
    },
@@ -184900,11 +185858,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.696,
+     "score": 0.695,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.778,
+     "score": 0.777,
      "band": "easy"
     }
    },

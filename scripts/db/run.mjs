@@ -212,6 +212,15 @@ function wrongGenres(cand, tags) {
 // song (both year sources come from the same later album, so the automatic check cannot see it). Review only, the list
 // never sets a year. [{ artist, title, reason }]
 const HOLD = new Map(JSON.parse(readFileSync(new URL('./hold.json', import.meta.url), 'utf8')).map((h) => [normKey(h.artist, h.title), h.reason]));
+// Second independent year source for songs stuck on "only one source has a year" (never overrides yearVerdict:
+// only supplies documented publication years with verbatim quotes and URLs so yearVerdict still requires agreement).
+// [{ artist, title, year, source, url, evidence }]
+const CONFIRM = new Map();
+for (const x of readJson(new URL('./confirm.json', import.meta.url), [])) {
+  const k = normKey(x.artist, x.title);
+  if (!CONFIRM.has(k)) CONFIRM.set(k, []);
+  CONFIRM.get(k).push(x);
+}
 // Too obscure even for "Hard" (owner, 2026-12-15): every popularity signal is low. One decent signal keeps the song
 // (Deezer ranks a compilation copy low, ListenBrainz hardly knows Hungarian music). Hungarian songs: lower bar.
 function tooObscure(s) {
@@ -238,6 +247,13 @@ function build() {
       for (const [t, n] of Object.entries(r.tags ?? {})) s.tags[t] = (s.tags[t] ?? 0) + n;
       for (const [m, v] of Object.entries(r.metrics ?? {})) if (v != null) s.metrics[m] = m === 'deezerRank' ? Math.max(s.metrics[m] ?? 0, v) : v;
       for (const x of r.sources ?? []) s.sources.add(x);
+    }
+    for (const h of CONFIRM.get(normKey(s.artist, s.title)) ?? []) {
+      const src = 'confirm:' + h.source;
+      if (!s.years.some((x) => x.kind === 'publication' && x.source === src && x.year === h.year)) {
+        s.years.push({ kind: 'publication', source: src, year: h.year });
+      }
+      s.sources.add(src);
     }
     s.year = yearVerdict(s);
     s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount }]));

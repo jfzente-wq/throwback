@@ -1,9 +1,9 @@
 # Song database
 
-Built 2026-12-15T14:01:38.875Z from 10602 candidate songs (10602 looked up so far).
+Built 2026-12-15T21:06:11.993Z from 10602 candidate songs (10602 looked up so far).
 
-- Playable: **7664**
-- Review (never in the game): 2938: 1134 × only one source has a year, 473 × no year from any source, 422 × not on TIDAL, 417 × played recording may be a later re-recording, 305 × too obscure, 286 × sources disagree, 64 × outside the genre years, 42 × held by hand, 9 × another version of this song is used, 8 × genre unclear, 6 × duplicate
+- Playable: **7706**
+- Review (never in the game): 2896: 1081 × only one source has a year, 473 × no year from any source, 422 × not on TIDAL, 419 × played recording may be a later re-recording, 314 × too obscure, 286 × sources disagree, 64 × outside the genre years, 42 × held by hand, 9 × another version of this song is used, 8 × genre unclear, 6 × duplicate
 
 ## Per genre and decade (playable songs)
 
@@ -39,9 +39,9 @@ Built 2026-12-15T14:01:38.875Z from 10602 candidate songs (10602 looked up so fa
 | Drum & bass | 132 |  |  |  |  |  | 15 | 19 | 35 | 63 |
 | Soul & Motown | 213 |  |  | 95 | 95 | 23 |  |  |  |  |
 | Metalcore | 222 |  |  |  |  |  |  | 130 | 61 | 31 |
-| Magyar pop | 133 |  |  |  |  |  | 15 | 25 | 57 | 36 |
-| Magyar | 373 |  |  | 1 |  | 5 | 40 | 94 | 154 | 79 |
-| Magyar rock | 161 |  |  | 1 |  | 2 | 13 | 51 | 76 | 18 |
+| Magyar pop | 143 |  |  |  | 1 | 9 | 15 | 25 | 57 | 36 |
+| Magyar | 415 |  |  | 2 | 9 | 37 | 40 | 94 | 154 | 79 |
+| Magyar rock | 170 |  |  | 1 | 2 | 9 | 13 | 51 | 76 | 18 |
 
 Songs in more than one genre: 1008 (e.g. Skeeter Davis – The End of the World: country + pop; The Beatles & Tiffany – I Saw Her Standing There: pop + rock; The Animals – House Of The Rising Sun: classic-rock + pop + rock; The Drifters – Under the Boardwalk: pop + soul + rnb; Sonny & Cher (aka Ceasar & Cleo) – I Got You Babe: pop + rock; The Beatles – Yesterday: pop + rock)
 
@@ -589,36 +589,36 @@ Songs in more than one genre: 1008 (e.g. Skeeter Davis – The End of the World:
 
 1. Desh – PANNONIA (2024, easy)
 2. Azahriah – 3korty (2023, easy)
-3. Bagossy Brothers Company – Olyan Ő (2019, easy)
-4. Quimby – Autó egy szerpentinen (2005, easy)
+3. Quimby – Autó egy szerpentinen (2005, easy)
+4. Bagossy Brothers Company – Olyan Ő (2019, easy)
 5. Péterfy Bori & Love Band – Hajolj Bele A Hajamba (2007, easy)
-6. Wellhello – apuveddmeg (2014, easy)
-7. Desh – MOKKA (2024, easy)
-8. Punnany Massif – Élvezd (2011, easy)
-9. Magna Cum Laude – Videki sanzon (2006, easy)
+6. Punnany Massif – Élvezd (2011, easy)
+7. Wellhello – apuveddmeg (2014, easy)
+8. Magna Cum Laude – Videki sanzon (2006, easy)
+9. Desh – MOKKA (2024, easy)
 10. Magna Cum Laude – Palinka dal (2009, easy)
 11. Valmar – SZÍNVAK (2022, easy)
-12. Desh – Osztriga (2023, easy)
-13. Azahriah – gát (2023, easy)
-14. Halott Pénz – Amikor Feladnád (2019, easy)
-15. Quimby – Most múlik pontosan (2005, easy)
+12. Quimby – Most múlik pontosan (2005, easy)
+13. Halott Pénz – Amikor Feladnád (2019, easy)
+14. Desh – Osztriga (2023, easy)
+15. Azahriah – gát (2023, easy)
 
 ### Magyar: top 15 by popularity in the genre
 
 1. Ismerős Arcok – Nélküled (2007, easy)
-2. Bagossy Brothers Company – Olyan Ő (2019, easy)
-3. Péterfy Bori & Love Band – Hajolj Bele A Hajamba (2007, easy)
+2. Péterfy Bori & Love Band – Hajolj Bele A Hajamba (2007, easy)
+3. Bagossy Brothers Company – Olyan Ő (2019, easy)
 4. Punnany Massif – Élvezd (2011, easy)
 5. Azahriah – Mind1 (2021, easy)
 6. Azahriah – 3korty (2023, easy)
 7. Desh – PANNONIA (2024, easy)
 8. Omega – Gyöngyhajú lány (1969, easy)
 9. Valmar – SZÍNVAK (2022, easy)
-10. Quimby – Autó egy szerpentinen (2005, easy)
-11. Magna Cum Laude – Videki sanzon (2006, easy)
-12. Magna Cum Laude – Palinka dal (2009, easy)
-13. 4s Street – Mesélek a bornak (2021, easy)
-14. Tankcsapda – Be Vagyok Rúgva (2003, easy)
+10. Magna Cum Laude – Videki sanzon (2006, easy)
+11. Quimby – Autó egy szerpentinen (2005, easy)
+12. Demjén Ferenc – Szabadság vándorai (1989, easy)
+13. Magna Cum Laude – Palinka dal (2009, easy)
+14. Demjén Ferenc – Szerelemvonat (1989, easy)
 15. Republic – A 67-es út (1994, easy)
 
 ### Magyar rock: top 15 by popularity in the genre
@@ -629,12 +629,12 @@ Songs in more than one genre: 1008 (e.g. Skeeter Davis – The End of the World:
 4. Tankcsapda – Nem Kell Semmi (2006, easy)
 5. Vad Fruttik – Lehetek Én Is (2010, easy)
 6. Tankcsapda – Egyszerű Dal (1995, easy)
-7. Bagossy Brothers Company – Visszajövök (2021, easy)
-8. Road – Nem kell más (2004, easy)
+7. Road – Nem kell más (2004, easy)
+8. Bagossy Brothers Company – Visszajövök (2021, easy)
 9. Depresszió – Nem akarok elszakadni (2004, easy)
 10. Tankcsapda – Rock A Nevem (2006, easy)
 11. Tankcsapda – Mindig Péntek (2001, easy)
 12. Zaporozsec – Azon az éjszakán (2015, easy)
 13. Tankcsapda – Örökké Tart (2003, easy)
 14. Tankcsapda – Mennyország Tourist (1999, easy)
-15. Republic – A 67-es út (1994, easy)
+15. Road – Világcsavargó (2013, easy)
