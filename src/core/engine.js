@@ -349,7 +349,7 @@ export function createGame(skin) {
   function reset() { g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; }
   /** opts (tests, demos): deal: [cards, cards], tokens: [n, n], songs */
   function start(opts = {}) {
-    scrollTo(0, 0);
+    scrollTo(0, 0); root.querySelector('#tidalAuth')?.remove();
     const pool = opts.songs || pick(songs, set); if (pool.length < 6) return;
     reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || 'Team ' + (i + 1), cards: [] }));
     measure(); root.classList.add('still'); root.dataset.controls = set.controls; g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
@@ -431,15 +431,15 @@ export function createGame(skin) {
 
   function showTidalAuth(mode = 'login') {
     root.querySelector('#tidalAuth')?.remove();
-    const box = h(`<section id="tidalAuth"><div class="ta-box"><h2>${mode === 'handoff' ? 'Almost done!' : 'Log in with TIDAL'}</h2>
+    const box = h(`<section id="tidalAuth" role="dialog" aria-modal="true"><div class="ta-box"><h2>${mode === 'handoff' ? 'Almost done!' : 'Log in with TIDAL'}</h2>
       ${mode === 'handoff'
-        ? `<p>iPadOS finished the TIDAL login in Safari, which can't see the home-screen app's data.</p><ol><li>Tap <b>Copy login code</b>.</li><li>Open the <b>Throwback</b> icon on your home screen.</li><li>Tap <b>Log in with TIDAL</b> and paste the code.</li></ol><div class="ta-row"><button type="button" class="pri" data-ta="copy">Copy login code</button><button type="button" data-ta="start">Log in in Safari</button><button type="button" data-ta="close">Close</button></div>`
-        : `<p>Sign in with your TIDAL account to play real music clips.</p><p class="ta-err" hidden></p><div class="ta-row"><button type="button" class="pri" data-ta="start">Continue to TIDAL</button><button type="button" data-ta="close">Cancel</button></div><p>Login came back in Safari?</p><textarea placeholder="Paste login code or URL here"></textarea><div class="ta-row"><button type="button" data-ta="paste">Paste from clipboard</button><button type="button" data-ta="use">Use pasted code</button></div>`}
+        ? `<p>iPadOS finished the TIDAL login in Safari, which can't see the home-screen app's data.</p><ol><li>Tap <b>Copy login code</b>.</li><li>Open the <b>Throwback</b> icon on your home screen.</li><li>Tap <b>Log in with TIDAL</b> and paste the code.</li></ol><div class="ta-row"><button type="button" class="pri" data-ta="copy">Copy login code</button><button type="button" data-ta="start">Log in in Safari</button><button type="button" data-ta="close">Play without TIDAL</button></div>`
+        : `<p>Sign in with your TIDAL account to play real music clips.</p><p class="ta-err" hidden></p><div class="ta-row"><button type="button" class="pri" data-ta="start">Log in with TIDAL</button><button type="button" data-ta="close">Play without TIDAL</button></div><details><summary>Login came back in Safari? Paste login code</summary><div class="ta-paste"><textarea placeholder="Paste login code or URL here"></textarea><div class="ta-row"><button type="button" data-ta="paste">Paste from clipboard</button><button type="button" data-ta="use">Use pasted code</button></div></div></details>`}
     </div></section>`);
     root.append(box);
     box.addEventListener('click', async ev => {
       const act = ev.target.closest('[data-ta]')?.dataset.ta; if (!act) return;
-      if (act === 'close') { box.remove(); return; }
+      if (act === 'close') { try { sessionStorage.setItem('tb_skip_tidal', '1'); } catch {} box.remove(); return; }
       if (act === 'start') { tidalMod?.startLogin(skin.id === 'posterwar' ? '' : `designs/${skin.id}.html`); return; }
       if (act === 'copy') { try { await navigator.clipboard.writeText(location.origin + location.pathname + location.search); ev.target.textContent = 'Copied ✓ Open home-screen app'; } catch {} return; }
       const use = async txt => {
@@ -552,13 +552,17 @@ export function createGame(skin) {
   addEventListener('focusout', () => { setTimeout(resync, 60); setTimeout(resync, 250); });
   async function boot() {
     measure(); syncBg(); skin.mount?.(scene, g); buildMenu(); menuEl.hidden = false; syncMenu(); requestAnimationFrame(frame);
-    if (!__DEMO__) try {
-      tidalMod = await import('../tidal.js'); await tidalMod.initTidal();
-      const r = await tidalMod.handleRedirect(location.search);
-      if (r === 'handoff') showTidalAuth('handoff');
-      else if (r === 'ok') { const back = localStorage.getItem('throwback.returnTo'); if (back) { localStorage.removeItem('throwback.returnTo'); return location.replace(import.meta.env.BASE_URL + back); } }
-      if (await tidalMod.isLoggedIn()) { tidalUser = await tidalMod.loadUser(); if (tidalUser) source.tidal = tidalMod; syncMenu(); }
-    } catch (e) { console.warn('TIDAL not available', e); }
+    if (!__DEMO__) {
+      try {
+        tidalMod = await import('../tidal.js'); await tidalMod.initTidal();
+        const r = await tidalMod.handleRedirect(location.search);
+        if (r === 'handoff') showTidalAuth('handoff');
+        else if (r === 'ok') { const back = localStorage.getItem('throwback.returnTo'); if (back) { localStorage.removeItem('throwback.returnTo'); return location.replace(import.meta.env.BASE_URL + back); } }
+        if (await tidalMod.isLoggedIn()) { tidalUser = await tidalMod.loadUser(); if (tidalUser) source.tidal = tidalMod; syncMenu(); }
+      } catch (e) { console.warn('TIDAL not available', e); }
+      let skip = false; try { skip = !!sessionStorage.getItem('tb_skip_tidal'); } catch {}
+      if (!tidalUser && !root.querySelector('#tidalAuth') && !skip) showTidalAuth('login');
+    }
     try { cats = await loadCategories(); set.mix = set.mix.filter(id => cats.some(c => c.id === id)); if (!cats.some(c => c.id === set.cat)) set.cat = 'global'; } catch (e) { console.warn(e); } await loadCat();
   }
   g.ready = boot();

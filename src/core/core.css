@@ -41,15 +41,20 @@ button{cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}
 [data-years] input{position:absolute;left:0;right:0;bottom:8px;width:100%;height:28px;margin:0;background:none;-webkit-appearance:none;appearance:none;pointer-events:none}
 [data-years] input::-webkit-slider-runnable-track{background:none;height:28px}
 [data-years] input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:28px;height:28px;border-radius:50%;background:currentColor;border:0;cursor:grab}
-#tidalAuth{position:fixed;inset:0;z-index:350;display:grid;place-items:center;padding:16px;background:#000000b8;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font:600 15px/1.4 system-ui,-apple-system,sans-serif;font-stretch:normal;color:#eef0f4;text-transform:none}
-#tidalAuth .ta-box{width:min(480px,100%);background:#1c1e24;border:1px solid #ffffff26;border-radius:18px;padding:20px;display:grid;gap:12px}
-#tidalAuth h2{margin:0;font-size:22px;font-weight:800;text-transform:none}
-#tidalAuth p,#tidalAuth ol{margin:0;color:#b8bec9;font-size:14px;text-transform:none}
+#tidalAuth{position:fixed;inset:0;z-index:350;display:grid;place-items:center;padding:20px;background:#17101fd4;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);font:700 15px/1.4 system-ui,-apple-system,sans-serif;font-stretch:normal;color:#17101F;text-transform:none}
+#tidalAuth .ta-box{width:min(520px,100%);background:var(--paper,#FAF6EC);color:#17101F;border:3px solid #17101F;border-radius:0;box-shadow:10px 10px 0 var(--mix,#32104A);padding:26px;display:grid;gap:14px}
+#tidalAuth h2{margin:0;font:900 40px/.94 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:84%;letter-spacing:-.01em;text-transform:uppercase;color:#17101F}
+#tidalAuth p,#tidalAuth ol{margin:0;color:#17101F;font-size:15px;font-weight:600;text-transform:none}
+#tidalAuth .ta-err{color:var(--red,#C8372A);font-weight:800}
 #tidalAuth ol{padding-left:20px;display:grid;gap:4px}
-#tidalAuth textarea{width:100%;min-height:60px;border-radius:10px;border:1px solid #ffffff22;background:#121318;color:#eef0f4;font:13px ui-monospace,monospace;padding:8px;-webkit-user-select:text;user-select:text}
-#tidalAuth .ta-row{display:flex;flex-wrap:wrap;gap:8px}
-#tidalAuth button{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid #ffffff26;background:#ffffff18;color:#eef0f4;font:700 14px/1 system-ui,-apple-system,sans-serif;font-stretch:normal;text-transform:none}
-#tidalAuth button.pri{flex:1;background:#eef0f4;color:#141518;border-color:transparent}
+#tidalAuth details{border-top:2px solid color-mix(in srgb,#17101F 22%,transparent);padding-top:10px}
+#tidalAuth summary{cursor:pointer;font-size:14px;font-weight:800;color:var(--mix,#32104A);list-style:none}
+#tidalAuth .ta-paste{display:grid;gap:8px;margin-top:10px}
+#tidalAuth textarea{width:100%;min-height:60px;border:2px solid #17101F;border-radius:0;background:#fff;color:#17101F;font:13px ui-monospace,monospace;padding:8px;-webkit-user-select:text;user-select:text}
+#tidalAuth .ta-row{display:flex;flex-wrap:wrap;gap:10px}
+#tidalAuth button{min-height:50px;padding:0 18px;border-radius:0;border:2px solid #17101F;background:#17101f14;color:#17101F;font:900 17px/1 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:80%;text-transform:uppercase}
+#tidalAuth button.pri{flex:1 0 220px;min-height:56px;background:var(--red,#F2402B);color:var(--paper,#FAF6EC);border:0;box-shadow:5px 5px 0 var(--blue,#1E4FDB);font-size:24px;font-stretch:90%}
+#tidalAuth button:active{translate:2px 2px}
 #menu .gen{display:flex;flex-direction:column;overflow:hidden;min-height:0;gap:10px}
 #menu .gen>[data-cats]{flex:1;min-height:0;overflow:auto;touch-action:pan-y;scrollbar-width:none;align-content:flex-start}
 [data-cats] [data-cat]{touch-action:none}
