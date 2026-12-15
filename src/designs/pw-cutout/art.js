@@ -1,7 +1,9 @@
 // Cut paper: card faces are one plain sheet with one or two scissor-cut shapes, slightly uneven cut-out numerals, small straight type.
 import { setType, oneLine, svgText, LH } from './type.js';
 // tomato and deep teal: the two big sheets; MUTE = the same sheets when it is not their turn
-export const INK = ['#D2412B', '#0E5560'], MUTE = ['#E2836E', '#48A8A4'], PAPER = '#F3EBDA', BLACK = '#26212B', ACC = '#F0B63A';
+export const INK = ['#D2412B', '#0E5560'], MUTE = ['#E2836E', '#48A8A4'], PAPER = '#F3EBDA', BLACK = '#26212B';
+export let ACC = '#F0B63A';
+export function setPalette(p) { INK[0] = p.cut[0]; INK[1] = p.cut[1]; MUTE[0] = p.mute[0]; MUTE[1] = p.mute[1]; ACC = p.acc; }
 // five muted papers for the posters
 export const SHEETS = ['#DDA640', '#A8B58B', '#D68C84', '#7F9FB5', '#EBE0C9'];
 export const rng = s => { let x = 2166136261; for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return () => { x = Math.imul(x ^ (x >>> 15), 2246822519) + 0x6D2B79F5 | 0; return ((x ^ (x >>> 13)) >>> 0) / 4294967296; }; };

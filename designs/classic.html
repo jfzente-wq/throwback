@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#141518">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Throwback">
+<title>Throwback: Original</title>
+<meta name="claude:search" content="A music timeline card game for two teams around one tablet lying flat on a table. Drag a card from the center deck to your side, hear a short clip, slide it into your year timeline as the other cards spring apart, then double-tap to flip it. The other team can pay two tokens to bet on a different spot and steal the card. Fifteen realistic table styles, from walnut and wooden chips to casino felt, a steel workshop with hex nuts, a frozen lake with ice cubes and a pub bar with pennies. Similar to the game Hitster.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{background:#141518;height:100%;overflow:hidden;overscroll-behavior:none}
+body{position:fixed;inset:0;width:100%;height:100%;margin:0;background:#141518;color:#eef0f4;font:15px/1.4 Archivo,system-ui,sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+button,select,input{font:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #6cc3f5;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+/* themes */
+[data-theme=midnight]{--mat:radial-gradient(120% 95% at 50% 50%,#2d2e34,#1b1c20);--noise:.07;--ink:#eef0f4;--soft:#9ba1ad;--t0:#5fbdf3;--t1:#ff8371;--back:linear-gradient(160deg,#3b3d45,#2a2b31);--bline:#ffffff16;--icon:#6f8cff;--face:linear-gradient(170deg,#fcfbf8,#e9e8e2);--fink:#16171a;--fsub:#5a5c63;--tok:radial-gradient(circle at 35% 30%,#eef2f7,#aeb8c5 55%,#6f7b8a)}
+[data-theme=walnut]{--mat:repeating-linear-gradient(90deg,#0000004a 0 2px,transparent 2px 25%),repeating-linear-gradient(89.3deg,#ffffff0b 0 2px,transparent 2px 9px,#0000001c 9px 11px,transparent 11px 23px,#ffffff07 23px 27px,transparent 27px 43px),linear-gradient(180deg,#7f532e,#583618);--noise:.16;--ink:#f7ecdd;--soft:#dcc4a4;--t0:#2f95a3;--t1:#d4483a;--z0:#a6eef6;--z1:#ffb4a8;--back:repeating-linear-gradient(45deg,#00000012 0 2px,transparent 2px 7px),linear-gradient(160deg,#c89e6a,#a97a48);--bline:#00000028;--icon:#3d2816;--face:linear-gradient(170deg,#fbf4e3,#ebdec3);--fink:#2a2017;--fsub:#7a6650;--tok:radial-gradient(circle,transparent 0 44%,#00000026 45% 47%,transparent 48%),repeating-radial-gradient(circle at 42% 46%,#d4a26b 0 2px,#b07d48 3px 5px,#c38c53 6px 7px)}
+[data-theme=casino]{--mat:radial-gradient(120% 95% at 50% 50%,#237a4e,#0e3823);--noise:.13;--ink:#f1f6ef;--soft:#b5cdb8;--t0:#2f6fd6;--t1:#d93a3a;--z0:#9cc3ff;--z1:#ffa3a3;--back:repeating-linear-gradient(45deg,#ffffff24 0 2px,transparent 2px 9px),repeating-linear-gradient(-45deg,#ffffff24 0 2px,transparent 2px 9px),#b3142c;--binset:inset 0 0 0 calc(var(--cw)*.05) #fff;--bline:#fff;--icon:#fff;--face:linear-gradient(170deg,#fff,#f0f0ee);--fink:#111;--fsub:#666;--tok:radial-gradient(circle,#f1efe9 0 49%,#c8202f 50% 52%,transparent 53%),repeating-conic-gradient(#c8202f 0 15deg,#f1efe9 15deg 45deg)}
+[data-theme=lounge]{--mat:radial-gradient(120% 95% at 50% 50%,#5d1e2d,#290a13);--noise:.11;--ink:#fbefe7;--soft:#d9b0b2;--t0:#2bb3a3;--t1:#ee76a6;--back:repeating-radial-gradient(circle at 50% 50%,#00000016 0 1px,transparent 1px 4px),linear-gradient(160deg,#f08a3e,#d65f1d);--bline:#0000001c;--icon:#fff4e6;--face:linear-gradient(170deg,#fff6e8,#f4e0c4);--fink:#3a1410;--fsub:#8a5a4a;--tok:radial-gradient(circle,transparent 0 58%,#00000030 59% 61%,transparent 62%),radial-gradient(circle at 35% 30%,#f7de90,#c9a24a 50%,#82621f)}
+[data-theme=stone]{--mat:radial-gradient(120% 95% at 50% 50%,#dad8d3,#b5b3ad);--noise:.2;--ink:#1d1d1f;--soft:#5b5b5f;--t0:#c9744a;--t1:#3f73b0;--back:linear-gradient(160deg,#252525,#111);--bline:#ffffff14;--icon:#f1f1f1;--face:#fff;--fink:#111;--fsub:#666;--tok:radial-gradient(circle at 35% 28%,#d8d5cf,#9a958c 58%,#5f5b55);--tokr:52% 46% 50% 48%/48% 54% 46% 52%}
+[data-theme=picnic]{--mat:repeating-linear-gradient(0deg,#c8383866 0 26px,transparent 26px 52px),repeating-linear-gradient(90deg,#c8383866 0 26px,transparent 26px 52px),#f3ede2;--noise:.14;--ink:#2a1717;--soft:#6a4545;--t0:#2f6db5;--t1:#2e8a4f;--back:repeating-linear-gradient(45deg,#ffffff38 0 4px,transparent 4px 10px),#2f6db5;--bline:#00000020;--icon:#fff;--face:#fffdf7;--fink:#1d1d1d;--fsub:#777;--tok:radial-gradient(circle at 40% 35%,#ffffffa0 0 6%,transparent 30%),radial-gradient(circle,#dfe2e6 0 56%,#8d939b 58% 62%,transparent 63%),repeating-conic-gradient(#c3c8ce 0 10deg,#7a8089 10deg 20deg)}
+[data-theme=study]{--mat:radial-gradient(120% 95% at 50% 50%,#6e2a26,#3a1311);--noise:.24;--ink:#f6e7db;--soft:#d6b1a3;--t0:#3f8fc7;--t1:#d9c45a;--back:radial-gradient(circle at 22% 30%,#3b5a7a 0 16%,transparent 17%),radial-gradient(circle at 72% 62%,#7a3b3b 0 20%,transparent 21%),radial-gradient(circle at 40% 82%,#b08a4a 0 12%,transparent 13%),repeating-linear-gradient(120deg,#ebdfc4 0 3px,#d7c5a0 3px 7px);--bline:#00000030;--icon:#2a1a12;--face:repeating-linear-gradient(180deg,transparent 0 calc(var(--ch)*.12),#9cc3e66a calc(var(--ch)*.12) calc(var(--ch)*.12 + 1px)),#fbf8ef;--fink:#1f2430;--fsub:#6a6f7a;--tok:radial-gradient(circle,transparent 0 30%,#00000030 31% 34%,transparent 35% 52%,#ffffff22 53% 56%,transparent 57%),radial-gradient(circle at 38% 32%,#c9484f,#8c1d22 55%,#560e12);--tokr:47% 53% 50% 50%/52% 48% 52% 48%}
+[data-theme=beach]{--mat:radial-gradient(120% 95% at 50% 50%,#eedcb4,#d4bb88);--noise:.38;--ink:#3a2c16;--soft:#7a6646;--t0:#1c8ea8;--t1:#e2644a;--back:repeating-linear-gradient(0deg,#ffffff45 0 3px,transparent 3px 12px),linear-gradient(160deg,#3fb5c4,#1d8fa3);--bline:#00000018;--icon:#fff;--face:#fffaf0;--fink:#1d2b33;--fsub:#6a7a80;--tok:radial-gradient(circle at 35% 30%,#ffffffd0 0 9%,transparent 35%),radial-gradient(circle,#dcf1e7,#9fd0bd);--tokr:50% 44% 52% 46%/46% 54% 44% 56%;--toks:inset 0 0 6px #ffffffa0,inset 0 -3px 4px #2a6a5a33,0 2px 4px #0004}
+[data-theme=cabin]{--mat:repeating-linear-gradient(0deg,#00000009 0 1px,transparent 1px 7px),repeating-linear-gradient(1deg,#c9a77a26 0 14px,transparent 14px 40px),linear-gradient(180deg,#ecd9b9,#dac29a);--noise:.14;--ink:#2b2117;--soft:#6e5a43;--t0:#2f6fa8;--t1:#c23a3a;--back:repeating-linear-gradient(60deg,#ffffff2a 0 3px,transparent 3px 9px),repeating-linear-gradient(-60deg,#ffffff2a 0 3px,transparent 3px 9px),#b52f34;--bline:#00000025;--icon:#fff3e8;--face:#fffaf3;--fink:#241c16;--fsub:#7a6a5a;--tok:radial-gradient(circle,transparent 0 60%,#ffffff50 61% 63%,transparent 64%),radial-gradient(circle at 40% 35%,#b3aca4,#8a827a 60%,#6c655e);--toks:inset 0 0 4px #0004,0 2px 3px #0005}
+[data-theme=workshop]{--mat:repeating-linear-gradient(90deg,#ffffff0b 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,#0000000f 0 2px,transparent 2px 7px),linear-gradient(180deg,#60666c,#43484e);--noise:.1;--ink:#f1f3f5;--soft:#c4c9ce;--t0:#ffd23f;--t1:#4fb0ff;--back:repeating-linear-gradient(45deg,#2c2c2c 0 4px,#181818 4px 8px);--bline:#ffffff18;--icon:#ffd23f;--face:#f4f4f2;--fink:#121212;--fsub:#666;--tok:radial-gradient(circle,#3a3f45 0 25%,#23272b 26% 29%,transparent 30%),linear-gradient(135deg,#eef1f4,#9aa1a8 50%,#cdd2d7);--tokc:polygon(25% 4%,75% 4%,100% 50%,75% 96%,25% 96%,0 50%);--tokr:0}
+[data-theme=tatami]{--mat:repeating-linear-gradient(90deg,#00000016 0 1px,transparent 1px 4px),linear-gradient(180deg,#cdc48d,#b2a86e);--noise:.12;--ink:#2a2618;--soft:#5f5a40;--t0:#2c4f8a;--t1:#2f8a6a;--back:radial-gradient(circle at 50% 100%,transparent 0 30%,#ffffff45 31% 35%,transparent 36% 48%,#ffffff45 49% 53%,transparent 54%) 0 0/18px 9px,#23407a;--bline:#00000025;--icon:#fff;--face:#fbf7ec;--fink:#1b1b1b;--fsub:#6b6658;--tok:radial-gradient(circle at 38% 30%,#ffffff55 0 7%,transparent 30%),radial-gradient(circle,#b8322a 0 60%,#d6b05a 62% 68%,#8f2620 70%)}
+[data-theme=diner]{--mat:radial-gradient(#ffffff70 1px,transparent 1.6px) 0 0/14px 14px,radial-gradient(#2b6a6045 1px,transparent 1.6px) 7px 7px/14px 14px,#a6dccf;--noise:.08;--ink:#1f3a36;--soft:#4b6c66;--t0:#e23d4b;--t1:#2f63c4;--back:repeating-linear-gradient(90deg,#ffffff26 0 2px,transparent 2px 10px),#d7263d;--binset:inset 0 0 0 calc(var(--cw)*.045) #eef0f2;--bline:#c9cdd1;--icon:#fff;--face:#fffdf6;--fink:#1a1a1a;--fsub:#6d6d6d;--tok:radial-gradient(circle,transparent 0 62%,#00000026 63% 65%,transparent 66%),radial-gradient(circle at 35% 30%,#f6f8fa,#b9bfc5 55%,#7f868d)}
+[data-theme=deco]{--mat:linear-gradient(115deg,transparent 0 40%,#9aa0a645 40.6%,transparent 42%),linear-gradient(35deg,transparent 0 62%,#9aa0a635 62.4%,transparent 63.4%),linear-gradient(160deg,transparent 0 20%,#9aa0a630 20.4%,transparent 21.2%),radial-gradient(120% 95% at 50% 50%,#f6f5f2,#dcdad5);--noise:.1;--ink:#1b1b1d;--soft:#5d5d63;--t0:#1f7a74;--t1:#9a3264;--back:repeating-conic-gradient(from -60deg at 50% 100%,#c9a24a 0 2deg,transparent 2deg 10deg),#141414;--binset:inset 0 0 0 calc(var(--cw)*.035) #c9a24a;--bline:#c9a24a;--icon:#e6c36a;--face:#fffdf8;--fink:#141414;--fsub:#6b6b6b;--tok:radial-gradient(circle at 35% 30%,#fff 0 9%,transparent 40%),conic-gradient(from 30deg,#f2ebe1,#dfecef,#eee0ea,#f2ebe1,#e5efe2,#f2ebe1)}
+[data-theme=frost]{--mat:linear-gradient(120deg,transparent 0 48%,#ffffffa0 48.2%,transparent 48.6%),linear-gradient(32deg,transparent 0 70%,#ffffff90 70.2%,transparent 70.5%),linear-gradient(75deg,transparent 0 22%,#ffffff70 22.2%,transparent 22.5%),radial-gradient(120% 95% at 50% 50%,#e4f2f8,#b6d4e3);--noise:.18;--ink:#14303d;--soft:#4a6977;--t0:#2c6fd1;--t1:#d2386c;--back:radial-gradient(circle at 30% 25%,#ffffff40 0 20%,transparent 50%),linear-gradient(160deg,#5fa8c9,#2f7aa1);--bline:#ffffff50;--icon:#fff;--face:#fff;--fink:#10222b;--fsub:#5b6f78;--tok:linear-gradient(135deg,#ffffffd8 0 18%,transparent 45%),linear-gradient(160deg,#e3f3f9,#b5d9e8);--tokr:24%;--toks:inset 0 0 0 1.5px #ffffffb0,inset -3px -4px 6px #8fbcd066,0 3px 6px #2a4a5a40}
+[data-theme=pub]{--mat:repeating-linear-gradient(0deg,#00000040 0 2px,transparent 2px 20%),repeating-linear-gradient(.7deg,#ffffff07 0 2px,transparent 2px 12px,#00000022 12px 14px,transparent 14px 31px),linear-gradient(180deg,#4b2d19,#2c180b);--noise:.16;--ink:#f6e9d8;--soft:#cfb497;--t0:#3aa0d8;--t1:#e6533c;--back:radial-gradient(circle,transparent 0 36%,#b8322a 37% 45%,transparent 46%),radial-gradient(circle,#efe4cf 0 70%,#e2d3b6 71%);--bline:#00000025;--icon:#b8322a;--face:#fffaf0;--fink:#241a10;--fsub:#7a6a58;--tok:radial-gradient(circle,transparent 0 63%,#0000002e 64% 66%,transparent 67%),radial-gradient(circle at 35% 30%,#f2bd8f,#b8733a 55%,#774220)}
+#table{position:fixed;inset:0;background:var(--mat);color:var(--ink);touch-action:none;overflow:hidden}
+#table::before{content:'';position:absolute;inset:0;opacity:var(--noise);pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.still,.still *{transition:none!important}
+.abs{position:absolute;left:0;top:0}
+.zone{border-radius:18px;border:1.5px dashed color-mix(in srgb,var(--tc) 38%,transparent);background:color-mix(in srgb,var(--tc) 4%,transparent);transition:border-color .2s,background .2s,box-shadow .25s;pointer-events:none}
+.zone.hot{border-color:color-mix(in srgb,var(--tc) 90%,transparent);background:color-mix(in srgb,var(--tc) 10%,transparent);box-shadow:inset 0 0 34px color-mix(in srgb,var(--tc) 20%,transparent),0 0 24px color-mix(in srgb,var(--tc) 16%,transparent)}
+.zone.no{border-color:#ff5a5acc;background:#ff5a5a14}
+#bankz{border-radius:50%}
+.zl{color:var(--soft);font-size:13px;font-weight:600;white-space:nowrap;pointer-events:none}
+.lab{font-weight:700;font-size:15px;white-space:nowrap;display:flex;gap:8px;align-items:center;pointer-events:none}
+.lab i{width:11px;height:11px;border-radius:50%;background:var(--tc);box-shadow:0 0 0 1.5px var(--soft)}
+.lab span{color:var(--soft);font-weight:600}
+.hint{display:grid;justify-items:center;text-align:center;white-space:nowrap;pointer-events:none}
+.hint b{font-size:15px;font-weight:700}
+.hint small{font-size:13px;color:var(--soft)}
+.mbtn{min-height:40px;padding:0 14px;border-radius:20px;background:color-mix(in srgb,var(--ink) 9%,transparent);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);font-weight:600;cursor:pointer;z-index:70}
+#peekbox{z-index:75;background:#000c;color:#fff;border-radius:10px;padding:6px 10px;font-size:13px;white-space:nowrap;pointer-events:none}
+
+.card{width:var(--cw);height:var(--ch);perspective:700px;transition:translate .62s cubic-bezier(.3,1.32,.5,1),rotate .5s cubic-bezier(.3,1.2,.5,1),scale .2s;z-index:10;pointer-events:none}
+.card.live{pointer-events:auto;cursor:grab;z-index:40;touch-action:none}
+.card.drag{transition:rotate .35s ease,scale .2s;scale:1.07;z-index:100}
+.in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.4,1.3,.5,1)}
+.flip .in{transform:rotateY(180deg)}
+.bk,.fc{position:absolute;inset:0;border-radius:calc(var(--cw)*.08);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.bk{background:var(--back);border:1px solid var(--bline);display:grid;place-items:center;box-shadow:var(--binset,inset 0 0 0 0 #0000),0 1px 1px #0007,0 6px 14px #0005;transition:box-shadow .25s}
+.fc{box-shadow:0 1px 1px #0007,0 6px 14px #0005;transition:box-shadow .25s}
+.drag .bk{box-shadow:var(--binset,inset 0 0 0 0 #0000),0 2px 3px #0005,0 28px 42px #000b}
+.drag .fc{box-shadow:0 2px 3px #0005,0 28px 42px #000b}
+.bk svg{width:56%;overflow:visible}
+.rg{fill:none;stroke:color-mix(in srgb,var(--icon) 32%,transparent);stroke-width:2.4}
+.pr{fill:none;stroke:var(--icon);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transform:rotate(-90deg);transform-origin:center;transform-box:fill-box}
+.bk path{fill:var(--icon)}
+.play .pr{animation:ring var(--d) linear forwards}
+.play .bk{box-shadow:var(--binset,inset 0 0 0 0 #0000),0 1px 1px #0007,0 6px 14px #0005,0 0 24px color-mix(in srgb,var(--icon) 45%,transparent)}
+@keyframes ring{to{stroke-dashoffset:0}}
+.fc{background:var(--face);color:var(--fink);transform:rotateY(180deg);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:calc(var(--cw)*.08);gap:calc(var(--cw)*.035)}
+.fc small{font-size:max(10px,calc(var(--cw)*.115));color:var(--fsub);line-height:1.15;font-weight:600}
+.fc b{font-size:calc(var(--cw)*.29);font-weight:800;letter-spacing:-.02em;line-height:1}
+.fc span{font-size:max(10.5px,calc(var(--cw)*.12));font-weight:700;line-height:1.15;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.glow .fc{box-shadow:0 0 0 2px #7cd38a,0 0 26px #7cd38aaa}
+.wrong .fc{box-shadow:0 0 0 2px #ff6b6b,0 0 26px #ff6b6baa}
+#deck{width:var(--cw);height:var(--ch);cursor:pointer;z-index:20;transition:filter .3s;touch-action:none}
+#deck .bk:nth-child(1){translate:3px 5px}#deck .bk:nth-child(2){translate:1.5px 2.5px}
+#deck.locked{filter:brightness(.6);cursor:default}
+#deck>b{position:absolute;right:-9px;top:-9px;background:#000a;color:#fff;border-radius:11px;padding:1px 7px;font-size:12px;z-index:2}
+
+/* tokens: one neutral design per table; ownership is a colour stain */
+.tok{width:var(--tw);height:var(--tw);border-radius:var(--tokr,50%);clip-path:var(--tokc,none);background:var(--tok);box-shadow:var(--toks,inset 0 0 0 2px #ffffff30,inset 0 -3px 4px #0003,0 3px 6px #0007);isolation:isolate;z-index:60;touch-action:none;cursor:grab;transition:translate .45s cubic-bezier(.3,1.35,.5,1),scale .15s}
+.tok::after{content:'';position:absolute;inset:0;border-radius:inherit;background:var(--stain,transparent);mix-blend-mode:color;pointer-events:none;transition:background .4s}
+.tok.o0{--stain:color-mix(in srgb,var(--t0) 58%,transparent)}.tok.o1{--stain:color-mix(in srgb,var(--t1) 58%,transparent)}
+.tok.drag{transition:scale .15s;scale:1.15;z-index:110}
+.tok.st{z-index:45}.tok.st2{z-index:46}
+.tok.pop{animation:tpop .45s}
+@keyframes tpop{40%{scale:1.3}}
+/* clip: play, pause, done */
+.bk .pz{display:none;fill:var(--icon)}
+.play:not(.paused) .bk path{display:none}.play:not(.paused) .bk .pz{display:block}
+.paused .pr{animation-play-state:paused}
+.done .pr{stroke-dashoffset:0;opacity:.45}.done .bk path{opacity:.3}
+/* win screen, styled by the table */
+#win{position:absolute;inset:0;z-index:150;display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;padding:4vh 16px;background:color-mix(in srgb,#000 45%,transparent);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.plq{position:relative;--tc:var(--ink);background:var(--face);color:var(--fink);border-radius:20px;border-top:10px solid var(--tc);padding:16px 40px 20px;min-width:min(420px,86vw);text-align:center;box-shadow:0 2px 3px #0005,0 24px 50px #0009;animation:plq .7s cubic-bezier(.3,1.4,.5,1) both}
+.plq em{display:block;font-style:normal;font-weight:800;font-size:14px;letter-spacing:.24em;text-transform:uppercase;color:color-mix(in srgb,var(--tc) 72%,var(--fink))}
+.plq b{display:block;margin-top:4px;font-size:clamp(34px,7vw,64px);font-weight:800;letter-spacing:-.02em;line-height:1.05;overflow-wrap:anywhere}
+.plq small{display:block;margin-top:6px;font-size:15px;font-weight:600;color:var(--fsub)}
+.pips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
+.pips i{width:12px;height:17px;border-radius:3px;border:1.5px solid color-mix(in srgb,var(--fsub) 55%,transparent)}
+.pips i.on{background:var(--tc);border-color:var(--tc)}
+.plq.win{box-shadow:0 0 0 3px color-mix(in srgb,var(--tc) 70%,transparent),0 0 70px color-mix(in srgb,var(--tc) 45%,transparent),0 24px 50px #0009}
+.plq.lose{scale:.86}
+.plq.lose em{color:var(--fsub)}
+.plq{isolation:isolate}
+.burst{position:absolute;left:50%;top:50%;pointer-events:none;z-index:-1}
+.burst i{position:absolute;width:8px;height:13px;border-radius:2px;opacity:0;animation:burst var(--d) cubic-bezier(.12,.75,.3,1) var(--w) forwards}
+@keyframes burst{0%{opacity:1;translate:0 0;rotate:0deg}80%{opacity:1}100%{opacity:0;translate:var(--x) var(--y);rotate:var(--r)}}
+#wt{align-self:start;rotate:180deg}#wb{align-self:end}
+@keyframes plq{from{scale:.6;opacity:0}}
+.wmid{display:grid;gap:12px;justify-items:center;align-self:center}
+#wnote{margin:0;font-weight:600;color:#fff;text-shadow:0 1px 3px #000a}
+.wbtns{display:flex;gap:14px}
+.wbtn{min-height:56px;padding:0 28px;border-radius:14px;background:var(--back);color:var(--icon);border:1px solid var(--bline);box-shadow:var(--binset,inset 0 0 0 0 #0000),0 2px 3px #0005,0 12px 24px #0007;font-weight:800;font-size:18px;cursor:pointer}
+</style>
+
+<main id="table" data-theme="midnight">
+<div id="z0" class="zone abs" style="--tc:var(--z0,var(--t0))"></div>
+<div id="z1" class="zone abs" style="--tc:var(--z1,var(--t1))"></div>
+<div id="binz" class="zone abs" style="--tc:var(--ink)"></div>
+<div id="bankz" class="zone abs" style="--tc:var(--ink)"></div>
+<div id="binl" class="zl abs">Bin</div>
+<div id="bankl" class="zl abs">Bank</div>
+<div id="lab0" class="lab abs" style="--tc:var(--t0)"></div>
+<div id="lab1" class="lab abs" style="--tc:var(--t1)"></div>
+<div id="h0" class="hint abs"></div>
+<div id="h1" class="hint abs"></div>
+<div id="deck" class="abs" role="button" aria-label="Deck: drag a card to your side">
+<div class="bk"></div><div class="bk"></div><div class="bk"><svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15" class="rg"/><path d="M17 14.5v11l9-5.5z"/></svg></div><b id="dn"></b>
+</div>
+<button id="menu" class="mbtn abs" type="button">Menu</button>
+<button id="peek" class="mbtn abs" type="button" hidden>Peek</button>
+<button id="obsc" class="mbtn abs" type="button" hidden>Too obscure</button>
+<div id="peekbox" class="abs" hidden></div>
+<section id="win" hidden>
+<div id="wt" class="plq"><div class="burst"></div><em></em><b></b><small></small><div class="pips"></div></div>
+<div class="wmid"><p id="wnote"></p><div class="wbtns"><button class="wbtn" id="again" type="button">Rematch</button><button class="wbtn" id="back" type="button">Menu</button></div></div>
+<div id="wb" class="plq"><div class="burst"></div><em></em><b></b><small></small><div class="pips"></div></div>
+</section>
+</main>
+
+<section id="setup" data-theme="midnight" hidden>
+<style>
+#setup{position:fixed;inset:0;display:grid;place-items:center;background:#000000a8;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);z-index:200;padding:16px;overflow:auto}
+.panel{position:relative;isolation:isolate;width:min(600px,100%);background:var(--mat);color:var(--ink);border:1px solid color-mix(in srgb,var(--ink) 16%,transparent);border-radius:24px;padding:24px;box-shadow:0 2px 3px #0005,0 30px 80px #000c;display:grid;gap:14px;overflow:hidden}
+.panel::before{content:'';position:absolute;inset:0;z-index:-1;opacity:var(--noise);pointer-events:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+.ph{display:flex;align-items:center;gap:14px}
+.ph i{flex:none;width:42px;height:58px;border-radius:6px;background:var(--back);border:1px solid var(--bline);box-shadow:var(--binset,inset 0 0 0 0 #0000),0 1px 1px #0007,0 6px 14px #0005;rotate:-6deg}
+.panel h1{margin:0;font-size:clamp(32px,6vw,44px);font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.panel p{margin:0;color:var(--soft)}
+.panel h2{margin:6px 0 -4px;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.panel label{display:grid;gap:6px;font-weight:600;font-size:14px}
+.panel input[type=text],.panel select{height:46px;border:1px solid color-mix(in srgb,var(--ink) 24%,transparent);border-radius:12px;padding:0 12px;background:color-mix(in srgb,var(--ink) 8%,transparent);color:var(--ink);font-size:16px}
+.panel select option{color:#111;background:#fff}
+.chk{display:flex!important;align-items:center;gap:10px;font-weight:500!important}
+.chk input{width:22px;height:22px;accent-color:var(--t0)}
+.drop{border:1.5px dashed color-mix(in srgb,var(--ink) 28%,transparent);border-radius:14px;padding:12px;display:grid;gap:8px}
+.drop input{color:var(--soft);font-size:14px}
+.panel small{color:var(--soft);font-size:13px}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.btn{min-height:48px;padding:0 18px;border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);border-radius:14px;font-weight:700;cursor:pointer;background:color-mix(in srgb,var(--ink) 10%,transparent);color:var(--ink)}
+.btn.pri{flex:1;min-height:56px;font-size:18px;font-weight:800;background:var(--back);color:var(--icon);border:1px solid var(--bline);box-shadow:var(--binset,inset 0 0 0 0 #0000),0 2px 3px #0005,0 12px 24px #0006}
+.btn:disabled{cursor:default}
+.panel details{border-top:1px solid color-mix(in srgb,var(--ink) 16%,transparent);padding-top:10px}
+.panel summary{cursor:pointer;font-weight:700;padding:4px 0;color:var(--soft)}
+.panel details[open]>div{display:grid;gap:12px;margin-top:10px}
+#ingame{margin:0;padding:10px 12px;border-radius:12px;background:color-mix(in srgb,var(--ink) 9%,transparent);font-weight:600;color:var(--ink)}
+</style>
+<div class="panel">
+<div class="ph"><i></i><div><h1>Throwback</h1><p>Lay the tablet flat between two teams. Drag a card to your side, listen, slot it into your timeline, double-tap to flip.</p></div></div>
+<p id="ingame" hidden>Game paused. Settings you change here apply to the next game.</p>
+<h2>Teams</h2>
+<div class="two">
+<label>Bottom team<input type="text" id="n0" value="Team 1" maxlength="16"></label>
+<label>Top team<input type="text" id="n1" value="Team 2" maxlength="16"></label>
+</div>
+<h2>Songs</h2>
+<div class="two">
+<label>Category<select id="cat"><option value="global">Global (US Billboard year-end)</option></select></label>
+<label>Difficulty<select id="diff"><option value="easy">Easy: best-known songs</option><option value="normal" selected>Normal: well-known songs</option><option value="hard">Hard: all songs</option></select></label>
+<label>From year<select id="y0"></select></label>
+<label>To year<select id="y1"></select></label>
+<label>Clip length<select id="cl"><option value="8">8 seconds</option><option value="15" selected>15 seconds</option><option value="25">25 seconds</option></select></label>
+<label>Clip starts at<select id="ss"><option value="-1" selected>Random</option><option value="0">0 seconds</option><option value="15">15 seconds</option><option value="30">30 seconds</option><option value="45">45 seconds</option><option value="60">60 seconds</option></select></label>
+</div>
+<h2>Game</h2>
+<div class="two">
+<label>Cards to win<select id="tg"><option>5</option><option selected>10</option><option>15</option></select></label>
+<label>Table<select id="th"><option value="random">Surprise me</option><option value="midnight">Midnight acrylic</option><option value="walnut">Walnut and wooden chips</option><option value="casino">Casino felt and poker chips</option><option value="lounge">Velvet lounge and brass coins</option><option value="stone">Concrete and pebbles</option><option value="picnic">Gingham picnic and bottle caps</option><option value="study">Leather study and wax seals</option><option value="beach">Beach sand and sea glass</option><option value="cabin">Birch cabin and wool felt</option><option value="workshop">Steel workshop and hex nuts</option><option value="tatami">Tatami and lacquer discs</option><option value="diner">Retro diner and nickels</option><option value="deco">Marble deco and pearl</option><option value="frost">Frozen lake and ice cubes</option><option value="pub">Pub bar and pennies</option></select></label>
+</div>
+<small id="tstat">Not logged in.</small>
+<div class="row"><button class="btn" id="tlogin" type="button" hidden>Log in with TIDAL</button></div>
+<div class="row"><a class="btn" href="../" style="display:grid;place-items:center;text-decoration:none">Play Calm (new standard)</a></div>
+<div class="row"><button class="btn pri" id="resume" type="button" hidden>Resume game</button><button class="btn pri" id="go" type="button">Deal</button></div>
+<details>
+<summary>More: account, developer</summary>
+<div>
+<div class="row"><button class="btn" id="fs" type="button">Full screen</button><button class="btn" id="tlogout" type="button" hidden>Log out of TIDAL</button><button class="btn" id="dbgopen" type="button">Debug log</button></div>
+<div class="drop" id="tbox" hidden>
+<b>Your own songs (optional, offline fallback)</b>
+<small>MP3 files named like <b>Artist - Title (1985).mp3</b>. They stay on this device.</small>
+<input type="file" id="files" accept="audio/*" multiple>
+<small id="fstat"></small>
+</div>
+<div class="drop" id="obsbox" hidden>
+<b>Developer: too obscure</b>
+<small id="obsn"></small>
+<div class="row"><button class="btn" id="obscopy" type="button">Copy list</button><button class="btn" id="obsclear" type="button">Clear</button></div>
+</div>
+<label class="chk"><input type="checkbox" id="dev"> Developer mode: Peek and Too obscure buttons on the table</label>
+<small>Stealing: once a team settles on a spot, the other team can stack two of their own tokens on a different gap in that timeline. Only verified songs are played. A deck never has more than 2 songs from the same year. TIDAL only gives this app 30-second previews; "Random" picks a different start inside the preview for each card.</small>
+</div>
+</details>
+</div>
+</section>
+
+<section id="login" data-theme="midnight">
+<style>
+#login{position:fixed;inset:0;display:grid;place-items:center;background:#141518;z-index:210;padding:16px;overflow:auto}
+#login .panel{width:min(520px,100%)}
+#login details{color:#a3a8b3}#login summary{padding:6px 0;cursor:pointer}
+#login textarea{width:100%;min-height:60px;margin:8px 0;border-radius:10px;border:1px solid #ffffff22;background:#1a1b1f;color:#eef0f4;font:14px ui-monospace,monospace;padding:8px}
+#dbg{position:fixed;left:0;right:0;bottom:0;height:45vh;z-index:300;background:#0b0a12f2;border-top:1px solid #ffffff30;display:grid;grid-template-rows:auto 1fr;padding:8px;gap:6px;-webkit-user-select:text;user-select:text}
+#dbg .row{justify-content:flex-end}
+#log{margin:0;overflow:auto;font:12px/1.35 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;color:#d8dbe2}
+#log .l-warn{color:#ffd479}#log .l-error{color:#ff6b6b}
+</style>
+<div class="panel">
+<h1>Throwback</h1>
+<p id="lmsg">Checking your TIDAL login…</p>
+<div id="lmain" hidden>
+<div class="row"><button class="btn pri" id="loginBtn" type="button">Log in with TIDAL</button></div>
+<div class="row" style="margin-top:6px"><button class="btn" id="offline" type="button">Play without TIDAL</button></div>
+<details style="margin-top:12px"><summary>Login came back in Safari? Paste login code</summary>
+<div class="row"><button class="btn" id="pasteCode" type="button">Paste from clipboard</button></div>
+<textarea id="codeInput" placeholder="…or paste the code here"></textarea>
+<button class="btn" id="useCode" type="button">Use pasted code</button>
+</details>
+</div>
+<div id="handoff" hidden>
+<p>iPadOS finished the TIDAL login in Safari, which can't see the home-screen app's data.</p>
+<ol style="color:#a3a8b3;margin:0;padding-left:20px"><li>Tap <b>Copy login code</b>.</li><li>Open the <b>Throwback</b> icon on your home screen.</li><li>On its login screen, open <b>Paste login code</b> and paste (within ~5 minutes).</li></ol>
+<div class="row" style="margin-top:12px"><button class="btn pri" id="copyCode" type="button">Copy login code</button><button class="btn" id="useHere" type="button">Log in here in Safari instead</button></div>
+</div>
+<div class="row"><button class="btn" id="dbgopen2" type="button">Debug log</button></div>
+</div>
+</section>
+
+<section id="dbg" hidden>
+<div class="row"><button class="btn" id="copyLog" type="button">Copy log</button><button class="btn" id="clearLog" type="button">Clear</button><button class="btn" id="dbgclose" type="button">Close</button></div>
+<pre id="log"></pre>
+</section>
+
+<script type="module" src="../src/game.js"></script>
+</body></html>

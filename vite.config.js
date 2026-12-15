@@ -23,6 +23,7 @@ export default defineConfig({
         mixtape: resolve(import.meta.dirname, 'designs/mixtape.html'),
         festival: resolve(import.meta.dirname, 'designs/festival.html'),
         departures: resolve(import.meta.dirname, 'designs/departures.html'),
+        classic: resolve(import.meta.dirname, 'designs/classic.html'),
       },
     },
   },

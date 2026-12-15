@@ -4,6 +4,7 @@ import { setType, oneLine, adv, svgText, LH } from './type.js';
 export const INKS = ['#C8372A', '#1F3F95', '#1E6A4E', '#1D1A17'], BLACK = '#1D1A17', PAPER = '#F4EFE1';
 export const INK = [INKS[0], INKS[1]];
 export const FIELD = [['#D4392B', '#DD5A2E'], ['#2B4DB6', '#2868AE']];
+export function setPalette(p) { INKS[0] = INK[0] = p.swiss[0]; INKS[1] = INK[1] = p.swiss[1]; FIELD[0] = [...p.wood[0]]; FIELD[1] = [...p.wood[1]]; }
 export const rng = s => { let x = 2166136261; for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return () => { x = Math.imul(x ^ (x >>> 15), 2246822519) + 0x6D2B79F5 | 0; return ((x ^ (x >>> 13)) >>> 0) / 4294967296; }; };
 export const inkOf = y => INKS[Math.floor(y / 10) % 4];
 

@@ -3,7 +3,7 @@
 /* global __DEMO__ */
 import './core.css';
 import { sfx, source, unlock, signal, clipStart, clipPause, clipResume, clipStop } from './audio.js';
-import { loadCategories, loadSongs, pick, buildDeck, parseFiles } from './songs.js';
+import { loadCategories, loadSongs, pick, buildDeck } from './songs.js';
 
 export { sfx };
 export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -13,7 +13,7 @@ export const wait = ms => new Promise(r => setTimeout(r, ms));
 const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const fits = (cs, i, y) => (i === 0 || cs[i - 1].y <= y) && (i === cs.length || cs[i].y >= y);
 
-const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false };
+const DEF = { n0: 'Team 1', n1: 'Team 2', cats: ['pop'], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false };
 const OPTS = {
   diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']],
   clip: [[8, '8 s'], [15, '15 s'], [25, '25 s']],
@@ -26,11 +26,14 @@ const OPTS = {
   sound: [[true, 'On'], [false, 'Off']],
 };
 
-/** Looks the player can switch between in the menu ([data-looks]); each one is its own page, settings are shared. */
+/** Looks the player can switch between in the menu ([data-looks]) and older themes ([data-legacy]); settings are shared. */
 export const LOOKS = [
-  ['posterwar', 'Calm'], ['pw-night', 'Night'], ['pw-woodtype', 'Wood Type'], ['pw-cutout', 'Cut Paper'],
-  ['pw-swiss', 'Swiss'], ['pw-riso', 'Two Inks'], ['turntable', 'Turntable'], ['mixtape', 'Mixtape'],
-  ['festival', 'Festival'], ['departures', 'Departures'],
+  ['posterwar', 'Calm'], ['pw-night', 'Night'], ['pw-woodtype', 'Wood Type'],
+  ['pw-cutout', 'Cut Paper'], ['pw-swiss', 'Swiss'], ['pw-riso', 'Two Inks'],
+];
+export const LEGACY = [
+  ['turntable', 'Turntable'], ['mixtape', 'Mixtape'], ['festival', 'Festival'],
+  ['departures', 'Departures'], ['classic', 'Original'],
 ];
 
 export function createGame(skin) {
@@ -44,8 +47,11 @@ export function createGame(skin) {
   const $ = s => root.querySelector(s), scene = $('#scene'), play = $('#play'), seatsEl = $('#seats'), menuEl = $('#menu'), winEl = $('#win');
 
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('tb_designs') || '{}'); } catch { /* private mode */ }
-  const set = { ...DEF, ...saved }; sfx.on = set.sound; root.dataset.controls = set.controls;
-  let cats = [], songs = [], mine = [], loading = true, loadErr = '', tidalUser = null;
+  const set = { ...DEF, ...saved };
+  if (!Array.isArray(saved.cats) || !saved.cats.length) set.cats = typeof saved.cat === 'string' && saved.cat ? [saved.cat] : [...DEF.cats];
+  delete set.cat;
+  sfx.on = set.sound; root.dataset.controls = set.controls;
+  let cats = [], songs = [], loading = true, loadErr = '', tidalMod = null, tidalUser = null;
 
   const g = {
     skin, root, scene, play, set, sfx, phase: 'menu', turn: 0, teams: [], deck: [], bin: [], tokens: [], active: null, steal: null, arming: null, L: null,
@@ -340,7 +346,7 @@ export function createGame(skin) {
   /** opts (tests, demos): deal: [cards, cards], tokens: [n, n], songs */
   function start(opts = {}) {
     scrollTo(0, 0);
-    const pool = opts.songs || (mine.length >= 6 ? mine.map((s, i) => ({ ...s, seed: i + 1 })) : pick(songs, set)); if (pool.length < 6) return;
+    const pool = opts.songs || pick(songs, set); if (pool.length < 6) return;
     reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || 'Team ' + (i + 1), cards: [] }));
     measure(); root.classList.add('still'); root.dataset.controls = set.controls; g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
     const deal = opts.deal || [1, 1]; g.teams.forEach((T, t) => { for (let i = 0; i < deal[t]; i++) { const s = g.deck.pop(); if (!s) break; T.cards.push(s); mkCard(s, true); place(s.el, g.L.deck.x, g.L.deck.y, 0); } T.cards.sort((a, b) => a.y - b.y); });
@@ -351,19 +357,25 @@ export function createGame(skin) {
 
   // ---------- menu model ----------
   const m = {
-    set, get cats() { return cats; }, get inGame() { return g.phase === 'play'; }, get cat() { return cats.find(c => c.id === set.cat); },
+    set, get cats() { return cats; }, get inGame() { return g.phase === 'play'; },
+    get cat() { return cats.find(c => c.id === set.cats[0]); },
+    get catLabel() {
+      const ls = set.cats.map(id => cats.find(c => c.id === id)?.label).filter(Boolean);
+      return !ls.length ? '…' : ls.length === 1 ? ls[0] : ls.length === 2 ? `${ls[0]} + ${ls[1]}` : `${ls[0]} + ${ls[1]} +${ls.length - 2}`;
+    },
     get span() { const ys = songs.map(s => s.y); return ys.length ? [Math.min(...ys), Math.max(...ys)] : [1960, 2026]; },
     /** songs per year at this difficulty, for a histogram: [[year, count], ...] over the whole span */
     get histogram() { const n = {}; for (const s of pick(songs, { ...set, y0: 0, y1: 9999 })) n[s.y] = (n[s.y] || 0) + 1; const [a, b] = m.span; return Array.from({ length: b - a + 1 }, (_, i) => [a + i, n[a + i] || 0]); },
-    get count() { return mine.length >= 6 ? mine.length : pick(songs, set).length; }, get loading() { return loading; }, get ready() { return !loading && m.count >= 6; },
-    get status() { return loading ? 'Loading songs…' : loadErr || (mine.length >= 6 ? `${mine.length} of your own songs` : `${m.count} songs`); },
+    get count() { return pick(songs, set).length; }, get loading() { return loading; }, get ready() { return !loading && m.count >= 6; },
+    get status() { return loading ? 'Loading songs…' : loadErr || `${m.count} songs`; },
     get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : __DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'; },
-    async change(key, val) { set[key] = val; if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val; try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ } if (key === 'cat') await loadCat(); syncMenu(); emit('setting', { key, val }); },
+    async change(key, val) { set[key] = val; if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val; try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ } if (key === 'cats') await loadCat(); syncMenu(); emit('setting', { key, val }); },
   };
   g.menu = m;
+  const catSig = () => [...set.cats].sort().join(',');
   async function loadCat() {
-    loading = true; loadErr = ''; syncMenu(); const cat = set.cat;
-    try { const l = await loadSongs(cat); if (cat !== set.cat) return; songs = l; const [a, b] = m.span; if (set.yCat !== cat || set.y0 < a || set.y1 > b || !set.y0) { set.y0 = a; set.y1 = b; set.yCat = cat; } } catch (e) { songs = []; loadErr = 'Songs could not be loaded'; console.warn(e); }
+    loading = true; loadErr = ''; syncMenu(); const sig = catSig();
+    try { const l = await loadSongs(set.cats); if (sig !== catSig()) return; songs = l; const [a, b] = m.span; if (set.yCat !== sig || set.y0 < a || set.y1 > b || !set.y0) { set.y0 = a; set.y1 = b; set.yCat = sig; } } catch (e) { songs = []; loadErr = 'Songs could not be loaded'; console.warn(e); }
     loading = false; syncMenu();
   }
   // Generic bindings so every skin's menu works the same: see CONTRACT.md
@@ -371,14 +383,17 @@ export function createGame(skin) {
     menuEl.innerHTML = skin.menuHTML(m);
     menuEl.querySelectorAll('[data-opts]').forEach(e => { const k = e.dataset.opts; e.setAttribute('role', 'group'); e.innerHTML = OPTS[k].map(([v, l], i) => `<button type="button" data-set="${k}" data-i="${i}">${skin.optHTML?.(k, v, l) ?? esc(l)}</button>`).join(''); });
     menuEl.querySelectorAll('[data-input]').forEach(e => { e.value = set[e.dataset.input]; e.addEventListener('input', () => { set[e.dataset.input] = e.value; m.change(e.dataset.input, e.value); }); });
-    menuEl.querySelectorAll('[data-looks]').forEach(e => { e.setAttribute('role', 'group'); e.innerHTML = LOOKS.map(([id, l]) => `<button type="button" data-look="${id}" aria-pressed="${id === skin.id}">${l}</button>`).join(''); });
+    const lookBtns = list => list.map(([id, l]) => `<button type="button" data-look="${id}" aria-pressed="${id === skin.id}">${l}</button>`).join('');
+    menuEl.querySelectorAll('[data-looks]').forEach(e => { e.setAttribute('role', 'group'); e.innerHTML = lookBtns(LOOKS); });
+    menuEl.querySelectorAll('[data-legacy]').forEach(e => { e.setAttribute('role', 'group'); e.innerHTML = lookBtns(LEGACY); });
     skin.menuMount?.(menuEl, m, g);
   }
   function syncMenu() {
     if (!menuEl.firstChild) return;
+    const sel = new Set(set.cats), selParents = new Set(set.cats.map(id => cats.find(c => c.id === id)?.parent).filter(Boolean));
     menuEl.querySelectorAll('[data-cats]').forEach(e => {
       const sig = cats.length + ''; if (e.dataset.sig !== sig) { e.dataset.sig = sig; e.innerHTML = cats.map(c => `<button type="button" data-cat="${esc(c.id)}"${c.parent ? ` data-parent="${esc(c.parent)}"` : ''}>${skin.catHTML?.(c) ?? `${esc(c.label)}`}</button>`).join(''); }
-      e.querySelectorAll('[data-cat]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.cat === set.cat); const open = !b.dataset.parent || b.dataset.parent === set.cat || m.cat?.parent === b.dataset.parent; b.hidden = !open && !e.hasAttribute('data-all'); });
+      e.querySelectorAll('[data-cat]').forEach(b => { b.setAttribute('aria-pressed', sel.has(b.dataset.cat)); const open = !b.dataset.parent || sel.has(b.dataset.parent) || selParents.has(b.dataset.parent); b.hidden = !open && !e.hasAttribute('data-all'); });
     });
     menuEl.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', OPTS[b.dataset.set][+b.dataset.i][0] === set[b.dataset.set]));
     menuEl.querySelectorAll('[data-years]').forEach(e => {
@@ -387,27 +402,66 @@ export function createGame(skin) {
       const hs = m.histogram, mx = Math.max(1, ...hs.map(x => x[1])); e.querySelector('.yr-hist').innerHTML = hs.map(([y, n]) => `<i class="${y >= set.y0 && y <= set.y1 ? 'on' : ''}" style="height:${(n / mx * 100).toFixed(0)}%"></i>`).join('');
       e.style.setProperty('--a', (set.y0 - a) / Math.max(1, b - a)); e.style.setProperty('--b', (set.y1 - a) / Math.max(1, b - a));
     });
-    for (const [f, v] of [['y0', set.y0 || '…'], ['y1', set.y1 || '…'], ['status', m.status], ['count', m.count], ['account', m.account], ['catLabel', m.cat?.label || '…'], ['go', m.inGame ? 'New game' : 'Deal'], ['files', mine.length ? `${mine.length} songs loaded${mine.length < 6 ? ' (6 needed)' : ''}` : '']]) fill(menuEl, f, v);
+    for (const [f, v] of [['y0', set.y0 || '…'], ['y1', set.y1 || '…'], ['status', m.status], ['count', m.count], ['account', m.account], ['catLabel', m.catLabel], ['go', m.inGame ? 'New game' : 'Deal'], ['tidalBtn', tidalUser ? 'Log out of TIDAL' : 'Log in with TIDAL']]) fill(menuEl, f, v);
+    menuEl.querySelectorAll('[data-act="tidal"]').forEach(b => { b.hidden = __DEMO__; });
     menuEl.querySelectorAll('[data-act="deal"]').forEach(b => { b.disabled = !m.ready; }); menuEl.querySelectorAll('[data-act="resume"],[data-ingame]').forEach(b => { b.hidden = !m.inGame; });
     menuEl.dataset.ingame = m.inGame; skin.menuSync?.(menuEl, m, g);
   }
   function openMenu() { scrollTo(0, 0); const a = g.active; if (a?.au === 'playing' && !a.loading) toggleClip(); winEl.hidden = true; menuEl.hidden = false; syncMenu(); emit('menu'); }
 
+  function showTidalAuth(mode = 'login') {
+    root.querySelector('#tidalAuth')?.remove();
+    const box = h(`<section id="tidalAuth"><div class="ta-box"><h2>${mode === 'handoff' ? 'Almost done!' : 'Log in with TIDAL'}</h2>
+      ${mode === 'handoff'
+        ? `<p>iPadOS finished the TIDAL login in Safari, which can't see the home-screen app's data.</p><ol><li>Tap <b>Copy login code</b>.</li><li>Open the <b>Throwback</b> icon on your home screen.</li><li>Tap <b>Log in with TIDAL</b> and paste the code.</li></ol><div class="ta-row"><button type="button" class="pri" data-ta="copy">Copy login code</button><button type="button" data-ta="start">Log in in Safari</button><button type="button" data-ta="close">Close</button></div>`
+        : `<p>Sign in with your TIDAL account to play real music clips.</p><p class="ta-err" hidden></p><div class="ta-row"><button type="button" class="pri" data-ta="start">Continue to TIDAL</button><button type="button" data-ta="close">Cancel</button></div><p>Login came back in Safari?</p><textarea placeholder="Paste login code or URL here"></textarea><div class="ta-row"><button type="button" data-ta="paste">Paste from clipboard</button><button type="button" data-ta="use">Use pasted code</button></div>`}
+    </div></section>`);
+    root.append(box);
+    box.addEventListener('click', async ev => {
+      const act = ev.target.closest('[data-ta]')?.dataset.ta; if (!act) return;
+      if (act === 'close') { box.remove(); return; }
+      if (act === 'start') { tidalMod?.startLogin(skin.id === 'posterwar' ? '' : `designs/${skin.id}.html`); return; }
+      if (act === 'copy') { try { await navigator.clipboard.writeText(location.origin + location.pathname + location.search); ev.target.textContent = 'Copied ✓ Open home-screen app'; } catch {} return; }
+      const use = async txt => {
+        if (!tidalMod) return;
+        const r = await tidalMod.handleRedirect(tidalMod.pastedToQuery(txt));
+        if (r === 'ok' && await tidalMod.isLoggedIn()) { tidalUser = await tidalMod.loadUser(); if (tidalUser) source.tidal = tidalMod; syncMenu(); box.remove(); }
+        else { const er = box.querySelector('.ta-err'); if (er) { er.textContent = 'That code did not work (it may have expired). Try logging in again.'; er.hidden = false; } }
+      };
+      if (act === 'paste') { try { use(await navigator.clipboard.readText()); } catch {} }
+      if (act === 'use') use(box.querySelector('textarea')?.value || '');
+    });
+  }
+
   // ---------- clicks ----------
   let peek = false;
   root.addEventListener('click', e => {
     const b = e.target.closest('[data-act],[data-set],[data-cat],[data-look]'); if (!b || b.disabled) return; unlock();
-    if (b.dataset.look) { if (b.dataset.look !== skin.id) location.href = `./${b.dataset.look}.html`; return; }
-    if (b.dataset.cat) { emit('press', { el: b }); return m.change('cat', b.dataset.cat); }
+    if (b.dataset.look) {
+      if (b.dataset.look !== skin.id) {
+        const id = b.dataset.look;
+        location.href = __DEMO__ ? `./${id}.html` : (id === 'posterwar' ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}designs/${id}.html`);
+      }
+      return;
+    }
+    if (b.dataset.cat) {
+      emit('press', { el: b });
+      const id = b.dataset.cat, has = set.cats.includes(id);
+      if (has && set.cats.length === 1) return;
+      const next = has ? set.cats.filter(c => c !== id) : [...set.cats, id];
+      return m.change('cats', next);
+    }
     if (b.dataset.set) { emit('press', { el: b }); return m.change(b.dataset.set, OPTS[b.dataset.set][+b.dataset.i][0]); }
     const t = +(b.closest('.seat')?.dataset.team ?? 0), act = b.dataset.act; emit('press', { el: b, act, team: t });
     ({
       play: toggleClip, flip: askFlip, skip: discard, steal: () => armSteal(t), pass: () => { winLeft = 0; }, draw: () => { const a = draw(); if (a) { take(a, t); update(); startClip(); } },
       menu: openMenu, resume: () => { menuEl.hidden = true; refresh(); }, deal: () => start(), again: () => start(), tomenu: () => { winEl.hidden = true; openMenu(); },
       fullscreen: () => { const d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen; document.fullscreenElement ? document.exitFullscreen() : f?.call(d)?.catch?.(() => {}); },
-      files: () => { const i = h('<input type="file" accept="audio/*" multiple>'); i.onchange = () => { mine = parseFiles(i.files).ok; syncMenu(); }; i.click(); },
-      more: () => { const d = menuEl.querySelector('[data-more]'); if (d) d.hidden = !d.hidden; }, dev: () => m.change('dev', !set.dev), peek: () => { peek = !peek; refresh(); },
-      obscure: () => { if (!g.active) return; const s = g.active.s, l = JSON.parse(localStorage.getItem('throwback.obscure') || '[]'); if (!l.some(x => x.tid === s.tid)) l.push({ cat: set.cat, a: s.a, t: s.t, y: s.y, tid: s.tid }); localStorage.setItem('throwback.obscure', JSON.stringify(l)); b.textContent = `${l.length} marked`; },
+      tidal: () => { if (!tidalMod) return; if (tidalUser) { tidalMod.doLogout(); tidalUser = null; source.tidal = null; syncMenu(); } else showTidalAuth('login'); },
+      more: () => { const d = menuEl.querySelector('[data-more]'); if (d) d.hidden = !d.hidden; },
+      dev: () => { if (set.dev) return m.change('dev', false); if (window.prompt('Developer password:') === '69420') m.change('dev', true); },
+      peek: () => { peek = !peek; refresh(); },
+      obscure: () => { if (!g.active) return; const s = g.active.s, l = JSON.parse(localStorage.getItem('throwback.obscure') || '[]'); if (!l.some(x => x.tid === s.tid)) l.push({ cat: set.cats.join(','), a: s.a, t: s.t, y: s.y, tid: s.tid }); localStorage.setItem('throwback.obscure', JSON.stringify(l)); b.textContent = `${l.length} marked`; },
     })[act]?.();
   });
   root.addEventListener('contextmenu', e => e.preventDefault());
@@ -443,8 +497,14 @@ export function createGame(skin) {
   addEventListener('focusout', () => { setTimeout(resync, 60); setTimeout(resync, 250); });
   async function boot() {
     measure(); syncBg(); skin.mount?.(scene, g); buildMenu(); menuEl.hidden = false; syncMenu(); requestAnimationFrame(frame);
-    if (!__DEMO__) try { const T = await import('../tidal.js'); await T.initTidal(); if (await T.isLoggedIn()) { tidalUser = await T.loadUser(); if (tidalUser) source.tidal = T; } } catch (e) { console.warn('TIDAL not available', e); }
-    try { cats = await loadCategories(); if (!cats.some(c => c.id === set.cat)) set.cat = 'global'; } catch (e) { console.warn(e); } await loadCat();
+    if (!__DEMO__) try {
+      tidalMod = await import('../tidal.js'); await tidalMod.initTidal();
+      const r = await tidalMod.handleRedirect(location.search);
+      if (r === 'handoff') showTidalAuth('handoff');
+      else if (r === 'ok') { const back = localStorage.getItem('throwback.returnTo'); if (back) { localStorage.removeItem('throwback.returnTo'); return location.replace(import.meta.env.BASE_URL + back); } }
+      if (await tidalMod.isLoggedIn()) { tidalUser = await tidalMod.loadUser(); if (tidalUser) source.tidal = tidalMod; syncMenu(); }
+    } catch (e) { console.warn('TIDAL not available', e); }
+    try { cats = await loadCategories(); set.cats = set.cats.filter(id => cats.some(c => c.id === id)); if (!set.cats.length) set.cats = ['global']; } catch (e) { console.warn(e); } await loadCat();
   }
   g.ready = boot();
 

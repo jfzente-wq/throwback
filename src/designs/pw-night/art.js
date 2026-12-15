@@ -3,6 +3,7 @@ import { oneLine, svgText } from './type.js';
 // team fields: [full colour when it is their turn, near black while they wait]
 export const FIELD = [{ on: '#9E1F2C', off: '#260D12' }, { on: '#1B3A8F', off: '#0A1228' }];
 export const TOKEN = ['#D2564A', '#6F93E6'], PAPER = '#E9DFC9', DARK = '#0B0708', SOFT = '#D9CEB6', BACKCOL = '#2B1A1E';
+export function setPalette(p) { FIELD[0] = { ...p.night[0] }; FIELD[1] = { ...p.night[1] }; TOKEN[0] = p.nightTok[0]; TOKEN[1] = p.nightTok[1]; }
 export const rng = s => { let x = 2166136261; for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return () => { x = Math.imul(x ^ (x >>> 15), 2246822519) + 0x6D2B79F5 | 0; return ((x ^ (x >>> 13)) >>> 0) / 4294967296; }; };
 const n1 = v => +v.toFixed(1);
 

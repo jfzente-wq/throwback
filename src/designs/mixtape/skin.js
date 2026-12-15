@@ -205,7 +205,8 @@ export default {
       <div class="hatch" data-more hidden>${screw('s1')}${screw('s2')}
         <div class="sws">${sw('clip', 'Clip length')}${sw('start', 'Clip starts')}${sw('tokens', 'Tokens at the start')}${sw('price', 'A steal costs')}${sw('window', 'Time to steal')}${sw('controls', 'Controls')}${sw('sound', 'Sound effects')}</div>
         <div class="lk"><h2>Look</h2><div data-looks></div></div>
-        <div class="hrow"><p><span data-f="account"></span> <b data-f="files"></b></p>${key('files', 'sml', '<em>Own MP3s</em>')}${key('fullscreen', 'sml', '<em>Full screen</em>')}${key('dev', 'sml', '<em>Developer</em>')}${key('more', 'sml done', '<em>Done</em>')}</div></div></div>`;
+        <div class="lk"><h2>Legacy</h2><div data-legacy></div></div>
+        <div class="hrow"><p><span data-f="account"></span></p>${key('tidal', 'sml', '<em data-f="tidalBtn"></em>')}${key('fullscreen', 'sml', '<em>Full screen</em>')}${key('dev', 'sml', '<em>Developer</em>')}${key('more', 'sml done', '<em>Done</em>')}</div></div></div>`;
   },
   menuMount(root) { root.querySelectorAll('.dial').forEach(d => d.querySelector('.knob').addEventListener('click', () => { const b = [...d.querySelectorAll('[data-set]')], i = b.findIndex(x => x.getAttribute('aria-pressed') === 'true'); b[(i + 1) % b.length].click(); })); },
   menuSync(root, m) {

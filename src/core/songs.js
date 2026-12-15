@@ -13,6 +13,7 @@ const capPoolArtists = list => {
   return out;
 };
 const BANDS = { easy: ['easy'], normal: ['easy', 'normal'], hard: ['easy', 'normal', 'hard'] };
+const BAND_RANK = { easy: 0, normal: 1, hard: 2 };
 export const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 let db = null, v1 = null, blocked = null;
@@ -26,24 +27,26 @@ export async function loadCategories() {
   for (const id of Object.keys(G).filter(i => !G[G[i].parent]).sort(size)) { out.push(row(id)); for (const c of row(id).children.sort(size)) out.push(row(c)); }
   return out;
 }
-/** Verified songs of one category as {a: artist, t: title, y: year, tid, band, seed}. */
-export async function loadSongs(cat) {
+/** Verified songs of one or more categories as {a: artist, t: title, y: year, tid, band, sc, seed}. */
+export async function loadSongs(catOrCats) {
   blocked = blocked || await get('blocklist.json').catch(() => []);
-  let list;
-  if (cat === 'global') { v1 = v1 || await get('songs_v1.json'); list = Array.isArray(v1) ? v1 : v1.songs; }
-  else { db = db || await get('db/game.json'); list = db.songs.filter(s => s.genres?.[cat]).map(s => ({ ...s, band: s.genres[cat].band, sc: s.genres[cat].score })); }
-  return list.map((s, i) => ({ a: s.artist || s.a, t: s.title || s.t, y: s.year || s.y, tid: s.tidalId || s.tid, st: s.st, band: s.band, sc: s.sc, seed: i + 1 }))
-    .filter(s => s.tid && s.y && !blocked.some(b => b.tid === s.tid || (b.a === s.a && b.t === s.t)));
+  const ids = (Array.isArray(catOrCats) ? catOrCats : [catOrCats]).filter(Boolean);
+  const byKey = new Map();
+  const add = s => {
+    const a = s.artist || s.a, t = s.title || s.t, y = s.year || s.y, tid = s.tidalId || s.tid;
+    if (!tid || !y || blocked.some(b => b.tid === tid || (b.a === a && b.t === t))) return;
+    const k = tid || `${String(a || '').trim().toLowerCase()}|${String(t || '').trim().toLowerCase()}`;
+    const prev = byKey.get(k);
+    if (!prev) { byKey.set(k, { a, t, y, tid, st: s.st, band: s.band, sc: s.sc }); return; }
+    if ((BAND_RANK[s.band] ?? 9) < (BAND_RANK[prev.band] ?? 9)) prev.band = s.band;
+    if (typeof s.sc === 'number' && (typeof prev.sc !== 'number' || s.sc > prev.sc)) prev.sc = s.sc;
+  };
+  for (const cat of ids) {
+    if (cat === 'global') { v1 = v1 || await get('songs_v1.json'); for (const s of (Array.isArray(v1) ? v1 : v1.songs)) add(s); }
+    else { db = db || await get('db/game.json'); for (const s of db.songs) if (s.genres?.[cat]) add({ ...s, band: s.genres[cat].band, sc: s.genres[cat].score }); }
+  }
+  return [...byKey.values()].map((s, i) => ({ ...s, seed: i + 1 }));
 }
 export const pick = (songs, { diff, y0, y1 }) => songs.filter(s => BANDS[diff].includes(s.band) && s.y >= Math.min(y0, y1) && s.y <= Math.max(y0, y1));
 /** Shuffled deck with at most 2 songs per year and 3 per artist (from each artist's top 12 in genre pools). */
 export function buildDeck(pool) { return shuffle(capCount(capCount(shuffle(capPoolArtists(pool)), s => s.y, MAX_PER_YEAR), artistKey, MAX_ARTIST_PER_DECK)); } // second shuffle: the filters push rare years/artists to the end, where cards are drawn first
-/** "Artist - Title (1985).mp3" files. */
-export function parseFiles(files) {
-  const ok = []; let bad = 0;
-  for (const f of files) {
-    const r = f.name.replace(/\.[^.]+$/, '').match(/^(.+?)\s+-\s+(.+?)\s*(?:[([]\s*(\d{4})\s*[)\]]|-\s*(\d{4}))$/);
-    if (r) ok.push({ a: r[1].trim(), t: r[2].trim(), y: +(r[3] || r[4]), src: URL.createObjectURL(f) }); else bad++;
-  }
-  return { ok, bad };
-}

@@ -1,6 +1,8 @@
 // Printed matter: the gig-poster card faces (two inks per decade on paper, real multiply inside each static SVG), torn edges.
 import { setType, oneLine, svgText, LH } from './type.js';
-export const INK = ['#F2402B', '#1E4FDB'], MIX = '#32104A', PAPER = '#FAF6EC', BLACK = '#17101F';
+export const INK = ['#F2402B', '#1E4FDB'], PAPER = '#FAF6EC', BLACK = '#17101F';
+export let MIX = '#32104A';
+export function setPalette(p) { INK[0] = p.ink[0]; INK[1] = p.ink[1]; MIX = p.mix; }
 export const rng = s => { let x = 2166136261; for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return () => { x = Math.imul(x ^ (x >>> 15), 2246822519) + 0x6D2B79F5 | 0; return ((x ^ (x >>> 13)) >>> 0) / 4294967296; }; };
 const n1 = v => +v.toFixed(1), dot = (x, y, r) => `M${n1(x - r)} ${n1(y)}a${n1(r)} ${n1(r)} 0 1 0 ${n1(2 * r)} 0a${n1(r)} ${n1(r)} 0 1 0 ${n1(-2 * r)} 0`;
 
@@ -52,7 +54,7 @@ export function stripSVG(song) {
 /** jagged horizontal tear across w; n teeth, amp high. Returns points left to right. */
 export function tear(seed, w, n, amp, slope = 0) { const r = rng(seed), p = []; for (let i = 0; i <= n; i++) { const x = i === 0 ? 0 : i === n ? w : w * (i + (r() - .5) * .55) / n; p.push([+x.toFixed(1), +(-slope + 2 * slope * x / w + (i % 2 ? 1 : -1) * amp * (.55 + r() * .45)).toFixed(1)]); } return p; }
 export const pts = p => p.map(q => q.join(' ')).join('L');
-export const sticker = '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="54" cy="55" r="45" fill="#32104A"/><circle cx="50" cy="50" r="46" fill="#FAF6EC"/><circle cx="50" cy="50" r="38" class="own"/><path fill="#FAF6EC" d="M50 19l7 17 17-10-10 17 17 7-17 7 10 17-17-10-7 17-7-17-17 10 10-17-17-7 17-7-10-17 17 10z"/><circle cx="50" cy="50" r="8" class="own"/></svg>';
+export const sticker = '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="54" cy="55" r="45" class="mix"/><circle cx="50" cy="50" r="46" fill="#FAF6EC"/><circle cx="50" cy="50" r="38" class="own"/><path fill="#FAF6EC" d="M50 19l7 17 17-10-10 17 17 7-17 7 10 17-17-10-7 17-7-17-17 10 10-17-17-7 17-7-10-17 17 10z"/><circle cx="50" cy="50" r="8" class="own"/></svg>';
 /** the big sheet of the reveal: act and song with a motif in the placing team's ink, no hint of the decade */
 export function sheetSVG(song, team) {
   const r = rng(song.t + song.a), k = Math.floor(r() * 8), a = block(shortArtist(song.a), 6, 8, 88, 46, BLACK, { lines: 3, max: 34, lo: 50, min: 7 }), t = low(shortTitle(song.t), 6, 133, 88, 46, BLACK, { lines: 3, max: 30, lo: 50, min: 7 });

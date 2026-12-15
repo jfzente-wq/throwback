@@ -2,18 +2,33 @@
 import './skin.css';
 import { esc, clamp } from '../../core/engine.js';
 import { setType, oneLine, htmlLines, forget } from './type.js';
-import { INK, FIELD, PAPER, faceSVG, stripSVG, setScale, shortTitle, shortArtist, tear, inkTile } from './art.js';
+import { INK, FIELD, PAPER, setPalette, faceSVG, stripSVG, setScale, shortTitle, shortArtist, tear, inkTile } from './art.js';
+import { pickPalette } from '../pw-palettes.js';
 import { snd } from './sound.js';
 
-let G = null, U = 1, W = 1180, H = 820, rig, rv, pos = 0, vel = 0, goal = 0, flood = 0, lastTick = 0, lastRig = '', lvlOf = null, lvl = null, lastLvl = -1;
+let G = null, U = 1, W = 1180, H = 820, rig, rv, pos = 0, vel = 0, goal = 0, flood = 0, lastTick = 0, lastRig = '', lvlOf = null, lvl = null, lastLvl = -1, palIdx = -1;
+const VEIL = ['#F2C6B8', '#C3D0F2'];
 const $ = (s, r = G.root) => r.querySelector(s), later = (ms, f) => { const run = G.run; setTimeout(() => { if (run === G.run) f(); }, ms); };
 const still = matchMedia('(prefers-reduced-motion:reduce)');
+function nextPalette() {
+  const { idx, p } = pickPalette(palIdx); palIdx = idx; setPalette(p); VEIL[0] = p.woodVeil[0]; VEIL[1] = p.woodVeil[1];
+  const st = document.documentElement.style;
+  st.setProperty('--red', p.swiss[0]); st.setProperty('--blue', p.swiss[1]);
+  st.setProperty('--g0a', p.wood[0][0]); st.setProperty('--g0b', p.wood[0][1]);
+  st.setProperty('--g1a', p.wood[1][0]); st.setProperty('--g1b', p.wood[1][1]);
+  if (rig) buildScene();
+  if (G) {
+    for (const [id, gr] of [['#mg0', p.wood[0]], ['#mg1', p.wood[1]]]) {
+      const s = $(id + ' stop', $('#menu')); if (s) { const ss = $(id, $('#menu')).querySelectorAll('stop'); ss[0]?.setAttribute('stop-color', gr[0]); ss[1]?.setAttribute('stop-color', gr[1]); }
+    }
+  }
+}
 
 // ---------- the two fields: a flat split-fountain blend each, one step in the edge, a thin paper gap ----------
 function buildScene() {
   const m = 220, h = H + 2 * m, e = 9 * U, g = 5 * U, mid = H / 2, sx = Math.round(W * .62), grad = (t, a, b) => `<linearGradient id="gf${t}" x1="${a}" y1="${a}" x2="${b}" y2="${b}"><stop offset="0" stop-color="${FIELD[t][0]}"/><stop offset="1" stop-color="${FIELD[t][1]}"/></linearGradient>`;
   const p0 = `M0 ${mid + e + g}H${sx}V${mid - e + g}H${W}V${H + m}H0z`, p1 = `M0 ${-m}H${W}V${mid - e - g}H${sx}V${mid + e - g}H0z`;
-  rig.innerHTML = `<svg viewBox="0 ${-m} ${W} ${h}" width="${W}" height="${h}" style="top:${-m}px"><defs>${grad(0, 0, 1)}${grad(1, 1, 0)}</defs>${[p0, p1].map((p, t) => `<path d="${p}" fill="url(#gf${t})"/><path class="veil v${t}" d="${p}" fill="${['#F2C6B8', '#C3D0F2'][t]}"/>`).join('')}</svg>`;
+  rig.innerHTML = `<svg viewBox="0 ${-m} ${W} ${h}" width="${W}" height="${h}" style="top:${-m}px"><defs>${grad(0, 0, 1)}${grad(1, 1, 0)}</defs>${[p0, p1].map((p, t) => `<path d="${p}" fill="url(#gf${t})"/><path class="veil v${t}" d="${p}" fill="${VEIL[t]}"/>`).join('')}</svg>`;
   lastRig = '';
 }
 // the leader's field moves into the other half; the first cards of a lead move it most
@@ -89,8 +104,8 @@ export default {
     <div class="low"><section class="gen"><div data-cats></div></section>
       <section class="yrs"><div class="yn y-a" data-f="y0"></div><div class="yn y-b" data-f="y1"></div><div data-years></div><p data-f="status"></p></section>
       <section class="go"><h3>Difficulty</h3><div class="op" data-opts="diff"></div><h3>Cards to win</h3><div class="op big" data-opts="target"></div><button type="button" class="deal" data-act="deal"><span data-f="go"></span></button><div class="two"><button type="button" class="mb" data-act="resume">Resume</button><button type="button" class="mb" data-act="more">More</button></div></section>
-      <section class="more" data-more hidden><div class="lk"><h3>Look</h3><div class="op" data-looks></div></div><div><h3>Clip length</h3><div class="op" data-opts="clip"></div></div><div><h3>Clip starts</h3><div class="op" data-opts="start"></div></div><div><h3>Tokens each</h3><div class="op" data-opts="tokens"></div></div><div><h3>Steal price</h3><div class="op" data-opts="price"></div></div><div><h3>Steal window</h3><div class="op" data-opts="window"></div></div><div><h3>Controls</h3><div class="op" data-opts="controls"></div></div><div><h3>Sounds</h3><div class="op" data-opts="sound"></div></div>
-        <div class="row"><button type="button" class="mb" data-act="files">Own MP3s</button><button type="button" class="mb" data-act="fullscreen">Full screen</button><button type="button" class="mb" data-act="dev">Developer</button><p><span data-f="account"></span> <span data-f="files"></span></p></div></section></div></div>`,
+      <section class="more" data-more hidden><div class="lk"><h3>Look</h3><div class="op" data-looks></div></div><div class="lk"><h3>Legacy</h3><div class="op" data-legacy></div></div><div><h3>Clip length</h3><div class="op" data-opts="clip"></div></div><div><h3>Clip starts</h3><div class="op" data-opts="start"></div></div><div><h3>Tokens each</h3><div class="op" data-opts="tokens"></div></div><div><h3>Steal price</h3><div class="op" data-opts="price"></div></div><div><h3>Steal window</h3><div class="op" data-opts="window"></div></div><div><h3>Controls</h3><div class="op" data-opts="controls"></div></div><div><h3>Sounds</h3><div class="op" data-opts="sound"></div></div>
+        <div class="row"><button type="button" class="mb" data-act="tidal" data-f="tidalBtn"></button><button type="button" class="mb" data-act="fullscreen">Full screen</button><button type="button" class="mb" data-act="dev">Developer</button><p><span data-f="account"></span></p></div></section></div></div>`,
   menuSync(root, m) { const n = root.querySelectorAll('[data-cat]:not([hidden])').length; $('[data-cats]', root).dataset.size = n > 13 ? 's' : n > 7 ? 'm' : 'l'; menuType(root); $('[data-act="dev"]', root).setAttribute('aria-pressed', m.set.dev); },
   winHTML(i) {
     const w = i.winner, btn = '<button class="b" type="button" data-act="tomenu">Menu</button><button class="b fl" type="button" data-act="again">Rematch</button>';
@@ -101,7 +116,7 @@ export default {
   },
   menuButtonHTML: 'Menu',
   mount(scene, g) {
-    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); buildScene();
+    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); nextPalette();
     rv = document.createElement('div'); rv.id = 'rv'; rv.hidden = true; g.root.append(rv);
     document.fonts?.load('900 40px Anybody', 'Aő1').then(() => document.fonts.ready).then(() => {
       forget(); g.root.querySelectorAll('.head,[data-f="name"]').forEach(e => { e.dataset.k = ''; }); heads(); menuType($('#menu'));
@@ -142,7 +157,7 @@ export default {
       vel += (winner ? 1 : -1) * 500 * U; snd.place();
     },
     win(i) { snd.win(); flood = i.winner < 0 ? 0 : (i.winner ? 1 : -1) * (H / 2 + 120 * U); i.root.dataset.winner = i.winner; if (!still.matches) i.root.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400 }); },
-    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; g.play.querySelectorAll('.torn').forEach(e => e.remove()); },
+    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; g.play.querySelectorAll('.torn').forEach(e => e.remove()); nextPalette(); },
     start: () => snd.draw(), menu: () => menuType($('#menu')),
   },
 };

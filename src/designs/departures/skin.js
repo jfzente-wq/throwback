@@ -86,8 +86,9 @@ const menuHTML = () => `
   <section class="more" data-more hidden><h2><span>More</span></h2><div class="mrows">
     ${opt('Clip length', 'clip')}${opt('Clip start', 'start')}${opt('Tokens at the start', 'tokens')}${opt('Price of a steal', 'price')}${opt('Steal countdown', 'window')}${opt('Controls', 'controls')}${opt('Sound effects', 'sound')}
     <div class="fld lk"><span class="lb">Look</span><div class="seg" data-looks></div></div>
-    <div class="mact"><button type="button" class="plate" data-act="files">Own MP3s</button><button type="button" class="plate" data-act="fullscreen">Full screen</button><button type="button" class="plate" data-act="dev">Developer</button></div>
-    <p class="acc"><b data-f="files"></b> <span data-f="account"></span></p></div></section>
+    <div class="fld lk"><span class="lb">Legacy</span><div class="seg" data-legacy></div></div>
+    <div class="mact"><button type="button" class="plate" data-act="tidal" data-f="tidalBtn"></button><button type="button" class="plate" data-act="fullscreen">Full screen</button><button type="button" class="plate" data-act="dev">Developer</button></div>
+    <p class="acc"><span data-f="account"></span></p></div></section>
   <section class="ticket"><div class="paper"></div>
     <div class="tmain">
       <div class="names"><label class="nm n0"><span class="num">1</span><input data-input="n0" maxlength="16" aria-label="Name of team 1" autocomplete="off" spellcheck="false"></label><label class="nm n1"><span class="num">2</span><input data-input="n1" maxlength="16" aria-label="Name of team 2" autocomplete="off" spellcheck="false"></label></div>

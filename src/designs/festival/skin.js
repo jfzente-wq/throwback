@@ -89,8 +89,8 @@ export default {
         <div><h2>Clip length</h2><div class="opts" data-opts="clip"></div></div><div><h2>Clip starts</h2><div class="opts" data-opts="start"></div></div>
         <div><h2>Tokens each</h2><div class="opts" data-opts="tokens"></div></div><div><h2>Price of a steal</h2><div class="opts" data-opts="price"></div></div>
         <div><h2>Time to steal</h2><div class="opts" data-opts="window"></div></div><div><h2>Controls</h2><div class="opts" data-opts="controls"></div></div>
-        <div><h2>Sound effects</h2><div class="opts" data-opts="sound"></div></div><div class="lk"><h2>Look</h2><div class="opts" data-looks></div></div></div>
-        <div class="xt"><button type="button" data-act="files">Own MP3s</button><button type="button" data-act="fullscreen">Full screen</button><button type="button" data-act="dev">Developer</button></div><p data-f="files"></p><p data-f="account"></p></div></section>
+        <div><h2>Sound effects</h2><div class="opts" data-opts="sound"></div></div><div class="lk"><h2>Look</h2><div class="opts" data-looks></div></div><div class="lk"><h2>Legacy</h2><div class="opts" data-legacy></div></div></div>
+        <div class="xt"><button type="button" data-act="tidal" data-f="tidalBtn"></button><button type="button" data-act="fullscreen">Full screen</button><button type="button" data-act="dev">Developer</button></div><p data-f="account"></p></div></section>
     <footer><button type="button" class="sg wood" data-act="more"><span class="a">More</span><span class="b">Done</span></button><button type="button" class="sg main" data-act="deal" data-f="go"></button><button type="button" class="sg blue" data-act="resume">Resume</button></footer></div>`,
 
   menuSync(root, m) { root.querySelector('.lineup').classList.toggle('few', m.cats.length < 10); root.querySelector('.lineup').classList.toggle('many', root.querySelectorAll('[data-cat]:not([hidden])').length > 18); root.querySelector('[data-act=dev]').setAttribute('aria-pressed', !!m.set.dev); },

@@ -2,13 +2,21 @@
 import './skin.css';
 import { esc, clamp } from '../../core/engine.js';
 import { setType, oneLine, htmlLines, forget } from './type.js';
-import { INK, MIX, PAPER, faceSVG, stripSVG, sticker, shortTitle, shortArtist, tear } from './art.js';
+import { INK, MIX, PAPER, setPalette, faceSVG, stripSVG, sticker, shortTitle, shortArtist, tear } from './art.js';
+import { pickPalette } from '../pw-palettes.js';
 import { snd } from './sound.js';
 
-let G = null, U = 1, W = 1180, H = 820, rv, tape, pos = 0, vel = 0, goal = 0, flood = 0, grow = 0, lastTick = 0, lastRig = '', rg = null, lastRing = -1, fieldEls = null;
+let G = null, U = 1, W = 1180, H = 820, rv, tape, pos = 0, vel = 0, goal = 0, flood = 0, grow = 0, lastTick = 0, lastRig = '', rg = null, lastRing = -1, fieldEls = null, palIdx = -1;
 const $ = (s, r = G.root) => r.querySelector(s), later = (ms, f) => { const run = G.run; setTimeout(() => { if (run === G.run) f(); }, ms); };
 const still = matchMedia('(prefers-reduced-motion:reduce)');
 const HB = 50, EX = 120, MAXG = 16; // half height of the overprint band at rest, reach of the drawn fields, most the band grows (all in u)
+function nextPalette() {
+  const { idx, p } = pickPalette(palIdx); palIdx = idx; setPalette(p);
+  const st = document.documentElement.style;
+  st.setProperty('--red', p.ink[0]); st.setProperty('--blue', p.ink[1]); st.setProperty('--mix', p.mix);
+  st.setProperty('--fr-dim', p.pale[0]); st.setProperty('--fb-dim', p.pale[1]);
+  if (G) { const tp = $('#menu .top .tb'); if (tp) { const ps = tp.querySelectorAll('path'); if (ps.length >= 3) { ps[0].setAttribute('fill', p.ink[1]); ps[1].setAttribute('fill', p.ink[0]); ps[2].setAttribute('fill', p.mix); } } }
+}
 
 // ---------- the two fields and the band between them: three flat rectangles, moved only with transforms ----------
 function buildScene(scene) {
@@ -45,7 +53,7 @@ function menuType(root) {
 }
 
 // ---------- card backs, reveal, verdicts ----------
-const BACK = `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><path d="M0 0h100v140H0z" fill="${PAPER}"/><path d="M4 4h92v132H4z" fill="${MIX}"/><svg class="gl" viewBox="0 0 100 100" x="0" y="20" width="100" height="100"><path class="gp" d="M36 22L78 50L36 78z"/><path class="ga" d="M32 22h14v56H32zM54 22h14v56H54z"/></svg></svg>`;
+const backMarkup = () => `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><path d="M0 0h100v140H0z" fill="${PAPER}"/><path d="M4 4h92v132H4z" fill="${MIX}"/><svg class="gl" viewBox="0 0 100 100" x="0" y="20" width="100" height="100"><path class="gp" d="M36 22L78 50L36 78z"/><path class="ga" d="M32 22h14v56H32zM54 22h14v56H54z"/></svg></svg>`;
 const jag = (seed, up) => { const p = tear(seed, 100, 9, 5, -9).map(q => `${q[0]}% ${(50 + q[1]).toFixed(1)}%`); return `polygon(${up ? '0 0,100% 0,' + p.reverse().join(',') : p.join(',') + ',100% 100%,0 100%'})`; };
 function tornCard(card, song, team) {
   const r = team ? 180 : 0, L = G.L, b = L.bin; card.classList.add('gone');
@@ -73,7 +81,7 @@ export default {
       bankPos: (i, n) => ({ x: (78 + (n > 1 ? (i / (n - 1) - .5) * Math.min(32, n * 7) : 0)) * U, y: h / 2 }),
     };
   },
-  backHTML: () => BACK, faceHTML: s => faceSVG(s) + stripSVG(s), tokenHTML: () => sticker,
+  backHTML: () => backMarkup(), faceHTML: s => faceSVG(s) + stripSVG(s), tokenHTML: () => sticker,
   deckHTML: () => `<svg class="dk" viewBox="-65 -65 130 130" aria-hidden="true"><circle r="58" fill="${PAPER}"/><circle r="47" fill="none" stroke="#E8DFCC" stroke-width="9"/><circle class="rg" r="47" fill="none" stroke-width="9" transform="rotate(-90)" stroke-dasharray="295.3" stroke-dashoffset="295.3"/><path class="pt" d="M-9 -58H9L0 -69z"/></svg>`,
   binHTML: () => '<b>Bin</b><svg viewBox="0 0 100 100"><path d="M18 30L30 18L50 38L70 18L82 30L62 50L82 70L70 82L50 62L30 82L18 70L38 50z"/></svg><b>Bin</b>', bankHTML: () => '<b>Bank</b><b>Bank</b>',
   gapHTML: '<i></i>', markHTML: '<div class="strip"><span>Stolen?</span></div>',
@@ -86,8 +94,8 @@ export default {
     <div class="low"><section class="gen"><div data-cats></div></section>
       <section class="yrs"><div class="yn y-a" data-f="y0"></div><div class="yn y-b" data-f="y1"></div><div data-years></div><p data-f="status"></p></section>
       <section class="go"><h3>Difficulty</h3><div class="op" data-opts="diff"></div><h3>Cards to win</h3><div class="op big" data-opts="target"></div><button type="button" class="deal" data-act="deal"><span data-f="go"></span></button><div class="two"><button type="button" class="mb" data-act="resume">Resume</button><button type="button" class="mb" data-act="more">More</button></div></section>
-      <section class="more" data-more hidden><div><h3>Clip length</h3><div class="op" data-opts="clip"></div></div><div><h3>Clip starts</h3><div class="op" data-opts="start"></div></div><div><h3>Tokens each</h3><div class="op" data-opts="tokens"></div></div><div><h3>Steal price</h3><div class="op" data-opts="price"></div></div><div><h3>Steal window</h3><div class="op" data-opts="window"></div></div><div><h3>Controls</h3><div class="op" data-opts="controls"></div></div><div><h3>Sounds</h3><div class="op" data-opts="sound"></div></div><div class="lk"><h3>Look</h3><div class="op" data-looks></div></div>
-        <div class="row"><button type="button" class="mb" data-act="files">Own MP3s</button><button type="button" class="mb" data-act="fullscreen">Full screen</button><button type="button" class="mb" data-act="dev">Developer</button><p><span data-f="account"></span> <span data-f="files"></span></p></div></section></div></div>`,
+      <section class="more" data-more hidden><div><h3>Clip length</h3><div class="op" data-opts="clip"></div></div><div><h3>Clip starts</h3><div class="op" data-opts="start"></div></div><div><h3>Tokens each</h3><div class="op" data-opts="tokens"></div></div><div><h3>Steal price</h3><div class="op" data-opts="price"></div></div><div><h3>Steal window</h3><div class="op" data-opts="window"></div></div><div><h3>Controls</h3><div class="op" data-opts="controls"></div></div><div><h3>Sounds</h3><div class="op" data-opts="sound"></div></div><div class="lk"><h3>Look</h3><div class="op" data-looks></div></div><div class="lk"><h3>Legacy</h3><div class="op" data-legacy></div></div>
+        <div class="row"><button type="button" class="mb" data-act="tidal" data-f="tidalBtn"></button><button type="button" class="mb" data-act="fullscreen">Full screen</button><button type="button" class="mb" data-act="dev">Developer</button><p><span data-f="account"></span></p></div></section></div></div>`,
   menuSync(root, m) { const n = root.querySelectorAll('[data-cat]:not([hidden])').length; $('[data-cats]', root).dataset.size = n > 13 ? 's' : n > 7 ? 'm' : 'l'; menuType(root); $('[data-act="dev"]', root).setAttribute('aria-pressed', m.set.dev); },
   winHTML(i) {
     const w = i.winner, btn = '<button class="b" type="button" data-act="tomenu">Menu</button><button class="b fl" type="button" data-act="again">Rematch</button>';
@@ -98,7 +106,7 @@ export default {
   },
   menuButtonHTML: 'Menu',
   mount(scene, g) {
-    G = g; buildScene(scene);
+    G = g; nextPalette(); buildScene(scene);
     rv = document.createElement('div'); rv.id = 'rv'; rv.hidden = true; tape = document.createElement('div'); tape.id = 'tape'; tape.hidden = true; tape.innerHTML = '<div><b>Stolen</b><b class="u">Stolen</b></div>'; g.root.append(rv, tape);
     document.fonts?.load('900 40px Anybody', 'Aő1').then(() => document.fonts.ready).then(() => {
       forget(); g.root.querySelectorAll('.head,[data-f="name"]').forEach(e => { e.dataset.k = ''; }); heads(); menuType($('#menu'));
@@ -151,7 +159,7 @@ export default {
       vel += (winner ? 1 : -1) * 600 * U; snd.place();
     },
     win(i) { snd.win(); flood = i.winner < 0 ? 0 : (i.winner ? 1 : -1) * (H / 2 + (HB + 130) * U); i.root.dataset.winner = i.winner; if (!still.matches) i.root.animate([{ transform: `translateY(${i.winner === 1 ? '-' : ''}104%)` }, { transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.9,.2,1)' }); },
-    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; tape.hidden = true; g.play.querySelectorAll('.torn').forEach(e => e.remove()); },
+    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; tape.hidden = true; g.play.querySelectorAll('.torn').forEach(e => e.remove()); nextPalette(); },
     start: () => snd.draw(), menu: () => menuType($('#menu')),
   },
 };

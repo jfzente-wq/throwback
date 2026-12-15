@@ -1,13 +1,14 @@
 // Swiss poster faces: one geometric form per song, three flat colours from a five-colour palette, the year always on the same baseline.
 import { esc } from '../../core/engine.js';
 import { fit, wrap, clip } from './type.js';
-export const RED = '#C8281E', BLUE = '#1E3F9E', YEL = '#F2B91B', INKC = '#16150F', PAPER = '#F1ECE0';
-export const INK = [RED, BLUE];
+export let RED = '#C8281E', BLUE = '#1E3F9E', YEL = '#F2B91B';
+export const INKC = '#16150F', PAPER = '#F1ECE0', INK = [RED, BLUE];
+export function setPalette(p) { RED = INK[0] = p.swiss[0]; BLUE = INK[1] = p.swiss[1]; YEL = p.swissAcc; }
 export const rng = s => { let x = 2166136261; for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return () => { x = Math.imul(x ^ (x >>> 15), 2246822519) + 0x6D2B79F5 | 0; return ((x ^ (x >>> 13)) >>> 0) / 4294967296; }; };
 const n1 = v => +v.toFixed(1);
 
 // [ground, form, accent, type]
-const SCHEMES = [[PAPER, RED, INKC, INKC], [INKC, YEL, PAPER, PAPER], [BLUE, PAPER, YEL, PAPER], [YEL, INKC, RED, INKC], [RED, PAPER, INKC, PAPER], [PAPER, BLUE, YEL, INKC], [YEL, BLUE, PAPER, INKC]];
+const schemes = () => [[PAPER, RED, INKC, INKC], [INKC, YEL, PAPER, PAPER], [BLUE, PAPER, YEL, PAPER], [YEL, INKC, RED, INKC], [RED, PAPER, INKC, PAPER], [PAPER, BLUE, YEL, INKC], [YEL, BLUE, PAPER, INKC]];
 
 // forms live in a band y 52..104 and may bleed off the sides
 const FORMS = [
@@ -25,7 +26,7 @@ const T = (s, x, y, fs, wt, fill, extra = '') => `<text x="${x}" y="${y}" font-s
 
 /** 100 x 140 units: act and title flush left at the top, the form in the middle, the year on the foot line */
 export function faceSVG(song) {
-  const r = rng(song.t + song.a), [g, a, b, ink] = SCHEMES[Math.floor(r() * SCHEMES.length)], form = FORMS[Math.floor(r() * FORMS.length)](r, a, b);
+  const sc = schemes(), r = rng(song.t + song.a), [g, a, b, ink] = sc[Math.floor(r() * sc.length)], form = FORMS[Math.floor(r() * FORMS.length)](r, a, b);
   const art = shortArtist(song.a), fa = Math.max(12, fit(art, 86, 14, 800, 0)), tl = wrap(shortTitle(song.t), 86, 12.5, 500, 2);
   return `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><rect width="100" height="140" fill="${g}"/><svg x="0" y="52" width="100" height="52" viewBox="0 52 100 52">${form}</svg>`
     + T(clip(art, 86, fa, 800), 7, 17, fa, 800, ink) + tl.map((l, i) => T(l, 7, 31 + i * 14, 12.5, 500, ink)).join('')
@@ -33,9 +34,9 @@ export function faceSVG(song) {
     + `<rect x=".9" y=".9" width="98.2" height="138.2" fill="none" stroke="${PAPER}" stroke-width="1.8"/></svg>`;
 }
 /** the running year on the strip that stays visible in a crowded row */
-const DECADE = [[PAPER, INKC], [YEL, INKC], [INKC, PAPER], [BLUE, PAPER], [RED, PAPER]];
+const decade = () => [[PAPER, INKC], [YEL, INKC], [INKC, PAPER], [BLUE, PAPER], [RED, PAPER]];
 export function stripSVG(song) {
-  const [g, ink] = DECADE[((Math.floor(song.y / 10) - 195) % 5 + 5) % 5], a = shortArtist(song.a), y = String(song.y), fs = fit(y, 122, 48, 800, -.02), ln = g === PAPER ? INKC : PAPER;
+  const dc = decade(), [g, ink] = dc[((Math.floor(song.y / 10) - 195) % 5 + 5) % 5], a = shortArtist(song.a), y = String(song.y), fs = fit(y, 122, 48, 800, -.02), ln = g === PAPER ? INKC : PAPER;
   return `<svg class="vy" viewBox="0 0 100 140" aria-hidden="true"><rect width="100" height="140" fill="${g}"/>${T(y, 0, 0, fs, 800, ink, `class="yr" transform="translate(${n1(1.5 + fs * .73)} 134) rotate(-90)"`)}${T(clip(a, 112, 10, 800), 0, 0, 10, 800, ink, `transform="translate(${n1(1.5 + fs * .73 + 13.5)} 134) rotate(-90)"`)}<path d="M0 0V140M0 .6H100M0 139.4H100" stroke="${ln}" stroke-width="${g === PAPER ? 1.6 : 1.8}"/></svg>`;
 }
 export const BACK = `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><rect width="100" height="140" fill="${PAPER}"/><circle cx="50" cy="70" r="27" fill="none" stroke="${INKC}" stroke-width="2.4"/><rect x=".9" y=".9" width="98.2" height="138.2" fill="none" stroke="${INKC}" stroke-opacity=".25" stroke-width="1.2"/></svg>

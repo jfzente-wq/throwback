@@ -1,6 +1,8 @@
 // Two-ink risograph: paper + red-orange + blue. Where the inks overprint the colour is the dark MIX (multiply, only inside static SVGs).
 import { setType, oneLine, svgText, LH } from './type.js';
-export const INK = ['#F2402B', '#1E4FDB'], MIX = '#32104A', PAPER = '#FAF6EC';
+export const INK = ['#F2402B', '#1E4FDB'], PAPER = '#FAF6EC';
+export let MIX = '#32104A';
+export function setPalette(p) { INK[0] = p.ink[0]; INK[1] = p.ink[1]; MIX = p.mix; }
 export const rng = s => { let x = 2166136261; for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return () => { x = Math.imul(x ^ (x >>> 15), 2246822519) + 0x6D2B79F5 | 0; return ((x ^ (x >>> 13)) >>> 0) / 4294967296; }; };
 const n1 = v => +v.toFixed(1), MUL = 'mix-blend-mode:multiply', M = `style="${MUL}"`;
 /** share of the red ink on a poster: the decade sets the balance between the two inks (1950s red, 2020s blue) */
