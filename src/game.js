@@ -10,6 +10,7 @@ const MAX_PER_YEAR=2;
 const capYears=list=>{const n={};return list.filter(s=>(n[s.y]=(n[s.y]||0)+1)<=MAX_PER_YEAR)};
 let tidalSongs=[],resolving=false,startSec=-1,kind=null,dbInfo='';
 const BANDS={easy:['easy'],normal:['easy','normal'],hard:['easy','normal','hard']};
+// songs a new deck may use: difficulty band and the chosen year range
 const OBS_KEY='throwback.obscure';
 const obscure=()=>JSON.parse(localStorage.getItem(OBS_KEY)||'[]');
 const THEMES=['midnight','walnut','casino','lounge','stone','picnic','study','beach','cabin','workshop','tatami','diner','deco','frost','pub'];
@@ -320,7 +321,7 @@ function start(keep){
   const th=$('#th').value;if(!keep)T.dataset.theme=th==='random'?THEMES[Math.floor(Math.random()*THEMES.length)]:th;
   target=+$('#tg').value;clip=+$('#cl').value;startSec=+$('#ss').value;dev=$('#dev').checked;
   $('#peek').hidden=!dev;$('#obsc').hidden=!dev;$('#peekbox').hidden=true;
-  const pool=mine.length>=6?mine:user?tidalSongs.filter(s=>BANDS[$('#diff').value].includes(s.band)):SONGS.map(([a,t,y],i)=>({a,t,y,seed:i+1}));
+  const pool=mine.length>=6?mine:user?pickable():SONGS.map(([a,t,y],i)=>({a,t,y,seed:i+1}));
   deck=capYears(shuffle(pool.map(s=>({...s}))));
   info('Deck built',{source:mine.length>=6?'MP3':user?`TIDAL ${$('#cat').value} ${$('#diff').value}`:'stand-in tunes',cards:deck.length,from:pool.length,maxPerYear:MAX_PER_YEAR});
   bin=[];tokens=[];active=null;hover=null;steal=null;
@@ -454,7 +455,7 @@ function synth(seed){
 // ===== Login screen, menu status, boot =====
 const show=(s,on=true)=>{$(s).hidden=!on};
 function updGo(){
-  const g=$('#go'),blocked=mine.length<6&&!!user&&(resolving||tidalSongs.length<6);
+  const g=$('#go'),blocked=mine.length<6&&!!user&&(resolving||pickable().length<6);
   g.disabled=blocked;g.style.opacity=blocked?.5:'';
   const ing=phase==='play';
   g.textContent=resolving&&mine.length<6&&user?'Loading songs…':ing?'New game':'Deal';
@@ -470,19 +471,52 @@ function tstat(){
   const on=!!user;
   show('#tlogin',!on);show('#tlogout',on);
   if(!on){$('#tstat').textContent='Not logged in: cards use your MP3s or stand-in tunes.';return}
-  const n=tidalSongs.filter(s=>BANDS[$('#diff').value].includes(s.band)).length;
-  $('#tstat').textContent=`Logged in as ${user.username} (${user.country}). `+(resolving?'Loading song database…':dbInfo||`${n} songs at this difficulty.`);
+  const n=pickable().length;
+  $('#tstat').textContent=`Logged in as ${user.username} (${user.country}). `+(resolving?'Loading song database…':dbInfo||`${n} songs at this difficulty and years.`);
   if(!resolving&&!dbInfo)$('#tstat').textContent+=` Deck per game: max 2 per year.`;
 }
+// Genre database (data/db/songs.json, version 2): every genre and subgenre, per-genre popularity band.
+// "global" stays the old v1 list (US Billboard year-end) until the new database replaces it.
+let genreDb=null;
+async function loadGenreDb(){
+  if(genreDb)return genreDb;
+  const r=await fetch(import.meta.env.BASE_URL+'data/db/songs.json?v='+Date.now());
+  if(!r.ok)throw new Error(r.status===404?'not built yet':'HTTP '+r.status);
+  return genreDb=await r.json();
+}
+// Category list: parents first, their subgenres indented under them, each with its year span and song count
+async function fillCategories(){
+  try{
+    const db=await loadGenreDb(),sel=$('#cat'),cur=sel.value,G=db.genres||{};
+    const opt=(id,pre)=>{const g=G[id],o=document.createElement('option');o.value=id;o.textContent=`${pre}${g.label} (${g.span?g.span.join('–'):g.years.join('–')}) · ${g.songs}`;return o};
+    const tops=Object.keys(G).filter(id=>!G[id].parent||!G[G[id].parent]).sort((a,b)=>G[b].songs-G[a].songs);
+    sel.querySelectorAll('option:not([value=global])').forEach(o=>o.remove());
+    for(const id of tops){sel.appendChild(opt(id,''));for(const c of (G[id].children||[]).slice().sort((a,b)=>G[b].songs-G[a].songs))if(G[c])sel.appendChild(opt(c,'   ↳ '))}
+    const saved=localStorage.getItem('tb_cat');
+    sel.value=[...sel.options].some(o=>o.value===saved)?saved:[...sel.options].some(o=>o.value===cur)?cur:'global';
+  }catch(e){warn('Genre database:',e.message)}
+}
+// Year range selects follow the category's span; the player's choice is kept while it fits
+function fillYears(list){
+  const ys=list.map(s=>s.y).filter(Boolean);if(!ys.length)return;
+  const lo=Math.min(...ys),hi=Math.max(...ys);
+  for(const [id,def] of [['#y0',lo],['#y1',hi]]){
+    const sel=$(id),keep=+sel.value;sel.innerHTML='';
+    for(let y=lo;y<=hi;y++){const o=document.createElement('option');o.value=y;o.textContent=y;sel.appendChild(o)}
+    sel.value=keep>=lo&&keep<=hi&&sel.dataset.cat===$('#cat').value?keep:def;sel.dataset.cat=$('#cat').value;
+  }
+}
+const pickable=()=>tidalSongs.filter(s=>BANDS[$('#diff').value].includes(s.band)&&inYears(s));
+const inYears=s=>{const a=+$('#y0').value||0,b=+$('#y1').value||9999;return s.y>=Math.min(a,b)&&s.y<=Math.max(a,b)};
 async function findSongs(){
-  // Verified songs only: songs_v1.json for global (or data/<category>.json) minus data/blocklist.json
+  // Verified songs only: songs_v1.json for global, else the genre database, minus data/blocklist.json
   const cat=$('#cat').value;resolving=true;dbInfo='';updGo();tstat();
+  try{localStorage.setItem('tb_cat',cat)}catch{}
   try{
     const base=import.meta.env.BASE_URL+'data/',bust='?v='+Date.now();
-    const file=cat==='global'?'songs_v1.json':cat+'.json';
-    const r=await fetch(base+file+bust);
-    if(!r.ok)throw new Error(r.status===404?'not built yet':'HTTP '+r.status);
-    const db=await r.json();
+    let db;
+    if(cat==='global'){const r=await fetch(base+'songs_v1.json'+bust);if(!r.ok)throw new Error(r.status===404?'not built yet':'HTTP '+r.status);db=await r.json()}
+    else{const g=await loadGenreDb();db={generated:g.generatedAt,songs:g.songs.filter(s=>s.genres&&s.genres[cat]).map(s=>({...s,band:s.genres[cat].band,score:s.genres[cat].score}))}}
     const rawList=Array.isArray(db)?db:(db.songs||[]);
     const bl=await fetch(base+'blocklist.json'+bust).then(x=>x.ok?x.json():[]).catch(()=>[]);
     const blocked=s=>{
@@ -495,6 +529,7 @@ async function findSongs(){
       .map(s=>({...s,tid:s.tidalId||s.tid,a:s.artist||s.a,t:s.title||s.t,y:s.year||s.y}))
       .filter(s=>s.tid&&!blocked(s))
       .map((s,i)=>({...s,seed:i+1}));
+    fillYears(tidalSongs);
     info('Song database',{category:cat,songs:rawList.length,blocked:rawList.length-tidalSongs.length,built:db.generated||'v1'});
   }catch(e){tidalSongs=[];dbInfo=`The ${$('#cat').selectedOptions[0].text} song database is ${String(e.message).includes('not built')?'not built yet':'unavailable'}.`;warn('Song database:',cat,e.message)}
   resolving=false;updGo();tstat();
@@ -511,10 +546,11 @@ async function afterLogin(){
   if(!(await isLoggedIn()))return loginScreen();
   await loadUser();
   showMenu();
+  await fillCategories();
   findSongs();
 }
 $('#cat').onchange=()=>{if(user)findSongs()};
-$('#diff').onchange=()=>{tstat()};
+$('#diff').onchange=$('#y0').onchange=$('#y1').onchange=()=>{tstat();updGo()};
 $('#dev').addEventListener('change',obsUpd);
 $('#obscopy').onclick=async()=>{try{await navigator.clipboard.writeText(JSON.stringify(obscure()));$('#obscopy').textContent='Copied ✓'}catch(e){error('Copy failed',e)}};
 $('#obsclear').onclick=()=>{localStorage.removeItem(OBS_KEY);obsUpd()};
