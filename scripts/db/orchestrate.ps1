@@ -5,7 +5,7 @@
 #   powershell -ExecutionPolicy Bypass -File scripts\db\orchestrate.ps1 -CollectRuns <id>,<id> [-Parts 4]
 param([string]$CollectRuns, [int]$Parts = 4)
 # -File passes "a,b,c" as one string (a [long[]] parameter made the script die at start on 15 Dec: no hold, PC slept)
-$CollectRuns = @($CollectRuns -split '[,\s]+' | Where-Object { $_ })
+$runIds = @($CollectRuns -split '[,\s]+' | Where-Object { $_ })
 Set-Location (Join-Path $PSScriptRoot '..\..')
 $env:PATH = "$env:LOCALAPPDATA\Programs\PortableGit\cmd;$env:PATH"
 New-Item -ItemType Directory -Force probe-out | Out-Null
@@ -18,9 +18,9 @@ function GH($m, $p, $b) {
   for ($i = 0; $i -lt 5; $i++) { try { if ($b) { return Invoke-RestMethod -Method $m -Headers $h -Uri $u -Body $b -ContentType 'application/json' } else { return Invoke-RestMethod -Method $m -Headers $h -Uri $u } } catch { L "GitHub API error: $($_.Exception.Message)"; Start-Sleep 60 } }
 }
 $keeper = Start-Process node -ArgumentList 'scripts/db/keepawake.mjs' -PassThru -WindowStyle Hidden
-L "start (collect runs $($CollectRuns -join ', '), $Parts parts)"
+L "start (collect runs $($runIds -join ', '), $Parts parts)"
 try {
-  foreach ($id in $CollectRuns) {
+  foreach ($id in $runIds) {
     do { Start-Sleep 60; $r = GH GET "actions/runs/$id" } while ($r.status -ne 'completed')
     L "collect $id : $($r.conclusion)"   # a failed batch only means its genres are missing; the rest goes on
   }
