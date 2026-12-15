@@ -3,7 +3,9 @@
 # (part 0/N), waits for all of them, then builds
 # and commits the database. Keeps the PC awake (Sleepguard hold) until it ends. Log: probe-out\orchestrate.log
 #   powershell -ExecutionPolicy Bypass -File scripts\db\orchestrate.ps1 -CollectRuns <id>,<id> [-Parts 4]
-param([long[]]$CollectRuns, [int]$Parts = 4)
+param([string]$CollectRuns, [int]$Parts = 4)
+# -File passes "a,b,c" as one string (a [long[]] parameter made the script die at start on 15 Dec: no hold, PC slept)
+$CollectRuns = @($CollectRuns -split '[,\s]+' | Where-Object { $_ })
 Set-Location (Join-Path $PSScriptRoot '..\..')
 $env:PATH = "$env:LOCALAPPDATA\Programs\PortableGit\cmd;$env:PATH"
 New-Item -ItemType Directory -Force probe-out | Out-Null
