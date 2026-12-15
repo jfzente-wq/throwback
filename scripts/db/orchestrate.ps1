@@ -1,8 +1,9 @@
 # Unattended full run, so it does not depend on a Claude session: waits for the collect run, starts the GitHub
-# lookups (enrich part 1/2, TIDAL pass for part 0/2) and the PC worker (part 0/2), waits for all of them, then builds
+# lookups (enrich parts 1..N-1 of N, each its own runner and MusicBrainz limit; TIDAL pass for part 0) and the PC worker
+# (part 0/N), waits for all of them, then builds
 # and commits the database. Keeps the PC awake (Sleepguard hold) until it ends. Log: probe-out\orchestrate.log
-#   powershell -ExecutionPolicy Bypass -File scripts\db\orchestrate.ps1 -CollectRun <run id>
-param([long]$CollectRun)
+#   powershell -ExecutionPolicy Bypass -File scripts\db\orchestrate.ps1 -CollectRuns <id>,<id> [-Parts 4]
+param([long[]]$CollectRuns, [int]$Parts = 4)
 Set-Location (Join-Path $PSScriptRoot '..\..')
 $env:PATH = "$env:LOCALAPPDATA\Programs\PortableGit\cmd;$env:PATH"
 New-Item -ItemType Directory -Force probe-out | Out-Null
@@ -15,18 +16,20 @@ function GH($m, $p, $b) {
   for ($i = 0; $i -lt 5; $i++) { try { if ($b) { return Invoke-RestMethod -Method $m -Headers $h -Uri $u -Body $b -ContentType 'application/json' } else { return Invoke-RestMethod -Method $m -Headers $h -Uri $u } } catch { L "GitHub API error: $($_.Exception.Message)"; Start-Sleep 60 } }
 }
 $keeper = Start-Process node -ArgumentList 'scripts/db/keepawake.mjs' -PassThru -WindowStyle Hidden
-L "start (collect run $CollectRun)"
+L "start (collect runs $($CollectRuns -join ', '), $Parts parts)"
 try {
-  do { Start-Sleep 120; $r = GH GET "actions/runs/$CollectRun" } while ($r.status -ne 'completed')
-  L "collect: $($r.conclusion)"
-  if ($r.conclusion -ne 'success') { L 'collect failed: stopping'; return }
+  foreach ($id in $CollectRuns) {
+    do { Start-Sleep 60; $r = GH GET "actions/runs/$id" } while ($r.status -ne 'completed')
+    L "collect $id : $($r.conclusion)"   # a failed batch only means its genres are missing; the rest goes on
+  }
   git pull --rebase -q 2>&1 | Out-File -Append -Encoding utf8 $log
   node scripts/db/run.mjs status 2>&1 | Out-File -Append -Encoding utf8 $log
-  foreach ($in in @(@{ step = 'enrich'; part = '1/2' }, @{ step = 'tidal'; part = '0/2' })) {
+  $jobs = @(1..($Parts - 1) | ForEach-Object { @{ step = 'enrich'; part = "$_/$Parts" } }) + @(@{ step = 'tidal'; part = "0/$Parts" })
+  foreach ($in in $jobs) {
     GH POST 'actions/workflows/db.yml/dispatches' (@{ ref = 'main'; inputs = @{ step = $in.step; part = $in.part; hours = '5'; chain = 'yes' } } | ConvertTo-Json -Compress) | Out-Null
     L "dispatched $($in.step) $($in.part)"; Start-Sleep 20
   }
-  & powershell -ExecutionPolicy Bypass -File scripts\db\pc-worker.ps1 -Part '0/2'
+  & powershell -ExecutionPolicy Bypass -File scripts\db\pc-worker.ps1 -Part "0/$Parts"
   L 'PC worker finished; waiting for GitHub lookups'
   do {
     Start-Sleep 300
