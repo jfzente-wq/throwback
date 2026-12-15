@@ -210,15 +210,16 @@ function cleanWikitext(s) {
   return t;
 }
 
-function infoboxYear(wt, song) {
+function infoboxYear(wt, song, ownRecording) {
   const boxes = infoboxes(wt);
   if (!boxes.length) return null;
   const wantA = artistKey(song.artist);
   const plain = (v) => cleanWikitext(v).replace(/\[\[(?:[^|\]]*\|)?([^\]]*)\]\]/g, '$1').replace(/\{\{[^{}]*\|([^{}|]*)\}\}/g, '$1');
   let box = boxes.find((b) => b.artist && artistKey(plain(b.artist)) === wantA);
   // Covers: the article's first infobox is the ORIGINAL (Dean Martin's "Let It Snow" -> 1945 song). Only use a box
-  // that names this artist, or a box with no artist field at all.
-  if (!box) box = boxes.find((b) => !b.artist);
+  // that names this artist. A box without an artist field is about the SONG (Jingle Bells 1857, Winter Wonderland
+  // 1934) unless the article is this artist's own recording (Wikidata performer = this artist).
+  if (!box && ownRecording) box = boxes.find((b) => !b.artist);
   if (!box) return null;
   const rel = box.released ?? box.published ?? null;
   if (!rel) return null;
@@ -263,7 +264,7 @@ export async function enrich(song, ctx) {
     if (j?.query?.redirects?.length) metrics.wikiRedirect = 1;
     else metrics.pvEn12m = await pageviews12m(ctx, 'en.wikipedia.org', sl.enwiki.title);
     const wt = j?.query?.pages?.[0]?.revisions?.[0]?.slots?.main?.content;
-    const iy = wt ? infoboxYear(wt, song) : null;
+    const iy = wt ? infoboxYear(wt, song, ownRecording) : null;
     if (iy) years.push({ year: iy, kind: 'infobox', ref: `enwiki:${sl.enwiki.title}` });
   }
   if (sl.huwiki) {
