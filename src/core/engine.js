@@ -227,7 +227,7 @@ export function createGame(skin) {
       tap() {
         if (a.team == null) { take(a, g.turn); update(); startClip(); return; }
         const now = performance.now();
-        if (a.st === 'placed' && !g.steal && now - (a.lastTap || 0) < 350) { a.lastTap = 0; return askFlip(); }
+        if (a.st === 'placed' && now - (a.lastTap || 0) < 420) { a.lastTap = 0; return askFlip(); }
         a.lastTap = now; toggleClip();
       },
       start() { if (locked) return; a.drag = true; a.k = null; a.st = 'loose'; if (g.arming != null) g.arming = null; el.style.zIndex = 100; layoutGaps(); emit('grab', { card: el }); refresh(); },
