@@ -40,7 +40,7 @@ function gitCommit(msg) {
     try { execFileSync('git', ['diff', '--cached', '--quiet']); return; } catch { /* something staged */ }
     execFileSync('git', ['commit', '-q', '-m', msg + '\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>'], { stdio: 'ignore' });
     for (let i = 0; i < 3; i++) {
-      try { execFileSync('git', ['pull', '--rebase', '-q'], { stdio: 'ignore' }); execFileSync('git', ['push', '-q'], { stdio: 'ignore' }); console.log('committed + pushed:', msg); return; }
+      try { execFileSync('git', ['pull', '--rebase', '--autostash', '-q'], { stdio: 'ignore' }); execFileSync('git', ['push', '-q'], { stdio: 'ignore' }); console.log('committed + pushed:', msg); return; }
       catch (e) { console.log('push failed, retrying:', e.message.split('\n')[0]); }
     }
   } catch (e) { console.log('commit failed (data is safe on disk, next commit retries):', e.message.split('\n')[0]); }
@@ -171,6 +171,13 @@ const ARTIST_ALIAS = { 'tupac': '2pac', 'tupac shakur': '2pac', '2 pac': '2pac',
   'puff daddy': 'diddy', 'p diddy': 'diddy', 'snoop doggy dogg': 'snoop dogg', 'snoop lion': 'snoop dogg', 'yasiin bey': 'mos def', 'ye': 'kanye west',
   'p nk': 'pink', 'mark ronson': 'mark ronson', 'jay z': 'jay z', 'jayz': 'jay z', 'dr dre': 'dr dre', 'dre': 'dr dre', 'mc hammer': 'hammer' };
 const canonArtist = (a) => { const k = normKey(a, 'x').split('|')[0]; return ARTIST_ALIAS[k] ?? k; };
+// genre g is allowed for song s: not dropped as another version, year inside the genre's range (1960 floor unless pre1960)
+// (review by Gemini 15 Dec: duplicate merge and the parent tag skipped this check)
+function genreFits(s, g) {
+  if (!GENRES[g] || s.genres[g]?.droppedAsVersion) return false;
+  const [y0, y1] = GENRES[g].years ?? [1960, 2026];
+  return s.year.status !== 'verified' || (s.year.year >= (GENRES[g].pre1960 ? y0 : Math.max(y0, 1960)) && s.year.year <= y1);
+}
 const maxAgree = (s) => Math.max(0, ...Object.values(s.genres).map((g) => g.genreAgree ?? 0));
 
 function build() {
@@ -210,11 +217,8 @@ function build() {
     const reasons = [];
     if (s.year.status !== 'verified') reasons.push(s.year.reason);
     if (!s.ids.tidal) reasons.push(s.sources.has('tidal') ? 'not on TIDAL' : 'TIDAL not checked yet');
-    const okGenres = Object.keys(s.genres).filter((g) => {
-      if (s.genres[g].droppedAsVersion || !GENRES[g]) return false;
-      const [y0, y1] = GENRES[g].years ?? [1960, 2026];
-      return s.year.status !== 'verified' || (s.year.year >= (GENRES[g].pre1960 ? y0 : Math.max(y0, 1960)) && s.year.year <= y1);
-    });
+    const okGenres = Object.keys(s.genres).filter((g) => genreFits(s, g));
+
     if (!okGenres.length) reasons.push(Object.values(s.genres).every((g) => g.droppedAsVersion) ? 'another version of this song is used' : 'outside the genre years');
     if (reasons.length) { review.push({ artist: s.artist, title: s.title, genres: Object.keys(s.genres), reasons, years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null }); continue; }
     s.okGenres = okGenres;
@@ -229,7 +233,7 @@ function build() {
     const keep = keys.map((k) => seenKey.get(k)).find(Boolean);
     if (!keep) { for (const k of keys) seenKey.set(k, s); continue; }
     for (const g of s.okGenres) {
-      if (!keep.okGenres.includes(g)) { keep.okGenres.push(g); keep.genres[g] = s.genres[g]; }
+      if (!keep.okGenres.includes(g)) { if (keep.genres[g]?.droppedAsVersion || !genreFits({ ...keep, genres: { [g]: s.genres[g] } }, g)) continue; keep.okGenres.push(g); keep.genres[g] = s.genres[g]; }
       else keep.genres[g].genreAgree = Math.max(keep.genres[g].genreAgree ?? 0, s.genres[g].genreAgree ?? 0);
     }
     for (const k of keys) if (!seenKey.has(k)) seenKey.set(k, keep);
@@ -243,7 +247,7 @@ function build() {
     for (const g of [...s.okGenres]) {
       const p = GENRES[g]?.parent;
       if (!p) continue;
-      if (!s.okGenres.includes(p)) { s.okGenres.push(p); s.genres[p] = { genreAgree: 0, playlists: 0, viaSubgenre: true }; }
+      if (!s.okGenres.includes(p)) { if (s.genres[p]?.droppedAsVersion || !genreFits({ ...s, genres: { [p]: {} } }, p)) continue; s.okGenres.push(p); s.genres[p] = { genreAgree: 0, playlists: 0, viaSubgenre: true }; }
       if (s.genres[p].viaSubgenre) s.genres[p].genreAgree = Math.max(s.genres[p].genreAgree, s.genres[g].genreAgree ?? 0);
     }
   }
