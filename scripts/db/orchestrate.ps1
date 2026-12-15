@@ -14,7 +14,7 @@ function GH($m, $p, $b) {
   $u = "https://api.github.com/repos/jfzente-wq/throwback/$p"
   for ($i = 0; $i -lt 5; $i++) { try { if ($b) { return Invoke-RestMethod -Method $m -Headers $h -Uri $u -Body $b -ContentType 'application/json' } else { return Invoke-RestMethod -Method $m -Headers $h -Uri $u } } catch { L "GitHub API error: $($_.Exception.Message)"; Start-Sleep 60 } }
 }
-$keeper = Start-Process node -ArgumentList '-e', "import('./scripts/probe/stayawake.mjs').then(m=>{m.stayAwake('throwback DB orchestrator');setInterval(()=>{},1e9)})" -PassThru -WindowStyle Hidden
+$keeper = Start-Process node -ArgumentList 'scripts/db/keepawake.mjs' -PassThru -WindowStyle Hidden
 L "start (collect run $CollectRun)"
 try {
   do { Start-Sleep 120; $r = GH GET "actions/runs/$CollectRun" } while ($r.status -ne 'completed')
