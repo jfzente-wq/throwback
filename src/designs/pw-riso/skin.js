@@ -61,7 +61,7 @@ function closeSheet() {
 }
 
 export default {
-  id: 'pw-riso', name: 'Poster War: Two Inks', verdictMs: 1550,
+  id: 'pw-riso', name: 'Poster War: Two Inks', verdictMs: 1800,
   layout(w, h) {
     W = w; H = h; U = Math.min(w / 1180, h / 820); document.documentElement.style.setProperty('--u', U + 'px');
     const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, tw = 44 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
@@ -124,11 +124,11 @@ export default {
     const half = r => `<g${r ? ` transform="rotate(180 ${cx} ${H / 2})"` : ''}>${line(shortArtist(song.a).toUpperCase(), ar, H * .515 + ar.fs * .68)}${line(shortTitle(song.t).toUpperCase(), ti, H * .515 + ar.fs * 1.5 + ti.fs * .68)}
       <clipPath id="cp${r}">${tx(cx - 1, ly, '#000')}</clipPath><g class="yr" style="visibility:hidden">${tx(cx - 1, ly, INK[0])}</g><g class="yr" style="visibility:hidden">${tx(cx + 1, ly - 1.4, INK[1])}</g><g class="mx" style="visibility:hidden" clip-path="url(#cp${r})">${tx(cx + 1, ly - 1.4, MIX)}</g></g>`;
     rv.innerHTML = `<svg class="yy" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><path d="M0 0h${W}v${H}H0z" fill="${PAPER}"/>${half(0)}${half(1)}</svg>`;
-    rv.hidden = false; rv.animate([{ opacity: 0 }, { opacity: 1 }], { duration: still.matches ? 10 : 110 }); snd.flash(); await wait(130); if (run !== G.run) return;
+    rv.hidden = false; rv.animate([{ opacity: 0 }, { opacity: 1 }], { duration: still.matches ? 10 : 110 }); snd.flash(); await wait(1350); if (run !== G.run) return;
     card.classList.add('flip'); const ys = [...rv.querySelectorAll('.yr')]; // [red, blue] per half: red slides in first, blue second, both lock into register
     const land = (e, from, d) => { e.style.visibility = ''; if (!still.matches) e.animate([{ transform: `translate(${from[0]}px,${from[1]}px)`, opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: d, easing: 'cubic-bezier(.2,.9,.3,1)' }); };
     snd.slam(); ys.filter((_, i) => i % 2 === 0).forEach(e => land(e, [-70 * U, -26 * U], 260)); await wait(240); if (run !== G.run) return;
-    ys.filter((_, i) => i % 2).forEach(e => land(e, [64 * U, 30 * U], 260)); await wait(280); if (run !== G.run) return; rv.querySelectorAll(".mx").forEach(e => { e.style.visibility = ""; }); snd.year(); await wait(540);
+    ys.filter((_, i) => i % 2).forEach(e => land(e, [64 * U, 30 * U], 260)); await wait(280); if (run !== G.run) return; rv.querySelectorAll(".mx").forEach(e => { e.style.visibility = ""; }); snd.year(); await wait(1900);
   },
   on: {
     refresh(_, g) { if (!G || !g.teams.length) return; heads(); goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; },

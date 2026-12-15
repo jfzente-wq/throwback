@@ -77,7 +77,7 @@ function closeSheet(card) {
 }
 
 export default {
-  id: 'posterwar', name: 'Poster War', verdictMs: 1450,
+  id: 'posterwar', name: 'Poster War', verdictMs: 1800,
   layout(w, h) {
     W = w; H = h; U = Math.min(w / 1180, h / 820); document.documentElement.style.setProperty('--u', U + 'px');
     const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, tw = 44 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
@@ -140,8 +140,8 @@ export default {
     rv.hidden = false; $('.ink', rv).animate([{ opacity: 0 }, { opacity: 1 }], { duration: 60 }); await wait(120); if (run !== G.run) return;
     card.classList.add('flip'); const s = $('.sheet', rv), y = $('.yy', rv); s.style.visibility = ''; snd.slam();
     s.animate([{ scale: 1.7, opacity: .2 }, { scale: .97, opacity: 1, offset: .75 }, { scale: 1 }], { duration: 200, easing: 'cubic-bezier(.3,0,.3,1)' });
-    await wait(380); if (run !== G.run) return; y.style.visibility = ''; s.classList.add('printed'); snd.year();
-    y.animate([{ transform: 'translate(16px,-12px) scale(1.07)' }, { transform: 'translate(-6px,4px)' }, { transform: 'none' }], { duration: 130 }); await wait(560);
+    await wait(1350); if (run !== G.run) return; y.style.visibility = ''; s.classList.add('printed'); snd.year();
+    y.animate([{ transform: 'translate(16px,-12px) scale(1.07)' }, { transform: 'translate(-6px,4px)' }, { transform: 'none' }], { duration: 130 }); await wait(1900);
   },
   on: {
     refresh(_, g) { if (!G || !g.teams.length) return; heads(); numerals(); goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; },

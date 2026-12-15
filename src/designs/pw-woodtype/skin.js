@@ -62,7 +62,7 @@ function closeReveal() {
 }
 
 export default {
-  id: 'pw-woodtype', name: 'Poster War: Wood Type', verdictMs: 1650,
+  id: 'pw-woodtype', name: 'Poster War: Wood Type', verdictMs: 1800,
   layout(w, h) {
     W = w; H = h; U = Math.min(w / 1180, h / 820); setScale(U); document.documentElement.style.setProperty('--u', U + 'px');
     const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, tw = 44 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
@@ -122,8 +122,8 @@ export default {
     const by = H * .515 + a.fs * .68, ty = by + 12 * U + t.fs * .68, lines = r => `<g${r ? ` transform="rotate(180 ${W / 2} ${H / 2})"` : ''}><text x="${W / 2}" y="${by.toFixed(1)}" text-anchor="middle" font-size="${a.fs.toFixed(1)}" style="font-stretch:${a.wd.toFixed(1)}%">${esc(a.s)}</text><text x="${W / 2}" y="${ty.toFixed(1)}" text-anchor="middle" font-size="${t.fs.toFixed(1)}" style="font-stretch:100%">${esc(t.s)}</text></g>`;
     rv.innerHTML = `<div class="ink" style="background:linear-gradient(160deg,${FIELD[team][0]},${FIELD[team][1]})"></div><svg class="mm" viewBox="0 0 ${W} ${H}" style="visibility:hidden" fill="${PAPER}">${lines(0)}${lines(1)}</svg><svg class="yy" viewBox="0 0 ${W} ${H}" style="visibility:hidden"><defs>${inkTile('yk', PAPER)}</defs><g fill="url(#yk)">${year(0)}${year(1)}</g></svg>`;
     rv.hidden = false; rv.style.opacity = ''; rv.getAnimations().forEach(x => x.cancel()); $('.ink', rv).animate([{ opacity: 0 }, { opacity: 1 }], { duration: 140 }); await wait(150); if (run !== G.run) return;
-    card.classList.add('flip'); const m = $('.mm', rv), yy = $('.yy', rv); m.style.visibility = ''; if (!still.matches) m.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160 }); await wait(380); if (run !== G.run) return;
-    yy.style.visibility = ''; snd.year(); if (!still.matches) yy.animate([{ scale: 1.12, opacity: 0 }, { scale: .985, opacity: 1, offset: .6 }, { scale: 1 }], { duration: 240, easing: 'cubic-bezier(.3,0,.3,1)' }); await wait(560);
+    card.classList.add('flip'); const m = $('.mm', rv), yy = $('.yy', rv); m.style.visibility = ''; if (!still.matches) m.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 160 }); await wait(1350); if (run !== G.run) return;
+    yy.style.visibility = ''; snd.year(); if (!still.matches) yy.animate([{ scale: 1.12, opacity: 0 }, { scale: .985, opacity: 1, offset: .6 }, { scale: 1 }], { duration: 240, easing: 'cubic-bezier(.3,0,.3,1)' }); await wait(1900);
   },
   on: {
     refresh(_, g) { if (!G || !g.teams.length) return; heads(); goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; },

@@ -40,7 +40,7 @@ function bits(x, y, n, host, spread = 190) {
 function land(card) { card.classList.remove('show', 'wait'); card.style.scale = ''; card.style.transform = ''; document.getElementById('table').classList.remove('revealing'); }
 
 export default {
-  id: 'mixtape', name: 'Mixtape', verdictMs: 1700,
+  id: 'mixtape', name: 'Mixtape', verdictMs: 2300,
 
   layout(W, H) {
     const u = Math.min(W / 1180, H / 820), ex = H / 2 - 410 * u, e = 10 * u, kh = 80 * u + ex * .3, cw = 150 * u, ch = 112 * u + ex * .22, tw = 46 * u;
@@ -131,12 +131,12 @@ export default {
     await wait(80);
     card.style.transform = `translate(${(team ? -dx : dx).toFixed(0)}px,${(-L.ch * .06).toFixed(0)}px)`; card.style.scale = k; card.classList.add('flip'); snd.flip(); song(s);
     await wait(240); fk.classList.remove('slam'); M.mode = 'spin'; snd.whirr();
-    await wait(500);
+    await wait(1050);
     card.classList.remove('wait'); rollTo(s.y); snd.stamp();
     card.querySelector('.yr').animate([{ transform: 'scale(2.6) rotate(-9deg)', opacity: 0 }, { transform: 'scale(.9) rotate(1deg)', opacity: 1, offset: .55 }, { transform: 'scale(1.1)', offset: .8 }, { transform: 'scale(1)' }], { duration: calm ? 1 : 230, easing: 'ease-in' });
     card.animate([{ rotate: (team ? 180 : 0) + 'deg' }, { rotate: (team ? 182 : 2) + 'deg', offset: .4 }, { rotate: (team ? 180 : 0) + 'deg' }], { duration: 260, delay: 110 });
     E.mach.animate([{ translate: '0 0' }, { translate: '0 3px' }, { translate: '0 -2px' }, { translate: '0 0' }], { duration: 200, delay: 100 });
-    await wait(430);
+    await wait(800);
   },
 
   on: {

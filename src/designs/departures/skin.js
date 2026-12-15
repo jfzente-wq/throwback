@@ -109,7 +109,7 @@ function winHTML({ winner, note, teams }) {
 }
 
 export default {
-  id: 'departures', name: 'Departures', verdictMs: 1900, menuButtonHTML: '<span>Menu</span>',
+  id: 'departures', name: 'Departures', verdictMs: 2300, menuButtonHTML: '<span>Menu</span>',
   layout(W, H) {
     const u = Math.min(W / 1180, H / 820), hu = H / 2 / u, e = Math.min(60, hu - 410), cw = 116 * u, ch = (148 + e * .7) * u, tw = 43 * u;
     const X = x => W / 2 + (x - 590) * u, rowY = 116 * u + ch / 2, pf = 116 * u + ch - 7 * u, tk = pf + 18 * u, con = tk + 41 * u, conH = H / 2 - con;
@@ -175,11 +175,11 @@ export default {
     const y = String(song.y), A = fit(song.a), T = fit(song.t), each = f => { f(0); f(1); };
     each(t => board.set(t, 'X9K2R7M4T8B3W6H1Z5QA', 'H4V8N1D6S3L9P2C7F5JE', '    ', { steps: 2, stagger: 0 })); await wait(150);
     card.classList.add('flip'); sfx.noise(.12, { freq: 900, q: .6, vol: .12, slide: 300 });
-    each(t => board.set(t, A, T, null, { steps: 5, stagger: 15, d: 52 })); await wait(880);
+    each(t => board.set(t, A, T, null, { steps: 5, stagger: 15, d: 52 })); await wait(1350);
     board.digit(0, y[0], { steps: 3, d: 60 }); board.digit(1, y[1], { steps: 4, d: 60 }); await wait(300);
     board.digit(2, y[2], { steps: 5, d: 62 }); await wait(310 + 400);
     board.digit(3, y[3], { steps: 1, d: 150 }); await wait(140);
-    S.clack(1.5); card.classList.remove('hold'); card.classList.add('set'); await wait(260);
+    S.clack(1.5); card.classList.remove('hold'); card.classList.add('set'); await wait(800);
     busy = false; g.root.classList.remove('revealing');
   },
 

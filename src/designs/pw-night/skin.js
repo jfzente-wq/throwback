@@ -64,7 +64,7 @@ function closeReveal(w) {
 }
 
 export default {
-  id: 'pw-night', name: 'Poster War: Night', verdictMs: 1750,
+  id: 'pw-night', name: 'Poster War: Night', verdictMs: 1800,
   layout(w, h) {
     W = w; H = h; U = Math.min(w / 1180, h / 820); document.documentElement.style.setProperty('--u', U + 'px');
     const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, tw = 44 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
@@ -123,8 +123,8 @@ export default {
     const both = f => f(0) + f(1), year = e => `<text x="${W / 2}" y="${(H * .75 + l.fs * .34).toFixed(1)}" text-anchor="middle" font-size="${l.fs.toFixed(1)}" style="font-stretch:${l.wd.toFixed(1)}%"${r(e)}>${esc(song.y)}</text>`, name = e => `<text x="${W / 2}" y="${(H * .95).toFixed(1)}" text-anchor="middle" font-size="${nl.fs.toFixed(1)}" style="font-stretch:${nl.wd.toFixed(1)}%"${r(e)}>${esc(nl.s)}</text>`;
     rv.getAnimations().forEach(x => x.cancel());
     rv.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><rect width="${W}" height="${H}" fill="${DARK}"/><g fill="${SOFT}">${both(name)}</g><g class="yy" fill="${A}" visibility="hidden">${both(year)}</g></svg><i class="fl" hidden></i>`;
-    rv.hidden = false; if (!still.matches) rv.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 150 }); snd.flash(); card.classList.add('flip'); await wait(560); if (run !== G.run) return;
-    const y = $('.yy', rv); y.setAttribute('visibility', 'visible'); snd.year(); if (!still.matches) y.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 }); await wait(420);
+    rv.hidden = false; if (!still.matches) rv.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 150 }); snd.flash(); card.classList.add('flip'); await wait(1350); if (run !== G.run) return;
+    const y = $('.yy', rv); y.setAttribute('visibility', 'visible'); snd.year(); if (!still.matches) y.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 }); await wait(1400);
   },
   on: {
     refresh(_, g) { if (!G || !g.teams.length) return; heads(); goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; },

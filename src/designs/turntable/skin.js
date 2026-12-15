@@ -71,7 +71,7 @@ const slap = (when = 0, vol = .35) => { sfx.noise(.05, { freq: 1500, q: .7, vol,
 const key = (act, cls, label) => `<button type="button" class="key ${cls}" data-act="${act}"><span>${label}</span></button>`;
 
 export default {
-  id: 'turntable', name: 'Turntable', verdictMs: 1900,
+  id: 'turntable', name: 'Turntable', verdictMs: 2300,
   layout(W, H) {
     const u = U = Math.min(W / 1160, H / 820); doc.style.setProperty('--u', u + 'px'); doc.style.setProperty('--un', u);
     const cw = 127 * u, ch = 136 * u, tw = 42 * u, h = ch + 16 * u, edge = 12 * u, y = edge + h / 2, deckX = W / 2 - (270 + 12 + 66) * u, half = 150 * u, ty = 198 * u;
@@ -139,11 +139,11 @@ export default {
     for (const e of seats) { e.querySelector('.yw b').textContent = '?'; const [b, c] = e.querySelector('.song').children; b.textContent = song.t; c.textContent = song.a; setU(b, '--fs', song.t.length > 40 ? 16 : song.t.length > 25 ? 20 : 27); e.classList.add('rv'); }
     card.classList.add('rv'); await wait(180);
     slap(0, .3); card.classList.add('flip'); await wait(260);
-    await wait(350); // silence
+    await wait(900); // silence
     el.yb.textContent = song.y; setU(el.yl, '--bg', k.bg); setU(el.yl, '--ink', k.ink); setU(el.yl, '--a', k.A); el.yl.style.rotate = card.style.rotate || '0deg'; el.rec.classList.add('yr');
     card.classList.add('out'); for (const e of seats) { e.querySelector('.yw b').textContent = song.y; e.classList.add('yr'); }
     sfx.noise(.05, { freq: 900, q: .6, vol: .55 }); sfx.tone(92, .2, { type: 'triangle', vol: .7, slide: 48 }); for (const n of [220, 277, 330, 415]) ep(n, .03, .09, 1.1);
-    await wait(420); s.brake = 0;
+    await wait(800); s.brake = 0;
   },
 
   on: {

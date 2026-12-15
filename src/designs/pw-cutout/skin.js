@@ -51,7 +51,7 @@ function closeSheet() {
   later(195, () => { rv.hidden = true; rv.innerHTML = ''; rv.getAnimations().forEach(a => a.cancel()); });
 }
 export default {
-  id: 'pw-cutout', name: 'Poster War: Cut Paper', verdictMs: 1650,
+  id: 'pw-cutout', name: 'Poster War: Cut Paper', verdictMs: 1800,
   layout(w, h) {
     W = w; H = h; U = Math.min(w / 1180, h / 820); document.documentElement.style.setProperty('--u', U + 'px');
     const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, tw = 44 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
@@ -114,10 +114,10 @@ export default {
     const cut = CUT.map(([f, dy]) => `${(f * W).toFixed(0)}px ${(H / 2 + dy * U).toFixed(0)}px`).join(','), edge = `${(1.03 * W).toFixed(0)}px ${H}px,${(-.03 * W).toFixed(0)}px ${H}px`;
     rv.getAnimations().forEach(a => a.cancel());
     rv.innerHTML = `<div class="half" style="background:${INK[1]}"></div><div class="half" style="background:${INK[0]};clip-path:polygon(${cut},${edge})"></div>${txt(0)}${txt(1)}<div class="yr" style="visibility:hidden">${row(0)}${row(1)}</div>`;
-    rv.hidden = false; rv.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 60 }); snd.cover(); await wait(120); if (run !== G.run) return;
+    rv.hidden = false; rv.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 60 }); snd.cover(); await wait(1350); if (run !== G.run) return;
     card.classList.add('flip'); const y = $('.yr', rv); y.style.visibility = '';
     if (!still.matches) [...y.children].forEach((rw2, ri) => [...rw2.children].forEach((b, i) => { const from = (ri ? 1 : -1) * (H * .6) + 'px'; b.animate([{ transform: `translateY(${from}) rotate(${(i % 2 ? 14 : -14)}deg)` }, { transform: 'none' }], { duration: 230, delay: i * 90, easing: 'cubic-bezier(.35,0,.6,1)', fill: 'backwards' }); }));
-    for (let i = 0; i < 4; i++) later(i * 90 + 220, () => snd.tile()); await wait(900);
+    for (let i = 0; i < 4; i++) later(i * 90 + 220, () => snd.tile()); await wait(1900);
   },  on: {
     refresh(_, g) { if (!G || !g.teams.length) return; goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; for (const s of g.seats) s.dataset.q = s.dataset.state === 'rival' && g.active?.st !== 'window' ? '1' : ''; },
     press: () => snd.press(), draw: () => snd.draw(), place: () => snd.place(), token: () => snd.token(),

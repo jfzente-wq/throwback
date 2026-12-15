@@ -47,7 +47,7 @@ function resize(g) {
 const sneaks = () => [0, 1].forEach(t => document.documentElement.style.setProperty('--sneak' + t, `url(${crowd.sneak(t)})`));
 
 export default {
-  id: 'festival', name: 'Festival', verdictMs: 1900, menuButtonHTML: '<span>Menu</span>',
+  id: 'festival', name: 'Festival', verdictMs: 2300, menuButtonHTML: '<span>Menu</span>',
   layout(W, H) {
     u = Math.min(W / 1180, H / 820); document.documentElement.style.fontSize = u * 10 + 'px';
     const cw = 100 * u, ch = 138 * u, y = H - (ROW.bar + ROW.gap) * u - ch / 2, X = W / 2, Y = H / 2, side = X - 590 * u;
@@ -119,8 +119,8 @@ export default {
     const run = g.run, hl = E.hl; card.classList.add('noyear'); S.roll(1.05); g.root.classList.add('rev'); await wait(220); if (run !== g.run) return;
     hl.style.setProperty('--tl', Math.max(song.a.length, song.t.length * .9) > 26 ? .78 : 1);
     hl.querySelectorAll('.hs').forEach(e => { e.querySelector('b').textContent = song.a; e.querySelector('span').textContent = song.t; e.querySelector('em').textContent = song.y; });
-    hl.className = 'on'; card.classList.add('flip'); sfx.noise(.25, { freq: 500, slide: 1800, vol: .2, q: .6 }); await wait(880); if (run !== g.run) return;
-    hl.className = 'on yr'; hl.dataset.dec = Math.floor(song.y / 10) * 10; card.classList.remove('noyear'); S.boom(); await wait(380);
+    hl.className = 'on'; card.classList.add('flip'); sfx.noise(.25, { freq: 500, slide: 1800, vol: .2, q: .6 }); await wait(1350); if (run !== g.run) return;
+    hl.className = 'on yr'; hl.dataset.dec = Math.floor(song.y / 10) * 10; card.classList.remove('noyear'); S.boom(); await wait(800);
   },
 
   on: {

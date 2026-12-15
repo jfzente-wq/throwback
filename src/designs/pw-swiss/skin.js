@@ -47,7 +47,7 @@ function closeReveal() {
 }
 
 export default {
-  id: 'pw-swiss', name: 'Poster War: Swiss', verdictMs: 1500,
+  id: 'pw-swiss', name: 'Poster War: Swiss', verdictMs: 1800,
   layout(w, h) {
     W = w; H = h; U = Math.min(w / 1180, h / 820); const st = document.documentElement.style; st.fontSize = 10 * U + 'px'; st.setProperty('--dk', 124 * U + 'px');
     const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
@@ -105,9 +105,9 @@ export default {
     const half = t => `<div class="rh" data-team="${t}"><div class="ra"><b>${esc(shortArtist(song.a))}</b><span>${esc(shortTitle(song.t))}</span></div><div class="ry" style="font-size:${fs.toFixed(1)}px;bottom:${(-cap * .1).toFixed(1)}px;visibility:hidden">${y}</div></div>`;
     rv.innerHTML = `<div class="rr" style="transform:${lastRig}">${fieldHTML()}</div>${half(0)}${half(1)}`; rr = $('.rr', rv); rv.hidden = false; rv.getAnimations().forEach(a => a.cancel());
     if (!still.matches) rv.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 140 });
-    snd.flash(); await wait(still.matches ? 200 : 620); if (run !== G.run) return;
+    snd.flash(); await wait(still.matches ? 900 : 1350); if (run !== G.run) return;
     card.classList.add('flip'); rv.querySelectorAll('.ry').forEach(e => { e.style.visibility = ''; if (!still.matches) e.animate([{ transform: 'translateX(105%)' }, { transform: 'none' }], { duration: 360, easing: 'cubic-bezier(.15,.9,.2,1)' }); });
-    snd.year(); await wait(still.matches ? 100 : 380);
+    snd.year(); await wait(still.matches ? 1400 : 1900);
   },
   on: {
     refresh(_, g) { if (!G || !g.teams.length) return; aim(); g.root.dataset.st = g.active?.st || 'none'; g.seats.forEach(s => { const h = $('[data-f="hint"]', s); h.dataset.n = h.textContent.length > 24 ? 'l' : ''; }); },
