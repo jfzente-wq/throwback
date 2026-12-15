@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,600..900&display=swap');
+/* The core writes these two on #table every frame: not inherited, so the page is not restyled. skin.js drives the visuals. */
+@property --progress{syntax:'<number>';inherits:false;initial-value:0}
+@property --window{syntax:'<number>';inherits:false;initial-value:1}
+/* Paper plus two inks. Overprint --mix is what the two make together. Text: paper on red or blue (large bold, 3.5:1 and 6:1), mix on paper (14:1). Every size is in --u: 1px on 1180 x 820. */
+:root{--red:#F2402B;--blue:#1E4FDB;--mix:#32104A;--paper:#FAF6EC;--u:1px}
+body{background:var(--paper);color:var(--paper);font:800 calc(var(--u)*22)/1 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:84%;font-kerning:none}
+svg{display:block}svg text{font-family:Anybody,Impact,'Arial Narrow',sans-serif;font-weight:900;font-kerning:none}
+button{border:0;border-radius:0;background:none;text-transform:uppercase;font-weight:900;color:var(--mix)}
+.ln{display:block;white-space:nowrap;line-height:.8;font-weight:900}
+.seat[data-team="0"],.tok[data-owner="0"]{--own:var(--red)}.seat[data-team="1"],.tok[data-owner="1"]{--own:var(--blue)}
+
+/* ---- the fields: flat. blue above, red below, the overprint band where they overlap ---- */
+#scene{background:var(--paper);overflow:hidden}.rig{position:absolute;inset:0}.rig i{position:absolute;left:0;right:0;will-change:transform;transform-origin:0 0}
+.fb{background:var(--blue)}.fr{background:var(--red)}.bd{background:var(--mix)}.fb,.fr{transition:background-color .2s}[data-turn="0"] .fb{background:#92A8EE}[data-turn="1"] .fr{background:#F5A592}
+
+/* ---- cards: a sheet of paper with a margin, so a poster never melts into its field ---- */
+.art{position:absolute;inset:0;width:100%;height:100%}.bk,.fc{overflow:hidden}.fc{isolation:isolate}
+.vy{display:none;position:absolute;left:0;top:0;height:100%;width:44%}.tight .vy{display:block}
+.gl{fill:var(--paper)}.gl .gp{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
+.card.gone{opacity:0}.card.binned{scale:.55}.card.good{box-shadow:0 0 0 calc(var(--u)*6) var(--paper)}
+.torn{width:var(--cw);height:var(--ch);z-index:130;pointer-events:none}.torn div{position:absolute;inset:0}
+/* the deck: a paper disc, the clip is one ink ring around it, a notch points at the team on turn */
+#deck{overflow:visible}#deck .dk{position:absolute;left:50%;top:50%;width:calc(var(--u)*112);height:calc(var(--u)*112);margin:calc(var(--u)*-56) 0 0 calc(var(--u)*-56);overflow:visible}
+#deck .rg{stroke:var(--red)}[data-turn="1"] #deck .rg{stroke:var(--blue)}#deck .pt{fill:var(--red);transform:rotate(90deg)}[data-turn="1"] #deck .pt{fill:var(--blue);transform:rotate(-90deg)}
+#deck>b{position:absolute;left:50%;top:50%;translate:-50% -50%;font-size:calc(var(--u)*30);font-weight:900;color:var(--mix);rotate:-90deg;pointer-events:none}[data-turn="1"] #deck>b{rotate:90deg}
+
+/* ---- bin, bank, tokens, zones, mark ---- */
+#bin,#bank{display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:none;color:var(--paper);box-shadow:inset 0 0 0 calc(var(--u)*2) var(--paper);transition:scale .15s}#bin b,#bank b{font-size:calc(var(--u)*15);font-weight:900;text-transform:uppercase;line-height:1}#bin b:first-child,#bank b:first-child{rotate:180deg}
+#bin{padding:calc(var(--u)*7)}#bin svg{width:calc(var(--u)*40);fill:var(--paper)}#bin.hot{scale:1.12}#bank{border-radius:50%;padding:calc(var(--u)*6)}#bank.hot{scale:1.1}
+.tok{--own:var(--mix)}.tok svg{width:100%;height:100%;overflow:visible}.tok .own{fill:var(--own)}.tok.drag{scale:1.25}
+.zone::after{content:'';position:absolute;inset:0;background:var(--paper);opacity:0;transition:opacity .12s}
+[data-st=loose][data-turn="0"] .zone[data-team="0"]::after,[data-st=loose][data-turn="1"] .zone[data-team="1"]::after{opacity:.14}.zone.hot::after{opacity:.4!important}
+#mark{width:calc(var(--tw)*1.4)}.strip{position:absolute;left:50%;top:50%;width:calc(var(--ch)*1.05);height:calc(var(--tw)*1.15);transform:translate(-50%,-50%) rotate(-96deg);background:var(--paper);display:grid;place-items:center;animation:slap .2s cubic-bezier(.3,0,.3,1)}
+@keyframes slap{from{transform:translate(-50%,-50%) rotate(-110deg) scale(2);opacity:0}}
+.strip span{position:absolute;right:4%;width:62%;text-align:center;color:var(--mix);font-size:calc(var(--u)*34);font-weight:900;font-stretch:62%;text-transform:uppercase;line-height:1}
+.tok.taped svg{translate:0 calc(var(--tw)*-1.4)}
+.gap i{position:absolute;left:50%;top:3%;bottom:3%;width:calc(var(--u)*9);margin-left:calc(var(--u)*-4.5);background:var(--paper)}.gap i::after{content:'';position:absolute;left:50%;top:calc(var(--u)*14);width:calc(var(--u)*30);height:calc(var(--u)*30);translate:-50% -50%;rotate:45deg;background:var(--paper)}
+
+/* ---- seats: paper text on both inks; the team on turn gets the big line, the other one quiet line ---- */
+.seat{--row:calc(var(--u)*184);color:var(--paper)}[data-turn="0"] .seat[data-team="1"],[data-turn="1"] .seat[data-team="0"]{color:var(--mix)}.calm{display:block;font-size:calc(var(--u)*26);font-weight:800;font-stretch:80%;white-space:nowrap;line-height:1.1}.seat[data-state=idle] .sub,.seat[data-state=rival] .sub,.seat[data-state=stealing] .sub,.seat[data-state=window] .sub{display:none}
+.left{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*52));width:calc(var(--u)*470)}.head{margin-bottom:calc(var(--u)*7)}.sub{min-height:calc(var(--u)*24);font-size:calc(var(--u)*24);font-weight:800;font-stretch:72%;white-space:nowrap;line-height:1.05}.seat[data-state=idle] .sub{display:none}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;white-space:nowrap;clip-path:inset(50%)}
+.who{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*9));height:calc(var(--u)*36);display:flex;align-items:center;gap:calc(var(--u)*14);text-transform:uppercase}.who>b{white-space:nowrap;font-weight:900;line-height:1}.who>span{font-size:calc(var(--u)*26);font-weight:900;font-stretch:80%;padding:0}
+.btns{position:absolute;right:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*60));height:calc(var(--u)*92);display:flex;gap:calc(var(--u)*14);align-items:stretch;justify-content:flex-end}
+/* buttons: paper with ink text; the one main action is the solid overprint colour, with a paper edge so it stands on either field */
+.b{min-width:48px;min-height:48px;padding:0 calc(var(--u)*20);background:none;color:inherit;box-shadow:inset 0 0 0 calc(var(--u)*2) currentColor;font-size:calc(var(--u)*26);font-stretch:72%;line-height:.95}.b:active{translate:calc(var(--u)*3) calc(var(--u)*3)}
+.btns>*{display:none}
+.b.fl,.b.st{background:var(--mix);color:var(--paper);box-shadow:0 0 0 calc(var(--u)*3) var(--paper)}
+.b.fl{font-size:calc(var(--u)*72);font-stretch:104%;min-width:calc(var(--u)*250);padding:calc(var(--u)*9) calc(var(--u)*18) 0}
+.b.pl{width:calc(var(--u)*104);padding:0}.b.pl svg{width:calc(var(--u)*34);margin:0 auto calc(var(--u)*6);fill:currentColor}[data-audio=playing] .b.pl .gp{display:none}[data-audio=playing] .b.pl .ga{display:block}.b.sk{width:calc(var(--u)*92);padding:0}
+.b.st{font-size:calc(var(--u)*58);font-stretch:80%;min-width:calc(var(--u)*240)}.b.ps{font-size:calc(var(--u)*25);width:calc(var(--u)*140)}
+[data-state=arming] .b.st,[data-state=stealing] .b.st{background:none;color:inherit;box-shadow:inset 0 0 0 calc(var(--u)*2) currentColor;font-size:calc(var(--u)*30);min-width:calc(var(--u)*170);width:calc(var(--u)*190)}
+[data-state=listen] .sk,[data-state=placed] .sk,[data-state=listen] .b.pl,[data-state=placed] .b.pl,[data-state=placed] .fl,[data-state=rival] .st,[data-state=arming] .st,[data-state=stealing] .st,[data-state=rival] .ps{display:block}[data-state=listen] .b.pl{width:calc(var(--u)*190)}
+.btns>button:disabled{display:none!important}
+.cnt{align-items:center;justify-content:center;min-width:calc(var(--u)*140);background:none;color:inherit;font-size:calc(var(--u)*104);padding-top:calc(var(--u)*12);font-weight:900;line-height:.8;font-stretch:110%}[data-state=window] .cnt{display:flex}
+#menuBtn{left:calc(50% + calc(var(--u)*92));top:50%;translate:0 -50%;height:48px;padding:0 calc(var(--u)*15);background:none;color:var(--paper);box-shadow:inset 0 0 0 calc(var(--u)*2) var(--paper);font-size:calc(var(--u)*19);font-stretch:80%}#devbar{left:26%;background:var(--paper);padding:4px}#devbar button{background:var(--mix);color:var(--paper);padding:0 10px}
+
+/* ---- reveal: paper, the year prints in red, then in blue, and locks into register ---- */
+#rv{position:absolute;inset:0;z-index:120;overflow:hidden;background:var(--paper)}.yy{position:absolute;inset:0;width:100%;height:100%}
+#tape{position:absolute;inset:0;z-index:115;overflow:hidden;pointer-events:none}#tape div{position:absolute;left:50%;top:50%;width:135%;height:calc(var(--u)*150);display:flex;align-items:center;justify-content:space-around;color:var(--paper);transform:translate(-50%,-50%) rotate(-9deg)}#tape b{font-size:calc(var(--u)*120);font-weight:900;font-stretch:60%;text-transform:uppercase;line-height:1}#tape .u{rotate:180deg}
+
+/* ---- menu: two ink bands you type on, then the choices ---- */
+#menu{background:var(--paper);color:var(--mix)}.mn{position:relative;height:100%;display:flex;flex-direction:column;overflow:hidden}
+.top{position:relative;flex:none;height:calc(var(--u)*384)}.tb{position:absolute;inset:0;width:100%;height:100%}.top label{position:absolute;left:calc(var(--u)*28);right:calc(var(--u)*142);top:calc(var(--u)*10);height:calc(var(--u)*156);display:flex;align-items:center}.top label+label{top:calc(var(--u)*206);height:calc(var(--u)*146)}
+.top input{width:100%;height:100%;border:0;border-radius:0;outline:0;padding:0;background:none;color:var(--paper);text-transform:uppercase;font-weight:900;line-height:1;user-select:text;-webkit-user-select:text;caret-color:var(--paper)}.top input::selection{background:var(--mix);color:var(--paper)}
+.top em{position:absolute;right:calc(var(--u)*26);top:calc(var(--u)*26);width:calc(var(--u)*100);text-align:center;font-style:normal;font-size:calc(var(--u)*22);font-weight:900;font-stretch:62%;text-transform:uppercase;color:var(--paper)}.top em:last-child{top:calc(var(--u)*306)}
+.low{position:relative;flex:1;display:grid;grid-template-columns:1fr calc(var(--u)*372) calc(var(--u)*330);gap:calc(var(--u)*30);padding:calc(var(--u)*14) calc(var(--u)*28) calc(var(--u)*24);min-height:0}
+h3{margin:0 0 calc(var(--u)*6);font-size:calc(var(--u)*18);font-weight:900;text-transform:uppercase;font-stretch:84%}
+.gen{overflow:auto;touch-action:pan-y;scrollbar-width:none}[data-cats]{display:flex;flex-wrap:wrap;align-items:flex-start;gap:calc(var(--u)*3) calc(var(--u)*6);--f:62}
+[data-cats] button{font-size:calc(var(--f)*var(--u));font-stretch:62%;line-height:.82;padding:.13em .16em .09em;min-height:44px;text-align:left}[data-cats][data-size=m]{--f:42}[data-cats][data-size=s]{--f:29}
+[data-cats] [data-parent]{color:var(--red)}[data-cats] [aria-pressed=true]{background:var(--mix);color:var(--paper)}
+/* the two years overprint where they touch */
+.yn{font-weight:900;line-height:.72;mix-blend-mode:multiply;white-space:nowrap}.yn.y-a{color:var(--red)}.yn.y-b{color:var(--blue);margin-top:calc(var(--u)*-16)}
+[data-years]{margin-top:calc(var(--u)*10)}#menu [data-years] input::-webkit-slider-thumb{width:34px;height:34px;background:var(--mix);border:5px solid var(--paper);box-shadow:0 0 0 3px var(--mix)}.yrs p{margin:calc(var(--u)*2) 0 0;font-size:calc(var(--u)*26);font-weight:900;text-transform:uppercase}
+.go{display:flex;flex-direction:column}.op{display:flex;gap:calc(var(--u)*6);margin-bottom:calc(var(--u)*12)}.op button{flex:1;min-height:48px;padding:0 4px;font-size:calc(var(--u)*21);font-stretch:66%;background:var(--paper);color:var(--mix);box-shadow:inset 0 0 0 2px var(--mix)}.op.big button{font-size:calc(var(--u)*38);font-stretch:100%;min-height:calc(var(--u)*54)}.op button[aria-pressed=true]{background:var(--mix);color:var(--paper)}
+.deal{flex:1;min-height:calc(var(--u)*90);background:var(--mix);color:var(--paper);display:grid;place-items:center}.deal span{line-height:.8}.deal:disabled{background:#32104a40}.deal:active{translate:calc(var(--u)*3) calc(var(--u)*3)}
+.two{display:flex;gap:calc(var(--u)*8);margin-top:calc(var(--u)*18)}.mb{flex:1;min-height:48px;background:var(--paper);color:var(--mix);box-shadow:inset 0 0 0 2px var(--mix);font-size:calc(var(--u)*21);font-stretch:80%;padding:0 calc(var(--u)*12)}.mb[aria-pressed=true],.low:has(.more:not([hidden])) .mb[data-act=more]{background:var(--mix);color:var(--paper)}
+.more{position:absolute;left:0;top:0;bottom:0;right:calc(var(--u)*372);background:var(--paper);padding:calc(var(--u)*14) calc(var(--u)*14) calc(var(--u)*14) calc(var(--u)*28);display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*4) calc(var(--u)*28);align-content:start;overflow:auto}.more .op button{min-height:calc(var(--u)*54)}.more .lk{grid-column:1/-1}.more [data-looks]{flex-wrap:wrap}.more [data-looks] button{flex:1 0 auto;padding:0 calc(var(--u)*12)}.more .row{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:calc(var(--u)*8)}.more .row p{flex:1 0 100%;margin:calc(var(--u)*8) 0 0;font-size:calc(var(--u)*18);font-weight:700;font-stretch:90%;line-height:1.2}
+
+/* ---- win: the winner's ink floods the screen ---- */
+#win{color:var(--paper);background:var(--mix);overflow:hidden}#win[data-winner="0"]{background:var(--red)}#win[data-winner="1"]{background:var(--blue)}
+.ws{position:absolute;left:calc(var(--u)*24);right:calc(var(--u)*24);bottom:calc(var(--u)*22);top:calc(var(--u)*128);display:flex;flex-direction:column;justify-content:space-between}.ws[data-team="1"]{rotate:180deg;top:calc(var(--u)*22);bottom:calc(var(--u)*128)}
+.wl{display:grid;grid-auto-flow:column;gap:calc(var(--u)*6) calc(var(--u)*30);border-top:calc(var(--u)*6) solid var(--paper);padding-top:calc(var(--u)*14)}.wl p{margin:0;display:flex;align-items:center;gap:calc(var(--u)*14);font-size:calc(var(--u)*25);text-transform:uppercase;font-stretch:62%;min-width:0}.wl b{flex:none;font-size:calc(var(--u)*52);font-weight:900;font-stretch:96%;line-height:.82}.wl span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wl i{font-style:normal;font-weight:600}.wf{display:flex;justify-content:space-between;align-items:flex-end}.wh b{display:block;font-size:calc(var(--u)*56);font-weight:900;line-height:.8;text-transform:uppercase;font-stretch:130%}.wh span{font-size:calc(var(--u)*26);text-transform:uppercase}.wb{display:flex;gap:calc(var(--u)*16);height:calc(var(--u)*92)}.wb .b.fl{font-size:calc(var(--u)*58);font-stretch:76%}.wb .b{font-size:calc(var(--u)*28)}
+.wo{position:absolute;left:0;right:0;height:calc(var(--u)*104);display:flex;align-items:center;justify-content:space-between;padding:0 calc(var(--u)*24);text-transform:uppercase}.wo[data-team="1"]{top:0;rotate:180deg;background:var(--blue)}.wo[data-team="0"]{bottom:0;background:var(--red)}.wo b{font-size:calc(var(--u)*62);font-weight:900;font-stretch:80%}.wo span{font-size:calc(var(--u)*34);font-weight:900}
+.wd{position:absolute;left:0;right:0;height:50%;padding:calc(var(--u)*40);bottom:0;background:var(--red)}.wd[data-team="1"]{bottom:auto;top:0;rotate:180deg;background:var(--blue)}.wd p{font-size:calc(var(--u)*28)}
+#turnme{background:var(--mix)}

@@ -13,7 +13,7 @@ export const wait = ms => new Promise(r => setTimeout(r, ms));
 const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const fits = (cs, i, y) => (i === 0 || cs[i - 1].y <= y) && (i === cs.length || cs[i].y >= y);
 
-const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, sound: true, dev: false };
+const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false };
 const OPTS = {
   diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']],
   clip: [[8, '8 s'], [15, '15 s'], [25, '25 s']],
@@ -22,11 +22,16 @@ const OPTS = {
   tokens: [[0, '0'], [2, '2'], [3, '3']],
   price: [[1, '1'], [2, '2'], [3, '3']],
   window: [[0, 'Off'], [5, '5 s'], [8, '8 s']],
+  controls: [['gestures', 'Tap & drag'], ['buttons', 'Buttons']],
   sound: [[true, 'On'], [false, 'Off']],
 };
 
 /** Looks the player can switch between in the menu ([data-looks]); each one is its own page, settings are shared. */
-export const LOOKS = [['posterwar', 'Posters'], ['turntable', 'Turntable'], ['mixtape', 'Mixtape'], ['festival', 'Festival']];
+export const LOOKS = [
+  ['posterwar', 'Calm'], ['pw-night', 'Night'], ['pw-woodtype', 'Wood Type'], ['pw-cutout', 'Cut Paper'],
+  ['pw-swiss', 'Swiss'], ['pw-riso', 'Two Inks'], ['turntable', 'Turntable'], ['mixtape', 'Mixtape'],
+  ['festival', 'Festival'], ['departures', 'Departures'],
+];
 
 export function createGame(skin) {
   document.documentElement.dataset.design = skin.id;
@@ -39,7 +44,7 @@ export function createGame(skin) {
   const $ = s => root.querySelector(s), scene = $('#scene'), play = $('#play'), seatsEl = $('#seats'), menuEl = $('#menu'), winEl = $('#win');
 
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('tb_designs') || '{}'); } catch { /* private mode */ }
-  const set = { ...DEF, ...saved }; sfx.on = set.sound;
+  const set = { ...DEF, ...saved }; sfx.on = set.sound; root.dataset.controls = set.controls;
   let cats = [], songs = [], mine = [], loading = true, loadErr = '', tidalUser = null;
 
   const g = {
@@ -157,10 +162,11 @@ export function createGame(skin) {
     if (a.st === 'revealed') return a.result ? (a.result.kind === 'correct' ? (a.team === t ? ['good', 'Correct!', 'The card is yours'] : ['idle', `${o} got it`, a.result.paid ? 'Steal failed' : '']) : a.result.kind === 'stolen' ? (a.team === t ? ['bad', 'Stolen!', `${o} had the right spot`] : ['good', 'Stolen!', 'The card is yours']) : (a.team === t ? ['bad', 'Wrong spot', 'The card goes to the bin'] : ['idle', `${o} missed`, a.result.paid ? 'Your steal missed too' : ''])) : ['reveal', 'And the year is…', ''];
     if (a.team == null) return g.turn === t ? ['turn', 'Drag it to your side', ''] : ['idle', `${o} is up`, ''];
     if (a.team === t) {
-      if (a.k == null) return ['listen', 'Listen…', 'Slide the card into your timeline'];
-      if (g.steal) return ['placed', `${o} is stealing!`, 'Flip the card'];
+      const gest = set.controls === 'gestures';
+      if (a.k == null) return ['listen', 'Listen…', gest ? 'Slide into timeline, or bin to skip' : 'Slide the card into your timeline'];
+      if (g.steal) return ['placed', `${o} is stealing!`, gest ? 'Double-tap the card to flip it' : 'Flip the card'];
       if (a.st === 'window') return ['window', `${o} can steal`, 'The card flips when time is up'];
-      return ['placed', 'Happy with the spot?', 'Move the card or flip it'];
+      return ['placed', 'Happy with the spot?', gest ? 'Move or double-tap to flip' : 'Move the card or flip it'];
     }
     if (g.arming === t) return ['arming', 'Where does it really go?', 'Tap a gap in their timeline'];
     if (g.steal) return ['stealing', 'Steal is on', 'Waiting for the flip'];
@@ -218,11 +224,16 @@ export function createGame(skin) {
     const a = g.active; if (!a || a.st === 'revealed' || g.phase !== 'play') return;
     const el = a.el, locked = !!g.steal || a.st === 'window';
     drag(el, e, {
-      tap() { if (a.team == null) { take(a, g.turn); update(); startClip(); } else toggleClip(); },
+      tap() {
+        if (a.team == null) { take(a, g.turn); update(); startClip(); return; }
+        const now = performance.now();
+        if (a.st === 'placed' && !g.steal && now - (a.lastTap || 0) < 350) { a.lastTap = 0; return askFlip(); }
+        a.lastTap = now; toggleClip();
+      },
       start() { if (locked) return; a.drag = true; a.k = null; a.st = 'loose'; if (g.arming != null) g.arming = null; el.style.zIndex = 100; layoutGaps(); emit('grab', { card: el }); refresh(); },
       move(x, y, px, py) {
-        if (locked) return; const t = py < g.L.H / 2 ? 1 : 0; place(el, x, y, t ? 180 : 0);
-        setHover(near(t, py) ? { t, k: insertIndex(t, px), kind: 'card' } : null); binEl.classList.toggle('hot', inBin(px, py));
+        if (locked) return; const t = py < g.L.H / 2 ? 1 : 0, bin = a.team != null && inBin(px, py); place(el, x, y, t ? 180 : 0);
+        setHover(!bin && near(t, py) ? { t, k: insertIndex(t, px), kind: 'card' } : null); binEl.classList.toggle('hot', bin);
       },
       cancel() { this.drop(el._x, el._y, el._x, el._y); },
       drop(x, y, px, py) {
@@ -330,7 +341,7 @@ export function createGame(skin) {
   function start(opts = {}) {
     const pool = opts.songs || (mine.length >= 6 ? mine.map((s, i) => ({ ...s, seed: i + 1 })) : pick(songs, set)); if (pool.length < 6) return;
     reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || 'Team ' + (i + 1), cards: [] }));
-    measure(); root.classList.add('still'); g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
+    measure(); root.classList.add('still'); root.dataset.controls = set.controls; g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
     const deal = opts.deal || [1, 1]; g.teams.forEach((T, t) => { for (let i = 0; i < deal[t]; i++) { const s = g.deck.pop(); if (!s) break; T.cards.push(s); mkCard(s, true); place(s.el, g.L.deck.x, g.L.deck.y, 0); } T.cards.sort((a, b) => a.y - b.y); });
     const tk = opts.tokens || [set.tokens, set.tokens]; for (let i = 0; i < 12; i++) { const k = mkTok(i < tk[0] ? 0 : i < tk[0] + tk[1] ? 1 : null); place(k.el, g.L.bank.x, g.L.bank.y); }
     menuEl.hidden = true; winEl.hidden = true; place(deckEl, g.L.deck.x, g.L.deck.y); refresh(); void root.offsetWidth; root.classList.remove('still');
@@ -346,7 +357,7 @@ export function createGame(skin) {
     get count() { return mine.length >= 6 ? mine.length : pick(songs, set).length; }, get loading() { return loading; }, get ready() { return !loading && m.count >= 6; },
     get status() { return loading ? 'Loading songs…' : loadErr || (mine.length >= 6 ? `${mine.length} of your own songs` : `${m.count} songs`); },
     get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : __DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'; },
-    async change(key, val) { set[key] = val; if (key === 'sound') sfx.on = val; try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ } if (key === 'cat') await loadCat(); syncMenu(); emit('setting', { key, val }); },
+    async change(key, val) { set[key] = val; if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val; try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ } if (key === 'cat') await loadCat(); syncMenu(); emit('setting', { key, val }); },
   };
   g.menu = m;
   async function loadCat() {

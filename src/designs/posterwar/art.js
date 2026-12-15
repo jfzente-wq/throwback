@@ -1,27 +1,22 @@
-// Printed matter: the gig-poster card faces (two inks per decade on paper, real multiply inside each static SVG), halftones, torn edges.
+// Printed matter: the gig-poster card faces (two inks per decade on paper, real multiply inside each static SVG), torn edges.
 import { setType, oneLine, svgText, LH } from './type.js';
 export const INK = ['#F2402B', '#1E4FDB'], MIX = '#32104A', PAPER = '#FAF6EC', BLACK = '#17101F';
 export const rng = s => { let x = 2166136261; for (const c of String(s)) x = Math.imul(x ^ c.charCodeAt(0), 16777619); return () => { x = Math.imul(x ^ (x >>> 15), 2246822519) + 0x6D2B79F5 | 0; return ((x ^ (x >>> 13)) >>> 0) / 4294967296; }; };
 const n1 = v => +v.toFixed(1), dot = (x, y, r) => `M${n1(x - r)} ${n1(y)}a${n1(r)} ${n1(r)} 0 1 0 ${n1(2 * r)} 0a${n1(r)} ${n1(r)} 0 1 0 ${n1(-2 * r)} 0`;
-/** staggered dot screen; size(x, y) -> radius factor 0..1 */
-export function screen(x0, y0, x1, y1, g, size) { let d = '', row = 0; for (let y = y0; y <= y1; y += g * .5, row++) for (let x = x0 + (row % 2 ? g / 2 : 0); x <= x1; x += g) { const r = size(x, y) * g * .5; if (r > g * .06) d += dot(x, y, r); } return d; }
 
-// [light ink, dark ink] by decade. The dark one always carries the year on the light one or on paper.
-const PAIRS = { 1950: ['#E9C46A', '#7A1F2B'], 1960: ['#FF8A3C', '#8E1246'], 1970: ['#F3B229', '#7B2D12'], 1980: ['#FF86B4', '#0B5560'], 1990: ['#B9D04A', '#4A2391'], 2000: ['#76C4EC', '#A8231A'], 2010: ['#6ED3AE', '#1B2A66'], 2020: ['#C3A8F2', '#0D5A41'] };
+// [light ink, dark ink] by decade: one tuned family that sits with the red and the cobalt. The dark ink always carries the year on the light one or on paper.
+const PAIRS = { 1950: ['#E6C9A0', '#5A1E3A'], 1960: ['#F0C25A', '#4A1D55'], 1970: ['#F2A38F', '#8E1F16'], 1980: ['#F2B8C6', '#5A1740'], 1990: ['#C9B8E8', '#32104A'], 2000: ['#AEC0F0', '#1B3A9E'], 2010: ['#8FCBC0', '#143C6B'], 2020: ['#CFE0A0', '#1E3F3A'] };
 export const pair = y => PAIRS[Math.min(2020, Math.max(1950, Math.floor(y / 10) * 10))];
 
+// one large motif per poster
 const MOTIF = [
   (x, y, r) => dot(x, y, r),
-  (x, y, r) => screen(x - r, y - r, x + r, y + r, r * .2, (a, b) => { const d = Math.hypot(a - x, b - y) / r; return d > .98 ? 0 : 1.02 - d * .72; }),
   (x, y, r) => { let d = ''; for (let k = 1; k > .1; k -= .3) d += dot(x, y, r * k) + dot(x, y, r * (k - .15)); return d; },
-  (x, y, r) => { let d = ''; for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283, b = a + .262; d += `M${n1(x)} ${n1(y)}L${n1(x + Math.cos(a) * r * 1.5)} ${n1(y + Math.sin(a) * r * 1.5)}L${n1(x + Math.cos(b) * r * 1.5)} ${n1(y + Math.sin(b) * r * 1.5)}z`; } return d; },
-  (x, y, r) => { let d = ''; for (let i = 0; i < 6; i++) { const yy = y - r + i * r / 3; d += `M${n1(x - r * 1.4)} ${n1(yy)}h${n1(r * 2.8)}v${n1(r * (.28 - i * .04))}h${n1(-r * 2.8)}z`; } return d; },
-  (x, y, r) => `M${n1(x - r)} ${n1(y)}a${n1(r)} ${n1(r)} 0 0 1 ${n1(2 * r)} 0zM${n1(x - r)} ${n1(y + r)}a${n1(r)} ${n1(r)} 0 0 1 ${n1(2 * r)} 0z`,
-  (x, y, r) => `M${n1(x - r)} ${n1(y + r)}L${n1(x)} ${n1(y - r)}L${n1(x + r)} ${n1(y + r)}zM${n1(x)} ${n1(y + r)}L${n1(x + r)} ${n1(y - r)}L${n1(x + 2 * r)} ${n1(y + r)}zM${n1(x - 2 * r)} ${n1(y + r)}L${n1(x - r)} ${n1(y - r)}L${n1(x)} ${n1(y + r)}z`,
-  (x, y, r) => screen(x - r, y - r, x + r, y + r, r * .22, (a, b) => Math.max(0, (b - y + r) / (2 * r))),
+  (x, y, r) => { let d = ''; for (let i = 0; i < 12; i++) { const a = i / 12 * 6.283, b = a + .262; d += `M${n1(x)} ${n1(y)}L${n1(x + Math.cos(a) * r)} ${n1(y + Math.sin(a) * r)}L${n1(x + Math.cos(b) * r)} ${n1(y + Math.sin(b) * r)}z`; } return d; },
+  (x, y, r) => { let d = ''; for (let i = 0; i < 5; i++) { const yy = y - r + i * r * .42; d += `M${n1(x - r * 1.3)} ${n1(yy)}h${n1(r * 2.6)}v${n1(r * .24)}h${n1(-r * 2.6)}z`; } return d; },
+  (x, y, r) => `M${n1(x - r)} ${n1(y + r)}L${n1(x)} ${n1(y - r)}L${n1(x + r)} ${n1(y + r)}zM${n1(x)} ${n1(y + r)}L${n1(x + r)} ${n1(y - r)}L${n1(x + 2 * r)} ${n1(y + r)}z`,
 ];
 export const motif = (k, x, y, r, fill, mul = true) => `<path d="${MOTIF[k % MOTIF.length](x, y, r)}" fill="${fill}" fill-rule="evenodd"${mul ? ' style="mix-blend-mode:multiply"' : ''}/>`;
-
 const uniq = s => { const p = [...new Set(s.split(' & ').map(x => x.trim()))]; return p.slice(0, 2).join(' & '); };
 export const shortArtist = a => uniq(a);
 export const shortTitle = t => { const k = t.replace(/\s*[([].*$/, '').replace(/\s+-\s+.*$/, '').trim(); return k.length > 1 ? k : t; };
@@ -34,36 +29,22 @@ function block(text, x, y, W, H, fill, o = {}) {
   return { svg: s, h: yy - y - ls[ls.length - 1].fs * (LH - .68) };
 }
 const low = (text, x, bottom, W, H, fill, o) => { const b = block(text, x, 0, W, H, fill, o); return { svg: `<g transform="translate(0 ${(bottom - b.h).toFixed(2)})">${b.svg}</g>`, h: b.h }; };
-const MUL = 'mix-blend-mode:multiply';
-const yr = (s, x, y, W, fill, max, o = {}) => { const l = oneLine(s, W, max, 50, 150); return { svg: svgText(l, x, y + l.fs * .68, fill, o.mul ? MUL : ''), h: l.fs * .68 }; };
+const yr = (s, x, y, W, fill, max) => { const l = oneLine(s, W, max, 50, 150); return { svg: svgText(l, x, y + l.fs * .68, fill), h: l.fs * .68 }; };
 
-/** 100 x 140 units */
+/** 100 x 140 units: three poster templates, the year is the poster */
 export function faceSVG(song) {
-  const r = rng(song.t + song.a), [A, B] = pair(song.y), y = String(song.y), a = shortArtist(song.a), t = shortTitle(song.t), k = Math.floor(r() * 8), T = Math.floor(r() * 6), L = 6, W = 88; let s = '';
-  const bg = c => `<path d="M0 0h100v140H0z" fill="${c}"/>`;
-  if (T === 0) { // two-storey year on the light ink, paper knock-out behind it
-    s = bg(A) + motif([0, 2, 3, 5][k % 4], 30 + r() * 40, 46, 34, PAPER, false);
-    const ti = low(t, L, 134, W, 20, B, { lines: 2, max: 14 }), ar = low(a, L, 134 - ti.h - 4, W, 22, BLACK, { lines: 2, max: 15 }); const mx = (134 - ti.h - ar.h - 4 - 6 - 6 - 3) / 2 / .68, u = yr(y.slice(0, 2), L, 6, W, B, mx, { mul: 1 }); s += u.svg + yr(y.slice(2), L, 9 + u.h, W, B, mx, { mul: 1 }).svg + ar.svg + ti.svg;
-  } else if (T === 1) { // dark sheet, light motif, paper year through the middle
-    s = bg(B) + motif(k, 50, 70, 44, A, false) + `<path d="M0 43h100v54H0z" fill="${B}"/>` + yr(y, L, 47, W, PAPER, 72).svg;
-    const ar = block(a, L, 7, W, 32, A, { lines: 2 }), ti = low(t, L, 133, W, 31, PAPER, { lines: 2, max: 19 }), z = h => `<path d="M0 0h100v${n1(h)}H0z" fill="${B}"/>`; s += z(ar.h + 11) + `<g transform="translate(0 ${n1(129 - ti.h)})">${z(ti.h + 11)}</g>` + ar.svg + ti.svg;
-  } else if (T === 2) { // paper, diagonal light field, year printed over it at the foot
-    s = bg(PAPER) + `<path d="M0 ${n1(66 + r() * 14)}L100 ${n1(44 + r() * 12)}V140H0z" fill="${A}"/>` + motif([0, 1, 2, 7][k % 4], 72, 64, 26, B.replace('#', '#') + '40', false);
-    const u = yr(y, L, 86, W, B, 72, { mul: 1 }); s += u.svg + block(a, L, 7, W, 40, B, { lines: 3, max: 24 }).svg + low(t, L, 81, W, 28, BLACK, { lines: 2, max: 15 }).svg;
-  } else if (T === 3) { // light sheet, dark head block with the act, year hanging from it
-    s = bg(A) + `<path d="M0 0h100v46H0z" fill="${B}"/>` + motif([1, 7, 4, 3][k % 4], 50, 118, 30, PAPER, false);
-    s += block(a, L, 7, W, 33, PAPER, { lines: 2 }).svg + yr(y, L, 52, W, B, 72).svg + `<path d="M0 108h100v32H0z" fill="${A}"/>` + low(t, L, 133, W, 26, B, { lines: 2, max: 17 }).svg;
-  } else if (T === 4) { // split sheet: century above, year below, inks swapped
-    s = bg(A) + `<path d="M0 70h100v70H0z" fill="${B}"/>` + motif([0, 2, 5][k % 3], 78, 70, 26, r() < .5 ? PAPER : A, false);
-    const ar = block(a, L, 6, W, 20, B, { lines: 1, max: 15 }), ti = low(t, L, 134, W, 20, A, { lines: 1, max: 15 }); s += `<path d="M0 0h100v${n1(ar.h + 10)}H0z" fill="${A}"/><path d="M0 ${n1(130 - ti.h)}h100v${n1(ti.h + 10)}H0z" fill="${B}"/>` + ar.svg + ti.svg;
-    const h = 70 - ar.h - 13; s += yr(y.slice(0, 2), L, 70 - 3 - h * .97, W, B, h / .7).svg + yr(y.slice(2), L, 73, W, PAPER, (70 - ti.h - 13) / .7).svg;
-  } else { // striped or screened sheet with the year on a pasted label
-    s = bg(PAPER) + motif([4, 7, 6, 3][k % 4], 50, 30, 44, A, false) + `<path d="M0 ${n1(39 + r() * 4)}L100 ${n1(36 + r() * 4)}V93L0 91z" fill="${B}"/>` + yr(y, L, 43, W, A, 68).svg + `<path d="M0 92h100v48H0z" fill="${PAPER}"/>`;
-    const ar = block(a, L, 96.5, W, 20, B, { lines: 2, max: 14 }); s += ar.svg + low(t, L, 134.5, W, Math.max(11, 34 - ar.h), BLACK, { lines: 2, max: 14 }).svg;
+  const r = rng(song.t + song.a), [A, B] = pair(song.y), y = String(song.y), T = Math.floor(r() * 3), k = Math.floor(r() * 5), L = 6, W = 88, bg = c => `<path d="M0 0h100v140H0z" fill="${c}"/>`;
+  const ar = (fill, w = W, o = {}) => block(shortArtist(song.a), L, 7, w, o.H || 12, fill, { lines: 1, max: 13, min: 11, ...o }), ti = fill => low(shortTitle(song.t), L, 134, W, 22, fill, { lines: 2, max: 12.5, min: 11.6 });
+  let s;
+  if (T === 0) { // light sheet, paper motif behind a two-storey year in the dark ink
+    const u = yr(y.slice(0, 2), L, 22, W, B, 56); s = bg(A) + ar(B).svg + u.svg + yr(y.slice(2), L, 27 + u.h, W, B, 56).svg + ti(BLACK).svg;
+  } else if (T === 1) { // dark sheet, light motif above a one-line paper year
+    s = bg(B) + motif(k, 50, 48, 24, A, false) + ar(A).svg + yr(y, L, 76, W, PAPER, 54).svg + ti(PAPER).svg;
+  } else { // paper, light slab at the foot, dark motif and act up top, year on the slab
+    s = bg(PAPER) + `<path d="M0 ${n1(58 + r() * 8)}L100 ${n1(52 + r() * 8)}V140H0z" fill="${A}"/>` + motif(k % 4, 77, 33, 16, B, false) + ar(B, 46, { lines: 3, max: 12, H: 36 }).svg + yr(y, L, 72, W, B, 54).svg + ti(BLACK).svg;
   }
   return `<svg class="art" viewBox="0 0 100 140" aria-hidden="true">${s}<path d="M.9 .9h98.2v138.2H.9z" fill="none" stroke="${PAPER}" stroke-width="1.8"/></svg>`;
-}
-/** the running year on the strip that stays visible in a crowded row */
+}/** the running year on the strip that stays visible in a crowded row */
 export function stripSVG(song) {
   const [A, B] = pair(song.y), l = oneLine(String(song.y), 128, 41, 60, 150), n = oneLine(shortArtist(song.a), 128, 12.5, 56, 110);
   return `<svg class="vy" viewBox="0 0 35 140" aria-hidden="true" style="overflow:visible"><path d="M0 0h100v140H0z" fill="${B}"/><g transform="translate(47 134) rotate(-90)">${svgText(n, 0, 0, PAPER)}</g><g transform="translate(31.2 134) rotate(-90)">${svgText(l, 0, 0, A)}</g><path d="M.9 0v140M0 .9h100M0 139.1h100" stroke="${PAPER}" stroke-width="1.8"/></svg>`;

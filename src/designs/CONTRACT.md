@@ -1,0 +1,33 @@
+# Design contract
+
+A design = `src/designs/<id>/skin.js` (default export) + `skin.css`, opened at `designs/<id>.html`. The shared core (`src/core/`) owns the rules, dragging, audio and menu model. Read `core/engine.js`, `core/core.css` and the minimal `designs/plain/skin.js` first. Never edit `src/core/` or another design.
+
+## The situation to design for
+One iPad (1180x820, also 1024x768 and 1366x1024) lies FLAT on a table, landscape. Two teams sit on opposite long sides, 50-80 cm from the screen. Team 0 = bottom, upright. Team 1 = top, everything for it rotated 180 degrees. Fingers, noise, dim or bright rooms, people who have never seen the game.
+
+## Round flow (the core runs it)
+turn -> drag (or tap) the deck: card goes to a team, clip plays (15 s) -> slide the card into a gap (or drag to bin to skip) -> double-tap the card (or **Flip** button when Controls = Buttons) -> if the rival has enough tokens: steal window (5 s countdown, rival sees **Steal** and **Let it flip**) -> rival taps a gap or drags a token there -> `skin.reveal()` shows the year -> verdict -> card joins a timeline or the bin. Single tap on the card = pause/resume; double-tap on a placed card = flip. In `gestures` mode (`#table[data-controls="gestures"]`, default), `[data-act="flip"]` and `[data-act="skip"]` are hidden by `core.css`.
+
+## skin fields
+- `id`, `name`
+- `layout(W,H)` -> `{cw,ch,tw, rows:[{x0,x1,y,h?,grab?},{...}], deck:{x,y,r?}, bin:{x,y,w?,h?}, bank:{x,y,r}, trays:[{x,y,w?,align?},{...}], loose?:[{x,y},{x,y}], gap?, spine?}`. Card width/height, token size, the two timeline rows (centre y, usable x range), deck, bin, token bank, each team's token tray (first token position; they run in the team's own reading direction; `w` = max length), where a drawn but unplaced card waits. Optional functions: `path(t, off) -> {x,y,r}` to bend a row, `bankPos(i,n)`, `trayPos(t,i,n)`.
+- `spine` = smallest visible strip of a card in a full row (default .34 cw). A row must hold 15 cards + the pending one. Crowded cards get class `tight` and `--vis` (visible px); later cards lie on top, so the visible strip is the card's LEFT edge in the team's view. **The year must stay readable in that strip** (e.g. a vertical year on `.tight .fc`).
+- `backHTML()`, `faceHTML(song)`, `styleFace(el, song)`, `tokenHTML()`, `deckHTML()`, `binHTML()`, `bankHTML()`, `zoneHTML(t)`, `gapHTML`, `markHTML`, `menuButtonHTML`. `song = {a: artist, t: title, y: year}`; use `esc()` on text. Card element: `.card > .in > (.bk + .fc)`; classes `flip live drag play paused done tight good bad`; `data-dec="1980"` after the flip. Nothing on a face-down card may hint at the song.
+- `seatHTML(t)`: one team's controls. A seat covers the team's half of the screen in its own reading direction (bottom of the seat = the team's edge), so write it once, upright. Bind with `data-f="name|score|target|tokens|hint|sub|deck|count"` (text filled in) and `data-act="play|flip|skip|steal|pass|draw"` (buttons; the core enables/disables them). Labels via `data-f="playLabel"` / `"stealLabel"`. `seat.dataset.state` = `turn idle listen placed window rival arming stealing reveal good bad over` drives the look: show only the actions that matter now and make the main one unmissable. `seat.dataset.audio` = `none idle playing paused done`.
+- `menuHTML(m)` (+ `menuMount(root,m,g)`, `menuSync(root,m,g)`): the menu. Needs `[data-input=n0|n1]`, `[data-cats]` (buttons are generated; children `[data-parent]` appear when their parent is chosen; `catHTML(c)` sets the inside; **now 6, soon 33 genres** such as "Grunge & Alternative"), `[data-years]` (range slider with histogram), `[data-opts=diff|target|clip|start|tokens|price|window|controls|sound]` (choice buttons, `aria-pressed`), `[data-looks]` (buttons to switch to another design, `aria-pressed`; goes in More), `data-f` `y0 y1 status count account catLabel go files`, `data-act` `deal resume files fullscreen dev` (and `more` toggles `[data-more]`). First view = names, genre, years, difficulty, cards to win, Deal. The rest goes behind "More". One person sets it up from the bottom side, so the menu is upright.
+- `winHTML({winner,-1=draw; note; teams:[{name,cards,songs}]; target})` with `data-act="again"` and `"tomenu"`; both teams must be able to read it.
+- `mount(scene, g)`: add scenery to `#scene` (behind everything). `frame({now,dt,playing,progress,level,beat,g})` every frame: `level` 0..1 loudness, `beat` 0..1 pulse. `afterLayout(g)`, `onResize(g)`.
+- `async reveal({card, song, team, g, wait})`: the choreography. The card face is already filled. Add `flip` to the card when you want it turned. Show artist and title, then the YEAR last. It must not show who was right; it resolves when the year is visible. `verdictMs` = how long the verdict shows.
+- `on: {press draw take grab hover place play pause clipEnd window arm steal unsteal skip reveal verdict settled turn token tokenGrab win menu setting start reset}`: (data, g) handlers for scenery and sounds. `verdict` = `{kind:'correct'|'stolen'|'wrong', team, by, card, song}`.
+- Sounds: `import { sfx } from '../../core/engine.js'`: `sfx.tone(freq,dur,{type,vol,when,slide})`, `sfx.noise(dur,{freq,q,vol,when,filter,slide})`. Every design has its own sound set for: press, draw, place, window tick, steal, reveal build-up, correct, wrong, stolen, win. Keep them quiet enough not to cover the clip.
+- CSS variables on `#table`: `--cw --ch --tw --progress` (clip 0..1) `--window` (steal time left 1..0); `#table[data-turn="0|1"]`, `[data-phase]`.
+
+## Quality bar
+- Years, names and the main action readable from 70 cm: pending-state hint at least 22 px, year on an uncrowded card at least 34 px, buttons at least 48 px high, nothing under 13 px.
+- Whose turn it is must be obvious from across the room without reading.
+- Nothing overlaps anything it should not, in any state: seats' buttons never cover cards, deck, bin, bank or tokens. Check all scenes at 1180x820, 1024x768 and 1366x1024, with 14 cards in a row and with long titles/artists.
+- Hungarian text must render (ő, ű): load Google Fonts with a `@import` at the top of skin.css, with fallbacks.
+- 60 fps on an iPad: animate only transform/opacity; no animated filter, blur or box-shadow; no backdrop-filter; canvas at most one, sized once; no per-frame DOM creation; no layout reads in `frame`.
+- All art is made in code (CSS, SVG, canvas). No external images, no real brands, logos, artists' likenesses or album covers.
+- No emoji as icons. No explanations of the design inside the UI. Plain words on buttons: Play, Pause, Flip, Skip, Steal, Let it flip, Deal, Rematch, Menu.
+- `prefers-reduced-motion` must still be playable.
