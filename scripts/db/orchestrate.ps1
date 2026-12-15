@@ -34,6 +34,7 @@ try {
   } while (@($runs).Count -gt 0)
   git pull --rebase -q 2>&1 | Out-File -Append -Encoding utf8 $log
   node scripts/db/run.mjs status 2>&1 | Out-File -Append -Encoding utf8 $log
-  node scripts/db/run.mjs build --commit 2>&1 | Select-Object -First 30 | Out-File -Append -Encoding utf8 $log
+  # no Select-Object -First here: it stops the pipeline early and kills node before its commit (15 Dec)
+  node scripts/db/run.mjs build --commit 2>&1 | Out-File -Append -Encoding utf8 $log
   L 'done: database built and committed'
 } finally { Stop-Process -Id $keeper.Id -Force -ErrorAction SilentlyContinue; L 'orchestrator exit' }
