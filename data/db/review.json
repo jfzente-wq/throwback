@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T05:02:39.470Z",
+ "generatedAt": "2026-12-15T08:42:54.946Z",
  "songs": [
   {
    "artist": "Elvis Presley",
@@ -295,7 +295,7 @@
     "christmas"
    ],
    "reasons": [
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 1964,
@@ -595,7 +595,7 @@
     "christmas"
    ],
    "reasons": [
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 2013
@@ -704,7 +704,7 @@
     "christmas"
    ],
    "reasons": [
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 2011
@@ -962,7 +962,7 @@
     "christmas"
    ],
    "reasons": [
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 2026
@@ -1331,7 +1331,7 @@
    ],
    "reasons": [
     "played recording may be a later re-recording",
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 2021,
@@ -1473,7 +1473,7 @@
    ],
    "reasons": [
     "only one source has a year",
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 1996
@@ -1576,7 +1576,7 @@
     "christmas"
    ],
    "reasons": [
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 2022
@@ -1897,7 +1897,7 @@
    ],
    "reasons": [
     "only one source has a year",
-    "outside the genre years"
+    "another version of this song is used"
    ],
    "years": {
     "first-release": 2004
@@ -9303,6 +9303,73 @@
    },
    "isrc": "GBN9Y1100099",
    "tidal": "55391452"
+  },
+  {
+   "artist": "MC Hammer",
+   "title": "U Can't Touch This",
+   "genres": [
+    "electronic",
+    "hip-hop"
+   ],
+   "reasons": [
+    "duplicate of M.C. Hammer – U Can't Touch This"
+   ],
+   "years": {
+    "first-release": 1990,
+    "publication": 1990,
+    "infobox": 1990
+   },
+   "isrc": "USCA29000294",
+   "tidal": "163097"
+  },
+  {
+   "artist": "Kungs vs Cookin’ on 3 Burners",
+   "title": "This Girl",
+   "genres": [
+    "electronic"
+   ],
+   "reasons": [
+    "duplicate of Kungs – This Girl"
+   ],
+   "years": {
+    "first-release": 2016,
+    "infobox": 2016
+   },
+   "isrc": "FR9W11601798",
+   "tidal": "66538696"
+  },
+  {
+   "artist": "A7S",
+   "title": "Breaking Me",
+   "genres": [
+    "pop"
+   ],
+   "reasons": [
+    "duplicate of Topic – Breaking Me"
+   ],
+   "years": {
+    "first-release": 2019,
+    "publication": 2019
+   },
+   "isrc": "DEUM71906724",
+   "tidal": "125328807"
+  },
+  {
+   "artist": "Miley",
+   "title": "Party in the U.S.A.",
+   "genres": [
+    "electronic",
+    "pop"
+   ],
+   "reasons": [
+    "duplicate of Miley Cyrus – Party In The U.S.A."
+   ],
+   "years": {
+    "first-release": 2009,
+    "publication": 2009
+   },
+   "isrc": "USHR10924519",
+   "tidal": "83582714"
   }
  ]
 }

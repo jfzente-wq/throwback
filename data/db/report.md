@@ -1,19 +1,20 @@
 # Song database
 
-Built 2026-12-15T05:02:39.475Z from 3647 candidate songs (3647 looked up so far).
+Built 2026-12-15T08:42:54.948Z from 3647 candidate songs (3647 looked up so far).
 
-- Playable: **3057**
-- Review (never in the game): 590: 193 × only one source has a year, 156 × played recording may be a later re-recording, 110 × sources disagree, 75 × no year from any source, 52 × not on TIDAL, 46 × outside the genre years
+- Playable: **3053**
+- Review (never in the game): 594: 193 × only one source has a year, 156 × played recording may be a later re-recording, 110 × sources disagree, 75 × no year from any source, 52 × not on TIDAL, 38 × outside the genre years, 8 × another version of this song is used, 1 × duplicate of M.C. Hammer – U Can't Touch This, 1 × duplicate of Kungs – This Girl, 1 × duplicate of Topic – Breaking Me, 1 × duplicate of Miley Cyrus – Party In The U.S.A.
 
 ## Per genre and decade (playable songs)
 
 | Genre | Total | 1940s | 1950s | 1960s | 1970s | 1980s | 1990s | 2000s | 2010s | 2020s |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Christmas | 216 |  | 8 | 24 | 14 | 12 | 19 | 13 | 63 | 63 |
-| Pop | 1217 |  |  | 114 | 99 | 196 | 169 | 185 | 319 | 135 |
-| Electronic | 769 |  |  |  |  | 84 | 167 | 135 | 250 | 133 |
-| Hip-hop | 795 |  |  |  | 1 | 57 | 176 | 245 | 209 | 107 |
+| Pop | 1216 |  |  | 114 | 99 | 196 | 169 | 184 | 319 | 135 |
+| Electronic | 767 |  |  |  |  | 84 | 167 | 134 | 249 | 133 |
+| Hip-hop | 794 |  |  |  | 1 | 57 | 175 | 245 | 209 | 107 |
 | Nu-metal | 333 |  |  |  |  |  | 78 | 239 | 16 |  |
+| Metal | 333 |  |  |  |  |  | 78 | 239 | 16 |  |
 
 Songs in more than one genre: 247 (e.g. Darlene Love – Christmas (Baby Please Come Home): christmas + pop; Kool & The Gang – Celebration: electronic + pop; Christopher Cross – Arthur's Theme (Best That You Can Do): electronic + pop; Depeche Mode – Just Can't Get Enough: electronic + pop; Earth, Wind & Fire – Let's Groove: electronic + pop; Rick James – Super Freak: electronic + pop)
 
@@ -90,6 +91,24 @@ Songs in more than one genre: 247 (e.g. Darlene Love – Christmas (Baby Please 
 15. Wiz Khalifa – Black and Yellow (2010, easy)
 
 ### Nu-metal: top 15 by popularity in the genre
+
+1. Linkin Park – In the End (2000, easy)
+2. Evanescence – Bring Me To Life (2002, easy)
+3. Linkin Park – Numb (2003, easy)
+4. System Of A Down – Chop Suey! (2001, easy)
+5. System Of A Down – Toxicity (2001, easy)
+6. Linkin Park – Faint (2003, easy)
+7. Linkin Park – What I've Done (2007, easy)
+8. System Of A Down – B.Y.O.B. (2005, easy)
+9. Linkin Park – Crawling (2000, easy)
+10. Linkin Park – Somewhere I Belong (2003, easy)
+11. Linkin Park – One Step Closer (2000, easy)
+12. Papa Roach – Last Resort (2000, easy)
+13. Slipknot – Duality (2004, easy)
+14. Linkin Park – Papercut (2000, easy)
+15. Slipknot – Psychosocial (2008, easy)
+
+### Metal: top 15 by popularity in the genre
 
 1. Linkin Park – In the End (2000, easy)
 2. Evanescence – Bring Me To Life (2002, easy)

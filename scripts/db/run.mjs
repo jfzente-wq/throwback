@@ -282,6 +282,10 @@ function build() {
     span: [Math.min(...out.filter((s) => s.genres[g]).map((s) => s.year)), Math.max(...out.filter((s) => s.genres[g]).map((s) => s.year))],
     parent: GENRES[g]?.parent ?? null, children: childrenOf(g).filter((c) => perGenre[c]),
   }])), songs: out });
+  // what the game downloads: same songs, only the fields it uses, no whitespace
+  const gameMeta = readJson(join(DB, 'songs.json'), {}).genres;
+  writeFileSync(join(DB, 'game.json'), JSON.stringify({ version: 2, generatedAt: now(), genres: gameMeta,
+    songs: out.map((s) => ({ artist: s.artist, title: s.title, year: s.year, tidalId: s.tidalId, genres: Object.fromEntries(Object.entries(s.genres).map(([g, x]) => [g, { band: x.band, score: x.score }])) })) }));
   writeJson(join(DB, 'review.json'), { generatedAt: now(), songs: review });
 
   // report

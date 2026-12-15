@@ -480,7 +480,9 @@ function tstat(){
 let genreDb=null;
 async function loadGenreDb(){
   if(genreDb)return genreDb;
-  const r=await fetch(import.meta.env.BASE_URL+'data/db/songs.json?v='+Date.now());
+  // game.json = compact copy of songs.json (fields the game uses); songs.json is the fallback
+  let r=await fetch(import.meta.env.BASE_URL+'data/db/game.json?v='+Date.now());
+  if(!r.ok)r=await fetch(import.meta.env.BASE_URL+'data/db/songs.json?v='+Date.now());
   if(!r.ok)throw new Error(r.status===404?'not built yet':'HTTP '+r.status);
   return genreDb=await r.json();
 }

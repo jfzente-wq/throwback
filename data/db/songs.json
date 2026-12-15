@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-15T05:02:39.459Z",
+ "generatedAt": "2026-12-15T08:42:54.913Z",
  "genres": {
   "christmas": {
    "label": "Christmas",
@@ -8,7 +8,13 @@
     1940,
     2026
    ],
-   "songs": 216
+   "songs": 216,
+   "span": [
+    1953,
+    2026
+   ],
+   "parent": null,
+   "children": []
   },
   "pop": {
    "label": "Pop",
@@ -16,7 +22,13 @@
     1960,
     2026
    ],
-   "songs": 1217
+   "songs": 1216,
+   "span": [
+    1960,
+    2026
+   ],
+   "parent": null,
+   "children": []
   },
   "electronic": {
    "label": "Electronic",
@@ -24,7 +36,13 @@
     1977,
     2026
    ],
-   "songs": 769
+   "songs": 767,
+   "span": [
+    1980,
+    2026
+   ],
+   "parent": null,
+   "children": []
   },
   "hip-hop": {
    "label": "Hip-hop",
@@ -32,7 +50,13 @@
     1979,
     2026
    ],
-   "songs": 795
+   "songs": 794,
+   "span": [
+    1979,
+    2025
+   ],
+   "parent": null,
+   "children": []
   },
   "nu-metal": {
    "label": "Nu-metal",
@@ -40,7 +64,29 @@
     1994,
     2012
    ],
-   "songs": 333
+   "songs": 333,
+   "span": [
+    1994,
+    2012
+   ],
+   "parent": "metal",
+   "children": []
+  },
+  "metal": {
+   "label": "Metal",
+   "years": [
+    1968,
+    2026
+   ],
+   "songs": 333,
+   "span": [
+    1994,
+    2012
+   ],
+   "parent": null,
+   "children": [
+    "nu-metal"
+   ]
   }
  },
  "songs": [
@@ -271,7 +317,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.307,
+     "score": 0.306,
      "band": "normal"
     }
    },
@@ -357,7 +403,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.44,
+     "score": 0.441,
      "band": "easy"
     }
    },
@@ -938,7 +984,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.203,
+     "score": 0.202,
      "band": "hard"
     }
    },
@@ -1239,7 +1285,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.207,
+     "score": 0.206,
      "band": "hard"
     }
    },
@@ -1708,7 +1754,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.367,
+     "score": 0.368,
      "band": "normal"
     }
    },
@@ -1853,7 +1899,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.471,
+     "score": 0.47,
      "band": "easy"
     }
    },
@@ -1875,7 +1921,7 @@
    "clipStartSec": 44,
    "genres": {
     "pop": {
-     "score": 0.575,
+     "score": 0.576,
      "band": "easy"
     }
    },
@@ -1897,7 +1943,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.452,
+     "score": 0.453,
      "band": "easy"
     }
    },
@@ -2477,7 +2523,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.425,
+     "score": 0.426,
      "band": "easy"
     }
    },
@@ -2586,7 +2632,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.418,
+     "score": 0.417,
      "band": "normal"
     }
    },
@@ -2628,7 +2674,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.227,
+     "score": 0.226,
      "band": "hard"
     }
    },
@@ -2694,7 +2740,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.54,
+     "score": 0.541,
      "band": "easy"
     }
    },
@@ -3057,7 +3103,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.044,
+     "score": 0.043,
      "band": "hard"
     }
    },
@@ -3376,7 +3422,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.297,
+     "score": 0.296,
      "band": "hard"
     }
    },
@@ -3398,7 +3444,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.243,
+     "score": 0.244,
      "band": "hard"
     }
    },
@@ -3420,7 +3466,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.319,
+     "score": 0.318,
      "band": "normal"
     }
    },
@@ -3588,7 +3634,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.698,
+     "score": 0.697,
      "band": "easy"
     }
    },
@@ -3870,7 +3916,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.51,
+     "score": 0.511,
      "band": "normal"
     }
    },
@@ -4172,7 +4218,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.457,
+     "score": 0.458,
      "band": "normal"
     }
    },
@@ -4840,7 +4886,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.619,
+     "score": 0.618,
      "band": "easy"
     }
    },
@@ -5513,7 +5559,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.509,
+     "score": 0.51,
      "band": "normal"
     }
    },
@@ -5579,7 +5625,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.614,
+     "score": 0.615,
      "band": "easy"
     }
    },
@@ -5623,7 +5669,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.806,
+     "score": 0.805,
      "band": "easy"
     }
    },
@@ -5709,7 +5755,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.65,
+     "score": 0.651,
      "band": "normal"
     }
    },
@@ -5731,7 +5777,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.568,
+     "score": 0.569,
      "band": "normal"
     }
    },
@@ -5753,7 +5799,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.669,
+     "score": 0.67,
      "band": "easy"
     }
    },
@@ -5774,7 +5820,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.522,
+     "score": 0.523,
      "band": "normal"
     }
    },
@@ -5840,11 +5886,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.747,
+     "score": 0.748,
      "band": "easy"
     },
     "pop": {
-     "score": 0.622,
+     "score": 0.623,
      "band": "easy"
     }
    },
@@ -6139,7 +6185,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.611,
+     "score": 0.612,
      "band": "normal"
     }
    },
@@ -6161,7 +6207,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.268,
+     "score": 0.269,
      "band": "hard"
     }
    },
@@ -6249,7 +6295,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.57,
+     "score": 0.571,
      "band": "normal"
     }
    },
@@ -6337,7 +6383,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.611,
+     "score": 0.612,
      "band": "normal"
     },
     "pop": {
@@ -6363,7 +6409,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.475,
+     "score": 0.476,
      "band": "normal"
     }
    },
@@ -6410,7 +6456,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.306,
+     "score": 0.307,
      "band": "hard"
     }
    },
@@ -6480,7 +6526,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.293,
+     "score": 0.294,
      "band": "hard"
     }
    },
@@ -6502,11 +6548,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.694,
+     "score": 0.695,
      "band": "easy"
     },
     "pop": {
-     "score": 0.579,
+     "score": 0.58,
      "band": "normal"
     }
    },
@@ -6685,7 +6731,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.513,
+     "score": 0.514,
      "band": "easy"
     }
    },
@@ -6751,7 +6797,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.713,
+     "score": 0.714,
      "band": "easy"
     },
     "pop": {
@@ -6912,7 +6958,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.542,
+     "score": 0.543,
      "band": "normal"
     }
    },
@@ -6956,7 +7002,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.735,
+     "score": 0.736,
      "band": "easy"
     },
     "pop": {
@@ -7118,7 +7164,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.368,
+     "score": 0.369,
      "band": "hard"
     }
    },
@@ -7277,7 +7323,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.542,
+     "score": 0.543,
      "band": "normal"
     }
    },
@@ -7413,7 +7459,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.414,
+     "score": 0.415,
      "band": "normal"
     }
    },
@@ -7435,7 +7481,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.627,
+     "score": 0.626,
      "band": "easy"
     }
    },
@@ -7500,7 +7546,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.642,
+     "score": 0.643,
      "band": "normal"
     }
    },
@@ -7544,11 +7590,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.729,
+     "score": 0.73,
      "band": "easy"
     },
     "pop": {
-     "score": 0.6,
+     "score": 0.601,
      "band": "normal"
     }
    },
@@ -7592,7 +7638,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.772,
+     "score": 0.773,
      "band": "easy"
     }
    },
@@ -7636,7 +7682,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.521,
+     "score": 0.522,
      "band": "normal"
     }
    },
@@ -7658,7 +7704,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.278,
+     "score": 0.279,
      "band": "hard"
     }
    },
@@ -7706,7 +7752,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.534,
+     "score": 0.535,
      "band": "normal"
     }
    },
@@ -7910,7 +7956,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.715,
+     "score": 0.716,
      "band": "easy"
     },
     "pop": {
@@ -8006,7 +8052,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.695,
+     "score": 0.694,
      "band": "easy"
     }
    },
@@ -8049,7 +8095,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.758,
+     "score": 0.757,
      "band": "easy"
     }
    },
@@ -8092,7 +8138,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.503,
+     "score": 0.504,
      "band": "normal"
     }
    },
@@ -8114,7 +8160,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.569,
+     "score": 0.57,
      "band": "normal"
     }
    },
@@ -8135,7 +8181,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.45,
+     "score": 0.451,
      "band": "normal"
     },
     "pop": {
@@ -8246,7 +8292,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.495,
+     "score": 0.494,
      "band": "normal"
     }
    },
@@ -8290,7 +8336,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.641,
+     "score": 0.64,
      "band": "easy"
     }
    },
@@ -8600,7 +8646,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.793,
+     "score": 0.794,
      "band": "easy"
     },
     "pop": {
@@ -8713,11 +8759,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.409,
+     "score": 0.41,
      "band": "hard"
     },
     "pop": {
-     "score": 0.278,
+     "score": 0.277,
      "band": "hard"
     }
    },
@@ -8848,7 +8894,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.599,
+     "score": 0.6,
      "band": "normal"
     },
     "pop": {
@@ -8874,7 +8920,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.272,
+     "score": 0.273,
      "band": "normal"
     }
    },
@@ -9054,7 +9100,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.299,
+     "score": 0.298,
      "band": "hard"
     }
    },
@@ -9271,7 +9317,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.614,
+     "score": 0.615,
      "band": "easy"
     }
    },
@@ -9341,7 +9387,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.092,
+     "score": 0.093,
      "band": "hard"
     }
    },
@@ -9977,7 +10023,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.555,
+     "score": 0.556,
      "band": "easy"
     }
    },
@@ -9999,7 +10045,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.416,
+     "score": 0.417,
      "band": "easy"
     }
    },
@@ -10043,7 +10089,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.375,
+     "score": 0.376,
      "band": "hard"
     }
    },
@@ -10069,7 +10115,7 @@
      "band": "normal"
     },
     "pop": {
-     "score": 0.499,
+     "score": 0.5,
      "band": "normal"
     }
    },
@@ -10238,7 +10284,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.512,
+     "score": 0.513,
      "band": "easy"
     },
     "pop": {
@@ -10334,7 +10380,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.852,
+     "score": 0.853,
      "band": "easy"
     }
    },
@@ -10508,7 +10554,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.6,
+     "score": 0.601,
      "band": "easy"
     }
    },
@@ -10578,7 +10624,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.327,
+     "score": 0.326,
      "band": "hard"
     }
    },
@@ -10622,7 +10668,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.496,
+     "score": 0.497,
      "band": "normal"
     }
    },
@@ -10644,7 +10690,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.532,
+     "score": 0.533,
      "band": "normal"
     },
     "pop": {
@@ -10805,7 +10851,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.408,
+     "score": 0.409,
      "band": "hard"
     }
    },
@@ -10848,7 +10894,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.658,
+     "score": 0.659,
      "band": "easy"
     }
    },
@@ -11131,7 +11177,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.166,
+     "score": 0.165,
      "band": "hard"
     }
    },
@@ -11173,7 +11219,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.319,
+     "score": 0.32,
      "band": "hard"
     }
    },
@@ -11219,7 +11265,7 @@
      "band": "hard"
     },
     "pop": {
-     "score": 0.29,
+     "score": 0.289,
      "band": "hard"
     }
    },
@@ -11285,7 +11331,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.724,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -11329,7 +11375,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.161,
+     "score": 0.16,
      "band": "hard"
     }
    },
@@ -11417,7 +11463,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.326,
+     "score": 0.327,
      "band": "normal"
     }
    },
@@ -11641,7 +11687,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.526,
+     "score": 0.527,
      "band": "easy"
     }
    },
@@ -11796,7 +11842,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.35,
+     "score": 0.351,
      "band": "hard"
     }
    },
@@ -11884,7 +11930,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.634,
+     "score": 0.635,
      "band": "normal"
     }
    },
@@ -11906,7 +11952,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.445,
+     "score": 0.446,
      "band": "easy"
     }
    },
@@ -11954,7 +12000,7 @@
      "band": "hard"
     },
     "hip-hop": {
-     "score": 0.488,
+     "score": 0.489,
      "band": "easy"
     }
    },
@@ -12018,7 +12064,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.239,
+     "score": 0.24,
      "band": "hard"
     }
    },
@@ -12235,7 +12281,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.584,
+     "score": 0.585,
      "band": "normal"
     }
    },
@@ -12319,7 +12365,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.084,
+     "score": 0.085,
      "band": "hard"
     }
    },
@@ -12621,7 +12667,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.675,
+     "score": 0.676,
      "band": "easy"
     }
    },
@@ -12663,7 +12709,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.561,
+     "score": 0.562,
      "band": "easy"
     },
     "pop": {
@@ -12843,7 +12889,11 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.64,
+     "score": 0.641,
+     "band": "easy"
+    },
+    "electronic": {
+     "score": 0.604,
      "band": "easy"
     }
    },
@@ -12864,7 +12914,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.683,
+     "score": 0.684,
      "band": "easy"
     },
     "pop": {
@@ -12945,32 +12995,6 @@
    }
   },
   {
-   "id": "USCA29000294",
-   "artist": "MC Hammer",
-   "title": "U Can't Touch This",
-   "year": 1990,
-   "yearNote": null,
-   "isrc": "USCA29000294",
-   "tidalId": "163097",
-   "durationSec": 257,
-   "clipStartSec": 45,
-   "genres": {
-    "electronic": {
-     "score": 0.828,
-     "band": "easy"
-    },
-    "hip-hop": {
-     "score": 0.833,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 1990,
-    "publication": 1990,
-    "infobox": 1990
-   }
-  },
-  {
    "id": "USWB19000051",
    "artist": "Seal",
    "title": "Crazy",
@@ -12982,7 +13006,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.461,
+     "score": 0.46,
      "band": "normal"
     }
    },
@@ -13004,7 +13028,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.668,
+     "score": 0.669,
      "band": "easy"
     }
    },
@@ -13070,7 +13094,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.342,
+     "score": 0.343,
      "band": "hard"
     }
    },
@@ -13140,7 +13164,7 @@
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.688,
+     "score": 0.689,
      "band": "easy"
     }
    },
@@ -13206,7 +13230,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.415,
+     "score": 0.416,
      "band": "normal"
     }
    },
@@ -13250,7 +13274,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.438,
+     "score": 0.439,
      "band": "normal"
     }
    },
@@ -13272,7 +13296,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.378,
+     "score": 0.379,
      "band": "normal"
     }
    },
@@ -13402,7 +13426,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.445,
+     "score": 0.446,
      "band": "normal"
     }
    },
@@ -13494,7 +13518,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.606,
+     "score": 0.607,
      "band": "easy"
     }
    },
@@ -13579,7 +13603,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.553,
+     "score": 0.554,
      "band": "normal"
     }
    },
@@ -13731,7 +13755,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.486,
+     "score": 0.487,
      "band": "normal"
     },
     "pop": {
@@ -13821,7 +13845,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.324,
+     "score": 0.325,
      "band": "hard"
     }
    },
@@ -13865,7 +13889,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.652,
+     "score": 0.653,
      "band": "easy"
     }
    },
@@ -13887,7 +13911,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.191,
+     "score": 0.192,
      "band": "hard"
     }
    },
@@ -13952,7 +13976,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.846,
+     "score": 0.847,
      "band": "easy"
     },
     "pop": {
@@ -14066,7 +14090,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.478,
+     "score": 0.479,
      "band": "normal"
     }
    },
@@ -14110,7 +14134,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.546,
+     "score": 0.547,
      "band": "normal"
     }
    },
@@ -14132,7 +14156,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.056,
+     "score": 0.055,
      "band": "hard"
     }
    },
@@ -14260,7 +14284,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.282,
+     "score": 0.283,
      "band": "hard"
     }
    },
@@ -14282,7 +14306,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.485,
+     "score": 0.486,
      "band": "normal"
     }
    },
@@ -14304,7 +14328,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.332,
+     "score": 0.333,
      "band": "hard"
     }
    },
@@ -14348,7 +14372,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.476,
+     "score": 0.477,
      "band": "normal"
     }
    },
@@ -14369,7 +14393,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.62,
+     "score": 0.621,
      "band": "easy"
     }
    },
@@ -14391,7 +14415,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.409,
+     "score": 0.41,
      "band": "normal"
     }
    },
@@ -14413,7 +14437,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.812,
+     "score": 0.813,
      "band": "easy"
     }
    },
@@ -14457,7 +14481,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.52,
+     "score": 0.521,
      "band": "normal"
     }
    },
@@ -14521,7 +14545,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.248,
+     "score": 0.249,
      "band": "hard"
     }
    },
@@ -14583,7 +14607,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.707,
+     "score": 0.708,
      "band": "easy"
     },
     "pop": {
@@ -14609,7 +14633,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.243,
+     "score": 0.244,
      "band": "hard"
     }
    },
@@ -14631,7 +14655,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.831,
+     "score": 0.832,
      "band": "easy"
     }
    },
@@ -14675,7 +14699,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.433,
+     "score": 0.434,
      "band": "normal"
     }
    },
@@ -14697,7 +14721,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.56,
+     "score": 0.561,
      "band": "easy"
     }
    },
@@ -14719,11 +14743,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.567,
+     "score": 0.568,
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.757,
+     "score": 0.758,
      "band": "easy"
     },
     "pop": {
@@ -14923,7 +14947,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.433,
+     "score": 0.434,
      "band": "normal"
     },
     "hip-hop": {
@@ -14949,7 +14973,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.745,
+     "score": 0.746,
      "band": "easy"
     },
     "pop": {
@@ -15081,7 +15105,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.404,
+     "score": 0.405,
      "band": "normal"
     }
    },
@@ -15254,7 +15278,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.438,
+     "score": 0.439,
      "band": "normal"
     }
    },
@@ -15276,7 +15300,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.78,
+     "score": 0.781,
      "band": "easy"
     },
     "pop": {
@@ -15390,7 +15414,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.394,
+     "score": 0.395,
      "band": "normal"
     }
    },
@@ -15455,7 +15479,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.628,
+     "score": 0.629,
      "band": "easy"
     }
    },
@@ -15521,11 +15545,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.576,
+     "score": 0.577,
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.8,
+     "score": 0.801,
      "band": "easy"
     }
    },
@@ -15547,7 +15571,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.593,
+     "score": 0.594,
      "band": "easy"
     }
    },
@@ -15589,7 +15613,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.438,
+     "score": 0.439,
      "band": "normal"
     }
    },
@@ -15611,7 +15635,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.6,
+     "score": 0.601,
      "band": "easy"
     }
    },
@@ -15633,7 +15657,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.246,
+     "score": 0.247,
      "band": "hard"
     }
    },
@@ -15677,7 +15701,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.322,
+     "score": 0.323,
      "band": "hard"
     }
    },
@@ -15787,7 +15811,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.376,
+     "score": 0.377,
      "band": "normal"
     }
    },
@@ -15829,7 +15853,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.66,
+     "score": 0.661,
      "band": "easy"
     }
    },
@@ -15965,7 +15989,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.556,
+     "score": 0.557,
      "band": "easy"
     }
    },
@@ -16053,7 +16077,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.393,
+     "score": 0.394,
      "band": "normal"
     }
    },
@@ -16097,7 +16121,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.634,
+     "score": 0.635,
      "band": "easy"
     }
    },
@@ -16119,7 +16143,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.537,
+     "score": 0.538,
      "band": "normal"
     }
    },
@@ -16293,7 +16317,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.292,
+     "score": 0.293,
      "band": "hard"
     }
    },
@@ -16380,7 +16404,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.355,
+     "score": 0.356,
      "band": "hard"
     }
    },
@@ -16424,7 +16448,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.264,
+     "score": 0.265,
      "band": "hard"
     }
    },
@@ -16446,7 +16470,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.273,
+     "score": 0.274,
      "band": "hard"
     }
    },
@@ -16466,7 +16490,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.771,
+     "score": 0.772,
      "band": "easy"
     }
    },
@@ -16574,7 +16598,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.376,
+     "score": 0.377,
      "band": "normal"
     }
    },
@@ -16596,7 +16620,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.328,
+     "score": 0.329,
      "band": "hard"
     }
    },
@@ -16618,7 +16642,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.4,
+     "score": 0.401,
      "band": "normal"
     }
    },
@@ -16664,6 +16688,10 @@
     "nu-metal": {
      "score": 0.452,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.452,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -16706,7 +16734,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.393,
+     "score": 0.394,
      "band": "normal"
     }
    },
@@ -16728,7 +16756,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.374,
+     "score": 0.375,
      "band": "normal"
     }
    },
@@ -16881,7 +16909,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.306,
+     "score": 0.307,
      "band": "hard"
     }
    },
@@ -16924,7 +16952,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.531,
+     "score": 0.532,
      "band": "normal"
     }
    },
@@ -16992,6 +17020,10 @@
     "nu-metal": {
      "score": 0.75,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.75,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -17011,6 +17043,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.442,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.442,
      "band": "normal"
     }
@@ -17033,6 +17069,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.447,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.447,
      "band": "normal"
     }
@@ -17145,6 +17185,10 @@
     "nu-metal": {
      "score": 0.413,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.413,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -17164,7 +17208,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.409,
+     "score": 0.41,
      "band": "normal"
     }
    },
@@ -17332,7 +17376,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.362,
+     "score": 0.363,
      "band": "normal"
     }
    },
@@ -17354,7 +17398,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.248,
+     "score": 0.249,
      "band": "hard"
     }
    },
@@ -17530,7 +17574,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.246,
+     "score": 0.247,
      "band": "hard"
     }
    },
@@ -17552,6 +17596,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.662,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.662,
      "band": "easy"
     }
@@ -17618,7 +17666,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.357,
+     "score": 0.358,
      "band": "normal"
     }
    },
@@ -17640,7 +17688,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.791,
+     "score": 0.792,
      "band": "easy"
     }
    },
@@ -17662,7 +17710,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.787,
+     "score": 0.788,
      "band": "easy"
     }
    },
@@ -17776,7 +17824,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.861,
+     "score": 0.862,
      "band": "easy"
     }
    },
@@ -17798,7 +17846,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.653,
+     "score": 0.654,
      "band": "easy"
     }
    },
@@ -17862,7 +17910,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.459,
+     "score": 0.46,
      "band": "normal"
     },
     "pop": {
@@ -17910,7 +17958,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.864,
+     "score": 0.865,
      "band": "easy"
     },
     "pop": {
@@ -17958,7 +18006,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.579,
+     "score": 0.58,
      "band": "easy"
     }
    },
@@ -17980,6 +18028,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.563,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.563,
      "band": "normal"
     }
@@ -18023,7 +18075,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.494,
+     "score": 0.495,
      "band": "normal"
     }
    },
@@ -18071,7 +18123,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.826,
+     "score": 0.827,
      "band": "easy"
     }
    },
@@ -18137,7 +18189,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.649,
+     "score": 0.65,
      "band": "easy"
     }
    },
@@ -18181,7 +18233,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.387,
+     "score": 0.388,
      "band": "normal"
     }
    },
@@ -18203,7 +18255,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.338,
+     "score": 0.339,
      "band": "hard"
     }
    },
@@ -18223,6 +18275,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.385,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.385,
      "band": "normal"
     }
@@ -18264,7 +18320,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.266,
+     "score": 0.265,
      "band": "hard"
     }
    },
@@ -18308,7 +18364,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.43,
+     "score": 0.431,
      "band": "normal"
     }
    },
@@ -18380,6 +18436,10 @@
     "nu-metal": {
      "score": 0.313,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.313,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -18421,7 +18481,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.692,
+     "score": 0.693,
      "band": "easy"
     }
    },
@@ -18465,7 +18525,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.467,
+     "score": 0.468,
      "band": "normal"
     }
    },
@@ -18507,7 +18567,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.419,
+     "score": 0.42,
      "band": "normal"
     }
    },
@@ -18551,7 +18611,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.787,
+     "score": 0.788,
      "band": "easy"
     }
    },
@@ -18681,7 +18741,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.236,
+     "score": 0.237,
      "band": "hard"
     }
    },
@@ -18769,7 +18829,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.578,
+     "score": 0.579,
      "band": "easy"
     },
     "pop": {
@@ -18927,7 +18987,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.422,
+     "score": 0.423,
      "band": "normal"
     }
    },
@@ -18993,7 +19053,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.252,
+     "score": 0.251,
      "band": "hard"
     }
    },
@@ -19015,7 +19075,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.508,
+     "score": 0.509,
      "band": "normal"
     }
    },
@@ -19037,7 +19097,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.335,
+     "score": 0.336,
      "band": "hard"
     }
    },
@@ -19083,6 +19143,10 @@
     "nu-metal": {
      "score": 0.387,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.387,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -19103,7 +19167,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.835,
+     "score": 0.836,
      "band": "easy"
     }
    },
@@ -19144,7 +19208,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.533,
+     "score": 0.534,
      "band": "normal"
     }
    },
@@ -19166,7 +19230,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.776,
+     "score": 0.777,
      "band": "easy"
     }
    },
@@ -19428,7 +19492,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.371,
+     "score": 0.372,
      "band": "normal"
     }
    },
@@ -19470,7 +19534,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.15,
+     "score": 0.151,
      "band": "hard"
     }
    },
@@ -19492,7 +19556,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.862,
+     "score": 0.863,
      "band": "easy"
     },
     "pop": {
@@ -19540,7 +19604,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.392,
+     "score": 0.393,
      "band": "normal"
     }
    },
@@ -19562,7 +19626,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.318,
+     "score": 0.319,
      "band": "hard"
     }
    },
@@ -19586,6 +19650,10 @@
     "nu-metal": {
      "score": 0.62,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.62,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -19606,6 +19674,10 @@
    "clipStartSec": 15,
    "genres": {
     "nu-metal": {
+     "score": 0.362,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.362,
      "band": "normal"
     }
@@ -19671,6 +19743,10 @@
     "nu-metal": {
      "score": 0.664,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.664,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -19695,7 +19771,7 @@
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.707,
+     "score": 0.708,
      "band": "easy"
     },
     "pop": {
@@ -19721,7 +19797,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.569,
+     "score": 0.57,
      "band": "normal"
     }
    },
@@ -19742,7 +19818,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.677,
+     "score": 0.678,
      "band": "easy"
     }
    },
@@ -19764,7 +19840,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.681,
+     "score": 0.682,
      "band": "easy"
     }
    },
@@ -19786,7 +19862,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.456,
+     "score": 0.457,
      "band": "normal"
     }
    },
@@ -19851,7 +19927,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.416,
+     "score": 0.417,
      "band": "normal"
     }
    },
@@ -19919,6 +19995,10 @@
     "nu-metal": {
      "score": 0.78,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.78,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -19963,6 +20043,10 @@
     "nu-metal": {
      "score": 0.618,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.618,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -19985,6 +20069,10 @@
     "nu-metal": {
      "score": 0.433,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.433,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -20005,6 +20093,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.195,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.195,
      "band": "hard"
     }
@@ -20123,7 +20215,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.776,
+     "score": 0.777,
      "band": "easy"
     }
    },
@@ -20189,6 +20281,10 @@
     "nu-metal": {
      "score": 0.599,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.599,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -20231,6 +20327,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.271,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.271,
      "band": "hard"
     }
@@ -20319,7 +20419,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.905,
+     "score": 0.906,
      "band": "easy"
     },
     "pop": {
@@ -20371,7 +20471,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.633,
+     "score": 0.634,
      "band": "easy"
     }
    },
@@ -20527,6 +20627,10 @@
     "nu-metal": {
      "score": 0.368,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.368,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -20569,6 +20673,10 @@
     "nu-metal": {
      "score": 0.742,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.742,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -20591,6 +20699,10 @@
     "nu-metal": {
      "score": 0.649,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.649,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -20611,6 +20723,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.258,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.258,
      "band": "hard"
     }
@@ -20673,7 +20789,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.189,
+     "score": 0.19,
      "band": "hard"
     }
    },
@@ -20719,6 +20835,10 @@
     "nu-metal": {
      "score": 0.297,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.297,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -20738,6 +20858,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.244,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.244,
      "band": "hard"
     }
@@ -20824,6 +20948,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.218,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.218,
      "band": "hard"
     }
@@ -20933,7 +21061,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.407,
+     "score": 0.408,
      "band": "normal"
     }
    },
@@ -20997,7 +21125,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.404,
+     "score": 0.405,
      "band": "normal"
     }
    },
@@ -21063,6 +21191,10 @@
     "nu-metal": {
      "score": 0.209,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.209,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -21081,7 +21213,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.455,
+     "score": 0.456,
      "band": "normal"
     },
     "pop": {
@@ -21129,7 +21261,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.752,
+     "score": 0.753,
      "band": "easy"
     }
    },
@@ -21305,11 +21437,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.632,
+     "score": 0.633,
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.743,
+     "score": 0.744,
      "band": "easy"
     },
     "pop": {
@@ -21339,7 +21471,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.434,
+     "score": 0.433,
      "band": "normal"
     }
    },
@@ -21447,7 +21579,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.554,
+     "score": 0.555,
      "band": "normal"
     }
    },
@@ -21469,7 +21601,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.412,
+     "score": 0.413,
      "band": "normal"
     }
    },
@@ -21623,7 +21755,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.321,
+     "score": 0.322,
      "band": "hard"
     }
    },
@@ -21779,7 +21911,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.524,
+     "score": 0.525,
      "band": "normal"
     }
    },
@@ -21801,7 +21933,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.394,
+     "score": 0.395,
      "band": "normal"
     }
    },
@@ -21825,6 +21957,10 @@
     "nu-metal": {
      "score": 0.134,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.134,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -21844,7 +21980,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.517,
+     "score": 0.518,
      "band": "normal"
     }
    },
@@ -21865,6 +22001,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.434,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.434,
      "band": "normal"
     }
@@ -21974,6 +22114,10 @@
     "nu-metal": {
      "score": 0.495,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.495,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -21994,6 +22138,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.861,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.861,
      "band": "easy"
     }
@@ -22018,6 +22166,10 @@
     "nu-metal": {
      "score": 0.718,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.718,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -22038,6 +22190,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.238,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.238,
      "band": "hard"
     }
@@ -22175,6 +22331,10 @@
     "nu-metal": {
      "score": 0.358,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.358,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -22194,7 +22354,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.506,
+     "score": 0.507,
      "band": "normal"
     }
    },
@@ -22238,6 +22398,10 @@
     "nu-metal": {
      "score": 0.351,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.351,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -22256,6 +22420,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.731,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.731,
      "band": "easy"
     }
@@ -22278,7 +22446,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.314,
+     "score": 0.315,
      "band": "hard"
     }
    },
@@ -22322,7 +22490,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.723,
+     "score": 0.722,
      "band": "easy"
     }
    },
@@ -22344,7 +22512,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.542,
+     "score": 0.543,
      "band": "normal"
     }
    },
@@ -22368,6 +22536,10 @@
     "nu-metal": {
      "score": 0.246,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.246,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -22388,6 +22560,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.134,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.134,
      "band": "hard"
     }
@@ -22434,6 +22610,10 @@
     "nu-metal": {
      "score": 0.154,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.154,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -22454,7 +22634,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.798,
+     "score": 0.799,
      "band": "easy"
     }
    },
@@ -22476,6 +22656,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.454,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.454,
      "band": "normal"
     }
@@ -22500,6 +22684,10 @@
     "nu-metal": {
      "score": 0.588,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.588,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -22522,6 +22710,10 @@
     "nu-metal": {
      "score": 0.268,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.268,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -22540,6 +22732,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.75,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.75,
      "band": "easy"
     }
@@ -22562,6 +22758,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.816,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.816,
      "band": "easy"
     }
@@ -22627,7 +22827,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.253,
+     "score": 0.254,
      "band": "hard"
     }
    },
@@ -22649,7 +22849,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.554,
+     "score": 0.555,
      "band": "easy"
     }
    },
@@ -22692,7 +22892,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.573,
+     "score": 0.574,
      "band": "easy"
     }
    },
@@ -22713,7 +22913,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.464,
+     "score": 0.465,
      "band": "normal"
     }
    },
@@ -22735,7 +22935,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.484,
+     "score": 0.485,
      "band": "normal"
     }
    },
@@ -22823,6 +23023,10 @@
     "nu-metal": {
      "score": 0.698,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.698,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -22843,7 +23047,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.47,
+     "score": 0.471,
      "band": "normal"
     }
    },
@@ -22975,7 +23179,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.755,
+     "score": 0.756,
      "band": "easy"
     }
    },
@@ -23043,6 +23247,10 @@
     "nu-metal": {
      "score": 0.155,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.155,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -23061,6 +23269,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.804,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.804,
      "band": "easy"
     }
@@ -23085,6 +23297,10 @@
     "nu-metal": {
      "score": 0.182,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.182,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -23106,6 +23322,10 @@
     "nu-metal": {
      "score": 0.078,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.078,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -23125,7 +23345,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.709,
+     "score": 0.71,
      "band": "easy"
     }
    },
@@ -23147,7 +23367,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.513,
+     "score": 0.514,
      "band": "normal"
     }
    },
@@ -23259,6 +23479,10 @@
     "nu-metal": {
      "score": 0.128,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.128,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -23277,7 +23501,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.939,
+     "score": 0.94,
      "band": "easy"
     }
    },
@@ -23299,7 +23523,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.839,
+     "score": 0.84,
      "band": "easy"
     }
    },
@@ -23321,7 +23545,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.927,
+     "score": 0.928,
      "band": "easy"
     }
    },
@@ -23343,7 +23567,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.661,
+     "score": 0.662,
      "band": "easy"
     }
    },
@@ -23365,7 +23589,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.508,
+     "score": 0.509,
      "band": "normal"
     }
    },
@@ -23453,8 +23677,8 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.593,
-     "band": "normal"
+     "score": 0.594,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -23475,7 +23699,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.445,
+     "score": 0.446,
      "band": "normal"
     }
    },
@@ -23497,7 +23721,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.207,
+     "score": 0.206,
      "band": "hard"
     }
    },
@@ -23519,6 +23743,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.689,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.689,
      "band": "easy"
     }
@@ -23607,6 +23835,10 @@
     "nu-metal": {
      "score": 0.345,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.345,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -23626,6 +23858,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.562,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.562,
      "band": "normal"
     }
@@ -23650,6 +23886,10 @@
     "nu-metal": {
      "score": 0.762,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.762,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -23670,6 +23910,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.43,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.43,
      "band": "normal"
     }
@@ -23736,7 +23980,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.565,
+     "score": 0.566,
      "band": "easy"
     },
     "pop": {
@@ -23786,6 +24030,10 @@
     "nu-metal": {
      "score": 0.133,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.133,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -23806,6 +24054,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.778,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.778,
      "band": "easy"
     }
@@ -23830,6 +24082,10 @@
     "nu-metal": {
      "score": 0.498,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.498,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -23852,6 +24108,10 @@
     "nu-metal": {
      "score": 0.455,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.455,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -23872,7 +24132,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.396,
+     "score": 0.397,
      "band": "normal"
     }
    },
@@ -23894,6 +24154,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.837,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.837,
      "band": "easy"
     }
@@ -23918,6 +24182,10 @@
     "nu-metal": {
      "score": 0.707,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.707,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -23938,6 +24206,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.459,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.459,
      "band": "normal"
     }
@@ -23962,6 +24234,10 @@
     "nu-metal": {
      "score": 0.458,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.458,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -23982,6 +24258,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.336,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.336,
      "band": "normal"
     }
@@ -24026,7 +24306,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.173,
+     "score": 0.172,
      "band": "hard"
     }
    },
@@ -24115,7 +24395,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.373,
+     "score": 0.374,
      "band": "hard"
     }
    },
@@ -24157,7 +24437,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.408,
+     "score": 0.409,
      "band": "normal"
     }
    },
@@ -24201,7 +24481,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.51,
+     "score": 0.511,
      "band": "normal"
     }
    },
@@ -24223,7 +24503,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.502,
+     "score": 0.503,
      "band": "normal"
     }
    },
@@ -24267,7 +24547,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.368,
+     "score": 0.369,
      "band": "hard"
     }
    },
@@ -24310,6 +24590,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.31,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.31,
      "band": "hard"
     }
@@ -24378,6 +24662,10 @@
     "nu-metal": {
      "score": 0.466,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.466,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -24398,6 +24686,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.63,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.63,
      "band": "easy"
     }
@@ -24440,6 +24732,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.836,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.836,
      "band": "easy"
     }
@@ -24488,7 +24784,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.632,
+     "score": 0.633,
      "band": "easy"
     },
     "pop": {
@@ -24560,6 +24856,10 @@
     "nu-metal": {
      "score": 0.33,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.33,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -24580,6 +24880,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.169,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.169,
      "band": "hard"
     }
@@ -24604,6 +24908,10 @@
     "nu-metal": {
      "score": 0.82,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.82,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -24624,6 +24932,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.665,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.665,
      "band": "easy"
     }
@@ -24648,6 +24960,10 @@
     "nu-metal": {
      "score": 0.491,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.491,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -24667,6 +24983,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.619,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.619,
      "band": "easy"
     }
@@ -24689,6 +25009,10 @@
     "nu-metal": {
      "score": 0.342,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.342,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -24707,7 +25031,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.489,
+     "score": 0.49,
      "band": "normal"
     }
    },
@@ -24729,6 +25053,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.31,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.31,
      "band": "hard"
     }
@@ -24753,6 +25081,10 @@
     "nu-metal": {
      "score": 0.099,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.099,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -24775,6 +25107,10 @@
     "nu-metal": {
      "score": 0.371,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.371,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -24795,7 +25131,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.203,
+     "score": 0.204,
      "band": "hard"
     }
    },
@@ -24839,7 +25175,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.304,
+     "score": 0.305,
      "band": "hard"
     }
    },
@@ -24860,7 +25196,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.608,
+     "score": 0.609,
      "band": "easy"
     }
    },
@@ -25012,7 +25348,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.465,
+     "score": 0.466,
      "band": "normal"
     }
    },
@@ -25122,6 +25458,10 @@
     "nu-metal": {
      "score": 0.653,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.653,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -25142,6 +25482,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.382,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.382,
      "band": "normal"
     }
@@ -25230,7 +25574,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.234,
+     "score": 0.235,
      "band": "hard"
     }
    },
@@ -25406,6 +25750,10 @@
     "nu-metal": {
      "score": 0.445,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.445,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -25448,7 +25796,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.338,
+     "score": 0.339,
      "band": "hard"
     }
    },
@@ -25470,6 +25818,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.769,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.769,
      "band": "easy"
     }
@@ -25494,6 +25846,10 @@
     "nu-metal": {
      "score": 0.456,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.456,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -25514,6 +25870,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.534,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.534,
      "band": "normal"
     }
@@ -25538,6 +25898,10 @@
     "nu-metal": {
      "score": 0.416,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.416,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -25558,6 +25922,10 @@
     "nu-metal": {
      "score": 0.24,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.24,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -25576,6 +25944,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.823,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.823,
      "band": "easy"
     }
@@ -25600,6 +25972,10 @@
     "nu-metal": {
      "score": 0.481,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.481,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -25622,6 +25998,10 @@
     "nu-metal": {
      "score": 0.391,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.391,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -25642,6 +26022,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.288,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.288,
      "band": "hard"
     }
@@ -25684,7 +26068,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.944,
+     "score": 0.945,
      "band": "easy"
     }
    },
@@ -25728,6 +26112,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.129,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.129,
      "band": "hard"
     }
@@ -25774,6 +26162,10 @@
     "nu-metal": {
      "score": 0.488,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.488,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -25794,6 +26186,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.252,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.252,
      "band": "hard"
     }
@@ -25884,6 +26280,10 @@
     "nu-metal": {
      "score": 0.333,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.333,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -25904,7 +26304,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.597,
+     "score": 0.598,
      "band": "normal"
     }
    },
@@ -25948,7 +26348,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.319,
+     "score": 0.32,
      "band": "hard"
     }
    },
@@ -25992,6 +26392,10 @@
     "nu-metal": {
      "score": 0.855,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.855,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26012,6 +26416,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.784,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.784,
      "band": "easy"
     }
@@ -26036,6 +26444,10 @@
     "nu-metal": {
      "score": 0.718,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.718,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26056,6 +26468,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.789,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.789,
      "band": "easy"
     }
@@ -26080,6 +26496,10 @@
     "nu-metal": {
      "score": 0.559,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.559,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -26102,6 +26522,10 @@
     "nu-metal": {
      "score": 0.553,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.553,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -26120,6 +26544,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.428,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.428,
      "band": "normal"
     }
@@ -26142,6 +26570,10 @@
     "nu-metal": {
      "score": 0.238,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.238,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -26160,6 +26592,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.992,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.992,
      "band": "easy"
     }
@@ -26184,6 +26620,10 @@
     "nu-metal": {
      "score": 0.902,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.902,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26204,6 +26644,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.881,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.881,
      "band": "easy"
     }
@@ -26228,6 +26672,10 @@
     "nu-metal": {
      "score": 0.913,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.913,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26248,6 +26696,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.701,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.701,
      "band": "easy"
     }
@@ -26271,6 +26723,10 @@
     "nu-metal": {
      "score": 0.537,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.537,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -26290,6 +26746,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.615,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.615,
      "band": "normal"
     }
@@ -26314,6 +26774,10 @@
     "nu-metal": {
      "score": 0.501,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.501,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -26333,6 +26797,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.472,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.472,
      "band": "normal"
     }
@@ -26359,6 +26827,10 @@
     "nu-metal": {
      "score": 0.212,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.212,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -26379,6 +26851,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.188,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.188,
      "band": "hard"
     }
@@ -26423,7 +26899,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.36,
+     "score": 0.361,
      "band": "normal"
     }
    },
@@ -26445,7 +26921,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.368,
+     "score": 0.369,
      "band": "normal"
     }
    },
@@ -26511,6 +26987,10 @@
     "nu-metal": {
      "score": 0.492,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.492,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -26533,6 +27013,10 @@
     "nu-metal": {
      "score": 0.313,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.313,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -26553,7 +27037,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.373,
+     "score": 0.374,
      "band": "normal"
     }
    },
@@ -26575,7 +27059,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.692,
+     "score": 0.693,
      "band": "easy"
     },
     "pop": {
@@ -26712,6 +27196,10 @@
     "nu-metal": {
      "score": 0.84,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.84,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26800,6 +27288,10 @@
     "nu-metal": {
      "score": 0.889,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.889,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26822,6 +27314,10 @@
     "nu-metal": {
      "score": 0.645,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.645,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26842,6 +27338,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.454,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.454,
      "band": "normal"
     }
@@ -26884,7 +27384,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.734,
+     "score": 0.735,
      "band": "easy"
     }
    },
@@ -26906,7 +27406,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.5,
+     "score": 0.501,
      "band": "normal"
     }
    },
@@ -26972,6 +27472,10 @@
     "nu-metal": {
      "score": 0.549,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.549,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -26992,6 +27496,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.27,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.27,
      "band": "hard"
     }
@@ -27058,7 +27566,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.371,
+     "score": 0.372,
      "band": "normal"
     }
    },
@@ -27079,6 +27587,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.292,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.292,
      "band": "hard"
     }
@@ -27102,6 +27614,10 @@
     "nu-metal": {
      "score": 0.248,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.248,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -27122,7 +27638,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.537,
+     "score": 0.538,
      "band": "normal"
     }
    },
@@ -27144,6 +27660,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.266,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.266,
      "band": "hard"
     }
@@ -27168,6 +27688,10 @@
     "nu-metal": {
      "score": 0.185,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.185,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -27187,6 +27711,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.142,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.142,
      "band": "hard"
     }
@@ -27209,6 +27737,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.164,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.164,
      "band": "hard"
     }
@@ -27312,7 +27844,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.517,
+     "score": 0.518,
      "band": "normal"
     }
    },
@@ -27355,6 +27887,10 @@
     "nu-metal": {
      "score": 0.291,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.291,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -27375,6 +27911,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.279,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.279,
      "band": "hard"
     }
@@ -27443,6 +27983,10 @@
     "nu-metal": {
      "score": 0.172,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.172,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -27483,7 +28027,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.514,
+     "score": 0.515,
      "band": "normal"
     }
    },
@@ -27549,7 +28093,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.522,
+     "score": 0.523,
      "band": "normal"
     }
    },
@@ -27573,6 +28117,10 @@
     "nu-metal": {
      "score": 0.084,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.084,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -27591,6 +28139,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.573,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.573,
      "band": "normal"
     }
@@ -27613,6 +28165,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.182,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.182,
      "band": "hard"
     }
@@ -27656,7 +28212,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.595,
+     "score": 0.596,
      "band": "normal"
     }
    },
@@ -27720,7 +28276,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.56,
+     "score": 0.561,
      "band": "normal"
     }
    },
@@ -27742,7 +28298,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.566,
+     "score": 0.567,
      "band": "normal"
     }
    },
@@ -27786,7 +28342,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.627,
+     "score": 0.628,
      "band": "easy"
     }
    },
@@ -27853,6 +28409,10 @@
     "nu-metal": {
      "score": 0.48,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.48,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -27871,6 +28431,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.817,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.817,
      "band": "easy"
     }
@@ -27895,6 +28459,10 @@
     "nu-metal": {
      "score": 0.465,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.465,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -27917,6 +28485,10 @@
     "nu-metal": {
      "score": 0.314,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.314,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -27937,7 +28509,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.817,
+     "score": 0.818,
      "band": "easy"
     }
    },
@@ -27991,6 +28563,10 @@
     "nu-metal": {
      "score": 0.572,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.572,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -28011,7 +28587,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.597,
+     "score": 0.598,
      "band": "normal"
     }
    },
@@ -28057,6 +28633,10 @@
     "nu-metal": {
      "score": 0.254,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.254,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -28077,6 +28657,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.06,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.06,
      "band": "hard"
     }
@@ -28121,6 +28705,10 @@
     "nu-metal": {
      "score": 0.475,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.475,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -28141,7 +28729,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.448,
+     "score": 0.449,
      "band": "normal"
     }
    },
@@ -28163,6 +28751,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.082,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.082,
      "band": "hard"
     }
@@ -28187,6 +28779,10 @@
     "nu-metal": {
      "score": 0.246,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.246,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -28207,6 +28803,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.594,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.594,
      "band": "normal"
     }
@@ -28251,7 +28851,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.428,
+     "score": 0.429,
      "band": "normal"
     }
    },
@@ -28313,7 +28913,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.392,
+     "score": 0.393,
      "band": "normal"
     }
    },
@@ -28335,7 +28935,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.489,
+     "score": 0.49,
      "band": "normal"
     }
    },
@@ -28357,7 +28957,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.323,
+     "score": 0.324,
      "band": "hard"
     }
    },
@@ -28427,7 +29027,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.573,
+     "score": 0.574,
      "band": "normal"
     }
    },
@@ -28451,6 +29051,10 @@
     "nu-metal": {
      "score": 0.103,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.103,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -28469,7 +29073,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.494,
+     "score": 0.495,
      "band": "normal"
     }
    },
@@ -28491,7 +29095,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.563,
+     "score": 0.564,
      "band": "normal"
     }
    },
@@ -28544,6 +29148,10 @@
     "nu-metal": {
      "score": 0.63,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.63,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -28586,7 +29194,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.64,
+     "score": 0.639,
      "band": "easy"
     }
    },
@@ -28629,7 +29237,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.517,
+     "score": 0.518,
      "band": "normal"
     },
     "hip-hop": {
@@ -28655,7 +29263,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.354,
+     "score": 0.355,
      "band": "hard"
     }
    },
@@ -28679,6 +29287,10 @@
     "nu-metal": {
      "score": 0.301,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.301,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -28699,7 +29311,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.42,
+     "score": 0.421,
      "band": "normal"
     }
    },
@@ -28743,7 +29355,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.659,
+     "score": 0.66,
      "band": "easy"
     },
     "nu-metal": {
@@ -28752,6 +29364,10 @@
     },
     "pop": {
      "score": 0.552,
+     "band": "normal"
+    },
+    "metal": {
+     "score": 0.595,
      "band": "normal"
     }
    },
@@ -28795,6 +29411,10 @@
     "nu-metal": {
      "score": 0.569,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.569,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -28817,6 +29437,10 @@
     "nu-metal": {
      "score": 0.492,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.492,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -28837,6 +29461,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.737,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.737,
      "band": "easy"
     }
@@ -28883,6 +29511,10 @@
     "nu-metal": {
      "score": 0.238,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.238,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -28903,6 +29535,10 @@
     "nu-metal": {
      "score": 0.022,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.022,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -28921,6 +29557,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.674,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.674,
      "band": "easy"
     }
@@ -28945,6 +29585,10 @@
     "nu-metal": {
      "score": 0.446,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.446,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -28965,6 +29609,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.305,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.305,
      "band": "hard"
     }
@@ -28989,6 +29637,10 @@
     "nu-metal": {
      "score": 0.665,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.665,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29009,6 +29661,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.779,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.779,
      "band": "easy"
     }
@@ -29077,6 +29733,10 @@
     "nu-metal": {
      "score": 0.203,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.203,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -29097,6 +29757,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.141,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.141,
      "band": "hard"
     }
@@ -29141,6 +29805,10 @@
     "nu-metal": {
      "score": 0.66,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.66,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29161,6 +29829,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.575,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.575,
      "band": "normal"
     }
@@ -29185,6 +29857,10 @@
     "nu-metal": {
      "score": 0.512,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.512,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -29205,6 +29881,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.552,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.552,
      "band": "normal"
     }
@@ -29229,6 +29909,10 @@
     "nu-metal": {
      "score": 0.4,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.4,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -29247,6 +29931,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.292,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.292,
      "band": "hard"
     }
@@ -29269,7 +29957,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.709,
+     "score": 0.71,
      "band": "easy"
     },
     "pop": {
@@ -29319,6 +30007,10 @@
     "nu-metal": {
      "score": 0.706,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.706,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29339,6 +30031,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.589,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.589,
      "band": "normal"
     }
@@ -29363,6 +30059,10 @@
     "nu-metal": {
      "score": 0.341,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.341,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -29383,6 +30083,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.3,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.3,
      "band": "hard"
     }
@@ -29407,6 +30111,10 @@
     "nu-metal": {
      "score": 0.804,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.804,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29429,6 +30137,10 @@
     "nu-metal": {
      "score": 0.644,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.644,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29447,6 +30159,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.64,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.64,
      "band": "easy"
     }
@@ -29470,6 +30186,10 @@
     "nu-metal": {
      "score": 0.581,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.581,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -29491,6 +30211,10 @@
     "nu-metal": {
      "score": 0.605,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.605,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -29509,6 +30233,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.442,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.442,
      "band": "normal"
     }
@@ -29532,6 +30260,10 @@
     "nu-metal": {
      "score": 0.495,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.495,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -29550,6 +30282,10 @@
    "clipStartSec": 34,
    "genres": {
     "nu-metal": {
+     "score": 0.531,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.531,
      "band": "normal"
     }
@@ -29572,6 +30308,10 @@
     "nu-metal": {
      "score": 0.979,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.979,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29592,6 +30332,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.941,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.941,
      "band": "easy"
     }
@@ -29742,7 +30486,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.222,
+     "score": 0.223,
      "band": "hard"
     }
    },
@@ -29806,7 +30550,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.46,
+     "score": 0.461,
      "band": "normal"
     }
    },
@@ -29830,6 +30574,10 @@
     "nu-metal": {
      "score": 0.167,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.167,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -29850,6 +30598,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.152,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.152,
      "band": "hard"
     }
@@ -29894,6 +30646,10 @@
     "nu-metal": {
      "score": 0.797,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.797,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -29914,6 +30670,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.539,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.539,
      "band": "normal"
     }
@@ -29942,6 +30702,10 @@
     "pop": {
      "score": 0.331,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.531,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -30050,7 +30814,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.502,
+     "score": 0.503,
      "band": "normal"
     }
    },
@@ -30205,6 +30969,10 @@
     "nu-metal": {
      "score": 0.471,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.471,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -30225,6 +30993,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.502,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.502,
      "band": "normal"
     }
@@ -30249,6 +31021,10 @@
     "nu-metal": {
      "score": 0.414,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.414,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -30269,7 +31045,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.574,
+     "score": 0.575,
      "band": "normal"
     }
    },
@@ -30291,6 +31067,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.223,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.223,
      "band": "hard"
     }
@@ -30358,6 +31138,10 @@
     "nu-metal": {
      "score": 0.349,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.349,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -30378,7 +31162,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.78,
+     "score": 0.781,
      "band": "easy"
     }
    },
@@ -30400,7 +31184,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.957,
+     "score": 0.958,
      "band": "easy"
     },
     "pop": {
@@ -30474,7 +31258,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.796,
+     "score": 0.797,
      "band": "easy"
     }
    },
@@ -30518,6 +31302,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.981,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.981,
      "band": "easy"
     }
@@ -30564,6 +31352,10 @@
     "nu-metal": {
      "score": 0.644,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.644,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -30586,6 +31378,10 @@
     "nu-metal": {
      "score": 0.327,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.327,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -30604,7 +31400,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.501,
+     "score": 0.502,
      "band": "normal"
     }
    },
@@ -30676,6 +31472,10 @@
     "nu-metal": {
      "score": 0.611,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.611,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -30696,6 +31496,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.519,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.519,
      "band": "normal"
     }
@@ -30720,6 +31524,10 @@
     "nu-metal": {
      "score": 0.447,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.447,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -30740,7 +31548,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.592,
+     "score": 0.593,
      "band": "normal"
     }
    },
@@ -30806,7 +31614,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.647,
+     "score": 0.648,
      "band": "easy"
     },
     "hip-hop": {
@@ -30876,7 +31684,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.764,
+     "score": 0.765,
      "band": "easy"
     }
    },
@@ -30900,6 +31708,10 @@
     "nu-metal": {
      "score": 0.395,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.395,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -30920,6 +31732,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.188,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.188,
      "band": "hard"
     }
@@ -31034,7 +31850,7 @@
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.823,
+     "score": 0.824,
      "band": "easy"
     },
     "pop": {
@@ -31060,7 +31876,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.933,
+     "score": 0.934,
      "band": "easy"
     }
    },
@@ -31082,6 +31898,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.499,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.499,
      "band": "normal"
     }
@@ -31150,6 +31970,10 @@
     "nu-metal": {
      "score": 0.711,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.711,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -31170,6 +31994,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.672,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.672,
      "band": "easy"
     }
@@ -31216,6 +32044,10 @@
     "nu-metal": {
      "score": 0.395,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.395,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -31260,6 +32092,10 @@
     "nu-metal": {
      "score": 0.157,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.157,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -31279,6 +32115,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.387,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.387,
      "band": "normal"
     }
@@ -31301,6 +32141,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.148,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.148,
      "band": "hard"
     }
@@ -31345,6 +32189,10 @@
     "nu-metal": {
      "score": 0.147,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.147,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -31363,6 +32211,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.555,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.555,
      "band": "normal"
     }
@@ -31387,6 +32239,10 @@
     "nu-metal": {
      "score": 0.632,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.632,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -31405,6 +32261,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.476,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.476,
      "band": "normal"
     }
@@ -31429,6 +32289,10 @@
     "nu-metal": {
      "score": 0.543,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.543,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -31447,7 +32311,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.379,
+     "score": 0.38,
      "band": "normal"
     }
    },
@@ -31471,6 +32335,10 @@
     "nu-metal": {
      "score": 0.088,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.088,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -31491,6 +32359,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.211,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.211,
      "band": "hard"
     }
@@ -31519,6 +32391,10 @@
     "pop": {
      "score": 0.384,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.535,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -31563,6 +32439,10 @@
     "nu-metal": {
      "score": 0.594,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.594,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -31583,6 +32463,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.28,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.28,
      "band": "hard"
     }
@@ -31625,7 +32509,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.266,
+     "score": 0.267,
      "band": "hard"
     }
    },
@@ -31693,6 +32577,10 @@
     "nu-metal": {
      "score": 0.195,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.195,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -31713,6 +32601,10 @@
     "nu-metal": {
      "score": 0.125,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.125,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -31731,7 +32623,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.842,
+     "score": 0.843,
      "band": "easy"
     },
     "hip-hop": {
@@ -31783,7 +32675,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.834,
+     "score": 0.835,
      "band": "easy"
     }
    },
@@ -31850,6 +32742,10 @@
     "nu-metal": {
      "score": 0.153,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.153,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -31869,6 +32765,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.063,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.063,
      "band": "hard"
     }
@@ -31894,7 +32794,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.622,
+     "score": 0.623,
      "band": "normal"
     }
    },
@@ -31964,7 +32864,7 @@
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.823,
+     "score": 0.824,
      "band": "easy"
     },
     "nu-metal": {
@@ -31973,6 +32873,10 @@
     },
     "pop": {
      "score": 0.737,
+     "band": "easy"
+    },
+    "metal": {
+     "score": 0.67,
      "band": "easy"
     }
    },
@@ -32024,7 +32928,7 @@
      "band": "normal"
     },
     "pop": {
-     "score": 0.37,
+     "score": 0.371,
      "band": "hard"
     }
    },
@@ -32112,7 +33016,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.368,
+     "score": 0.367,
      "band": "hard"
     }
    },
@@ -32156,11 +33060,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.381,
+     "score": 0.382,
      "band": "normal"
     },
     "hip-hop": {
-     "score": 0.57,
+     "score": 0.571,
      "band": "normal"
     }
    },
@@ -32182,6 +33086,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.269,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.269,
      "band": "hard"
     }
@@ -32206,6 +33114,10 @@
     "nu-metal": {
      "score": 0.371,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.371,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -32226,7 +33138,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.546,
+     "score": 0.547,
      "band": "normal"
     }
    },
@@ -32248,6 +33160,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.735,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.735,
      "band": "easy"
     }
@@ -32272,6 +33188,10 @@
     "nu-metal": {
      "score": 0.679,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.679,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -32292,6 +33212,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.859,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.859,
      "band": "easy"
     }
@@ -32378,7 +33302,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.441,
+     "score": 0.442,
      "band": "normal"
     }
    },
@@ -32400,7 +33324,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.341,
+     "score": 0.342,
      "band": "hard"
     }
    },
@@ -32422,7 +33346,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.562,
+     "score": 0.563,
      "band": "normal"
     }
    },
@@ -32468,6 +33392,10 @@
     "nu-metal": {
      "score": 0.359,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.359,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -32492,8 +33420,12 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.519,
+     "score": 0.52,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.69,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -32536,6 +33468,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.136,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.136,
      "band": "hard"
     }
@@ -32624,7 +33560,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.289,
+     "score": 0.29,
      "band": "hard"
     }
    },
@@ -32666,7 +33602,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.516,
+     "score": 0.517,
      "band": "normal"
     }
    },
@@ -32756,6 +33692,10 @@
     "nu-metal": {
      "score": 0.539,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.539,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -32776,6 +33716,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.56,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.56,
      "band": "normal"
     }
@@ -32800,6 +33744,10 @@
     "nu-metal": {
      "score": 0.496,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.496,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -32820,6 +33768,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.981,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.981,
      "band": "easy"
     }
@@ -32844,6 +33796,10 @@
     "nu-metal": {
      "score": 0.933,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.933,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -32864,6 +33820,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.904,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.904,
      "band": "easy"
     }
@@ -32888,6 +33848,10 @@
     "nu-metal": {
      "score": 0.764,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.764,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -32908,6 +33872,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.862,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.862,
      "band": "easy"
     }
@@ -32932,6 +33900,10 @@
     "nu-metal": {
      "score": 0.571,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.571,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -32952,6 +33924,10 @@
     "nu-metal": {
      "score": 0.587,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.587,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -32970,6 +33946,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.693,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.693,
      "band": "easy"
     }
@@ -32994,6 +33974,10 @@
     "nu-metal": {
      "score": 0.499,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.499,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -33012,6 +33996,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.442,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.442,
      "band": "normal"
     }
@@ -33078,6 +34066,10 @@
     "nu-metal": {
      "score": 0.366,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.366,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -33096,6 +34088,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.128,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.128,
      "band": "hard"
     }
@@ -33148,6 +34144,10 @@
     "pop": {
      "score": 0.847,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.752,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -33168,7 +34168,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.56,
+     "score": 0.561,
      "band": "normal"
     }
    },
@@ -33233,6 +34233,10 @@
     "nu-metal": {
      "score": 0.219,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.219,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -33253,6 +34257,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.162,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.162,
      "band": "hard"
     }
@@ -33299,6 +34307,10 @@
     "nu-metal": {
      "score": 0.151,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.151,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -33321,6 +34333,10 @@
     "nu-metal": {
      "score": 0.226,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.226,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -33339,6 +34355,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.492,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.492,
      "band": "normal"
     }
@@ -33415,6 +34435,10 @@
     "pop": {
      "score": 0.721,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.802,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -33441,6 +34465,10 @@
     "pop": {
      "score": 0.791,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.837,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -33461,6 +34489,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.847,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.847,
      "band": "easy"
     }
@@ -33527,7 +34559,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.681,
+     "score": 0.682,
      "band": "easy"
     }
    },
@@ -33549,7 +34581,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.311,
+     "score": 0.312,
      "band": "hard"
     }
    },
@@ -33615,7 +34647,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.531,
+     "score": 0.532,
      "band": "normal"
     },
     "hip-hop": {
@@ -33665,6 +34697,10 @@
     "nu-metal": {
      "score": 0.401,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.401,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -33685,7 +34721,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.675,
+     "score": 0.676,
      "band": "easy"
     }
    },
@@ -33752,6 +34788,10 @@
     "nu-metal": {
      "score": 0.263,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.263,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -33774,6 +34814,10 @@
     "nu-metal": {
      "score": 0.232,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.232,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -33794,7 +34838,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.943,
+     "score": 0.944,
      "band": "easy"
     }
    },
@@ -33886,7 +34930,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.277,
+     "score": 0.278,
      "band": "hard"
     }
    },
@@ -33908,7 +34952,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.384,
+     "score": 0.385,
      "band": "normal"
     }
    },
@@ -33972,7 +35016,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.193,
+     "score": 0.194,
      "band": "hard"
     }
    },
@@ -34038,6 +35082,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.663,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.663,
      "band": "easy"
     }
@@ -34124,7 +35172,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.753,
+     "score": 0.754,
      "band": "easy"
     }
    },
@@ -34231,7 +35279,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.251,
+     "score": 0.252,
      "band": "hard"
     }
    },
@@ -34383,7 +35431,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.332,
+     "score": 0.333,
      "band": "hard"
     }
    },
@@ -34427,7 +35475,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.359,
+     "score": 0.36,
      "band": "hard"
     }
    },
@@ -34449,6 +35497,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.398,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.398,
      "band": "normal"
     }
@@ -34473,6 +35525,10 @@
     "nu-metal": {
      "score": 0.885,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.885,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -34493,6 +35549,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.772,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.772,
      "band": "easy"
     }
@@ -34517,6 +35577,10 @@
     "nu-metal": {
      "score": 0.581,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.581,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -34537,6 +35601,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.389,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.389,
      "band": "normal"
     }
@@ -34561,6 +35629,10 @@
     "nu-metal": {
      "score": 0.363,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.363,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -34579,7 +35651,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.764,
+     "score": 0.765,
      "band": "easy"
     }
    },
@@ -34625,6 +35697,10 @@
     "nu-metal": {
      "score": 0.178,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.178,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -34645,6 +35721,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.114,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.114,
      "band": "hard"
     }
@@ -34687,14 +35767,18 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.5,
+     "score": 0.501,
      "band": "normal"
     },
     "hip-hop": {
-     "score": 0.729,
+     "score": 0.73,
      "band": "easy"
     },
     "nu-metal": {
+     "score": 0.504,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.504,
      "band": "normal"
     }
@@ -34782,7 +35866,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.494,
+     "score": 0.495,
      "band": "normal"
     }
    },
@@ -34826,7 +35910,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.439,
+     "score": 0.44,
      "band": "normal"
     }
    },
@@ -34862,6 +35946,10 @@
     "pop": {
      "score": 0.746,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.698,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -34881,7 +35969,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.547,
+     "score": 0.548,
      "band": "normal"
     }
    },
@@ -34903,7 +35991,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.589,
+     "score": 0.59,
      "band": "normal"
     },
     "pop": {
@@ -34929,7 +36017,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.912,
+     "score": 0.913,
      "band": "easy"
     }
    },
@@ -34951,7 +36039,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.811,
+     "score": 0.812,
      "band": "easy"
     }
    },
@@ -34973,7 +36061,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.493,
+     "score": 0.494,
      "band": "normal"
     }
    },
@@ -35123,7 +36211,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.804,
+     "score": 0.805,
      "band": "easy"
     }
    },
@@ -35167,7 +36255,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.499,
+     "score": 0.5,
      "band": "normal"
     }
    },
@@ -35210,7 +36298,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.465,
+     "score": 0.466,
      "band": "normal"
     }
    },
@@ -35280,7 +36368,7 @@
      "band": "hard"
     },
     "hip-hop": {
-     "score": 0.184,
+     "score": 0.185,
      "band": "hard"
     }
    },
@@ -35304,6 +36392,10 @@
     "nu-metal": {
      "score": 0.585,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.585,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -35324,7 +36416,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.488,
+     "score": 0.489,
      "band": "normal"
     }
    },
@@ -35370,6 +36462,10 @@
     "nu-metal": {
      "score": 0.409,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.409,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -35390,6 +36486,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.8,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.8,
      "band": "easy"
     }
@@ -35477,7 +36577,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.905,
+     "score": 0.906,
      "band": "easy"
     }
    },
@@ -35499,7 +36599,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.693,
+     "score": 0.694,
      "band": "easy"
     }
    },
@@ -35545,6 +36645,10 @@
     "nu-metal": {
      "score": 0.68,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.68,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -35567,6 +36671,10 @@
     "nu-metal": {
      "score": 0.622,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.622,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -35587,7 +36695,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.245,
+     "score": 0.246,
      "band": "hard"
     }
    },
@@ -35618,6 +36726,10 @@
     },
     "pop": {
      "score": 0.825,
+     "band": "easy"
+    },
+    "metal": {
+     "score": 0.763,
      "band": "easy"
     }
    },
@@ -35665,7 +36777,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.407,
+     "score": 0.408,
      "band": "normal"
     }
    },
@@ -35687,7 +36799,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.438,
+     "score": 0.439,
      "band": "normal"
     }
    },
@@ -35708,6 +36820,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.519,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.519,
      "band": "normal"
     }
@@ -35732,6 +36848,10 @@
     "nu-metal": {
      "score": 0.223,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.223,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -35752,6 +36872,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.292,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.292,
      "band": "hard"
     }
@@ -35819,6 +36943,10 @@
     "nu-metal": {
      "score": 0.217,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.217,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -35839,6 +36967,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.363,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.363,
      "band": "normal"
     }
@@ -35993,6 +37125,10 @@
     "nu-metal": {
      "score": 0.374,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.374,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -36041,6 +37177,10 @@
     "nu-metal": {
      "score": 0.832,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.832,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -36063,6 +37203,10 @@
     "nu-metal": {
      "score": 0.585,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.585,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -36083,6 +37227,10 @@
     "nu-metal": {
      "score": 0.606,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.606,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -36101,6 +37249,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.653,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.653,
      "band": "easy"
     }
@@ -36125,6 +37277,10 @@
     "nu-metal": {
      "score": 0.652,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.652,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -36143,6 +37299,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.701,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.701,
      "band": "easy"
     }
@@ -36167,6 +37327,10 @@
     "nu-metal": {
      "score": 0.681,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.681,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -36185,6 +37349,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.567,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.567,
      "band": "normal"
     }
@@ -36207,6 +37375,10 @@
     "nu-metal": {
      "score": 0.42,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.42,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -36225,6 +37397,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.915,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.915,
      "band": "easy"
     }
@@ -36313,7 +37489,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.714,
+     "score": 0.715,
      "band": "easy"
     }
    },
@@ -36357,7 +37533,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.259,
+     "score": 0.26,
      "band": "hard"
     }
    },
@@ -36490,6 +37666,10 @@
     "nu-metal": {
      "score": 0.784,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.784,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -36553,7 +37733,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.768,
+     "score": 0.769,
      "band": "easy"
     }
    },
@@ -36597,7 +37777,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.706,
+     "score": 0.707,
      "band": "easy"
     }
    },
@@ -36619,7 +37799,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.65,
+     "score": 0.651,
      "band": "easy"
     }
    },
@@ -36683,7 +37863,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.706,
+     "score": 0.707,
      "band": "easy"
     },
     "pop": {
@@ -36731,7 +37911,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.542,
+     "score": 0.543,
      "band": "normal"
     }
    },
@@ -36752,7 +37932,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.41,
+     "score": 0.411,
      "band": "normal"
     }
    },
@@ -36775,6 +37955,10 @@
     "nu-metal": {
      "score": 0.739,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.739,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -36795,7 +37979,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.667,
+     "score": 0.668,
      "band": "easy"
     }
    },
@@ -36861,7 +38045,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.485,
+     "score": 0.486,
      "band": "normal"
     }
    },
@@ -36907,6 +38091,10 @@
     "nu-metal": {
      "score": 0.451,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.451,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -36927,6 +38115,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.571,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.571,
      "band": "normal"
     }
@@ -36969,7 +38161,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.623,
+     "score": 0.624,
      "band": "normal"
     }
    },
@@ -36991,7 +38183,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.671,
+     "score": 0.672,
      "band": "easy"
     }
    },
@@ -37041,6 +38233,10 @@
     "pop": {
      "score": 0.623,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.63,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -37083,6 +38279,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.442,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.442,
      "band": "normal"
     }
@@ -37147,7 +38347,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.395,
+     "score": 0.396,
      "band": "normal"
     }
    },
@@ -37257,7 +38457,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.373,
+     "score": 0.374,
      "band": "normal"
     }
    },
@@ -37279,7 +38479,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.611,
+     "score": 0.612,
      "band": "normal"
     }
    },
@@ -37346,6 +38546,10 @@
     "nu-metal": {
      "score": 0.107,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.107,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -37364,7 +38568,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.529,
+     "score": 0.53,
      "band": "normal"
     }
    },
@@ -37475,6 +38679,10 @@
     "nu-metal": {
      "score": 0.428,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.428,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -37538,6 +38746,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.226,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.226,
      "band": "hard"
     }
@@ -37626,6 +38838,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.256,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.256,
      "band": "hard"
     }
@@ -37781,6 +38997,10 @@
     "nu-metal": {
      "score": 0.826,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.826,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -37801,6 +39021,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.466,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.466,
      "band": "normal"
     }
@@ -37863,7 +39087,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.324,
+     "score": 0.325,
      "band": "hard"
     }
    },
@@ -37885,7 +39109,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.802,
+     "score": 0.803,
      "band": "easy"
     }
    },
@@ -37906,7 +39130,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.376,
+     "score": 0.377,
      "band": "normal"
     }
    },
@@ -37972,7 +39196,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.363,
+     "score": 0.364,
      "band": "normal"
     }
    },
@@ -38081,7 +39305,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.402,
+     "score": 0.403,
      "band": "normal"
     }
    },
@@ -38194,11 +39418,11 @@
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.899,
+     "score": 0.9,
      "band": "easy"
     },
     "pop": {
-     "score": 0.743,
+     "score": 0.744,
      "band": "easy"
     }
    },
@@ -38220,6 +39444,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.815,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.815,
      "band": "easy"
     }
@@ -38264,7 +39492,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.303,
+     "score": 0.304,
      "band": "hard"
     }
    },
@@ -38307,7 +39535,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.571,
+     "score": 0.572,
      "band": "normal"
     }
    },
@@ -38329,7 +39557,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.557,
+     "score": 0.558,
      "band": "normal"
     }
    },
@@ -38393,7 +39621,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.666,
+     "score": 0.667,
      "band": "easy"
     }
    },
@@ -38415,7 +39643,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.813,
+     "score": 0.814,
      "band": "easy"
     }
    },
@@ -38548,6 +39776,10 @@
     "nu-metal": {
      "score": 0.83,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.83,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -38568,6 +39800,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.825,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.825,
      "band": "easy"
     }
@@ -38592,6 +39828,10 @@
     "nu-metal": {
      "score": 0.917,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.917,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -38614,6 +39854,10 @@
     "nu-metal": {
      "score": 0.632,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.632,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -38634,7 +39878,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.747,
+     "score": 0.748,
      "band": "easy"
     },
     "pop": {
@@ -38775,7 +40019,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.9,
+     "score": 0.901,
      "band": "easy"
     }
    },
@@ -38863,7 +40107,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.571,
+     "score": 0.572,
      "band": "normal"
     },
     "hip-hop": {
@@ -39016,7 +40260,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.432,
+     "score": 0.433,
      "band": "normal"
     }
    },
@@ -39060,7 +40304,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.536,
+     "score": 0.537,
      "band": "normal"
     }
    },
@@ -39237,7 +40481,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.501,
+     "score": 0.502,
      "band": "normal"
     }
    },
@@ -39259,6 +40503,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.477,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.477,
      "band": "normal"
     }
@@ -39283,6 +40531,10 @@
     "nu-metal": {
      "score": 0.462,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.462,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -39303,7 +40555,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.57,
+     "score": 0.571,
      "band": "normal"
     }
    },
@@ -39367,7 +40619,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.424,
+     "score": 0.425,
      "band": "normal"
     }
    },
@@ -39569,7 +40821,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.733,
+     "score": 0.734,
      "band": "easy"
     }
    },
@@ -39600,6 +40852,10 @@
     },
     "pop": {
      "score": 0.793,
+     "band": "easy"
+    },
+    "metal": {
+     "score": 0.766,
      "band": "easy"
     }
    },
@@ -39691,7 +40947,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.637,
+     "score": 0.638,
      "band": "normal"
     }
    },
@@ -39734,7 +40990,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.372,
+     "score": 0.373,
      "band": "normal"
     }
    },
@@ -39778,7 +41034,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.609,
+     "score": 0.61,
      "band": "normal"
     }
    },
@@ -39867,6 +41123,10 @@
     "nu-metal": {
      "score": 0.87,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.87,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -39887,6 +41147,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.621,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.621,
      "band": "normal"
     }
@@ -39975,7 +41239,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.529,
+     "score": 0.53,
      "band": "normal"
     }
    },
@@ -40127,7 +41391,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.644,
+     "score": 0.645,
      "band": "normal"
     }
    },
@@ -40170,7 +41434,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.577,
+     "score": 0.578,
      "band": "normal"
     }
    },
@@ -40253,6 +41517,10 @@
     "pop": {
      "score": 0.861,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.799,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -40273,7 +41541,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.463,
+     "score": 0.464,
      "band": "normal"
     }
    },
@@ -40317,7 +41585,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.677,
+     "score": 0.678,
      "band": "easy"
     }
    },
@@ -40425,7 +41693,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.664,
+     "score": 0.665,
      "band": "easy"
     }
    },
@@ -40446,7 +41714,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.658,
+     "score": 0.659,
      "band": "easy"
     }
    },
@@ -40468,7 +41736,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.439,
+     "score": 0.44,
      "band": "normal"
     }
    },
@@ -40490,7 +41758,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.724,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -40512,7 +41780,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.5,
+     "score": 0.501,
      "band": "normal"
     }
    },
@@ -40533,7 +41801,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.62,
+     "score": 0.621,
      "band": "normal"
     }
    },
@@ -40555,7 +41823,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.54,
+     "score": 0.541,
      "band": "normal"
     }
    },
@@ -40668,7 +41936,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.07,
+     "score": 0.069,
      "band": "hard"
     }
    },
@@ -40712,7 +41980,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.556,
+     "score": 0.557,
      "band": "normal"
     }
    },
@@ -40764,7 +42032,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.86,
+     "score": 0.861,
      "band": "easy"
     }
    },
@@ -40806,6 +42074,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.616,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.616,
      "band": "normal"
     }
@@ -40850,7 +42122,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.716,
+     "score": 0.717,
      "band": "easy"
     }
    },
@@ -40872,7 +42144,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.297,
+     "score": 0.298,
      "band": "hard"
     }
    },
@@ -40928,31 +42200,6 @@
   },
   {
    "id": "USHR10924519",
-   "artist": "Miley",
-   "title": "Party in the U.S.A.",
-   "year": 2009,
-   "yearNote": null,
-   "isrc": "USHR10924519",
-   "tidalId": "83582714",
-   "durationSec": 204,
-   "clipStartSec": 45,
-   "genres": {
-    "electronic": {
-     "score": 0.529,
-     "band": "normal"
-    },
-    "pop": {
-     "score": 0.474,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2009,
-    "publication": 2009
-   }
-  },
-  {
-   "id": "USHR10924519",
    "artist": "Miley Cyrus",
    "title": "Party In The U.S.A.",
    "year": 2009,
@@ -40963,7 +42210,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.698,
+     "score": 0.699,
      "band": "easy"
     },
     "nu-metal": {
@@ -40972,6 +42219,10 @@
     },
     "pop": {
      "score": 0.672,
+     "band": "easy"
+    },
+    "metal": {
+     "score": 0.65,
      "band": "easy"
     }
    },
@@ -41173,6 +42424,10 @@
     "nu-metal": {
      "score": 0.46,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.46,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -41193,6 +42448,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.757,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.757,
      "band": "easy"
     }
@@ -41217,6 +42476,10 @@
     "nu-metal": {
      "score": 0.546,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.546,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -41237,6 +42500,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.467,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.467,
      "band": "normal"
     }
@@ -41329,7 +42596,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.661,
+     "score": 0.662,
      "band": "easy"
     },
     "pop": {
@@ -41377,7 +42644,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.744,
+     "score": 0.745,
      "band": "easy"
     },
     "pop": {
@@ -41469,7 +42736,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.323,
+     "score": 0.324,
      "band": "hard"
     }
    },
@@ -41495,7 +42762,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.722,
+     "score": 0.723,
      "band": "easy"
     }
    },
@@ -41625,7 +42892,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.381,
+     "score": 0.382,
      "band": "hard"
     }
    },
@@ -41647,7 +42914,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.486,
+     "score": 0.487,
      "band": "normal"
     }
    },
@@ -41714,6 +42981,10 @@
     "nu-metal": {
      "score": 0.28,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.28,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -41734,6 +43005,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.423,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.423,
      "band": "easy"
     }
@@ -41757,6 +43032,10 @@
     "nu-metal": {
      "score": 0.261,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.261,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -41775,6 +43054,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.278,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.278,
      "band": "normal"
     }
@@ -41799,6 +43082,10 @@
     "nu-metal": {
      "score": 0.192,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.192,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -41818,6 +43105,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.188,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.188,
      "band": "hard"
     }
@@ -41969,7 +43260,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.921,
+     "score": 0.922,
      "band": "easy"
     }
    },
@@ -41991,7 +43282,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.584,
+     "score": 0.585,
      "band": "normal"
     }
    },
@@ -42036,7 +43327,7 @@
    "genres": {
     "electronic": {
      "score": 0.668,
-     "band": "easy"
+     "band": "normal"
     },
     "pop": {
      "score": 0.53,
@@ -42085,7 +43376,7 @@
      "band": "normal"
     },
     "pop": {
-     "score": 0.419,
+     "score": 0.418,
      "band": "hard"
     }
    },
@@ -42129,6 +43420,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.336,
+     "band": "normal"
+    },
+    "metal": {
      "score": 0.336,
      "band": "normal"
     }
@@ -42265,7 +43560,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.837,
+     "score": 0.838,
      "band": "easy"
     }
    },
@@ -42444,7 +43739,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.458,
+     "score": 0.459,
      "band": "normal"
     }
    },
@@ -42488,7 +43783,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.607,
+     "score": 0.608,
      "band": "normal"
     }
    },
@@ -42532,6 +43827,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.643,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.643,
      "band": "easy"
     }
@@ -42667,7 +43966,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.54,
+     "score": 0.541,
      "band": "normal"
     }
    },
@@ -42689,7 +43988,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.637,
+     "score": 0.638,
      "band": "normal"
     }
    },
@@ -42711,7 +44010,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.763,
+     "score": 0.764,
      "band": "easy"
     },
     "pop": {
@@ -42759,7 +44058,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.863,
+     "score": 0.864,
      "band": "easy"
     },
     "pop": {
@@ -42807,7 +44106,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.599,
+     "score": 0.6,
      "band": "normal"
     }
    },
@@ -43069,7 +44368,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.512,
+     "score": 0.513,
      "band": "normal"
     }
    },
@@ -43182,7 +44481,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.546,
+     "score": 0.547,
      "band": "normal"
     }
    },
@@ -43204,7 +44503,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.514,
+     "score": 0.515,
      "band": "normal"
     }
    },
@@ -43339,7 +44638,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.57,
+     "score": 0.571,
      "band": "normal"
     }
    },
@@ -43519,7 +44818,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.533,
+     "score": 0.534,
      "band": "normal"
     }
    },
@@ -43793,7 +45092,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.679,
+     "score": 0.68,
      "band": "easy"
     },
     "pop": {
@@ -43819,7 +45118,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.612,
+     "score": 0.613,
      "band": "normal"
     },
     "pop": {
@@ -43886,7 +45185,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.482,
+     "score": 0.483,
      "band": "normal"
     }
    },
@@ -44184,7 +45483,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.644,
+     "score": 0.645,
      "band": "normal"
     },
     "pop": {
@@ -44322,7 +45621,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.502,
+     "score": 0.503,
      "band": "normal"
     }
    },
@@ -44390,6 +45689,10 @@
     "nu-metal": {
      "score": 0.314,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.314,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -44412,6 +45715,10 @@
     "nu-metal": {
      "score": 0.301,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.301,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -44431,7 +45738,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.459,
+     "score": 0.46,
      "band": "normal"
     }
    },
@@ -44540,7 +45847,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.566,
+     "score": 0.567,
      "band": "normal"
     }
    },
@@ -44608,6 +45915,10 @@
     "nu-metal": {
      "score": 0.17,
      "band": "hard"
+    },
+    "metal": {
+     "score": 0.17,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -44626,6 +45937,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.502,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.502,
      "band": "easy"
     }
@@ -44702,7 +46017,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.796,
+     "score": 0.797,
      "band": "easy"
     }
    },
@@ -44728,7 +46043,7 @@
      "band": "easy"
     },
     "hip-hop": {
-     "score": 0.889,
+     "score": 0.89,
      "band": "easy"
     },
     "pop": {
@@ -44932,7 +46247,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.881,
+     "score": 0.882,
      "band": "easy"
     },
     "pop": {
@@ -45005,7 +46320,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.674,
+     "score": 0.675,
      "band": "easy"
     },
     "pop": {
@@ -45075,7 +46390,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.659,
+     "score": 0.66,
      "band": "normal"
     }
    },
@@ -45119,7 +46434,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.557,
+     "score": 0.558,
      "band": "normal"
     }
    },
@@ -45163,11 +46478,11 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.564,
+     "score": 0.565,
      "band": "normal"
     },
     "pop": {
-     "score": 0.41,
+     "score": 0.409,
      "band": "hard"
     }
    },
@@ -45343,7 +46658,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.382,
+     "score": 0.383,
      "band": "hard"
     }
    },
@@ -45431,7 +46746,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.795,
+     "score": 0.796,
      "band": "easy"
     }
    },
@@ -45517,7 +46832,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.56,
+     "score": 0.561,
      "band": "normal"
     }
    },
@@ -45539,7 +46854,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.712,
+     "score": 0.713,
      "band": "easy"
     }
    },
@@ -45627,6 +46942,10 @@
     "nu-metal": {
      "score": 0.247,
      "band": "normal"
+    },
+    "metal": {
+     "score": 0.247,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -45647,7 +46966,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.559,
+     "score": 0.56,
      "band": "normal"
     }
    },
@@ -45891,7 +47210,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.269,
+     "score": 0.27,
      "band": "hard"
     }
    },
@@ -45960,7 +47279,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.364,
+     "score": 0.365,
      "band": "hard"
     }
    },
@@ -46090,7 +47409,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.697,
+     "score": 0.698,
      "band": "easy"
     }
    },
@@ -46134,7 +47453,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.332,
+     "score": 0.333,
      "band": "hard"
     }
    },
@@ -46178,6 +47497,10 @@
     "nu-metal": {
      "score": 0.798,
      "band": "easy"
+    },
+    "metal": {
+     "score": 0.798,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -46198,6 +47521,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.654,
+     "band": "easy"
+    },
+    "metal": {
      "score": 0.654,
      "band": "easy"
     }
@@ -46268,7 +47595,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.616,
+     "score": 0.617,
      "band": "normal"
     },
     "pop": {
@@ -46338,7 +47665,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.458,
+     "score": 0.459,
      "band": "normal"
     }
    },
@@ -46382,7 +47709,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.859,
+     "score": 0.86,
      "band": "easy"
     },
     "hip-hop": {
@@ -46390,7 +47717,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.76,
+     "score": 0.761,
      "band": "easy"
     }
    },
@@ -46412,7 +47739,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.568,
+     "score": 0.569,
      "band": "normal"
     }
    },
@@ -46434,7 +47761,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.293,
+     "score": 0.294,
      "band": "hard"
     }
    },
@@ -46456,7 +47783,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.496,
+     "score": 0.497,
      "band": "normal"
     }
    },
@@ -46478,7 +47805,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.297,
+     "score": 0.298,
      "band": "hard"
     }
    },
@@ -46500,7 +47827,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.64,
+     "score": 0.641,
      "band": "normal"
     },
     "pop": {
@@ -46707,7 +48034,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.763,
+     "score": 0.764,
      "band": "easy"
     },
     "pop": {
@@ -46776,6 +48103,10 @@
    "clipStartSec": 45,
    "genres": {
     "nu-metal": {
+     "score": 0.243,
+     "band": "hard"
+    },
+    "metal": {
      "score": 0.243,
      "band": "hard"
     }
@@ -47042,7 +48373,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.345,
+     "score": 0.346,
      "band": "hard"
     }
    },
@@ -47064,7 +48395,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.679,
+     "score": 0.68,
      "band": "easy"
     },
     "pop": {
@@ -47155,7 +48486,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.629,
+     "score": 0.63,
      "band": "normal"
     }
    },
@@ -47218,7 +48549,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.435,
+     "score": 0.436,
      "band": "normal"
     }
    },
@@ -47240,7 +48571,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.93,
+     "score": 0.931,
      "band": "easy"
     },
     "pop": {
@@ -47292,7 +48623,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.491,
+     "score": 0.492,
      "band": "normal"
     },
     "pop": {
@@ -47318,7 +48649,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.762,
+     "score": 0.763,
      "band": "easy"
     }
    },
@@ -47460,7 +48791,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.241,
+     "score": 0.24,
      "band": "hard"
     }
    },
@@ -47525,7 +48856,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.633,
+     "score": 0.634,
      "band": "normal"
     },
     "pop": {
@@ -47551,7 +48882,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.688,
+     "score": 0.689,
      "band": "easy"
     }
    },
@@ -47687,7 +49018,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.828,
+     "score": 0.829,
      "band": "easy"
     }
    },
@@ -47822,7 +49153,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.433,
+     "score": 0.434,
      "band": "normal"
     }
    },
@@ -48064,7 +49395,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.417,
+     "score": 0.418,
      "band": "normal"
     }
    },
@@ -48216,7 +49547,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.326,
+     "score": 0.327,
      "band": "hard"
     }
    },
@@ -48238,7 +49569,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.184,
+     "score": 0.185,
      "band": "hard"
     }
    },
@@ -48260,7 +49591,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.74,
+     "score": 0.741,
      "band": "easy"
     }
    },
@@ -48324,7 +49655,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.283,
+     "score": 0.284,
      "band": "hard"
     }
    },
@@ -48721,7 +50052,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.263,
+     "score": 0.264,
      "band": "hard"
     }
    },
@@ -48763,7 +50094,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.445,
+     "score": 0.446,
      "band": "normal"
     }
    },
@@ -48850,7 +50181,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.322,
+     "score": 0.323,
      "band": "hard"
     }
    },
@@ -48872,7 +50203,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.332,
+     "score": 0.333,
      "band": "hard"
     }
    },
@@ -48894,7 +50225,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.651,
+     "score": 0.652,
      "band": "normal"
     }
    },
@@ -48938,7 +50269,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.635,
+     "score": 0.636,
      "band": "normal"
     },
     "pop": {
@@ -48964,7 +50295,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.675,
+     "score": 0.676,
      "band": "easy"
     },
     "pop": {
@@ -48990,7 +50321,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.693,
+     "score": 0.694,
      "band": "easy"
     },
     "pop": {
@@ -49038,7 +50369,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.48,
+     "score": 0.481,
      "band": "normal"
     }
    },
@@ -49104,7 +50435,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.832,
+     "score": 0.833,
      "band": "easy"
     },
     "pop": {
@@ -49130,7 +50461,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.665,
+     "score": 0.666,
      "band": "normal"
     },
     "pop": {
@@ -49204,7 +50535,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.463,
+     "score": 0.464,
      "band": "normal"
     }
    },
@@ -49300,7 +50631,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.275,
+     "score": 0.276,
      "band": "hard"
     }
    },
@@ -49344,7 +50675,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.422,
+     "score": 0.423,
      "band": "normal"
     }
    },
@@ -49537,7 +50868,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.668,
+     "score": 0.669,
      "band": "easy"
     },
     "pop": {
@@ -49608,7 +50939,7 @@
      "band": "normal"
     },
     "hip-hop": {
-     "score": 0.636,
+     "score": 0.637,
      "band": "normal"
     },
     "pop": {
@@ -49656,7 +50987,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.33,
+     "score": 0.331,
      "band": "hard"
     }
    },
@@ -49744,7 +51075,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.208,
+     "score": 0.209,
      "band": "hard"
     }
    },
@@ -49966,7 +51297,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.704,
+     "score": 0.705,
      "band": "easy"
     },
     "pop": {
@@ -49992,7 +51323,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.189,
+     "score": 0.19,
      "band": "hard"
     }
    },
@@ -50036,7 +51367,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.746,
+     "score": 0.747,
      "band": "easy"
     }
    },
@@ -50100,7 +51431,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.364,
+     "score": 0.365,
      "band": "hard"
     }
    },
@@ -50164,7 +51495,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.595,
+     "score": 0.596,
      "band": "normal"
     },
     "pop": {
@@ -50380,7 +51711,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.671,
+     "score": 0.672,
      "band": "easy"
     }
    },
@@ -50508,7 +51839,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.3,
+     "score": 0.301,
      "band": "hard"
     }
    },
@@ -50534,7 +51865,7 @@
      "band": "easy"
     },
     "pop": {
-     "score": 0.738,
+     "score": 0.739,
      "band": "easy"
     }
    },
@@ -50600,7 +51931,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.44,
+     "score": 0.442,
      "band": "normal"
     }
    },
@@ -50622,7 +51953,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.394,
+     "score": 0.395,
      "band": "hard"
     }
    },
@@ -50644,7 +51975,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.722,
+     "score": 0.723,
      "band": "easy"
     },
     "pop": {
@@ -50670,7 +52001,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.484,
+     "score": 0.485,
      "band": "normal"
     }
    },
@@ -50692,7 +52023,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.2,
+     "score": 0.201,
      "band": "hard"
     }
    },
@@ -50714,7 +52045,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.745,
+     "score": 0.744,
      "band": "easy"
     }
    },
@@ -50910,7 +52241,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.705,
+     "score": 0.706,
      "band": "easy"
     },
     "pop": {
@@ -50958,7 +52289,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.778,
+     "score": 0.779,
      "band": "easy"
     }
    },
@@ -51002,7 +52333,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.46,
+     "score": 0.461,
      "band": "normal"
     }
    },
@@ -51070,7 +52401,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.873,
+     "score": 0.874,
      "band": "easy"
     },
     "pop": {
@@ -51096,7 +52427,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.411,
+     "score": 0.412,
      "band": "hard"
     }
    },
@@ -51226,7 +52557,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.385,
+     "score": 0.386,
      "band": "hard"
     }
    },
@@ -51248,7 +52579,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.521,
+     "score": 0.522,
      "band": "normal"
     }
    },
@@ -51268,7 +52599,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.554,
+     "score": 0.555,
      "band": "normal"
     }
    },
@@ -51356,7 +52687,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.568,
+     "score": 0.569,
      "band": "normal"
     },
     "pop": {
@@ -51464,7 +52795,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.722,
+     "score": 0.723,
      "band": "easy"
     }
    },
@@ -51484,7 +52815,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.792,
+     "score": 0.793,
      "band": "easy"
     },
     "pop": {
@@ -51554,7 +52885,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.39,
+     "score": 0.391,
      "band": "hard"
     }
    },
@@ -51598,7 +52929,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.555,
+     "score": 0.556,
      "band": "normal"
     }
    },
@@ -51734,7 +53065,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.538,
+     "score": 0.539,
      "band": "normal"
     }
    },
@@ -51756,7 +53087,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.331,
+     "score": 0.332,
      "band": "hard"
     }
    },
@@ -51822,7 +53153,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.729,
+     "score": 0.73,
      "band": "easy"
     }
    },
@@ -51888,7 +53219,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.215,
+     "score": 0.216,
      "band": "hard"
     }
    },
@@ -51910,7 +53241,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.664,
+     "score": 0.665,
      "band": "normal"
     },
     "pop": {
@@ -51957,7 +53288,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.201,
+     "score": 0.2,
      "band": "hard"
     }
    },
@@ -52027,7 +53358,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.261,
+     "score": 0.262,
      "band": "hard"
     }
    },
@@ -52049,7 +53380,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.67,
+     "score": 0.671,
      "band": "easy"
     }
    },
@@ -52071,7 +53402,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.543,
+     "score": 0.544,
      "band": "normal"
     }
    },
@@ -52335,7 +53666,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.386,
+     "score": 0.387,
      "band": "hard"
     }
    },
@@ -52379,7 +53710,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.606,
+     "score": 0.607,
      "band": "normal"
     }
    },
@@ -52488,7 +53819,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.397,
+     "score": 0.398,
      "band": "hard"
     }
    },
@@ -52597,7 +53928,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.81,
+     "score": 0.811,
      "band": "easy"
     },
     "pop": {
@@ -52623,7 +53954,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.692,
+     "score": 0.693,
      "band": "easy"
     }
    },
@@ -52709,7 +54040,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.805,
+     "score": 0.806,
      "band": "easy"
     },
     "pop": {
@@ -52757,7 +54088,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.493,
+     "score": 0.494,
      "band": "normal"
     }
    },
@@ -52779,7 +54110,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.385,
+     "score": 0.386,
      "band": "hard"
     }
    },
@@ -52865,7 +54196,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.187,
+     "score": 0.186,
      "band": "hard"
     }
    },
@@ -52928,7 +54259,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.303,
+     "score": 0.304,
      "band": "hard"
     }
    },
@@ -53014,7 +54345,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.287,
+     "score": 0.288,
      "band": "hard"
     }
    },
@@ -53034,34 +54365,13 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.655,
+     "score": 0.656,
      "band": "normal"
     }
    },
    "yearSources": {
     "first-release": 2016,
     "publication": 2016
-   }
-  },
-  {
-   "id": "FR9W11601798",
-   "artist": "Kungs vs Cookin’ on 3 Burners",
-   "title": "This Girl",
-   "year": 2016,
-   "yearNote": null,
-   "isrc": "FR9W11601798",
-   "tidalId": "66538696",
-   "durationSec": 196,
-   "clipStartSec": 45,
-   "genres": {
-    "electronic": {
-     "score": 0.612,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2016,
-    "infobox": 2016
    }
   },
   {
@@ -53076,7 +54386,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.434,
+     "score": 0.435,
      "band": "normal"
     }
    },
@@ -53142,7 +54452,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.522,
+     "score": 0.523,
      "band": "normal"
     },
     "pop": {
@@ -53210,7 +54520,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.458,
+     "score": 0.459,
      "band": "normal"
     }
    },
@@ -53295,7 +54605,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.764,
+     "score": 0.765,
      "band": "easy"
     }
    },
@@ -53772,7 +55082,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.391,
+     "score": 0.392,
      "band": "hard"
     }
    },
@@ -53838,7 +55148,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.565,
+     "score": 0.566,
      "band": "normal"
     }
    },
@@ -53860,7 +55170,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.444,
+     "score": 0.445,
      "band": "normal"
     }
    },
@@ -53902,7 +55212,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.552,
+     "score": 0.553,
      "band": "normal"
     }
    },
@@ -53924,7 +55234,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.61,
+     "score": 0.611,
      "band": "normal"
     }
    },
@@ -53945,7 +55255,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.52,
+     "score": 0.521,
      "band": "normal"
     }
    },
@@ -54050,7 +55360,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.219,
+     "score": 0.22,
      "band": "hard"
     }
    },
@@ -54114,7 +55424,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.435,
+     "score": 0.436,
      "band": "normal"
     }
    },
@@ -54157,7 +55467,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.695,
+     "score": 0.696,
      "band": "easy"
     }
    },
@@ -54201,7 +55511,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.365,
+     "score": 0.366,
      "band": "hard"
     }
    },
@@ -54249,7 +55559,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.556,
+     "score": 0.557,
      "band": "normal"
     }
    },
@@ -54271,7 +55581,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.768,
+     "score": 0.769,
      "band": "easy"
     }
    },
@@ -54292,7 +55602,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.69,
+     "score": 0.691,
      "band": "easy"
     },
     "pop": {
@@ -54457,7 +55767,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.842,
+     "score": 0.843,
      "band": "easy"
     }
    },
@@ -54522,7 +55832,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.296,
+     "score": 0.297,
      "band": "hard"
     }
    },
@@ -54587,7 +55897,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.552,
+     "score": 0.553,
      "band": "normal"
     }
    },
@@ -54653,7 +55963,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.442,
+     "score": 0.443,
      "band": "normal"
     },
     "pop": {
@@ -54793,7 +56103,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.782,
+     "score": 0.783,
      "band": "easy"
     }
    },
@@ -54878,7 +56188,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.463,
+     "score": 0.464,
      "band": "normal"
     }
    },
@@ -54987,7 +56297,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.348,
+     "score": 0.349,
      "band": "hard"
     }
    },
@@ -55050,7 +56360,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.616,
+     "score": 0.617,
      "band": "normal"
     }
    },
@@ -55396,7 +56706,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.238,
+     "score": 0.239,
      "band": "hard"
     }
    },
@@ -55551,7 +56861,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.583,
+     "score": 0.584,
      "band": "normal"
     }
    },
@@ -55615,7 +56925,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.463,
+     "score": 0.464,
      "band": "normal"
     }
    },
@@ -55658,7 +56968,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.335,
+     "score": 0.336,
      "band": "hard"
     }
    },
@@ -55746,7 +57056,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.61,
+     "score": 0.611,
      "band": "normal"
     }
    },
@@ -55954,7 +57264,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.732,
+     "score": 0.733,
      "band": "easy"
     }
    },
@@ -56024,7 +57334,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.479,
+     "score": 0.48,
      "band": "normal"
     }
    },
@@ -56089,7 +57399,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.89,
+     "score": 0.891,
      "band": "easy"
     }
    },
@@ -56133,7 +57443,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.682,
+     "score": 0.683,
      "band": "easy"
     }
    },
@@ -56155,7 +57465,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.429,
+     "score": 0.43,
      "band": "normal"
     }
    },
@@ -56303,7 +57613,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.549,
+     "score": 0.55,
      "band": "normal"
     }
    },
@@ -56500,7 +57810,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.571,
+     "score": 0.572,
      "band": "normal"
     }
    },
@@ -56570,7 +57880,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.547,
+     "score": 0.548,
      "band": "normal"
     }
    },
@@ -56592,7 +57902,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.548,
+     "score": 0.549,
      "band": "normal"
     }
    },
@@ -56614,7 +57924,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.492,
+     "score": 0.493,
      "band": "normal"
     }
    },
@@ -56657,7 +57967,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.466,
+     "score": 0.467,
      "band": "normal"
     }
    },
@@ -56677,7 +57987,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.911,
+     "score": 0.912,
      "band": "easy"
     },
     "pop": {
@@ -56747,7 +58057,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.62,
+     "score": 0.621,
      "band": "normal"
     }
    },
@@ -56768,7 +58078,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.551,
+     "score": 0.552,
      "band": "normal"
     }
    },
@@ -56832,7 +58142,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.631,
+     "score": 0.632,
      "band": "normal"
     }
    },
@@ -56930,27 +58240,6 @@
    }
   },
   {
-   "id": "DEUM71906724",
-   "artist": "A7S",
-   "title": "Breaking Me",
-   "year": 2019,
-   "yearNote": null,
-   "isrc": "DEUM71906724",
-   "tidalId": "125328807",
-   "durationSec": 167,
-   "clipStartSec": 45,
-   "genres": {
-    "pop": {
-     "score": 0.306,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2019,
-    "publication": 2019
-   }
-  },
-  {
    "id": "NOG841907010",
    "artist": "Alan Walker",
    "title": "Alone, Pt. II",
@@ -57027,7 +58316,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.521,
+     "score": 0.522,
      "band": "normal"
     }
    },
@@ -57049,7 +58338,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.405,
+     "score": 0.406,
      "band": "normal"
     }
    },
@@ -57135,7 +58424,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.454,
+     "score": 0.455,
      "band": "normal"
     }
    },
@@ -57290,7 +58579,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.607,
+     "score": 0.608,
      "band": "normal"
     }
    },
@@ -57312,7 +58601,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.525,
+     "score": 0.526,
      "band": "normal"
     }
    },
@@ -57397,7 +58686,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.461,
+     "score": 0.462,
      "band": "normal"
     }
    },
@@ -57459,7 +58748,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.611,
+     "score": 0.612,
      "band": "normal"
     }
    },
@@ -57632,7 +58921,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.353,
+     "score": 0.352,
      "band": "hard"
     }
    },
@@ -57676,7 +58965,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.372,
+     "score": 0.373,
      "band": "hard"
     }
    },
@@ -57740,7 +59029,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.465,
+     "score": 0.466,
      "band": "normal"
     }
    },
@@ -57762,7 +59051,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.423,
+     "score": 0.424,
      "band": "normal"
     }
    },
@@ -57806,7 +59095,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.798,
+     "score": 0.799,
      "band": "easy"
     }
    },
@@ -57937,7 +59226,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.352,
+     "score": 0.353,
      "band": "hard"
     }
    },
@@ -58114,6 +59403,10 @@
     "electronic": {
      "score": 0.572,
      "band": "normal"
+    },
+    "pop": {
+     "score": 0.329,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -58156,7 +59449,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.742,
+     "score": 0.743,
      "band": "easy"
     }
    },
@@ -58243,7 +59536,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.371,
+     "score": 0.372,
      "band": "normal"
     }
    },
@@ -58393,7 +59686,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.693,
+     "score": 0.694,
      "band": "easy"
     }
    },
@@ -58524,7 +59817,7 @@
    "clipStartSec": 37,
    "genres": {
     "hip-hop": {
-     "score": 0.367,
+     "score": 0.368,
      "band": "normal"
     }
    },
@@ -58636,7 +59929,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.371,
+     "score": 0.372,
      "band": "normal"
     }
    },
@@ -58656,7 +59949,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.539,
+     "score": 0.54,
      "band": "easy"
     }
    },
@@ -58721,7 +60014,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.611,
+     "score": 0.612,
      "band": "easy"
     }
    },
@@ -58743,7 +60036,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.407,
+     "score": 0.408,
      "band": "normal"
     }
    },
@@ -59111,7 +60404,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.401,
+     "score": 0.402,
      "band": "normal"
     }
    },
@@ -59260,7 +60553,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.477,
+     "score": 0.478,
      "band": "normal"
     }
    },
@@ -59303,7 +60596,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.302,
+     "score": 0.303,
      "band": "normal"
     }
    },
@@ -59410,7 +60703,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.412,
+     "score": 0.413,
      "band": "normal"
     }
    },
@@ -59474,7 +60767,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.294,
+     "score": 0.295,
      "band": "normal"
     }
    },
@@ -59604,7 +60897,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.418,
+     "score": 0.419,
      "band": "normal"
     }
    },
@@ -59690,7 +60983,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.604,
+     "score": 0.605,
      "band": "easy"
     }
    },
@@ -59844,7 +61137,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.363,
+     "score": 0.364,
      "band": "normal"
     }
    },
@@ -59866,7 +61159,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.636,
+     "score": 0.637,
      "band": "easy"
     }
    },
@@ -59930,7 +61223,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.614,
+     "score": 0.615,
      "band": "easy"
     }
    },
@@ -59952,7 +61245,7 @@
    "clipStartSec": 33,
    "genres": {
     "hip-hop": {
-     "score": 0.313,
+     "score": 0.314,
      "band": "normal"
     }
    },
@@ -60036,7 +61329,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.5,
+     "score": 0.501,
      "band": "normal"
     }
    },
@@ -60057,7 +61350,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.314,
+     "score": 0.315,
      "band": "normal"
     }
    },
@@ -60079,7 +61372,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.545,
+     "score": 0.546,
      "band": "easy"
     }
    },
@@ -60207,7 +61500,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.437,
+     "score": 0.438,
      "band": "easy"
     }
    },
@@ -60289,7 +61582,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.375,
+     "score": 0.376,
      "band": "normal"
     }
    },
@@ -60397,7 +61690,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.773,
+     "score": 0.774,
      "band": "easy"
     }
    },
@@ -60610,7 +61903,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.375,
+     "score": 0.376,
      "band": "normal"
     }
    },
@@ -60670,7 +61963,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.241,
+     "score": 0.242,
      "band": "hard"
     }
    },
@@ -60756,7 +62049,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.418,
+     "score": 0.419,
      "band": "normal"
     }
    },
@@ -60798,7 +62091,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.263,
+     "score": 0.264,
      "band": "normal"
     }
    },
@@ -60820,7 +62113,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.222,
+     "score": 0.223,
      "band": "hard"
     }
    },
@@ -60842,7 +62135,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.43,
+     "score": 0.431,
      "band": "normal"
     }
    },
@@ -60908,7 +62201,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.519,
+     "score": 0.52,
      "band": "easy"
     }
    },
@@ -60952,7 +62245,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.18,
+     "score": 0.181,
      "band": "hard"
     }
    },
@@ -60996,7 +62289,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.223,
+     "score": 0.224,
      "band": "hard"
     }
    },
@@ -61016,7 +62309,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.375,
+     "score": 0.376,
      "band": "normal"
     }
    },
@@ -61056,7 +62349,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.525,
+     "score": 0.526,
      "band": "easy"
     }
    },
@@ -61100,7 +62393,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.417,
+     "score": 0.418,
      "band": "normal"
     }
    },
@@ -61253,7 +62546,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.33,
+     "score": 0.331,
      "band": "normal"
     }
    },
@@ -61274,7 +62567,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.147,
+     "score": 0.148,
      "band": "hard"
     }
    },
@@ -61317,7 +62610,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.602,
+     "score": 0.603,
      "band": "easy"
     }
    },
@@ -61361,7 +62654,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.517,
+     "score": 0.518,
      "band": "easy"
     }
    },
@@ -61423,7 +62716,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.228,
+     "score": 0.229,
      "band": "hard"
     }
    },
@@ -61443,7 +62736,7 @@
    "clipStartSec": 37,
    "genres": {
     "hip-hop": {
-     "score": 0.594,
+     "score": 0.595,
      "band": "easy"
     }
    },
@@ -61485,7 +62778,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.212,
+     "score": 0.213,
      "band": "hard"
     }
    },
@@ -61527,7 +62820,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.605,
+     "score": 0.606,
      "band": "easy"
     }
    },
@@ -61570,7 +62863,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.55,
+     "score": 0.551,
      "band": "easy"
     }
    },
@@ -61614,7 +62907,7 @@
    "clipStartSec": 44,
    "genres": {
     "pop": {
-     "score": 0.509,
+     "score": 0.508,
      "band": "normal"
     }
    },
@@ -61656,7 +62949,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.429,
+     "score": 0.43,
      "band": "normal"
     }
    },
@@ -61806,7 +63099,7 @@
    "clipStartSec": 44,
    "genres": {
     "electronic": {
-     "score": 0.372,
+     "score": 0.373,
      "band": "normal"
     }
    },
@@ -61955,7 +63248,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.483,
+     "score": 0.484,
      "band": "easy"
     }
    },
@@ -61975,7 +63268,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.313,
+     "score": 0.314,
      "band": "normal"
     }
    },
@@ -62016,7 +63309,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.264,
+     "score": 0.265,
      "band": "hard"
     }
    },
@@ -62230,7 +63523,7 @@
    "clipStartSec": 42,
    "genres": {
     "electronic": {
-     "score": 0.52,
+     "score": 0.521,
      "band": "easy"
     },
     "pop": {
@@ -62775,7 +64068,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.5,
+     "score": 0.501,
      "band": "easy"
     },
     "pop": {
@@ -62822,7 +64115,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.258,
+     "score": 0.259,
      "band": "hard"
     }
    },
@@ -62865,7 +64158,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.224,
+     "score": 0.225,
      "band": "hard"
     }
    },
@@ -62887,7 +64180,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.387,
+     "score": 0.388,
      "band": "normal"
     }
    },
@@ -62930,7 +64223,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.539,
+     "score": 0.54,
      "band": "easy"
     }
    },
@@ -62952,7 +64245,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.354,
+     "score": 0.355,
      "band": "normal"
     }
    },
@@ -62974,7 +64267,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.558,
+     "score": 0.559,
      "band": "easy"
     }
    },
@@ -62996,7 +64289,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.334,
+     "score": 0.335,
      "band": "hard"
     }
    },
@@ -63108,7 +64401,7 @@
    "clipStartSec": 43,
    "genres": {
     "electronic": {
-     "score": 0.707,
+     "score": 0.708,
      "band": "easy"
     },
     "pop": {
@@ -63154,7 +64447,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.177,
+     "score": 0.178,
      "band": "hard"
     }
    },
@@ -63281,7 +64574,7 @@
    "clipStartSec": 41,
    "genres": {
     "electronic": {
-     "score": 0.371,
+     "score": 0.372,
      "band": "normal"
     }
    },
@@ -63388,7 +64681,7 @@
    "clipStartSec": 43,
    "genres": {
     "electronic": {
-     "score": 0.481,
+     "score": 0.482,
      "band": "easy"
     },
     "pop": {
@@ -63478,7 +64771,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.305,
+     "score": 0.306,
      "band": "normal"
     }
    },
@@ -63518,7 +64811,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.36,
+     "score": 0.361,
      "band": "normal"
     }
    },
@@ -63561,7 +64854,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.324,
+     "score": 0.325,
      "band": "normal"
     }
    },
@@ -63581,7 +64874,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.485,
+     "score": 0.486,
      "band": "normal"
     }
    },
@@ -63688,7 +64981,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.7,
+     "score": 0.701,
      "band": "easy"
     }
    },
@@ -63794,7 +65087,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.367,
+     "score": 0.368,
      "band": "normal"
     }
    },
@@ -63815,7 +65108,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.299,
+     "score": 0.3,
      "band": "normal"
     }
    },
@@ -63858,7 +65151,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.516,
+     "score": 0.515,
      "band": "normal"
     }
    },
@@ -63963,7 +65256,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.207,
+     "score": 0.208,
      "band": "hard"
     }
    },
@@ -64003,7 +65296,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.807,
+     "score": 0.808,
      "band": "easy"
     }
    },
@@ -64069,7 +65362,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.544,
+     "score": 0.545,
      "band": "easy"
     }
    },
@@ -64135,7 +65428,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.198,
+     "score": 0.199,
      "band": "hard"
     }
    },
@@ -64178,7 +65471,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.344,
+     "score": 0.345,
      "band": "normal"
     }
    },
@@ -64407,7 +65700,7 @@
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.65,
+     "score": 0.651,
      "band": "easy"
     }
    },
@@ -64451,7 +65744,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.245,
+     "score": 0.246,
      "band": "hard"
     }
    },
@@ -64665,7 +65958,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.368,
+     "score": 0.369,
      "band": "normal"
     }
    },
@@ -64729,7 +66022,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.322,
+     "score": 0.323,
      "band": "normal"
     }
    },
@@ -64793,7 +66086,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.252,
+     "score": 0.253,
      "band": "hard"
     }
    },
@@ -64813,7 +66106,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.548,
+     "score": 0.549,
      "band": "easy"
     }
    },
@@ -64962,7 +66255,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.225,
+     "score": 0.226,
      "band": "hard"
     }
    },
@@ -65222,7 +66515,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.317,
+     "score": 0.318,
      "band": "normal"
     }
    },
@@ -65242,7 +66535,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.388,
+     "score": 0.389,
      "band": "normal"
     }
    },
@@ -65264,7 +66557,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.301,
+     "score": 0.302,
      "band": "normal"
     }
    },
@@ -65328,7 +66621,7 @@
    "clipStartSec": 45,
    "genres": {
     "hip-hop": {
-     "score": 0.471,
+     "score": 0.472,
      "band": "normal"
     }
    },
@@ -65587,7 +66880,7 @@
    "clipStartSec": 40,
    "genres": {
     "electronic": {
-     "score": 0.519,
+     "score": 0.52,
      "band": "easy"
     }
    },
@@ -65737,7 +67030,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.558,
+     "score": 0.559,
      "band": "easy"
     }
    },
@@ -66014,7 +67307,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.425,
+     "score": 0.426,
      "band": "normal"
     }
    },
@@ -66074,7 +67367,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.237,
+     "score": 0.238,
      "band": "hard"
     }
    },
@@ -66134,7 +67427,7 @@
    "clipStartSec": 38,
    "genres": {
     "electronic": {
-     "score": 0.255,
+     "score": 0.256,
      "band": "hard"
     }
    },
@@ -66174,7 +67467,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.333,
+     "score": 0.334,
      "band": "normal"
     }
    },
@@ -66194,7 +67487,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.367,
+     "score": 0.368,
      "band": "normal"
     }
    },
@@ -66214,7 +67507,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.285,
+     "score": 0.286,
      "band": "normal"
     }
    },
@@ -66234,7 +67527,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.544,
+     "score": 0.545,
      "band": "easy"
     }
    },
@@ -66300,7 +67593,7 @@
    "clipStartSec": 43,
    "genres": {
     "electronic": {
-     "score": 0.576,
+     "score": 0.577,
      "band": "easy"
     }
    },
@@ -66321,7 +67614,7 @@
    "clipStartSec": 44,
    "genres": {
     "electronic": {
-     "score": 0.444,
+     "score": 0.445,
      "band": "easy"
     }
    },
@@ -66341,7 +67634,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.342,
+     "score": 0.343,
      "band": "normal"
     }
    },
@@ -66426,7 +67719,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.242,
+     "score": 0.243,
      "band": "hard"
     }
    },
@@ -66466,7 +67759,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.554,
+     "score": 0.555,
      "band": "easy"
     }
    },
@@ -66508,7 +67801,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.308,
+     "score": 0.309,
      "band": "normal"
     }
    },
@@ -66569,7 +67862,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.205,
+     "score": 0.206,
      "band": "hard"
     }
    },
@@ -66673,7 +67966,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.532,
+     "score": 0.533,
      "band": "easy"
     }
    },
@@ -66717,7 +68010,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.472,
+     "score": 0.473,
      "band": "easy"
     }
    },
@@ -66761,7 +68054,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.243,
+     "score": 0.244,
      "band": "hard"
     }
    },
@@ -66781,7 +68074,7 @@
    "clipStartSec": 38,
    "genres": {
     "electronic": {
-     "score": 0.206,
+     "score": 0.207,
      "band": "hard"
     }
    },
@@ -66801,7 +68094,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.174,
+     "score": 0.175,
      "band": "hard"
     }
    },
@@ -66841,7 +68134,7 @@
    "clipStartSec": 41,
    "genres": {
     "electronic": {
-     "score": 0.255,
+     "score": 0.256,
      "band": "hard"
     }
    },
@@ -66927,7 +68220,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.285,
+     "score": 0.286,
      "band": "normal"
     }
    },
@@ -66948,7 +68241,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.399,
+     "score": 0.4,
      "band": "normal"
     }
    },
@@ -67009,7 +68302,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.328,
+     "score": 0.329,
      "band": "normal"
     }
    },
@@ -67159,7 +68452,7 @@
    "clipStartSec": 45,
    "genres": {
     "electronic": {
-     "score": 0.297,
+     "score": 0.298,
      "band": "normal"
     }
    },
