@@ -178,6 +178,47 @@ function genreFits(s, g) {
   const [y0, y1] = GENRES[g].years ?? [1960, 2026];
   return s.year.status !== 'verified' || (s.year.year >= (GENRES[g].pre1960 ? y0 : Math.max(y0, 1960)) && s.year.year <= y1);
 }
+// Does the song really belong to genre g? Being in 2+ playlists is not enough: big hits sit in mixed "90s party" lists of
+// every genre (Gangsta's Paradise in 3 techno lists, 15 hip-hop lists). A genre is dropped when none of the song's genre
+// tags support it AND either (a) the song is clearly more at home in an unrelated genre, or (b) it is YouTube
+// playlist spam: known only from YouTube playlists, and those are of unrelated genres (one unknown song stuffed into
+// Hungarian, country and R&B lists).
+const normTag = (t) => t.toLowerCase().replace(/^artist:/, '').replace(/&/g, ' and ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const EXTRA_TAGS = { 'dance-classics': ['euro house', 'eurohouse'], 'nu-metal': ['nü metal', 'rap metal'], 'hip-hop': ['pop rap', 'gangsta rap'], 'drum-and-bass': ['drum n bass'],
+  'punk': ['punk pop', 'emocore'], 'hard-rock': ['hairmetal', 'pop metal'], 'classic-rock': ['album rock', 'soft rock', 'folk rock', 'rock and roll'], 'rnb': ['r b', 'neo soul', 'urban soul'],
+  'rnb-classic': ['r b', 'urban soul'], 'rnb-modern': ['r b', 'neo soul', 'trap soul'], 'soul': ['pop soul', 'funk soul'], 'reggaeton': ['regueton', 'trap latino', 'latin urban'], 'hungarian': ['hungary'], 'hu-pop': ['hungarian', 'magyar', 'hungary'], 'hu-rock': ['hungarian', 'magyar', 'hungary'] };
+const TAGS_OF = Object.fromEntries(Object.entries(GENRES).map(([g, x]) => [g, new Set([...x.tags, ...(EXTRA_TAGS[g] ?? []), ...childrenOf(g).flatMap((c) => [...GENRES[c].tags, ...(EXTRA_TAGS[c] ?? [])])].map(normTag))]));
+const ALL_TAGS = new Set(Object.values(TAGS_OF).flatMap((s) => [...s]));
+// Magyar pop / rock overlap a lot and their songs are thinly tagged: never rivals of each other
+const related = (a, b) => a === b || GENRES[a].parent === b || GENRES[b].parent === a || (GENRES[a].parent === 'hungarian' && GENRES[b].parent === 'hungarian');
+// share of each source's playlists, with at least 10 playlists assumed (TIDAL had a single nu-metal list: 1 of 1 = 100 %)
+const homeScore = (x) => Object.values(x.bySource ?? {}).reduce((n, b) => n + (b.playlists ? b.playlists / Math.max(10, b.nPl) : 0.05), 0);
+const familyOf = (g) => { const p = GENRES[g].parent ?? g; return p === 'metal' ? 'rock' : p; }; // punk + nu-metal is no contradiction
+function wrongGenres(cand, tags) {
+  const own = new Set(Object.keys(tags).map(normTag));
+  const known = [...own].some((t) => ALL_TAGS.has(t));
+  const gs = Object.keys(cand.genres).filter((g) => GENRES[g]);
+  const score = Object.fromEntries(gs.map((g) => [g, homeScore(cand.genres[g])]));
+  const spam = gs.every((g) => Object.keys(cand.genres[g].bySource ?? {}).every((k) => k === 'youtube')) && new Set(gs.map(familyOf)).size >= (known ? 3 : 2);
+  const out = [];
+  for (const g of gs) {
+    if ([...own].some((t) => TAGS_OF[g].has(t))) continue;
+    const rival = Math.max(0, ...gs.filter((o) => !related(o, g)).map((o) => score[o]));
+    if (spam || (known && score[g] < 0.5 * rival)) out.push(g);
+  }
+  return out;
+}
+// Songs held back by hand: the year is right for the recording but it is a later re-recording / reissue of an older
+// song (both year sources come from the same later album, so the automatic check cannot see it). Review only, the list
+// never sets a year. [{ artist, title, reason }]
+const HOLD = new Map(JSON.parse(readFileSync(new URL('./hold.json', import.meta.url), 'utf8')).map((h) => [normKey(h.artist, h.title), h.reason]));
+// Too obscure even for "Hard" (owner, 2026-12-15): every popularity signal is low. One decent signal keeps the song
+// (Deezer ranks a compilation copy low, ListenBrainz hardly knows Hungarian music). Hungarian songs: lower bar.
+function tooObscure(s) {
+  const m = s.metrics, dz = m.deezerRank, td = m.tidalPopularity, lb = m.lbListens ?? 0, wiki = m.wikiLangs ?? 0;
+  if (dz == null || td == null || wiki > 1) return false; // not measured is not the same as unknown
+  return s.genres.hungarian || s.genres['hu-pop'] || s.genres['hu-rock'] ? dz < 40000 && td < 0.45 : dz < 250000 && td < 0.4 && lb < 5000;
+}
 const maxAgree = (s) => Math.max(0, ...Object.values(s.genres).map((g) => g.genreAgree ?? 0));
 
 function build() {
@@ -200,6 +241,8 @@ function build() {
     }
     s.year = yearVerdict(s);
     s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount }]));
+    s.wrongGenres = wrongGenres(c, s.tags);
+    for (const g of s.wrongGenres) delete s.genres[g];
     songs.push(s);
   }
 
@@ -216,27 +259,38 @@ function build() {
   for (const s of songs) {
     const reasons = [];
     if (s.year.status !== 'verified') reasons.push(s.year.reason);
+    const held = HOLD.get(normKey(s.artist, s.title));
+    if (held) reasons.push('held: ' + held);
     if (!s.ids.tidal) reasons.push(s.sources.has('tidal') ? 'not on TIDAL' : 'TIDAL not checked yet');
     const okGenres = Object.keys(s.genres).filter((g) => genreFits(s, g));
 
-    if (!okGenres.length) reasons.push(Object.values(s.genres).every((g) => g.droppedAsVersion) ? 'another version of this song is used' : 'outside the genre years');
-    if (reasons.length) { review.push({ artist: s.artist, title: s.title, genres: Object.keys(s.genres), reasons, years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null }); continue; }
+    if (!Object.keys(s.genres).length) reasons.push('genre unclear');
+    else if (!okGenres.length) reasons.push(Object.values(s.genres).every((g) => g.droppedAsVersion) ? 'another version of this song is used' : 'outside the genre years');
+    if (!reasons.length && tooObscure(s)) reasons.push('too obscure');
+    if (reasons.length) { review.push({ artist: s.artist, title: s.title, genres: [...Object.keys(s.genres), ...(Object.keys(s.genres).length ? [] : s.wrongGenres)], reasons, years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null }); continue; }
     s.okGenres = okGenres;
     playable.push(s);
   }
 
   // Same recording twice (same ISRC, or the same title under another spelling of the artist: 2Pac / Tupac) ->
   // one card with every genre of both.
-  const seenKey = new Map();
+  // Grouped first, merged after: A and B can be linked only through C (A shares C's ISRC, B shares C's name).
+  const root = new Map(playable.map((s) => [s, s]));
+  const find = (s) => { while (root.get(s) !== s) s = root.get(s); return s; };
+  const firstWith = new Map();
+  for (const s of playable) {
+    for (const k of [s.isrc && 'isrc:' + s.isrc, 'name:' + canonArtist(s.artist) + '|' + normKey('x', s.title).split('|')[1]].filter(Boolean)) {
+      if (firstWith.has(k)) root.set(find(s), find(firstWith.get(k))); else firstWith.set(k, s);
+    }
+  }
+  const keptOf = new Map(); // group -> the card that stays: most year sources, then most playlists
   for (const s of [...playable].sort((a, b) => b.year.by.length - a.year.by.length || maxAgree(b) - maxAgree(a))) {
-    const keys = [s.isrc && 'isrc:' + s.isrc, 'name:' + canonArtist(s.artist) + '|' + normKey('x', s.title).split('|')[1]].filter(Boolean);
-    const keep = keys.map((k) => seenKey.get(k)).find(Boolean);
-    if (!keep) { for (const k of keys) seenKey.set(k, s); continue; }
+    const keep = keptOf.get(find(s));
+    if (!keep) { keptOf.set(find(s), s); continue; }
     for (const g of s.okGenres) {
       if (!keep.okGenres.includes(g)) { if (keep.genres[g]?.droppedAsVersion || !genreFits({ ...keep, genres: { [g]: s.genres[g] } }, g)) continue; keep.okGenres.push(g); keep.genres[g] = s.genres[g]; }
       else keep.genres[g].genreAgree = Math.max(keep.genres[g].genreAgree ?? 0, s.genres[g].genreAgree ?? 0);
     }
-    for (const k of keys) if (!seenKey.has(k)) seenKey.set(k, keep);
     s.duplicateOf = keep;
     review.push({ artist: s.artist, title: s.title, genres: s.okGenres, reasons: [`duplicate of ${keep.artist} – ${keep.title}`], years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null });
   }
@@ -294,7 +348,7 @@ function build() {
 
   // report
   const reasons = {};
-  for (const r of review) for (const x of r.reasons) reasons[x] = (reasons[x] ?? 0) + 1;
+  for (const r of review) for (const x of r.reasons) { const k = x.replace(/^duplicate of .*/, 'duplicate').replace(/^held: .*/, 'held by hand'); reasons[k] = (reasons[k] ?? 0) + 1; }
   let md = `# Song database\n\nBuilt ${now()} from ${cands.size} candidate songs (${songs.length} looked up so far).\n\n- Playable: **${out.length}**\n- Review (never in the game): ${review.length}: ${Object.entries(reasons).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${v} × ${k}`).join(', ')}\n\n## Per genre and decade (playable songs)\n\n| Genre | Total | ${decadesOf({ years: [1940, 2026] }).map((d) => d + 's').join(' | ')} |\n|---|---|${decadesOf({ years: [1940, 2026] }).map(() => '---').join('|')}|\n`;
   for (const g of Object.keys(perGenre)) md += `| ${GENRES[g]?.label ?? g} | ${perGenre[g]} | ${decadesOf({ years: [1940, 2026] }).map((d) => out.filter((s) => s.genres[g] && Math.floor(s.year / 10) * 10 === d).length || '').join(' | ')} |\n`;
   // overlap = two genres that are not parent and subgenre of each other
