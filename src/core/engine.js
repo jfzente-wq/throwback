@@ -58,7 +58,7 @@ export function createGame(skin) {
 
   // ---------- layout ----------
   function measure() {
-    const W = innerWidth, H = innerHeight, L = skin.layout(W, H);
+    const W = root.clientWidth || innerWidth, H = root.clientHeight || innerHeight, L = skin.layout(W, H);
     g.L = { W, H, gap: L.cw * .12, spine: L.cw * .34, ...L };
     const st = root.style; for (const k of ['cw', 'ch', 'tw']) st.setProperty('--' + k, g.L[k] + 'px');
     root.classList.toggle('portrait', W < H);
@@ -339,6 +339,7 @@ export function createGame(skin) {
   function reset() { g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; }
   /** opts (tests, demos): deal: [cards, cards], tokens: [n, n], songs */
   function start(opts = {}) {
+    scrollTo(0, 0);
     const pool = opts.songs || (mine.length >= 6 ? mine.map((s, i) => ({ ...s, seed: i + 1 })) : pick(songs, set)); if (pool.length < 6) return;
     reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || 'Team ' + (i + 1), cards: [] }));
     measure(); root.classList.add('still'); root.dataset.controls = set.controls; g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
@@ -390,7 +391,7 @@ export function createGame(skin) {
     menuEl.querySelectorAll('[data-act="deal"]').forEach(b => { b.disabled = !m.ready; }); menuEl.querySelectorAll('[data-act="resume"],[data-ingame]').forEach(b => { b.hidden = !m.inGame; });
     menuEl.dataset.ingame = m.inGame; skin.menuSync?.(menuEl, m, g);
   }
-  function openMenu() { const a = g.active; if (a?.au === 'playing' && !a.loading) toggleClip(); winEl.hidden = true; menuEl.hidden = false; syncMenu(); emit('menu'); }
+  function openMenu() { scrollTo(0, 0); const a = g.active; if (a?.au === 'playing' && !a.loading) toggleClip(); winEl.hidden = true; menuEl.hidden = false; syncMenu(); emit('menu'); }
 
   // ---------- clicks ----------
   let peek = false;
@@ -423,9 +424,25 @@ export function createGame(skin) {
     try { skin.frame?.({ now: now / 1000, dt, playing, progress: g.progress, level: sg.level, beat: sg.beat, g }); } catch (e) { console.error(e); skin.frame = null; }
     requestAnimationFrame(frame);
   }
-  addEventListener('resize', () => { measure(); root.classList.add('still'); update(); skin.onResize?.(g); void root.offsetWidth; root.classList.remove('still'); });
+  const editing = () => ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName);
+  function syncBg() {
+    const bg = getComputedStyle(document.body).backgroundColor;
+    if (bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent') {
+      document.documentElement.style.backgroundColor = bg;
+      const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = bg;
+    }
+  }
+  function resync() {
+    if (!editing()) { scrollTo(0, 0); document.documentElement.scrollTop = 0; document.body.scrollTop = 0; }
+    measure(); root.classList.add('still'); update(); skin.onResize?.(g); void root.offsetWidth; root.classList.remove('still');
+  }
+  addEventListener('resize', resync);
+  addEventListener('orientationchange', () => { resync(); setTimeout(resync, 150); setTimeout(resync, 400); });
+  visualViewport?.addEventListener('resize', resync);
+  visualViewport?.addEventListener('scroll', () => { if (!editing()) scrollTo(0, 0); });
+  addEventListener('focusout', () => { setTimeout(resync, 60); setTimeout(resync, 250); });
   async function boot() {
-    measure(); skin.mount?.(scene, g); buildMenu(); menuEl.hidden = false; syncMenu(); requestAnimationFrame(frame);
+    measure(); syncBg(); skin.mount?.(scene, g); buildMenu(); menuEl.hidden = false; syncMenu(); requestAnimationFrame(frame);
     if (!__DEMO__) try { const T = await import('../tidal.js'); await T.initTidal(); if (await T.isLoggedIn()) { tidalUser = await T.loadUser(); if (tidalUser) source.tidal = T; } } catch (e) { console.warn('TIDAL not available', e); }
     try { cats = await loadCategories(); if (!cats.some(c => c.id === set.cat)) set.cat = 'global'; } catch (e) { console.warn(e); } await loadCat();
   }

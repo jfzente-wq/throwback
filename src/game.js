@@ -41,7 +41,7 @@ const fits=(cs,i,y)=>(i===0||cs[i-1].y<=y)&&(i===cs.length||cs[i].y>=y);
 const sameH=(a,b)=>(!a&&!b)||(a&&b&&a.t===b.t&&a.k===b.k&&a.kind===b.kind);
 
 function L(){
-  W=innerWidth;H=innerHeight;
+  W=T.clientWidth||innerWidth;H=T.clientHeight||innerHeight;
   cw=Math.round(Math.max(52,Math.min(W/12.5,H/5.6,108)));ch=Math.round(cw*1.4);tw=Math.round(cw*.42);m=Math.max(12,Math.round(H*.04));
   rowY=[H-m-ch/2,m+ch/2];deckP={x:W/2,y:H/2};
   binP={x:W-Math.max(cw*1.3,W*.11),y:H/2};bankP={x:Math.max(cw*1.3,W*.11),y:H/2};
@@ -328,7 +328,7 @@ function win(t,pre){
 }
 
 function start(keep){
-  stop();T.querySelectorAll('.card,.tok').forEach(e=>e.remove());
+  scrollTo(0,0);stop();T.querySelectorAll('.card,.tok').forEach(e=>e.remove());
   const th=$('#th').value;if(!keep)T.dataset.theme=th==='random'?THEMES[Math.floor(Math.random()*THEMES.length)]:th;
   target=+$('#tg').value;clip=+$('#cl').value;startSec=+$('#ss').value;dev=$('#dev').checked;
   $('#peek').hidden=!dev;$('#obsc').hidden=!dev;$('#peekbox').hidden=true;
@@ -368,7 +368,17 @@ $('#obsc').onclick=()=>{
   setHint('Marked as too obscure',`${list.length} in the list (Menu → Developer)`);info('Too obscure:',s.a,'-',s.t);
 };
 $('#fs').onclick=()=>{try{const d=document.documentElement,f=d.requestFullscreen||d.webkitRequestFullscreen;const p=f&&f.call(d);if(p&&p.catch)p.catch(()=>{})}catch(e){}};
-addEventListener('resize',()=>{if(!teams.length)return;L();T.classList.add('still');layoutAll();score();peekUpd();T.offsetWidth;T.classList.remove('still')});
+const editing=()=>['INPUT','TEXTAREA','SELECT'].includes(document.activeElement?.tagName);
+function resync(){
+  if(!editing()){scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0}
+  if(!teams.length)return;
+  L();T.classList.add('still');layoutAll();score();peekUpd();T.offsetWidth;T.classList.remove('still');
+}
+addEventListener('resize',resync);
+addEventListener('orientationchange',()=>{resync();setTimeout(resync,150);setTimeout(resync,400)});
+visualViewport?.addEventListener('resize',resync);
+visualViewport?.addEventListener('scroll',()=>{if(!editing())scrollTo(0,0)});
+addEventListener('focusout',()=>{setTimeout(resync,60);setTimeout(resync,250)});
 
 $('#files').addEventListener('change',e=>{
   mine.forEach(s=>URL.revokeObjectURL(s.src));mine=[];let bad=0;
