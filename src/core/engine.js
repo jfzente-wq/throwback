@@ -1,0 +1,440 @@
+// Throwback game core for the design prototypes. Rules, dragging, stealing, audio and the menu model live here;
+// everything you can see comes from a "skin" (src/designs/<id>/skin.js). Contract: src/designs/CONTRACT.md
+/* global __DEMO__ */
+import './core.css';
+import { sfx, source, unlock, signal, clipStart, clipPause, clipResume, clipStop } from './audio.js';
+import { loadCategories, loadSongs, pick, buildDeck, parseFiles } from './songs.js';
+
+export { sfx };
+export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+export const jit = s => (Math.random() - .5) * s;
+export const wait = ms => new Promise(r => setTimeout(r, ms));
+const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
+const fits = (cs, i, y) => (i === 0 || cs[i - 1].y <= y) && (i === cs.length || cs[i].y >= y);
+
+const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, sound: true, dev: false };
+const OPTS = {
+  diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']],
+  clip: [[8, '8 s'], [15, '15 s'], [25, '25 s']],
+  start: [[-1, 'Random'], [0, 'From 0 s'], [15, 'From 15 s']],
+  target: [[5, '5'], [10, '10'], [15, '15']],
+  tokens: [[0, '0'], [2, '2'], [3, '3']],
+  price: [[1, '1'], [2, '2'], [3, '3']],
+  window: [[0, 'Off'], [5, '5 s'], [8, '8 s']],
+  sound: [[true, 'On'], [false, 'Off']],
+};
+
+/** Looks the player can switch between in the menu ([data-looks]); each one is its own page, settings are shared. */
+export const LOOKS = [['posterwar', 'Posters'], ['turntable', 'Turntable'], ['mixtape', 'Mixtape'], ['festival', 'Festival']];
+
+export function createGame(skin) {
+  document.documentElement.dataset.design = skin.id;
+  const root = h(`<main id="table"><div id="scene"></div><div id="play"></div><div id="seats"></div>
+    <button id="menuBtn" type="button" data-act="menu">${skin.menuButtonHTML || 'Menu'}</button>
+    <div id="devbar" hidden><button type="button" data-act="peek">Peek</button><button type="button" data-act="obscure">Too obscure</button><span id="peekbox"></span></div>
+    <section id="win" hidden></section><section id="menu" hidden></section>
+    <p id="turnme">Turn the tablet sideways to play.</p></main>`);
+  document.body.append(root);
+  const $ = s => root.querySelector(s), scene = $('#scene'), play = $('#play'), seatsEl = $('#seats'), menuEl = $('#menu'), winEl = $('#win');
+
+  let saved = {}; try { saved = JSON.parse(localStorage.getItem('tb_designs') || '{}'); } catch { /* private mode */ }
+  const set = { ...DEF, ...saved }; sfx.on = set.sound;
+  let cats = [], songs = [], mine = [], loading = true, loadErr = '', tidalUser = null;
+
+  const g = {
+    skin, root, scene, play, set, sfx, phase: 'menu', turn: 0, teams: [], deck: [], bin: [], tokens: [], active: null, steal: null, arming: null, L: null,
+    get target() { return set.target; }, progress: 0, seats: [], run: 0,
+  };
+  let hover = null, dragging = null, stopT = null, winT = null, winLeft = 0;
+
+  // ---------- events ----------
+  const emit = (name, d = {}) => { try { skin.on?.[name]?.(d, g); } catch (e) { console.error('skin.on.' + name, e); } };
+
+  // ---------- layout ----------
+  function measure() {
+    const W = innerWidth, H = innerHeight, L = skin.layout(W, H);
+    g.L = { W, H, gap: L.cw * .12, spine: L.cw * .34, ...L };
+    const st = root.style; for (const k of ['cw', 'ch', 'tw']) st.setProperty('--' + k, g.L[k] + 'px');
+    root.classList.toggle('portrait', W < H);
+  }
+  function place(el, x, y, r) {
+    el._x = x; el._y = y; el.style.translate = `${(x - el.offsetWidth / 2).toFixed(1)}px ${(y - el.offsetHeight / 2).toFixed(1)}px`;
+    if (r != null) el.style.rotate = r + 'deg';
+  }
+  // Everything in a timeline, in the team's own reading order: static cards, the pending card, a steal marker.
+  function items(t) {
+    const cs = g.teams[t].cards, a = g.active, out = []; let ck = null, tj = null;
+    if (hover?.t === t && hover.kind === 'card') ck = hover.k; else if (a?.team === t && a.k != null) ck = a.k;
+    if (hover?.t === t && hover.kind === 'tok') tj = hover.k; else if (g.steal?.t === t) tj = g.steal.j;
+    for (let i = 0; i <= cs.length; i++) { if (i === ck) out.push({ kind: 'card' }); if (i === tj) out.push({ kind: 'mark' }); if (i < cs.length) out.push({ kind: 's', s: cs[i], i }); }
+    return out;
+  }
+  // Own-view offsets along the row. When the row is full, resting cards shrink to a visible strip (never below L.spine);
+  // the last card, the pending card and the marker always keep their full width.
+  function offsets(t, it) {
+    const L = g.L, row = L.rows[t], avail = row.x1 - row.x0, full = o => o.kind === 'mark' ? L.tw * 1.6 : L.cw;
+    const flex = it.map((o, i) => o.kind === 's' && i < it.length - 1), n = flex.filter(Boolean).length;
+    const fixed = it.reduce((a, o, i) => a + (flex[i] ? 0 : full(o) + (i < it.length - 1 ? L.gap : 0)), 0);
+    const step = n ? clamp((avail - fixed) / n, L.spine, L.cw + L.gap) : 0, tot = fixed + n * step;
+    let x = -tot / 2; const tight = step < L.cw * .98 && n > 0;
+    return it.map((o, i) => { const w = flex[i] ? step : full(o) + (i < it.length - 1 ? L.gap : 0), c = x + full(o) / 2; x += w; return { off: c, vis: flex[i] ? Math.min(step, L.cw) : full(o), tight: tight && flex[i] }; });
+  }
+  // own-view offset -> screen position. A skin can bend the row with L.path(t, off) -> {x, y, r}.
+  const toXY = (t, off) => {
+    const row = g.L.rows[t]; if (g.L.path) return g.L.path(t, off);
+    const cx = (row.x0 + row.x1) / 2; return t ? { x: cx - off, y: row.y, r: 180 } : { x: cx + off, y: row.y, r: 0 };
+  };
+  const ownOff = (t, px) => { const row = g.L.rows[t], cx = (row.x0 + row.x1) / 2; return t ? cx - px : px - cx; };
+  function insertIndex(t, px) {
+    const it = g.teams[t].cards.map(s => ({ kind: 's', s })), os = offsets(t, it), o = ownOff(t, px);
+    return os.filter((q, i) => q.off - g.L.cw / 2 + (it.length - 1 === i ? g.L.cw : q.vis) / 2 < o).length;
+  }
+  function layoutTeam(t) {
+    const it = items(t), os = offsets(t, it), a = g.active;
+    it.forEach((o, i) => {
+      const p = toXY(t, os[i].off);
+      if (o.kind === 's') { const e = o.s.el; e.style.zIndex = 10 + i; e.style.setProperty('--vis', os[i].vis + 'px'); e.classList.toggle('tight', os[i].tight); place(e, p.x, p.y, p.r); }
+      else if (o.kind === 'card' && a?.team === t && a.k != null && !a.drag) { a.el.style.zIndex = 40; place(a.el, p.x, p.y, p.r); }
+      else if (o.kind === 'mark') { g.mark = { t, ...p }; mark.hidden = false; place(mark, p.x, p.y, p.r); g.steal?.toks.forEach((k, n, all) => { k.el.style.zIndex = 61 + n; const d = (n - (all.length - 1) / 2) * g.L.tw * .42; place(k.el, p.x, p.y + (t ? -d : d), t ? 0 : 180); }); }
+    });
+  }
+  function layoutTokens() {
+    const L = g.L, by = [[], []], bank = [];
+    for (const k of g.tokens) { if (k.drag || g.steal?.toks.includes(k)) continue; (k.owner == null ? bank : by[k.owner]).push(k); }
+    bank.forEach((k, i) => { const p = L.bankPos ? L.bankPos(i, bank.length) : { x: L.bank.x + Math.cos(k.ang) * k.rad * L.bank.r * .62, y: L.bank.y + Math.sin(k.ang) * k.rad * L.bank.r * .62 }; k.el.style.zIndex = 30 + i; place(k.el, p.x, p.y, p.r ?? 0); });
+    by.forEach((ks, t) => ks.forEach((k, i) => {
+      const T = L.trays[t], d = Math.min(L.tw * 1.12, (T.w || L.tw * 6) / Math.max(1, ks.length)), p = L.trayPos ? L.trayPos(t, i, ks.length) : { x: T.x + (t ? -1 : 1) * (T.align === 'end' ? -i : i) * d, y: T.y };
+      k.el.style.zIndex = 30 + i; place(k.el, p.x, p.y, t ? 180 : 0);
+    }));
+  }
+  const mark = h('<div id="mark" class="abs" hidden></div>'), gaps = h('<div id="gaps"></div>');
+  function layout() {
+    if (!g.teams.length) return; const L = g.L;
+    if (!(hover?.kind === 'tok') && !g.steal) mark.hidden = true;
+    layoutTeam(0); layoutTeam(1); layoutTokens();
+    zones.forEach((z, t) => { z.style.width = (L.rows[t].x1 - L.rows[t].x0) + 'px'; z.style.height = (L.rows[t].h || L.ch + 18) + 'px'; place(z, (L.rows[t].x0 + L.rows[t].x1) / 2, L.rows[t].y, t ? 180 : 0); });
+    deckEl.style.width = L.cw + 'px'; deckEl.style.height = L.ch + 'px'; place(deckEl, L.deck.x, L.deck.y, L.deck.r || 0);
+    binEl.style.width = (L.bin.w || L.cw * 1.4) + 'px'; binEl.style.height = (L.bin.h || L.ch * 1.2) + 'px'; place(binEl, L.bin.x, L.bin.y);
+    bankEl.style.width = bankEl.style.height = L.bank.r * 2 + 'px'; place(bankEl, L.bank.x, L.bank.y);
+    g.bin.forEach((s, i) => { s.el.style.zIndex = 3 + i; s.el.classList.remove('tight'); s.el.hidden = i < g.bin.length - 4; place(s.el, L.bin.x + s.bx * L.cw, L.bin.y + s.by * L.cw, s.br); });
+    const a = g.active; if (a && a.k == null && !a.drag) { const p = a.team == null ? L.deck : L.loose?.[a.team] || { x: L.W / 2, y: L.H / 2 + (a.team ? -1 : 1) * L.ch * .8 }; place(a.el, a.x ?? p.x, a.y ?? p.y, a.team ? 180 : 0); }
+    layoutGaps(); skin.afterLayout?.(g);
+  }
+  // Tap targets in the rival's row while a steal is being aimed
+  function layoutGaps() {
+    gaps.innerHTML = ''; if (g.arming == null || !g.active) return;
+    const t = g.active.team, cs = g.teams[t].cards, it = items(t).filter(o => o.kind !== 'mark'), os = offsets(t, it), L = g.L;
+    const edge = i => i < 0 ? os[0].off - L.cw / 2 - L.gap : i >= it.length - 1 ? os[it.length - 1].off + L.cw / 2 + L.gap : os[i + 1].off - L.cw / 2 - L.gap / 2;
+    for (let j = 0; j <= cs.length; j++) {
+      if (j === g.active.k) continue;
+      const at = it.findIndex(o => o.kind === 's' && o.i === j), p = toXY(t, j === cs.length ? edge(it.length - 1) : edge(at - 1));
+      const b = h(`<button type="button" class="gap abs" aria-label="Steal here">${skin.gapHTML || ''}</button>`); gaps.append(b); place(b, p.x, p.y, t ? 180 : 0);
+      b.addEventListener('click', () => commitSteal(g.arming, j));
+    }
+  }
+
+  // ---------- elements ----------
+  const zones = [0, 1].map(t => h(`<div class="zone abs" data-team="${t}">${skin.zoneHTML?.(t) || ''}</div>`));
+  const deckEl = h(`<div id="deck" class="abs" role="button" aria-label="Deck: drag a card to your side">${skin.deckHTML?.() || `<div class="bk">${skin.backHTML()}</div>`}<b data-f="deck"></b></div>`);
+  const binEl = h(`<div id="bin" class="abs">${skin.binHTML?.() || 'Bin'}</div>`), bankEl = h(`<div id="bank" class="abs">${skin.bankHTML?.() || 'Bank'}</div>`);
+  play.append(...zones, binEl, bankEl, deckEl, mark, gaps); mark.innerHTML = skin.markHTML || '';
+  function mkCard(s, up) {
+    const el = h(`<div class="card abs${up ? ' flip' : ''}"><div class="in"><div class="bk">${skin.backHTML()}</div><div class="fc"></div></div></div>`);
+    s.el = el; if (up) face(s); play.append(el); return el;
+  }
+  function face(s) { s.el.querySelector('.fc').innerHTML = skin.faceHTML(s); s.el.style.setProperty('--dec', Math.floor(s.y / 10) * 10); s.el.dataset.dec = Math.floor(s.y / 10) * 10; skin.styleFace?.(s.el, s); }
+
+  // ---------- seats: one control area per team, the top one rotated ----------
+  g.seats = [0, 1].map(t => { const e = h(`<section class="seat" data-team="${t}">${skin.seatHTML(t)}</section>`); seatsEl.append(e); return e; });
+  const fill = (r, f, v) => r.querySelectorAll(`[data-f="${f}"]`).forEach(e => { if (e.textContent !== String(v)) e.textContent = v; });
+  const owned = t => g.tokens.filter(k => k.owner === t && !g.steal?.toks.includes(k)).length;
+  const canSteal = e => { const a = g.active; return !!a && (a.st === 'placed' || a.st === 'window') && a.team === 1 - e && !g.steal && owned(e) >= set.price && g.teams[a.team].cards.length > 0; };
+  function seatState(t) {
+    const a = g.active, o = g.teams[1 - t]?.name;
+    if (g.phase === 'over') return ['over', '', ''];
+    if (!a) return g.turn === t ? ['turn', g.deck.length ? 'Your turn' : 'The deck is empty', 'Drag a card from the deck to your side'] : ['idle', `${o} is up`, 'Get ready to steal'];
+    if (a.st === 'revealed') return a.result ? (a.result.kind === 'correct' ? (a.team === t ? ['good', 'Correct!', 'The card is yours'] : ['idle', `${o} got it`, a.result.paid ? 'Steal failed' : '']) : a.result.kind === 'stolen' ? (a.team === t ? ['bad', 'Stolen!', `${o} had the right spot`] : ['good', 'Stolen!', 'The card is yours']) : (a.team === t ? ['bad', 'Wrong spot', 'The card goes to the bin'] : ['idle', `${o} missed`, a.result.paid ? 'Your steal missed too' : ''])) : ['reveal', 'And the year is…', ''];
+    if (a.team == null) return g.turn === t ? ['turn', 'Drag it to your side', ''] : ['idle', `${o} is up`, ''];
+    if (a.team === t) {
+      if (a.k == null) return ['listen', 'Listen…', 'Slide the card into your timeline'];
+      if (g.steal) return ['placed', `${o} is stealing!`, 'Flip the card'];
+      if (a.st === 'window') return ['window', `${o} can steal`, 'The card flips when time is up'];
+      return ['placed', 'Happy with the spot?', 'Move the card or flip it'];
+    }
+    if (g.arming === t) return ['arming', 'Where does it really go?', 'Tap a gap in their timeline'];
+    if (g.steal) return ['stealing', 'Steal is on', 'Waiting for the flip'];
+    if (a.st === 'window') return ['rival', 'Wrong spot? Steal it!', `Costs ${set.price} token${set.price > 1 ? 's' : ''}`];
+    if (a.k != null) return canSteal(t) ? ['rival', `${o} placed the card`, `Steal it for ${set.price} token${set.price > 1 ? 's' : ''}`] : ['idle', `${o} placed the card`, owned(t) < set.price ? 'Not enough tokens to steal' : ''];
+    return ['idle', `${o} is listening`, ''];
+  }
+  function refresh() {
+    if (!g.teams.length) return; const a = g.active;
+    g.seats.forEach((s, t) => {
+      const [st, big, sub] = seatState(t), T = g.teams[t]; s.dataset.state = st;
+      fill(s, 'name', T.name); fill(s, 'score', T.cards.length); fill(s, 'target', set.target); fill(s, 'tokens', owned(t)); fill(s, 'hint', big); fill(s, 'sub', sub); fill(s, 'deck', g.deck.length);
+      const me = a?.team === t, en = {
+        play: me && a.au !== 'done' && a.st !== 'revealed', flip: me && a.st === 'placed', skip: me && (a.st === 'loose' || a.st === 'placed') && !g.steal,
+        steal: canSteal(t) || g.arming === t || (g.steal?.by === t && a?.st !== 'revealed'), pass: a?.st === 'window' && a.team === 1 - t && g.arming !== t, draw: !a && g.turn === t && g.phase === 'play',
+      };
+      for (const k in en) s.querySelectorAll(`[data-act="${k}"]`).forEach(b => { b.disabled = !en[k]; });
+      fill(s, 'playLabel', !a || a.au === 'idle' ? 'Play' : a.au === 'playing' ? 'Pause' : a.au === 'paused' ? 'Play' : 'Played');
+      fill(s, 'stealLabel', g.arming === t || g.steal?.by === t ? 'Cancel steal' : 'Steal');
+      s.dataset.audio = me ? a.au : 'none';
+    });
+    root.dataset.turn = g.active?.team ?? g.turn; root.dataset.phase = g.phase;
+    deckEl.classList.toggle('locked', !!a || !g.deck.length); fill(deckEl, 'deck', g.deck.length); deckEl.style.setProperty('--left', g.deck.length);
+    fill(binEl, 'bin', g.bin.length); $('#devbar').hidden = !set.dev || g.phase !== 'play';
+    $('#peekbox').textContent = peek ? (a ? `${a.s.a} – ${a.s.t} (${a.s.y})` : 'No card in play') : '';
+    emit('refresh');
+  }
+  const update = () => { layout(); refresh(); };
+
+  // ---------- dragging (one gesture per pointer) ----------
+  function drag(el, e, o) {
+    e.preventDefault(); e.stopPropagation(); unlock();
+    const sx = e.clientX, sy = e.clientY, ox = sx - el._x, oy = sy - el._y, id = e.pointerId; let moved = false;
+    const mv = ev => { if (ev.pointerId !== id) return; if (!moved) { if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 8) return; moved = true; el.classList.add('drag'); o.start?.(); } o.move(ev.clientX - ox, ev.clientY - oy, ev.clientX, ev.clientY); };
+    const up = ev => { if (ev.pointerId !== id) return; removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); el.classList.remove('drag'); unlock(); moved && ev.type !== 'pointercancel' ? o.drop(ev.clientX - ox, ev.clientY - oy, ev.clientX, ev.clientY) : moved ? o.cancel?.() : o.tap?.(); };
+    addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
+  }
+  const L_ = () => g.L, near = (t, py) => Math.abs(py - L_().rows[t].y) < (L_().rows[t].grab || L_().ch * .85);
+  const inBin = (x, y) => Math.abs(x - L_().bin.x) < (L_().bin.w || L_().cw * 1.4) / 2 + 12 && Math.abs(y - L_().bin.y) < (L_().bin.h || L_().ch * 1.2) / 2 + 12;
+  const inBank = (x, y) => Math.hypot(x - L_().bank.x, y - L_().bank.y) < L_().bank.r + 14;
+  const same = (a, b) => (!a && !b) || (a && b && a.t === b.t && a.k === b.k && a.kind === b.kind);
+  function setHover(n) { if (same(n, hover)) return; hover = n; zones.forEach((z, t) => z.classList.toggle('hot', hover?.t === t)); if (hover) emit('hover', hover); mark.hidden = !(hover?.kind === 'tok') && !g.steal; layoutTeam(0); layoutTeam(1); }
+
+  // ---------- cards ----------
+  deckEl.addEventListener('pointerdown', e => { if (g.phase !== 'play' || g.active) return; unlock(); const a = draw(); if (a) grab(e); });
+  function draw() {
+    if (!g.deck.length) { const [a, b] = g.teams.map(t => t.cards.length); win(a === b ? -1 : a > b ? 0 : 1, 'The deck ran out.'); return null; }
+    const s = g.deck.pop(), el = mkCard(s, false); el.classList.add('live'); el.style.setProperty('--d', set.clip + 's');
+    el.style.transition = 'none'; place(el, g.L.deck.x, g.L.deck.y, 0); void el.offsetWidth; el.style.transition = '';
+    const a = g.active = { s, el, team: null, k: null, st: 'loose', au: 'idle', left: 0, t0: 0 };
+    el.addEventListener('pointerdown', grab); g.progress = 0; emit('draw', { card: el }); refresh(); return a;
+  }
+  function take(a, t) { if (a.team === t) return; a.team = t; g.turn = t; emit('take', { team: t, card: a.el }); }
+  function grab(e) {
+    const a = g.active; if (!a || a.st === 'revealed' || g.phase !== 'play') return;
+    const el = a.el, locked = !!g.steal || a.st === 'window';
+    drag(el, e, {
+      tap() { if (a.team == null) { take(a, g.turn); update(); startClip(); } else toggleClip(); },
+      start() { if (locked) return; a.drag = true; a.k = null; a.st = 'loose'; if (g.arming != null) g.arming = null; el.style.zIndex = 100; layoutGaps(); emit('grab', { card: el }); refresh(); },
+      move(x, y, px, py) {
+        if (locked) return; const t = py < g.L.H / 2 ? 1 : 0; place(el, x, y, t ? 180 : 0);
+        setHover(near(t, py) ? { t, k: insertIndex(t, px), kind: 'card' } : null); binEl.classList.toggle('hot', inBin(px, py));
+      },
+      cancel() { this.drop(el._x, el._y, el._x, el._y); },
+      drop(x, y, px, py) {
+        if (locked) return; a.drag = false; binEl.classList.remove('hot'); const t = py < g.L.H / 2 ? 1 : 0, hv = hover; setHover(null);
+        if (hv) { take(a, hv.t); a.k = hv.k; a.st = 'placed'; a.x = a.y = null; emit('place', { team: hv.t, k: hv.k, card: el }); }
+        else if (inBin(px, py) && a.team != null) return discard();
+        else { if (Math.abs(py - g.L.H / 2) > g.L.ch * .45) take(a, t); a.x = clamp(x, g.L.cw / 2, g.L.W - g.L.cw / 2); a.y = clamp(y, g.L.ch / 2, g.L.H - g.L.ch / 2); if (a.team == null) { a.x = a.y = null; } }
+        update(); if (a.team != null && a.au === 'idle') startClip();
+      },
+    });
+  }
+  function binIt(s) { s.bx = jit(.16); s.by = jit(.16); s.br = jit(24); s.el.classList.remove('live', 'good', 'bad'); if (!s.el.classList.contains('flip')) { face(s); s.el.classList.add('flip'); } g.bin.push(s); }
+  function discard() { const a = g.active; if (!a) return; endClip(); g.active = null; g.arming = null; binIt(a.s); emit('skip', { card: a.el, song: a.s }); update(); }
+
+  // ---------- clip ----------
+  function startClip() {
+    const a = g.active; if (!a || a.au !== 'idle') return; a.left = set.clip * 1000; a.au = 'playing'; a.loading = true; a.el.classList.add('play', 'paused');
+    clipStart(a.s, set.clip, set.start, {
+      playing() { if (g.active !== a || a.au === 'done') return; a.loading = false; a.t0 = Date.now(); a.el.classList.remove('paused'); clearTimeout(stopT); stopT = setTimeout(finish, a.left); emit('play', { team: a.team, card: a.el }); refresh(); },
+      ended() { if (g.active === a) finish(); }, failed() { console.warn('TIDAL playback failed, playing a stand-in tune'); },
+    });
+    refresh();
+  }
+  function toggleClip() {
+    const a = g.active; if (!a || a.team == null) return; if (a.au === 'idle') return startClip(); if (a.loading) return;
+    if (a.au === 'playing') { clearTimeout(stopT); a.left -= Date.now() - a.t0; a.au = 'paused'; a.el.classList.add('paused'); clipPause(); emit('pause', { team: a.team }); }
+    else if (a.au === 'paused') { a.au = 'playing'; a.t0 = Date.now(); a.el.classList.remove('paused'); clipResume(); stopT = setTimeout(finish, Math.max(0, a.left)); emit('play', { team: a.team, card: a.el, resumed: true }); }
+    refresh();
+  }
+  function finish() { const was = g.active?.au; endClip(); if (was === 'playing') emit('clipEnd', { team: g.active?.team }); refresh(); }
+  function endClip() { clearTimeout(stopT); clipStop(); const a = g.active; if (a) { a.el.classList.remove('play', 'paused'); if (a.au !== 'idle') { a.au = 'done'; a.el.classList.add('done'); } } }
+
+  // ---------- flip, steal window, steal ----------
+  function askFlip() {
+    const a = g.active; if (!a || a.st !== 'placed') return;
+    if (set.window && !g.steal && canSteal(1 - a.team)) { a.st = 'window'; winLeft = set.window * 1000; tickWindow(); emit('window', { team: a.team, rival: 1 - a.team, seconds: set.window }); refresh(); return; }
+    reveal();
+  }
+  function tickWindow() {
+    clearInterval(winT); let last = performance.now(); g.windowLeft = winLeft / 1000; g.seats.forEach(s => fill(s, 'count', Math.ceil(winLeft / 1000)));
+    winT = setInterval(() => { const n = performance.now(); if (g.phase === 'play' && g.arming == null && menuEl.hidden) winLeft -= n - last; last = n; g.windowLeft = Math.max(0, winLeft / 1000); root.style.setProperty('--window', clamp(winLeft / (set.window * 1000), 0, 1)); g.seats.forEach(s => fill(s, 'count', Math.ceil(g.windowLeft))); if (winLeft <= 0) { clearInterval(winT); reveal(); } }, 60);
+  }
+  function armSteal(e) {
+    if (g.steal?.by === e) { g.steal = null; emit('unsteal', { by: e }); return update(); }
+    if (g.arming === e) { g.arming = null; return update(); }
+    if (!canSteal(e)) return; g.arming = e; emit('arm', { by: e }); update();
+  }
+  function commitSteal(e, j, first) {
+    const a = g.active; if (!a || !canSteal(e) || j === a.k) return;
+    const mineT = g.tokens.filter(k => k.owner === e), toks = [...(first ? [first] : []), ...mineT.filter(k => k !== first)].slice(0, set.price);
+    g.steal = { t: a.team, by: e, j, toks }; g.arming = null; emit('steal', { by: e, team: a.team, j }); update();
+    if (a.st === 'window') { clearInterval(winT); setTimeout(() => { if (g.active === a && a.st === 'window') { if (g.steal) reveal(); else { a.st = 'placed'; refresh(); } } }, 1100); }
+  }
+  async function reveal() {
+    const a = g.active; if (!a || a.st === 'revealed' || a.k == null) return; const run = g.run, t = a.team, e = 1 - t, cs = g.teams[t].cards, s = a.s, st = g.steal;
+    clearInterval(winT); g.arming = null; a.st = 'revealed'; endClip(); face(s);
+    const ok = fits(cs, a.k, s.y), okE = !!st && !ok && fits(cs, st.j, s.y), result = { kind: ok ? 'correct' : okE ? 'stolen' : 'wrong', paid: !!st, team: t, by: e };
+    update(); emit('reveal', { card: a.el, song: s, team: t });
+    // The skin flips the card and shows the year; it must not show who was right. Its promise ends the suspense.
+    try { await (skin.reveal ? skin.reveal({ card: a.el, song: s, team: t, g, wait }) : (a.el.classList.add('flip'), wait(1000))); } catch (err) { console.error(err); a.el.classList.add('flip'); }
+    a.el.classList.add('flip'); if (run !== g.run) return;
+    a.result = result; a.el.classList.add(result.kind === 'wrong' ? 'bad' : 'good'); refresh(); emit('verdict', { ...result, card: a.el, song: s });
+    await wait(skin.verdictMs ?? 1400); if (run !== g.run) return;
+    const w = result.kind === 'correct' ? t : result.kind === 'stolen' ? e : null;
+    if (w === t) cs.splice(a.k, 0, s); else if (w === e) { const ec = g.teams[e].cards; let i = ec.findIndex(x => x.y > s.y); if (i < 0) i = ec.length; ec.splice(i, 0, s); }
+    a.el.classList.remove('live'); g.active = null; if (st) { st.toks.forEach(k => { k.owner = null; own(k); }); g.steal = null; } if (w == null) binIt(s); g.turn = e;
+    setTimeout(() => s.el.classList.remove('good', 'bad'), 900); emit('settled', { winner: w, card: s.el, song: s }); emit('turn', { team: g.turn }); update();
+    if (w != null && g.teams[w].cards.length >= set.target) setTimeout(() => { if (run === g.run) win(w); }, 900);
+  }
+
+  // ---------- tokens ----------
+  function own(k) { k.el.dataset.owner = k.owner ?? ''; }
+  function mkTok(owner) {
+    const el = h(`<div class="tok abs">${skin.tokenHTML?.() || ''}</div>`); play.append(el); const k = { el, owner, ang: Math.random() * 6.3, rad: Math.sqrt(Math.random()) }; own(k); g.tokens.push(k);
+    el.addEventListener('pointerdown', e => {
+      if (g.phase !== 'play' || g.steal?.toks.includes(k)) return;
+      drag(el, e, {
+        start() { k.drag = true; el.style.zIndex = 110; emit('tokenGrab', { token: el }); },
+        move(x, y, px, py) {
+          place(el, x, y); const t = py < g.L.H / 2 ? 1 : 0; let hv = null;
+          if (k.owner != null && k.owner !== t && near(t, py) && canSteal(k.owner) && g.active.team === t) { const j = insertIndex(t, px); if (j !== g.active.k) hv = { t, k: j, kind: 'tok' }; }
+          setHover(hv); bankEl.classList.toggle('hot', inBank(px, py));
+        },
+        cancel() { k.drag = false; setHover(null); update(); },
+        drop(x, y, px, py) {
+          k.drag = false; bankEl.classList.remove('hot'); const hv = hover; setHover(null); const t = py < g.L.H / 2 ? 1 : 0, rival = g.active && g.active.team === t && near(t, py) && k.owner === 1 - t;
+          if (hv) return commitSteal(k.owner, hv.k, k);
+          const before = k.owner; if (inBank(px, py)) k.owner = null; else if (!rival && (k.owner == null || Math.abs(py - g.L.H / 2) > g.L.H * .12)) k.owner = t;
+          if (k.owner !== before) { own(k); emit('token', { owner: k.owner, token: el }); } update();
+        },
+        tap() { if (g.arming == null && k.owner != null && canSteal(k.owner)) armSteal(k.owner); },
+      });
+    });
+    return k;
+  }
+
+  // ---------- game flow ----------
+  function win(t, note = '') {
+    endClip(); g.active = null; g.phase = 'over'; refresh();
+    const info = { winner: t, note, teams: g.teams.map(x => ({ name: x.name, cards: x.cards.length, songs: x.cards })), target: set.target };
+    winEl.innerHTML = skin.winHTML(info); winEl.hidden = false; emit('win', { ...info, root: winEl });
+  }
+  function reset() { g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; }
+  /** opts (tests, demos): deal: [cards, cards], tokens: [n, n], songs */
+  function start(opts = {}) {
+    const pool = opts.songs || (mine.length >= 6 ? mine.map((s, i) => ({ ...s, seed: i + 1 })) : pick(songs, set)); if (pool.length < 6) return;
+    reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || 'Team ' + (i + 1), cards: [] }));
+    measure(); root.classList.add('still'); g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
+    const deal = opts.deal || [1, 1]; g.teams.forEach((T, t) => { for (let i = 0; i < deal[t]; i++) { const s = g.deck.pop(); if (!s) break; T.cards.push(s); mkCard(s, true); place(s.el, g.L.deck.x, g.L.deck.y, 0); } T.cards.sort((a, b) => a.y - b.y); });
+    const tk = opts.tokens || [set.tokens, set.tokens]; for (let i = 0; i < 12; i++) { const k = mkTok(i < tk[0] ? 0 : i < tk[0] + tk[1] ? 1 : null); place(k.el, g.L.bank.x, g.L.bank.y); }
+    menuEl.hidden = true; winEl.hidden = true; place(deckEl, g.L.deck.x, g.L.deck.y); refresh(); void root.offsetWidth; root.classList.remove('still');
+    emit('start'); emit('turn', { team: g.turn }); requestAnimationFrame(() => requestAnimationFrame(update));
+  }
+
+  // ---------- menu model ----------
+  const m = {
+    set, get cats() { return cats; }, get inGame() { return g.phase === 'play'; }, get cat() { return cats.find(c => c.id === set.cat); },
+    get span() { const ys = songs.map(s => s.y); return ys.length ? [Math.min(...ys), Math.max(...ys)] : [1960, 2026]; },
+    /** songs per year at this difficulty, for a histogram: [[year, count], ...] over the whole span */
+    get histogram() { const n = {}; for (const s of pick(songs, { ...set, y0: 0, y1: 9999 })) n[s.y] = (n[s.y] || 0) + 1; const [a, b] = m.span; return Array.from({ length: b - a + 1 }, (_, i) => [a + i, n[a + i] || 0]); },
+    get count() { return mine.length >= 6 ? mine.length : pick(songs, set).length; }, get loading() { return loading; }, get ready() { return !loading && m.count >= 6; },
+    get status() { return loading ? 'Loading songs…' : loadErr || (mine.length >= 6 ? `${mine.length} of your own songs` : `${m.count} songs`); },
+    get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : __DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'; },
+    async change(key, val) { set[key] = val; if (key === 'sound') sfx.on = val; try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ } if (key === 'cat') await loadCat(); syncMenu(); emit('setting', { key, val }); },
+  };
+  g.menu = m;
+  async function loadCat() {
+    loading = true; loadErr = ''; syncMenu(); const cat = set.cat;
+    try { const l = await loadSongs(cat); if (cat !== set.cat) return; songs = l; const [a, b] = m.span; if (set.yCat !== cat || set.y0 < a || set.y1 > b || !set.y0) { set.y0 = a; set.y1 = b; set.yCat = cat; } } catch (e) { songs = []; loadErr = 'Songs could not be loaded'; console.warn(e); }
+    loading = false; syncMenu();
+  }
+  // Generic bindings so every skin's menu works the same: see CONTRACT.md
+  function buildMenu() {
+    menuEl.innerHTML = skin.menuHTML(m);
+    menuEl.querySelectorAll('[data-opts]').forEach(e => { const k = e.dataset.opts; e.setAttribute('role', 'group'); e.innerHTML = OPTS[k].map(([v, l], i) => `<button type="button" data-set="${k}" data-i="${i}">${skin.optHTML?.(k, v, l) ?? esc(l)}</button>`).join(''); });
+    menuEl.querySelectorAll('[data-input]').forEach(e => { e.value = set[e.dataset.input]; e.addEventListener('input', () => { set[e.dataset.input] = e.value; m.change(e.dataset.input, e.value); }); });
+    menuEl.querySelectorAll('[data-looks]').forEach(e => { e.setAttribute('role', 'group'); e.innerHTML = LOOKS.map(([id, l]) => `<button type="button" data-look="${id}" aria-pressed="${id === skin.id}">${l}</button>`).join(''); });
+    skin.menuMount?.(menuEl, m, g);
+  }
+  function syncMenu() {
+    if (!menuEl.firstChild) return;
+    menuEl.querySelectorAll('[data-cats]').forEach(e => {
+      const sig = cats.length + ''; if (e.dataset.sig !== sig) { e.dataset.sig = sig; e.innerHTML = cats.map(c => `<button type="button" data-cat="${esc(c.id)}"${c.parent ? ` data-parent="${esc(c.parent)}"` : ''}>${skin.catHTML?.(c) ?? `${esc(c.label)}`}</button>`).join(''); }
+      e.querySelectorAll('[data-cat]').forEach(b => { b.setAttribute('aria-pressed', b.dataset.cat === set.cat); const open = !b.dataset.parent || b.dataset.parent === set.cat || m.cat?.parent === b.dataset.parent; b.hidden = !open && !e.hasAttribute('data-all'); });
+    });
+    menuEl.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', OPTS[b.dataset.set][+b.dataset.i][0] === set[b.dataset.set]));
+    menuEl.querySelectorAll('[data-years]').forEach(e => {
+      const [a, b] = m.span; if (!e.firstChild) { e.innerHTML = '<div class="yr-hist"></div><div class="yr-band"></div><input type="range" aria-label="From year"><input type="range" aria-label="To year">'; const [p, q] = e.querySelectorAll('input'); const ch = () => { let x = +p.value, y = +q.value; if (x > y) [x, y] = [y, x]; set.y0 = x; m.change('y1', y); }; p.addEventListener('input', ch); q.addEventListener('input', ch); }
+      const [p, q] = e.querySelectorAll('input'); for (const i of [p, q]) { i.min = a; i.max = b; } if (document.activeElement !== p && document.activeElement !== q) { p.value = set.y0; q.value = set.y1; }
+      const hs = m.histogram, mx = Math.max(1, ...hs.map(x => x[1])); e.querySelector('.yr-hist').innerHTML = hs.map(([y, n]) => `<i class="${y >= set.y0 && y <= set.y1 ? 'on' : ''}" style="height:${(n / mx * 100).toFixed(0)}%"></i>`).join('');
+      e.style.setProperty('--a', (set.y0 - a) / Math.max(1, b - a)); e.style.setProperty('--b', (set.y1 - a) / Math.max(1, b - a));
+    });
+    for (const [f, v] of [['y0', set.y0 || '…'], ['y1', set.y1 || '…'], ['status', m.status], ['count', m.count], ['account', m.account], ['catLabel', m.cat?.label || '…'], ['go', m.inGame ? 'New game' : 'Deal'], ['files', mine.length ? `${mine.length} songs loaded${mine.length < 6 ? ' (6 needed)' : ''}` : '']]) fill(menuEl, f, v);
+    menuEl.querySelectorAll('[data-act="deal"]').forEach(b => { b.disabled = !m.ready; }); menuEl.querySelectorAll('[data-act="resume"],[data-ingame]').forEach(b => { b.hidden = !m.inGame; });
+    menuEl.dataset.ingame = m.inGame; skin.menuSync?.(menuEl, m, g);
+  }
+  function openMenu() { const a = g.active; if (a?.au === 'playing' && !a.loading) toggleClip(); winEl.hidden = true; menuEl.hidden = false; syncMenu(); emit('menu'); }
+
+  // ---------- clicks ----------
+  let peek = false;
+  root.addEventListener('click', e => {
+    const b = e.target.closest('[data-act],[data-set],[data-cat],[data-look]'); if (!b || b.disabled) return; unlock();
+    if (b.dataset.look) { if (b.dataset.look !== skin.id) location.href = `./${b.dataset.look}.html`; return; }
+    if (b.dataset.cat) { emit('press', { el: b }); return m.change('cat', b.dataset.cat); }
+    if (b.dataset.set) { emit('press', { el: b }); return m.change(b.dataset.set, OPTS[b.dataset.set][+b.dataset.i][0]); }
+    const t = +(b.closest('.seat')?.dataset.team ?? 0), act = b.dataset.act; emit('press', { el: b, act, team: t });
+    ({
+      play: toggleClip, flip: askFlip, skip: discard, steal: () => armSteal(t), pass: () => { winLeft = 0; }, draw: () => { const a = draw(); if (a) { take(a, t); update(); startClip(); } },
+      menu: openMenu, resume: () => { menuEl.hidden = true; refresh(); }, deal: () => start(), again: () => start(), tomenu: () => { winEl.hidden = true; openMenu(); },
+      fullscreen: () => { const d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen; document.fullscreenElement ? document.exitFullscreen() : f?.call(d)?.catch?.(() => {}); },
+      files: () => { const i = h('<input type="file" accept="audio/*" multiple>'); i.onchange = () => { mine = parseFiles(i.files).ok; syncMenu(); }; i.click(); },
+      more: () => { const d = menuEl.querySelector('[data-more]'); if (d) d.hidden = !d.hidden; }, dev: () => m.change('dev', !set.dev), peek: () => { peek = !peek; refresh(); },
+      obscure: () => { if (!g.active) return; const s = g.active.s, l = JSON.parse(localStorage.getItem('throwback.obscure') || '[]'); if (!l.some(x => x.tid === s.tid)) l.push({ cat: set.cat, a: s.a, t: s.t, y: s.y, tid: s.tid }); localStorage.setItem('throwback.obscure', JSON.stringify(l)); b.textContent = `${l.length} marked`; },
+    })[act]?.();
+  });
+  root.addEventListener('contextmenu', e => e.preventDefault());
+
+  // The rating page shows its Close button only while this menu is open
+  if (parent !== window) { const tell = () => parent.postMessage({ tbMenu: !menuEl.hidden }, '*'); new MutationObserver(tell).observe(menuEl, { attributes: true, attributeFilter: ['hidden'] }); }
+
+  // ---------- frame loop and boot ----------
+  let lastF = performance.now();
+  function frame(now) {
+    const a = g.active, playing = a?.au === 'playing' && !a.loading, sg = signal(playing), dt = Math.min(.1, (now - lastF) / 1000); lastF = now;
+    g.progress = !a || a.au === 'idle' ? 0 : a.au === 'done' ? 1 : clamp(1 - (a.left - (playing ? Date.now() - a.t0 : 0)) / (set.clip * 1000), 0, 1);
+    root.style.setProperty('--progress', g.progress.toFixed(4));
+    try { skin.frame?.({ now: now / 1000, dt, playing, progress: g.progress, level: sg.level, beat: sg.beat, g }); } catch (e) { console.error(e); skin.frame = null; }
+    requestAnimationFrame(frame);
+  }
+  addEventListener('resize', () => { measure(); root.classList.add('still'); update(); skin.onResize?.(g); void root.offsetWidth; root.classList.remove('still'); });
+  async function boot() {
+    measure(); skin.mount?.(scene, g); buildMenu(); menuEl.hidden = false; syncMenu(); requestAnimationFrame(frame);
+    if (!__DEMO__) try { const T = await import('../tidal.js'); await T.initTidal(); if (await T.isLoggedIn()) { tidalUser = await T.loadUser(); if (tidalUser) source.tidal = T; } } catch (e) { console.warn('TIDAL not available', e); }
+    try { cats = await loadCategories(); if (!cats.some(c => c.id === set.cat)) set.cat = 'global'; } catch (e) { console.warn(e); } await loadCat();
+  }
+  g.ready = boot();
+
+  // ---------- test and preview scenes ----------
+  // await __tb.scene('menu' | 'turn' | 'listen' | 'placed' | 'window' | 'arming' | 'steal' | 'crowded' | 'correct' | 'wrong' | 'stolen' | 'win')
+  const drawTo = (t, want) => {
+    const cs = g.teams[t].cards, lo = cs[0].y, hi = cs[cs.length - 1].y, i = g.deck.findIndex(s => s.y > lo && s.y < hi); if (i >= 0) g.deck.push(...g.deck.splice(i, 1));
+    const a = draw(); if (!a) return null; take(a, t); a.good = cs.findIndex(x => x.y > a.s.y); if (a.good < 0) a.good = cs.length; a.k = want === 'bad' ? (a.good === 0 ? cs.length : 0) : a.good; a.st = 'placed'; return a;
+  };
+  g.scene = async name => {
+    await g.ready; set.window = DEF.window; if (name === 'menu') { openMenu(); return; }
+    const crowd = name === 'crowded' ? [14, 11] : name === 'win' ? [9, 7] : [5, 4]; start({ deal: crowd, tokens: [3, 2], turn: 0 }); await wait(700); if (name === 'turn') return;
+    const a = drawTo(0, ['wrong', 'stolen', 'steal'].includes(name) ? 'bad' : 'good'); if (name === 'listen') { a.k = null; a.st = 'loose'; } startClip(); update(); await wait(900); if (name === 'listen' || name === 'placed' || name === 'crowded') return;
+    if (name === 'window') return askFlip(); if (name === 'arming') return armSteal(1);
+    if (name === 'steal' || name === 'stolen') { commitSteal(1, a.good); await wait(900); if (name === 'steal') return; }
+    g.target !== 10 && (set.target = 10); return reveal();
+  };
+  Object.assign(g, { start, win, openMenu, update, reveal, armSteal, commitSteal, place });
+  window.__tb = g;
+  return g;
+}

@@ -1,0 +1,43 @@
+/* Mechanics only: positions, flipping, hit areas. All looks belong to the skin. */
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden;overscroll-behavior:none}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}
+[hidden]{display:none!important}
+#table{position:fixed;inset:0;overflow:hidden;touch-action:none}
+#scene,#play,#seats{position:absolute;inset:0}#scene,#seats{pointer-events:none}
+#play{z-index:2}#seats{z-index:3}
+.seat button,.seat [data-hit]{pointer-events:auto}
+/* a seat covers the team's own half of the screen, in its own reading direction */
+.seat{position:absolute;left:0;right:0;height:50%}.seat[data-team="0"]{bottom:0}.seat[data-team="1"]{top:0;rotate:180deg}
+.abs{position:absolute;left:0;top:0}
+.zone{pointer-events:none;z-index:1}#bin,#bank{z-index:1;pointer-events:none}
+.card{width:var(--cw);height:var(--ch);perspective:900px;z-index:10;pointer-events:none;transition:translate .5s cubic-bezier(.3,1.3,.5,1),rotate .4s cubic-bezier(.3,1.1,.5,1),scale .2s}
+.card.live{pointer-events:auto;cursor:grab;z-index:40;touch-action:none}
+.card.drag{transition:rotate .3s ease,scale .2s;z-index:100}
+.in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.4,1.2,.5,1)}
+.flip .in{transform:rotateY(180deg)}
+.bk,.fc{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden}.fc{transform:rotateY(180deg)}
+#deck{z-index:20;cursor:grab;touch-action:none}#deck.locked{cursor:default}#deck .bk{position:absolute;inset:0}
+.tok{width:var(--tw);height:var(--tw);z-index:30;cursor:grab;touch-action:none;transition:translate .45s cubic-bezier(.3,1.3,.5,1),rotate .3s,scale .15s}
+.tok.drag{transition:scale .15s}
+#mark{z-index:50;pointer-events:none;width:calc(var(--tw)*1.5);height:var(--ch)}
+#gaps{position:absolute;inset:0;pointer-events:none;z-index:60}
+.gap{pointer-events:auto;width:44px;height:calc(var(--ch) + 12px);padding:0;border:0;background:none}
+#menuBtn{position:absolute;z-index:70}
+#devbar{position:absolute;z-index:75;left:50%;top:50%;translate:-50% -50%;display:flex;gap:6px;align-items:center;font-size:13px}
+#devbar button{min-height:36px}#peekbox:not(:empty){background:#000c;color:#fff;border-radius:8px;padding:6px 10px}
+#win{position:absolute;inset:0;z-index:150}#menu{position:absolute;inset:0;z-index:200;overflow:auto;touch-action:pan-y}
+.still,.still *{transition:none!important}
+#turnme{display:none;position:absolute;inset:0;z-index:400;place-items:center;margin:0;padding:24px;text-align:center;font-size:22px;font-weight:700;background:#111;color:#fff}
+.portrait #turnme{display:grid}
+/* year range: two overlapping native sliders over a histogram; skins restyle .yr-* and the thumbs */
+[data-years]{position:relative;height:76px;touch-action:none}
+[data-years] .yr-hist{position:absolute;left:13px;right:13px;top:0;bottom:22px;display:flex;align-items:flex-end;gap:1px}
+[data-years] .yr-hist i{flex:1;min-height:2px;background:currentColor;opacity:.25}[data-years] .yr-hist i.on{opacity:1}
+[data-years] .yr-band{position:absolute;bottom:20px;height:4px;left:calc(13px + (100% - 26px)*var(--a,0));right:calc(13px + (100% - 26px)*(1 - var(--b,1)));background:currentColor}
+[data-years] input{position:absolute;left:0;right:0;bottom:8px;width:100%;height:28px;margin:0;background:none;-webkit-appearance:none;appearance:none;pointer-events:none}
+[data-years] input::-webkit-slider-runnable-track{background:none;height:28px}
+[data-years] input::-webkit-slider-thumb{-webkit-appearance:none;pointer-events:auto;width:28px;height:28px;border-radius:50%;background:currentColor;border:0;cursor:grab}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01s!important;animation-iteration-count:1!important}}
