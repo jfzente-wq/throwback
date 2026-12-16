@@ -84,6 +84,43 @@ export const GENRES = {
   'reggae': G('Reggae', [1965, 2026], ['reggae classics', 'reggae hits', 'best reggae songs', 'roots reggae', 'dancehall classics', 'ska classics'],
     ['reggae', 'roots reggae', 'dancehall', 'ska']),
 
+  // ---- derived subgenres (2026-12-16): filled in the build from songs the parent already has, see deriveGenres in
+  //      scripts/db/run.mjs. A song needs two independent signs. `styles` = Discogs style names.
+  ...Object.fromEntries(Object.entries({
+    'synth-pop': G('Synth-pop & Electropop', [1977, 2026], ['synth pop', 'synthpop classics', '80s synth pop', 'electropop', 'electropop hits'], ['synth-pop', 'synthpop', 'electropop'], { parent: 'pop', styles: ['Synth-pop', 'Electropop'] }),
+    'dance-pop': G('Dance-pop', [1980, 2026], ['dance pop', 'dance pop hits', '90s dance pop', '2000s dance pop', '2010s dance pop'], ['dance-pop', 'dance pop'], { parent: 'pop', styles: ['Dance-pop'] }),
+    'teen-pop': G('Teen pop & Boy bands', [1960, 2026], ['teen pop', 'boy bands', 'girl groups', '90s boy bands', '2000s teen pop', 'bubblegum pop'], ['teen pop', 'bubblegum pop', 'bubblegum', 'boy band', 'girl group'], { parent: 'pop', styles: ['Teen Pop', 'Bubblegum'] }),
+    'soft-pop': G('Soft rock & Ballads', [1960, 2026], ['soft rock', 'soft rock classics', 'power ballads', 'love ballads', 'yacht rock', 'adult contemporary'], ['soft rock', 'yacht rock', 'power ballad', 'pop ballad'], { parent: 'pop', styles: ['Soft Rock', 'Ballad', 'Yacht Rock'] }),
+
+    'gangsta-rap': G('Gangsta & Hardcore rap', [1984, 2026], ['gangsta rap', 'gangsta rap classics', 'hardcore hip hop', '90s gangsta rap', 'g funk'], ['gangsta rap', 'gangsta', 'hardcore rap', 'hardcore hip hop', 'thug rap', 'g-funk'], { parent: 'hip-hop', styles: ['Gangsta', 'Hardcore Hip-Hop', 'G-Funk', 'Thug Rap'] }),
+    'east-coast': G('East Coast', [1984, 2026], ['east coast hip hop', 'new york rap', '90s east coast rap', 'boom bap', 'boom bap classics'], ['east coast hip hop', 'east coast rap', 'east coast', 'boom bap'], { parent: 'hip-hop', styles: ['Boom Bap'] }),
+    'west-coast': G('West Coast', [1986, 2026], ['west coast hip hop', 'west coast rap', 'west coast classics', 'g funk', '90s west coast rap'], ['west coast hip hop', 'west coast rap', 'west coast', 'g-funk', 'g funk'], { parent: 'hip-hop', styles: ['G-Funk'] }),
+    'pop-rap': G('Pop rap', [1986, 2026], ['pop rap', 'pop rap hits', '2000s pop rap', '2010s pop rap', 'party rap'], ['pop rap'], { parent: 'hip-hop', styles: ['Pop Rap'] }),
+    'trap': G('Trap & Southern rap', [1990, 2026], ['trap hits', 'trap classics', 'southern hip hop', 'dirty south', 'crunk classics', 'drill'], ['trap', 'trap music', 'drill', 'southern hip hop', 'southern rap', 'dirty south', 'crunk'], { parent: 'hip-hop', styles: ['Trap', 'Crunk', 'Dirty South', 'Drill', 'Bounce'] }),
+    'alt-hip-hop': G('Alternative & Conscious hip-hop', [1986, 2026], ['conscious hip hop', 'alternative hip hop', 'jazz rap', 'underground hip hop classics'], ['conscious hip hop', 'alternative hip hop', 'jazz rap', 'alternative rap', 'conscious rap'], { parent: 'hip-hop', styles: ['Conscious', 'Jazzy Hip-Hop'] }),
+
+    'new-wave': G('New wave & Post-punk', [1976, 2026], ['new wave', 'new wave classics', '80s new wave', 'post punk classics'], ['new wave', 'post-punk'], { parent: 'rock', styles: ['New Wave', 'Post-Punk'] }),
+    'prog-psych': G('Prog & Psychedelic', [1965, 2026], ['progressive rock', 'prog rock classics', 'psychedelic rock', '60s psychedelic', 'art rock'], ['progressive rock', 'art rock', 'symphonic rock', 'psychedelic rock', 'acid rock', 'prog rock'], { parent: 'rock', styles: ['Prog Rock', 'Art Rock', 'Psychedelic Rock', 'Symphonic Rock', 'Acid Rock'] }),
+    'folk-rock': G('Folk & Country rock', [1960, 2026], ['folk rock', 'folk rock classics', 'country rock', 'southern rock', 'americana'], ['folk rock', 'country rock', 'southern rock', 'americana', 'indie folk', 'folk'], { parent: 'rock', styles: ['Folk Rock', 'Country Rock', 'Southern Rock', 'Folk'] }),
+    'blues-rock': G('Blues rock & Rock and roll', [1960, 2026], ['blues rock', 'blues rock classics', 'rock and roll classics', 'rockabilly'], ['blues rock', 'rock and roll', 'rockabilly', 'rock & roll'], { parent: 'rock', styles: ['Blues Rock', 'Rock & Roll', 'Rockabilly'] }),
+    'pop-rock': G('Pop rock', [1960, 2026], ['pop rock', 'pop rock hits', '80s pop rock', '2000s pop rock', 'power pop'], ['pop rock', 'power pop', 'contemporary pop/rock'], { parent: 'rock', styles: ['Pop Rock', 'Power Pop'] }),
+
+    'thrash-metal': G('Thrash metal', [1982, 2026], ['thrash metal', 'thrash metal classics', '80s thrash', 'speed metal'], ['thrash metal', 'speed metal', 'thrash'], { parent: 'metal', styles: ['Thrash', 'Speed Metal'] }),
+    'alt-metal': G('Alternative & Industrial metal', [1988, 2026], ['alternative metal', 'alternative metal classics', 'industrial metal', '2000s alternative metal'], ['alternative metal', 'industrial metal', 'rap metal', 'funk metal'], { parent: 'metal', styles: ['Alternative Metal', 'Industrial Metal', 'Industrial', 'Funk Metal'] }),
+    'prog-metal': G('Progressive & Power metal', [1980, 2026], ['progressive metal', 'power metal', 'symphonic metal', 'power metal anthems'], ['progressive metal', 'power metal', 'symphonic metal', 'gothic metal'], { parent: 'metal', styles: ['Progressive Metal', 'Power Metal', 'Symphonic Metal', 'Gothic Metal'] }),
+    'extreme-metal': G('Death & Extreme metal', [1985, 2026], ['death metal', 'melodic death metal', 'black metal', 'death metal classics'], ['death metal', 'melodic death metal', 'black metal', 'groove metal'], { parent: 'metal', styles: ['Death Metal', 'Melodic Death Metal', 'Black Metal', 'Groove Metal', 'Grindcore'] }),
+
+    'disco': G('Disco', [1973, 1992], ['disco', 'disco classics', '70s disco', 'disco hits'], ['disco', 'post-disco'], { parent: 'disco-funk', styles: ['Disco'] }),
+    'funk': G('Funk', [1965, 1992], ['funk classics', '70s funk', '80s funk', 'boogie funk'], ['funk', 'boogie', 'p-funk'], { parent: 'disco-funk', styles: ['Funk', 'Boogie', 'P.Funk'] }),
+    'classic-country': G('Classic country', [1960, 1989], ['classic country', '70s country', '80s country', 'outlaw country', 'honky tonk'], ['classic country', 'traditional country', 'honky tonk', 'outlaw country', 'nashville sound', 'country', 'country music'], { parent: 'country', styles: ['Country', 'Honky Tonk', 'Nashville Sound'] }),
+    'modern-country': G('Modern country', [1990, 2026], ['modern country', 'country hits', '90s country', '2000s country', '2010s country', 'bro country'], ['contemporary country', 'country pop', 'modern country', 'bro country', 'neo-traditional country', 'country', 'country music'], { parent: 'country', styles: ['Country', 'Country Pop'] }),
+    'roots-reggae': G('Roots reggae', [1968, 2026], ['roots reggae', 'roots reggae classics', 'lovers rock', '70s reggae'], ['roots reggae', 'lovers rock', 'roots'], { parent: 'reggae', styles: ['Roots Reggae', 'Lovers Rock', 'Reggae'] }),
+    'dancehall': G('Dancehall', [1980, 2026], ['dancehall', 'dancehall classics', '90s dancehall', '2000s dancehall', 'ragga'], ['dancehall', 'ragga', 'ragga hip-hop', 'reggae fusion'], { parent: 'reggae', styles: ['Dancehall', 'Ragga', 'Ragga HipHop'] }),
+    'ska': G('Ska & Rocksteady', [1962, 2026], ['ska classics', 'ska', 'two tone ska', 'rocksteady', 'ska punk'], ['ska', 'rocksteady', 'two-tone', '2 tone', 'ska punk'], { parent: 'reggae', styles: ['Ska', 'Rocksteady'] }),
+    'neo-soul': G('Neo soul', [1993, 2026], ['neo soul', 'neo soul classics', '2000s neo soul', 'modern soul'], ['neo soul', 'neo-soul'], { parent: 'rnb', styles: ['Neo Soul'] }),
+    'latin-tropical': G('Salsa, Bachata & Tropical', [1960, 2026], ['salsa classics', 'salsa hits', 'bachata', 'merengue', 'cumbia'], ['salsa', 'bachata', 'merengue', 'cumbia', 'tropical', 'mambo'], { parent: 'latin', styles: ['Salsa', 'Bachata', 'Merengue', 'Cumbia', 'Mambo', 'Guaracha'] }),
+  }).map(([k, g]) => [k, { ...g, derived: true }])),
+
   // ---- Hungarian (searches in Hungarian; "magyar" in a playlist title is enough for the umbrella) ----
   'hungarian': G('Magyar', [1960, 2026], ['magyar slágerek', 'magyar klasszikusok', 'magyar zene', 'magyar hits', 'retro magyar', 'legjobb magyar dalok'],
     ['magyar', 'hungarian'], { decades: true, decadeQuery: (d) => `${huDecade(d)} évek magyar slágerei` }),

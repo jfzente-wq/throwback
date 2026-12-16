@@ -187,8 +187,8 @@ const normTag = (t) => t.toLowerCase().replace(/^artist:/, '').replace(/&/g, ' a
 const EXTRA_TAGS = { 'dance-classics': ['euro house', 'eurohouse'], 'nu-metal': ['nü metal', 'rap metal'], 'hip-hop': ['pop rap', 'gangsta rap'], 'drum-and-bass': ['drum n bass'],
   'punk': ['punk pop', 'emocore'], 'hard-rock': ['hairmetal', 'pop metal'], 'classic-rock': ['album rock', 'soft rock', 'folk rock', 'rock and roll'], 'rnb': ['r b', 'neo soul', 'urban soul'],
   'rnb-classic': ['r b', 'urban soul'], 'rnb-modern': ['r b', 'neo soul', 'trap soul'], 'soul': ['pop soul', 'funk soul'], 'reggaeton': ['regueton', 'trap latino', 'latin urban'], 'hungarian': ['hungary'], 'hu-pop': ['hungarian', 'magyar', 'hungary'], 'hu-rock': ['hungarian', 'magyar', 'hungary'] };
-const TAGS_OF = Object.fromEntries(Object.entries(GENRES).map(([g, x]) => [g, new Set([...x.tags, ...(EXTRA_TAGS[g] ?? []), ...childrenOf(g).flatMap((c) => [...GENRES[c].tags, ...(EXTRA_TAGS[c] ?? [])])].map(normTag))]));
-const ALL_TAGS = new Set(Object.values(TAGS_OF).flatMap((s) => [...s]));
+const TAGS_OF = Object.fromEntries(Object.entries(GENRES).map(([g, x]) => [g, new Set([...x.tags, ...(EXTRA_TAGS[g] ?? []), ...childrenOf(g).filter((c) => !GENRES[c].derived).flatMap((c) => [...GENRES[c].tags, ...(EXTRA_TAGS[c] ?? [])])].map(normTag))]));
+const ALL_TAGS = new Set(Object.entries(TAGS_OF).filter(([g]) => !GENRES[g].derived).flatMap(([, s]) => [...s]));
 // Magyar pop / rock overlap a lot and their songs are thinly tagged: never rivals of each other
 const related = (a, b) => a === b || GENRES[a].parent === b || GENRES[b].parent === a || (GENRES[a].parent === 'hungarian' && GENRES[b].parent === 'hungarian');
 // share of each source's playlists, with at least 10 playlists assumed (TIDAL had a single nu-metal list: 1 of 1 = 100 %)
@@ -228,6 +228,36 @@ function tooObscure(s) {
   if (dz == null || td == null || wiki > 1) return false; // not measured is not the same as unknown
   return s.genres.hungarian || s.genres['hu-pop'] || s.genres['hu-rock'] ? dz < 40000 && td < 0.45 : dz < 250000 && td < 0.4 && lb < 5000;
 }
+// Derived subgenres (GENRES[..].derived): a playable song of the parent genre gets the subgenre when two independent
+// signs agree. One stray user tag is not enough (it put Eminem in West Coast and AC/DC in blues). Signs:
+//   1 a genre tag of the song itself   2 the same tag from both MusicBrainz and Wikidata   3 the style of its Discogs single (data/db/discogs.json)
+//   4 the artist: tagged so as an artist, or at least 3 of their songs are here and 40 % carry a sign 1-3
+function deriveGenres(playable) {
+  const discogs = readJson(join(DB, 'discogs.json'), { songs: {} }).songs;
+  const own = new Map(playable.map((s) => [s, { song: new Set(Object.keys(s.tags).filter((t) => !/^artist:/i.test(t)).map(normTag)), both: s.tagsBoth,
+    artist: new Set(Object.keys(s.tags).filter((t) => /^artist:/i.test(t)).map(normTag)), dc: new Set((discogs[s.key] ?? []).filter((m) => m.kind !== 'album').flatMap((m) => m.styles ?? []).map(normTag)) }]));
+  const added = {}, MIN = 60; // a smaller subgenre stays out of the menu until a collect run finds it more songs
+  for (const [gid, g] of Object.entries(GENRES)) {
+    if (!g.derived) continue;
+    const tags = new Set(g.tags.map(normTag)), styles = new Set((g.styles ?? []).map(normTag));
+    const inParent = playable.filter((s) => s.okGenres.includes(g.parent));
+    const hits = new Map(inParent.map((s) => { const o = own.get(s), any = (set, want) => [...set].some((t) => want.has(t)); return [s, [any(o.song, tags), any(o.both, tags), any(o.dc, styles)].filter(Boolean).length]; }));
+    const byArtist = {};
+    for (const [s, n] of hits) { const a = (byArtist[canonArtist(s.artist)] ??= [0, 0]); a[0]++; if (n) a[1]++; }
+    for (const [s, n] of hits) {
+      const [all, yes] = byArtist[canonArtist(s.artist)];
+      const artist = (all >= 3 && yes / all >= 0.4) || [...own.get(s).artist].some((t) => tags.has(t));
+      if (n + (artist ? 1 : 0) < 2 || s.okGenres.includes(gid) || !genreFits({ ...s, genres: {} , year: s.year }, gid)) continue;
+      s.okGenres.push(gid); s.genres[gid] = { genreAgree: null, playlists: 0, derived: true };
+      added[gid] = (added[gid] ?? 0) + 1;
+    }
+    if (playable.filter((s) => s.okGenres.includes(gid)).length < MIN) {
+      for (const s of playable) if (s.genres[gid]?.derived) { delete s.genres[gid]; s.okGenres = s.okGenres.filter((x) => x !== gid); }
+      added[gid] = `too few (${added[gid] ?? 0})`;
+    }
+  }
+  return added;
+}
 const maxAgree = (s) => Math.max(0, ...Object.values(s.genres).map((g) => g.genreAgree ?? 0));
 
 function build() {
@@ -238,13 +268,15 @@ function build() {
   for (const c of cands.values()) {
     const recs = Object.values(enriched).map((m) => m.get(c.key)).filter(Boolean);
     if (!recs.some((r) => r.worker !== 'tidal')) continue; // not looked up yet
-    const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, years: [], tags: {}, metrics: {}, sources: new Set() };
+    const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, years: [], tags: {}, metrics: {}, sources: new Set(), tagsBoth: new Set() };
     for (const g of Object.values(c.genres)) for (const [m, v] of Object.entries(g.metrics ?? {})) if (v != null && v !== -Infinity) s.metrics[m] = Math.max(s.metrics[m] ?? -Infinity, v);
     for (const r of recs) {
       for (const [k, v] of Object.entries(r.ids ?? {})) if (v != null && s.ids[k] == null) s.ids[k] = v;
       if (!s.isrc && r.isrc) s.isrc = r.isrc;
       for (const y of r.years ?? []) if (!s.years.some((x) => x.kind === y.kind && x.source === y.source && x.year === y.year)) s.years.push(y);
       for (const [t, n] of Object.entries(r.tags ?? {})) s.tags[t] = (s.tags[t] ?? 0) + n;
+      // MusicBrainz tags are lower case and unique: a count of 2 within one lookup means Wikidata named it too
+      const low = {}; for (const [t, n] of Object.entries(r.tags ?? {})) { const k = t.toLowerCase(); low[k] = (low[k] ?? 0) + n; if (low[k] >= 2) s.tagsBoth.add(normTag(k)); }
       for (const [m, v] of Object.entries(r.metrics ?? {})) if (v != null) s.metrics[m] = m === 'deezerRank' ? Math.max(s.metrics[m] ?? 0, v) : v;
       for (const x of r.sources ?? []) s.sources.add(x);
     }
@@ -321,6 +353,9 @@ function build() {
       if (s.genres[p].viaSubgenre) s.genres[p].genreAgree = Math.max(s.genres[p].genreAgree, s.genres[g].genreAgree ?? 0);
     }
   }
+
+  const derived = deriveGenres(playable);
+  console.log('derived subgenres:', JSON.stringify(derived));
 
   // Popularity within each genre: mean percentile of the signals the song has (needs 2+), then band per genre and
   // decade: easy = top 30 %, normal = top 70 %, hard = all.
