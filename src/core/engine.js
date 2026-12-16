@@ -441,6 +441,9 @@ export function createGame(skin) {
         const open = !b.dataset.parent || b.dataset.parent === set.cat || m.cat?.parent === b.dataset.parent;
         b.hidden = mixed.has(b.dataset.cat) || (!open && !e.hasAttribute('data-all'));
       });
+      const more = () => e.classList.toggle('more-below', e.scrollHeight - e.clientHeight - e.scrollTop > 4);
+      if (!e.dataset.more) { e.dataset.more = 1; e.addEventListener('scroll', more, { passive: true }); }
+      requestAnimationFrame(more);
     });
     menuEl.querySelectorAll('[data-mix]').forEach(box => {
       box.dataset.active = set.mix.length > 0;
@@ -490,11 +493,15 @@ export function createGame(skin) {
     if (e.button > 0) return;
     const btn = e.target.closest('[data-cats] [data-cat]'); if (!btn) return;
     const sx = e.clientX, sy = e.clientY, id = e.pointerId, cid = btn.dataset.cat;
-    let moved = false, ghost = null;
+    let moved = false, ghost = null, scroll = null; const list = btn.closest('[data-cats]'), t0 = performance.now();
     const mv = ev => {
       if (ev.pointerId !== id) return;
+      if (scroll != null) { list.scrollTop = scroll + sy - ev.clientY; return; }
       if (!moved) {
-        if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 10) return;
+        const dx = ev.clientX - sx, dy = ev.clientY - sy; if (Math.hypot(dx, dy) < 10) return;
+        // a list that does not fit scrolls: swipe up, or a quick swipe down once it is scrolled; everything else picks the genre up
+        const room = list.scrollHeight - list.clientHeight - list.scrollTop;
+        if (Math.abs(dy) > Math.abs(dx) && (dy < 0 ? room > 1 : list.scrollTop > 1 && performance.now() - t0 < 220)) { scroll = list.scrollTop; return; }
         moved = true;
         btn.classList.add('cat-dragging');
         ghost = h(`<div id="catGhost">${esc(cats.find(c => c.id === cid)?.label || btn.textContent.trim())}</div>`);
@@ -510,8 +517,8 @@ export function createGame(skin) {
       btn.classList.remove('cat-dragging');
       ghost?.remove();
       menuEl.querySelectorAll('[data-mix]').forEach(el => el.classList.remove('hot'));
-      if (!moved) return;
-      suppressCatClick = performance.now() + 250;
+      if (!moved && scroll == null) return;
+      suppressCatClick = performance.now() + 250; if (scroll != null) return;
       if (ev.type === 'pointerup' && mixTarget(ev.clientX, ev.clientY) && !set.mix.includes(cid)) {
         unlock(); emit('press', { el: btn });
         m.change('mix', [...set.mix, cid]);

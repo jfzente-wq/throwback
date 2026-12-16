@@ -237,6 +237,7 @@ function discogsConfirms(s, masters, genreIds) {
   const year = Object.values(s.year.by)[0], known = (masters ?? []).map((m) => m.year).filter(Boolean);
   if (!known.length || Math.min(...known) !== year) return;
   const albums = s.years.filter((y) => y.kind === 'album').map((y) => y.year), gap = Math.min(...albums) - year;
+  if (albums.some((y) => y < year && y >= year - 3)) return; // on an album before the single: both sources date the single
   if (gap >= 2 && gap <= 15 && genreIds.some((g) => GENRES[g]?.onePerSong)) return;
   s.year = { status: 'verified', year, by: s.year.by, note: 'one source + first Discogs release' };
   s.sources.add('discogs');
@@ -244,7 +245,10 @@ function discogsConfirms(s, masters, genreIds) {
 // Derived subgenres (GENRES[..].derived): a playable song of the parent genre gets the subgenre when two independent
 // signs agree. One stray user tag is not enough (it put Eminem in West Coast and AC/DC in blues). Signs:
 //   1 a genre tag of the song itself   2 the same tag from both MusicBrainz and Wikidata   3 the style of its Discogs single (data/db/discogs.json)
-//   4 the artist: tagged so as an artist, or at least half of their OTHER songs here (2 or more) carry a sign 1-3
+//   4 the artist: tagged so as an artist, or (only where the artist defines the style, `byArtist`: a region, a band's kind of
+//     metal) at least half of their OTHER songs here (2 or more) carry a sign 1-3. Song styles like dance-pop do not get
+//     this: it pulled in every ballad of a dance-pop singer.
+// `not`: a song that is already in one of these genres is not this one. `notArtists`: from another region.
 function deriveGenres(playable, discogs) {
   const own = new Map(playable.map((s) => [s, { song: new Set(Object.keys(s.tags).filter((t) => !/^artist:/i.test(t)).map(normTag)), both: s.tagsBoth,
     artist: new Set(Object.keys(s.tags).filter((t) => /^artist:/i.test(t)).map(normTag)), dc: new Set((discogs[s.key] ?? []).filter((m) => m.kind !== 'album').flatMap((m) => m.styles ?? []).map(normTag)) }]));
@@ -252,14 +256,15 @@ function deriveGenres(playable, discogs) {
   for (const [gid, g] of Object.entries(GENRES)) {
     if (!g.derived) continue;
     const tags = new Set(g.tags.map(normTag)), styles = new Set((g.styles ?? []).map(normTag));
-    const inParent = playable.filter((s) => s.okGenres.includes(g.parent));
+    const no = new Set((g.notArtists ?? []).map(canonArtist));
+    const inParent = playable.filter((s) => s.okGenres.includes(g.parent) && !g.not?.some((x) => s.okGenres.includes(x)) && !no.has(canonArtist(s.artist)));
     const hits = new Map(inParent.map((s) => { const o = own.get(s), any = (set, want) => [...set].some((t) => want.has(t)); return [s, [any(o.song, tags), any(o.both, tags), any(o.dc, styles)].filter(Boolean).length]; }));
     const byArtist = {};
     for (const [s, n] of hits) { const a = (byArtist[canonArtist(s.artist)] ??= [0, 0]); a[0]++; if (n) a[1]++; }
     for (const [s, n] of hits) {
       const [all, yes] = byArtist[canonArtist(s.artist)];
       const others = yes - (n ? 1 : 0); // without this song, or its own sign would count twice
-      const artist = (all >= 3 && others / (all - 1) >= 0.5) || [...own.get(s).artist].some((t) => tags.has(t));
+      const artist = (g.byArtist && all >= 3 && others / (all - 1) >= 0.5) || [...own.get(s).artist].some((t) => tags.has(t));
       if (n + (artist ? 1 : 0) < 2 || s.okGenres.includes(gid) || !genreFits({ ...s, genres: {} , year: s.year }, gid)) continue;
       s.okGenres.push(gid); s.genres[gid] = { genreAgree: null, playlists: 0, derived: true };
       added[gid] = (added[gid] ?? 0) + 1;

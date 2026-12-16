@@ -59,6 +59,10 @@ button{cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}
 #tidalAuth button:active{translate:2px 2px}
 #menu .gen{display:flex;flex-direction:column;overflow:hidden;min-height:0;gap:10px}
 #menu .gen>[data-cats]{flex:1;min-height:0;overflow:auto;touch-action:pan-y;scrollbar-width:none;align-content:flex-start}
+/* main genres always on top, the chosen genre's subgenres smaller on their own rows below; a fade says there is more */
+#menu .gen>[data-cats]::after{content:"";flex:0 0 100%;height:0;order:1}
+#menu .gen>[data-cats] [data-parent]{order:2;font-size:calc(var(--fs,1)*max(17px,var(--u)*22));min-height:33px}
+#menu .gen>[data-cats].more-below{-webkit-mask:linear-gradient(#000 calc(100% - 44px),#0000);mask:linear-gradient(#000 calc(100% - 44px),#0000)}
 [data-cats] [data-cat]{touch-action:none}
 [data-cats] [data-cat].cat-dragging{opacity:.35}
 [data-design="turntable"] #menu .crate{display:flex;flex-direction:column;padding-bottom:calc(var(--u)*34)}
