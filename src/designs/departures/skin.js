@@ -1,5 +1,6 @@
 // Departures: a station in daylight. Timelines are railway lines, cards are enamel station signs, the year arrives on a split-flap board.
 import './skin.css';
+import { tr } from '../../core/lang.js';
 import { esc, sfx } from '../../core/engine.js';
 import { winJingle } from '../../core/jingle.js';
 import { Board, fit } from './board.js';
@@ -47,18 +48,18 @@ const S = {
 
 // ---------- board text ----------
 function boardText(g, t) {
-  const st = g.seats[t].dataset.state, a = g.active, o = up(g.teams[1 - t].name), n = g.set.price, cost = `${n} TOKEN${n > 1 ? 'S' : ''}`;
+  const st = g.seats[t].dataset.state, a = g.active, o = up(g.teams[1 - t].name), n = g.set.price, cost = s => tr(s + (n > 1 ? 'S' : ''), { n }), near = g.near1(1 - t);
   const sec = a?.st === 'window' ? `   ${Math.max(1, Math.ceil(g.windowLeft ?? g.set.window))}` : '    ';
   if (a?.st === 'revealed') return null; // artist, title and year stay up until the next turn
   switch (st) {
-    case 'turn': return g.deck.length ? ['YOUR TURN', 'DRAG A CARD TO YOU', sec] : ['THE DECK IS EMPTY', '', sec];
-    case 'listen': return ['LISTEN', 'SLIDE IT INTO PLACE', sec];
-    case 'placed': return g.steal ? [o, 'IS STEALING! FLIP IT', sec] : ['HAPPY WITH THE SPOT?', 'MOVE IT OR FLIP IT', sec];
-    case 'window': return [o, 'CAN STEAL NOW', sec];
-    case 'rival': return a?.st === 'window' ? ['WRONG SPOT? STEAL IT', 'COSTS ' + cost, sec] : ['WRONG SPOT?', `STEAL FOR ${cost}`, sec];
-    case 'arming': return ['WHERE DOES IT GO?', 'TAP A GAP OVER THERE', sec];
-    case 'stealing': return ['STEAL IS ON', 'WAIT FOR THE FLIP', sec];
-    case 'idle': return !a ? [o, 'IS UP', sec] : a.k != null ? [o, 'PLACED THE CARD', sec] : a.team == null ? [o, 'IS UP', sec] : [o, 'IS LISTENING', sec];
+    case 'turn': return g.deck.length ? [tr(g.near1(t) ? 'ONE CARD TO WIN' : 'YOUR TURN'), tr('DRAG A CARD TO YOU'), sec] : [tr('THE DECK IS EMPTY'), '', sec];
+    case 'listen': return [tr('LISTEN'), tr('SLIDE IT INTO PLACE'), sec];
+    case 'placed': return g.steal ? [o, tr('IS STEALING! FLIP IT'), sec] : [tr('HAPPY WITH THE SPOT?'), tr('MOVE IT OR FLIP IT'), sec];
+    case 'window': return [o, tr('CAN STEAL NOW'), sec];
+    case 'rival': return a?.st === 'window' ? [tr(near ? 'STEAL OR THEY WIN' : 'WRONG SPOT? STEAL IT'), cost('COSTS {n} TOKEN'), sec] : [tr(near ? 'THEY COULD WIN NOW!' : 'WRONG SPOT?'), cost('STEAL FOR {n} TOKEN'), sec];
+    case 'arming': return [tr('WHERE DOES IT GO?'), tr('TAP A GAP OVER THERE'), sec];
+    case 'stealing': return [tr('STEAL IS ON'), tr('WAIT FOR THE FLIP'), sec];
+    case 'idle': return !a ? [o, tr(near ? 'NEEDS ONE CARD' : 'IS UP'), sec] : a.k != null ? [o, tr(near ? 'COULD WIN NOW' : 'PLACED THE CARD'), sec] : a.team == null ? [o, tr('IS UP'), sec] : [o, tr(near ? 'COULD WIN NOW' : 'IS LISTENING'), sec];
     default: return null;
   }
 }
@@ -105,7 +106,7 @@ const menuHTML = () => `
 // ---------- win ----------
 const lineMap = (T, t, win) => `<div class="lm t${t}${win ? ' w' : ''}${T.songs.length > 11 ? ' many' : ''}" style="--n:${Math.max(2, T.songs.length)}"><div class="lmn"><span class="num">${t + 1}</span><b>${esc(T.name)}</b><em>${T.cards}</em></div><div class="lml"><i class="rail"></i>${T.songs.map((s, i) => `<span class="st" style="--i:${i}"><i></i><b>${s.y}</b><small>${esc(s.a)}</small></span>`).join('')}<div class="lmt">${trainSVG}</div></div></div>`;
 function winHTML({ winner, note, teams }) {
-  const w = winner < 0 ? 0 : winner, half = t => `<section class="wh" data-side="${t}"><div class="wp">${screws}<h2 class="c${winner}">${winner < 0 ? 'A draw' : winner === t ? 'You win!' : `${esc(teams[winner].name)} wins`}${note ? ` <small>${esc(note)}</small>` : ''}</h2>${lineMap(teams[w], w, true)}${lineMap(teams[1 - w], 1 - w, winner < 0)}
+  const w = winner < 0 ? 0 : winner, half = t => `<section class="wh" data-side="${t}"><div class="wp">${screws}<h2 class="c${winner}">${winner < 0 ? tr('A draw') : winner === t ? tr('You win!') : tr('{o} wins', { o: esc(teams[winner].name) })}${note ? ` <small>${esc(note)}</small>` : ''}</h2>${lineMap(teams[w], w, true)}${lineMap(teams[1 - w], 1 - w, winner < 0)}
     <div class="wb"><button type="button" class="plate go" data-act="again">Rematch</button><button type="button" class="plate" data-act="tomenu">Menu</button></div></div></section>`;
   return half(0) + half(1);
 }
@@ -148,7 +149,7 @@ export default {
     <div class="msg"><b data-f="hint"></b><span data-f="sub"></span></div></div></div>`,
 
   menuHTML, winHTML,
-  catHTML: c => `<i class="dot"></i><b>${esc(c.label)}</b><small>${c.songs ? `${c.songs} songs` : ''}</small>`,
+  catHTML: c => `<i class="dot"></i><b>${esc(c.label)}</b><small>${c.songs ? tr('{n} songs', { n: c.songs }) : ''}</small>`,
 
   mount(scene, g) {
     scene.innerHTML = `${[0, 1].map(t => `<div class="plat" data-team="${t}"><div class="wall"></div><div class="light"></div><div class="tube"><i></i></div><div class="edge"></div><div class="track"><div class="stops"></div><div class="run"><div class="train">${trainSVG}</div></div></div>${signalSVG}<div class="dash"><div class="cin"><div class="tray"><i></i></div></div></div></div>`).join('')}
@@ -211,7 +212,7 @@ export default {
     reset(_, g) { busy = false; over = null; delete g.root.dataset.verdict; g.root.classList.remove('revealing'); plats.forEach(p => { p.dataset.v = ''; }); },
     start() { S.roll(3, .3); },
     win({ winner, teams }, g) {
-      const a = winner < 0 ? 'A DRAW' : up(teams[winner].name), b = winner < 0 ? 'BOTH LINES ARRIVED' : 'WINS THE GAME', n = String(teams[Math.max(0, winner)].cards).padStart(4); over = winner; busy = true;
+      const a = winner < 0 ? tr('A DRAW') : up(teams[winner].name), b = tr(winner < 0 ? 'BOTH LINES ARRIVED' : 'WINS THE GAME'), n = String(teams[Math.max(0, winner)].cards).padStart(4); over = winner; busy = true;
       for (const t of [0, 1]) board.set(t, a, b, n, { steps: 8, stagger: 34 }); winJingle((f, w, d, v) => { sfx.tone(f, d * 1.5, { vol: .2 * v, when: w, attack: .008 }); sfx.tone(f * 2, d, { vol: .05 * v, when: w }); }, (w, v) => sfx.noise(.05, { freq: 320, vol: .16 * v, when: w })); S.horn(6.2, .06); setTimeout(() => { if (over === winner) busy = false; }, 2000);
     },
   },

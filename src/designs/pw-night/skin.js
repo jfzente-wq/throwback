@@ -1,5 +1,6 @@
 // Poster War: Night. Printed posters lit by one lamp in a dim room: two dark fields, the team on turn rises to its full colour.
 import './skin.css';
+import { tr } from '../../core/lang.js';
 import { esc, clamp } from '../../core/engine.js';
 import { setType, oneLine, htmlLines, forget } from './type.js';
 import { FIELD, DARK, SOFT, setPalette, pair, faceSVG, stripSVG, sticker, shortArtist, shortTitle, tear } from './art.js';
@@ -42,7 +43,7 @@ const lead = () => { if (!G.teams.length) return 0; const d = G.teams[0].cards.l
 // ---------- type that is set, not flowed ----------
 const setLine = (e, l) => { e.style.fontSize = l.fs.toFixed(1) + 'px'; e.style.fontStretch = l.wd.toFixed(1) + '%'; };
 function headline(seat) {
-  const h = $('[data-f="hint"]', seat).textContent, st = seat.dataset.state, act = st === 'rival' && G.active?.st === 'window', calm = st === 'idle' || st === 'stealing' || (st === 'rival' && !act), key = [h, calm, W, H].join('|'), box = $('.head', seat);
+  const h = $('[data-f="hint"]', seat).textContent, st = seat.dataset.state, act = st === 'rival' && (G.active?.st === 'window' || seat.dataset.alarm === 'now'), calm = st === 'idle' || st === 'stealing' || (st === 'rival' && !act), key = [h, calm, W, H].join('|'), box = $('.head', seat);
   seat.classList.toggle('act', act);
   if (box.dataset.k !== key) { box.dataset.k = key; box.innerHTML = htmlLines(setType(h, 450 * U, (calm ? 28 : 56) * U, { lines: 2, lo: CUT, hi: CUT, max: (calm ? 27 : 54) * U })); }
   const nm = $('[data-f="name"]', seat), nk = nm.textContent + W; if (nm.dataset.k !== nk) { nm.dataset.k = nk; setLine(nm, oneLine(nm.textContent.toUpperCase(), 300 * U, 36 * U, CUT, CUT)); }
@@ -97,10 +98,10 @@ export default {
   menuSync(root, m) { const n = root.querySelectorAll('[data-cat]:not([hidden])').length; $('[data-cats]', root).dataset.size = n > 13 ? 's' : n > 7 ? 'm' : 'l'; menuType(root); $('[data-act="dev"]', root).setAttribute('aria-pressed', m.set.dev); },
   winHTML(i) {
     const w = i.winner, btn = '<button class="b" type="button" data-act="tomenu">Menu</button><button class="b fl" type="button" data-act="again">Rematch</button>', hl = (t, h, o = {}) => htmlLines(setType(t, W * .62, h, { lo: CUT, hi: CUT, ...o }));
-    if (w < 0) return [0, 1].map(t => `<div class="wd" data-team="${t}">${hl('Draw', 150 * U, { lines: 1 })}<p>${esc(i.teams[t].name)}: ${i.teams[t].cards} cards. ${esc(i.note)}</p>${t ? '' : `<div class="wb">${btn}</div>`}</div>`).join('');
+    if (w < 0) return [0, 1].map(t => `<div class="wd" data-team="${t}">${hl(tr('A draw'), 150 * U, { lines: 1 })}<p>${esc(i.teams[t].name)}: ${tr('{n} cards.', { n: i.teams[t].cards })} ${esc(i.note)}</p>${t ? '' : `<div class="wb">${btn}</div>`}</div>`).join('');
     const T = i.teams[w], O = i.teams[1 - w], list = T.songs.slice(0, 15), n = list.length > 10 ? 3 : 2;
-    return `<div class="ws" data-team="${w}"><div class="wt">${htmlLines(setType(T.name, W - 48 * U, 200 * U, { lines: 2, lo: CUT, hi: CUT }))}</div><div class="wl" style="grid-template-columns:repeat(${n},1fr);grid-template-rows:repeat(${Math.ceil(list.length / n)},auto)">${list.map(s => `<p><b>${s.y}</b><span>${esc(s.a.split(' & ')[0])} <i>${esc(shortTitle(s.t))}</i></span></p>`).join('')}</div>
-      <div class="wf"><div class="wh"><b>Wins</b><span>${T.cards} of ${i.target} cards${i.note ? '. ' + esc(i.note) : ''}</span></div><div class="wb">${btn}</div></div></div><div class="wo" data-team="${1 - w}"><b>${esc(O.name)}</b><span>${O.cards} of ${i.target} cards</span></div>`;
+    return `<div class="ws" data-team="${w}"><div class="wt">${htmlLines(setType(T.name, W - 48 * U, 200 * U, { lines: 2, lo: CUT, hi: CUT }))}</div><div class="wl" style="grid-template-columns:repeat(${n},1fr);grid-template-rows:repeat(${Math.ceil(list.length / n)},auto)">${list.map(s => `<p data-song><b>${s.y}</b><span>${esc(s.a.split(' & ')[0])} <i>${esc(shortTitle(s.t))}</i></span></p>`).join('')}</div>
+      <div class="wf"><div class="wh"><b>Wins</b><span>${tr('{n} of {m} cards', { n: T.cards, m: i.target })}${i.note ? '. ' + esc(i.note) : ''}</span></div><div class="wb">${btn}</div></div></div><div class="wo" data-team="${1 - w}"><b>${esc(O.name)}</b><span>${tr('{n} of {m} cards', { n: O.cards, m: i.target })}</span></div>`;
   },
   menuButtonHTML: 'Menu',
   mount(scene, g) {

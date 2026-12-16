@@ -1,3 +1,4 @@
+import { tr } from '../core/lang.js';
 // Shared middle-band geometry, state/progress bar, and persistent torn-card pile for all six Poster War looks.
 // Each look styles the band, edges, cells, and torn pieces with its own ink, typography, and motion.
 
@@ -112,12 +113,12 @@ export function createBand(g) {
     <div class="pwb-grid">
       <div class="pwb-cell c-bank"></div>
       <div class="pwb-cell c-state">
-        <span class="pwb-lbl u" data-bf="state">Ready</span>
+        <span class="pwb-lbl u" data-notr data-bf="state"></span>
         <div class="pwb-mid">
           <i class="pwb-arrow" aria-hidden="true"></i>
           <div class="pwb-meter"><i class="pwb-fill"></i></div>
         </div>
-        <span class="pwb-lbl d" data-bf="state">Ready</span>
+        <span class="pwb-lbl d" data-notr data-bf="state"></span>
       </div>
       <div class="pwb-cell c-deck"></div>
       <div class="pwb-cell c-menu"></div>
@@ -153,13 +154,14 @@ export function createBand(g) {
     if (g.phase === 'over') { txt = 'Done'; mode = 'idle'; }
     else if (!a) { txt = 'Draw'; mode = 'idle'; }
     else if (a.st === 'revealed') { txt = 'Reveal'; mode = 'reveal'; }
-    else if (a.st === 'window') { txt = `Steal ${Math.ceil(g.windowLeft || 0)}s`; mode = 'window'; }
+    else if (a.st === 'window') { txt = 'window'; mode = 'window'; }
     else if (g.steal) { txt = 'Stolen?'; mode = 'steal'; }
     else if (a.au === 'playing') { txt = 'Playing'; mode = 'play'; }
     else if (a.au === 'paused') { txt = 'Paused'; mode = 'pause'; }
     else if (a.au === 'done') { txt = 'Place'; mode = 'done'; }
     else { txt = 'Listen'; mode = 'idle'; }
 
+    txt = txt === 'window' ? tr('Steal {n}s', { n: Math.ceil(g.windowLeft || 0) }) : tr(txt);
     if (txt !== lastTxt) { lastTxt = txt; lbls.forEach(n => { n.textContent = txt; }); }
     if (mode !== lastMode) { lastMode = mode; el.dataset.mode = mode; }
   }
@@ -169,7 +171,7 @@ export function createBand(g) {
     let p = 0;
     if (a?.st === 'window') {
       p = Math.max(0, Math.min(1, (g.windowLeft || 0) / (g.set.window || 5)));
-      const txt = `Steal ${Math.ceil(g.windowLeft || 0)}s`;
+      const txt = tr('Steal {n}s', { n: Math.ceil(g.windowLeft || 0) });
       if (txt !== lastTxt) { lastTxt = txt; lbls.forEach(n => { n.textContent = txt; }); }
     } else if (a && (a.au === 'playing' || a.au === 'paused' || a.au === 'done')) {
       p = Math.max(0, Math.min(1, g.progress || 0));

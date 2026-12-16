@@ -4,6 +4,7 @@
 import './core.css';
 import { sfx, source, unlock, signal, clipStart, clipPause, clipResume, clipStop } from './audio.js';
 import { loadCategories, loadSongs, pick, buildDeck } from './songs.js';
+import { LANGS, firstLang, setLang, tr, localize, spellings } from './lang.js';
 
 export { sfx };
 export const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -13,7 +14,7 @@ export const wait = ms => new Promise(r => setTimeout(r, ms));
 const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const fits = (cs, i, y) => (i === 0 || cs[i - 1].y <= y) && (i === cs.length || cs[i].y >= y);
 
-const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', mix: [], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false };
+const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', mix: [], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false, lang: null };
 const OPTS = {
   diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard'], ['fan', 'Fan']],
   clip: [[8, '8 s'], [15, '15 s'], [25, '25 s']],
@@ -24,6 +25,7 @@ const OPTS = {
   window: [[0, 'Off'], [5, '5 s'], [8, '8 s']],
   controls: [['gestures', 'Tap & drag'], ['buttons', 'Buttons']],
   sound: [[true, 'On'], [false, 'Off']],
+  lang: LANGS,
 };
 
 /** Looks the player can switch between in the menu ([data-looks]) and older themes ([data-legacy]); settings are shared. */
@@ -55,6 +57,8 @@ export function createGame(skin) {
   delete set.cats;
   // the box and the picked genre are played together; before v2 a genre left over from an earlier pick was ignored while the box had any
   if (set.mix.length && saved.v !== 2) set.cat = null; set.v = 2;
+  set.lang ||= firstLang(); setLang(set.lang);
+  const teamNames = () => { for (const k of ['n0', 'n1']) if (spellings(DEF[k]).includes(set[k])) set[k] = tr(DEF[k]); }; teamNames();
   const activeCats = () => [...new Set([...set.mix, ...(set.cat ? [set.cat] : [])])];
   sfx.on = set.sound; root.dataset.controls = set.controls;
   let cats = [], songs = [], loading = true, loadErr = '', tidalMod = null, tidalUser = null;
@@ -176,7 +180,7 @@ export function createGame(skin) {
     for (let j = 0; j <= cs.length; j++) {
       if (j === g.active.k) continue;
       const at = it.findIndex(o => o.kind === 's' && o.i === j), p = toXY(t, j === cs.length ? edge(it.length - 1) : edge(at - 1));
-      const b = h(`<button type="button" class="gap abs" aria-label="Steal here">${skin.gapHTML || ''}</button>`); gaps.append(b); place(b, p.x, p.y, t ? 180 : 0);
+      const b = h(`<button type="button" class="gap abs" aria-label="${tr('Steal here')}">${skin.gapHTML || ''}</button>`); gaps.append(b); place(b, p.x, p.y, t ? 180 : 0);
       b.addEventListener('click', () => commitSteal(g.arming, j));
     }
   }
@@ -188,33 +192,35 @@ export function createGame(skin) {
   play.append(...zones, binEl, bankEl, deckEl, mark, gaps); mark.innerHTML = skin.markHTML || '';
   function mkCard(s, up) {
     const el = h(`<div class="card abs${up ? ' flip' : ''}"><div class="in"><div class="bk">${skin.backHTML()}</div><div class="fc"></div></div></div>`);
-    s.el = el; if (up) face(s); play.append(el); return el;
+    localize(el); s.el = el; if (up) face(s); play.append(el); return el;
   }
   function face(s) { s.el.querySelector('.fc').innerHTML = skin.faceHTML(s); s.el.style.setProperty('--dec', Math.floor(s.y / 10) * 10); s.el.dataset.dec = Math.floor(s.y / 10) * 10; skin.styleFace?.(s.el, s); }
 
   // ---------- seats: one control area per team, the top one rotated ----------
-  g.seats = [0, 1].map(t => { const e = h(`<section class="seat" data-team="${t}">${skin.seatHTML(t)}</section>`); seatsEl.append(e); return e; });
+  g.seats = [0, 1].map(t => { const e = h(`<section class="seat" data-team="${t}"><div class="alarm" aria-hidden="true"><i></i><i></i><i></i></div>${skin.seatHTML(t)}</section>`); seatsEl.append(e); return e; });
   const fill = (r, f, v) => r.querySelectorAll(`[data-f="${f}"]`).forEach(e => { if (e.textContent !== String(v)) e.textContent = v; });
   const owned = t => g.tokens.filter(k => k.owner === t && !g.steal?.toks.includes(k)).length;
   const canSteal = e => { const a = g.active; return !!a && (a.st === 'placed' || a.st === 'window') && a.team === 1 - e && !g.steal && owned(e) >= set.price && g.teams[a.team].cards.length > 0; };
+  /** a team that wins with its next card */
+  const near1 = t => g.phase === 'play' && !!g.teams[t] && g.teams[t].cards.length === set.target - 1;
   function seatState(t) {
-    const a = g.active, o = g.teams[1 - t]?.name;
+    const a = g.active, o = g.teams[1 - t]?.name, tokens = s => tr(s + (set.price > 1 ? 's' : ''), { n: set.price }), mine = near1(t), theirs = near1(1 - t);
     if (g.phase === 'over') return ['over', '', ''];
-    if (!a) return g.turn === t ? ['turn', g.deck.length ? 'Your turn' : 'The deck is empty', 'Drag a card from the deck to your side'] : ['idle', `${o} is up`, 'Get ready to steal'];
-    if (a.st === 'revealed') return a.result ? (a.result.kind === 'correct' ? (a.team === t ? ['good', 'Correct!', 'The card is yours'] : ['idle', `${o} got it`, a.result.paid ? 'Steal failed' : '']) : a.result.kind === 'stolen' ? (a.team === t ? ['bad', 'Stolen!', `${o} had the right spot`] : ['good', 'Stolen!', 'The card is yours']) : (a.team === t ? ['bad', 'Wrong spot', 'The card goes to the bin'] : ['idle', `${o} missed`, a.result.paid ? 'Your steal missed too' : ''])) : ['reveal', 'And the year is…', ''];
-    if (a.team == null) return g.turn === t ? ['turn', 'Drag it to your side', ''] : ['idle', `${o} is up`, ''];
+    if (!a) return g.turn === t ? ['turn', tr(!g.deck.length ? 'The deck is empty' : mine ? 'One card to win!' : 'Your turn'), tr('Drag a card from the deck to your side')] : ['idle', tr(theirs ? '{o} needs one card!' : '{o} is up', { o }), tr('Get ready to steal')];
+    if (a.st === 'revealed') return a.result ? (a.result.kind === 'correct' ? (a.team === t ? ['good', tr('Correct!'), tr('The card is yours')] : ['idle', tr('{o} got it', { o }), a.result.paid ? tr('Steal failed') : '']) : a.result.kind === 'stolen' ? (a.team === t ? ['bad', tr('Stolen!'), tr('{o} had the right spot', { o })] : ['good', tr('Stolen!'), tr('The card is yours')]) : (a.team === t ? ['bad', tr('Wrong spot'), tr('The card goes to the bin')] : ['idle', tr('{o} missed', { o }), a.result.paid ? tr('Your steal missed too') : ''])) : ['reveal', tr('And the year is…'), ''];
+    if (a.team == null) return g.turn === t ? ['turn', tr('Drag it to your side'), ''] : ['idle', tr('{o} is up', { o }), ''];
     if (a.team === t) {
       const gest = set.controls === 'gestures';
-      if (a.k == null) return ['listen', 'Listen…', gest ? 'Slide into timeline, or bin to skip' : 'Slide the card into your timeline'];
-      if (g.steal) return ['placed', `${o} is stealing!`, gest ? 'Double-tap the card to flip it' : 'Flip the card'];
-      if (a.st === 'window') return ['window', `${o} can steal`, 'The card flips when time is up'];
-      return ['placed', 'Happy with the spot?', gest ? 'Move or double-tap to flip' : 'Move the card or flip it'];
+      if (a.k == null) return ['listen', tr(mine ? 'This card can win it!' : 'Listen…'), tr(gest ? 'Slide into timeline, or bin to skip' : 'Slide the card into your timeline')];
+      if (g.steal) return ['placed', tr('{o} is stealing!', { o }), tr(gest ? 'Double-tap the card to flip it' : 'Flip the card')];
+      if (a.st === 'window') return ['window', tr('{o} can steal', { o }), tr('The card flips when time is up')];
+      return ['placed', tr('Happy with the spot?'), tr(gest ? 'Move or double-tap to flip' : 'Move the card or flip it')];
     }
-    if (g.arming === t) return ['arming', 'Where does it really go?', 'Tap a gap in their timeline'];
-    if (g.steal) return ['stealing', 'Steal is on', 'Waiting for the flip'];
-    if (a.st === 'window') return ['rival', 'Wrong spot? Steal it!', `Costs ${set.price} token${set.price > 1 ? 's' : ''}`];
-    if (a.k != null) return canSteal(t) ? ['rival', `${o} placed the card`, `Steal it for ${set.price} token${set.price > 1 ? 's' : ''}`] : ['idle', `${o} placed the card`, owned(t) < set.price ? 'Not enough tokens to steal' : ''];
-    return ['idle', `${o} is listening`, ''];
+    if (g.arming === t) return ['arming', tr('Where does it really go?'), tr('Tap a gap in their timeline')];
+    if (g.steal) return ['stealing', tr('Steal is on'), tr('Waiting for the flip')];
+    if (a.st === 'window') return ['rival', tr(theirs ? 'Steal it or they win!' : 'Wrong spot? Steal it!'), tokens('Costs {n} token')];
+    if (a.k != null) return canSteal(t) ? ['rival', tr(theirs ? '{o} could win now!' : '{o} placed the card', { o }), theirs ? tr('Wrong spot? Steal it or they win!') : tokens('Steal it for {n} token')] : ['idle', tr(theirs ? '{o} could win now!' : '{o} placed the card', { o }), owned(t) < set.price ? tr('Not enough tokens to steal') : ''];
+    return ['idle', tr(theirs ? '{o} plays for the win!' : '{o} is listening', { o }), theirs ? tr('Get ready to steal') : ''];
   }
   function refresh() {
     if (!g.teams.length) return; const a = g.active;
@@ -226,9 +232,11 @@ export function createGame(skin) {
         steal: canSteal(t) || g.arming === t || (g.steal?.by === t && a?.st !== 'revealed'), pass: a?.st === 'window' && a.team === 1 - t && g.arming !== t, draw: !a && g.turn === t && g.phase === 'play',
       };
       for (const k in en) s.querySelectorAll(`[data-act="${k}"]`).forEach(b => { b.disabled = !en[k]; });
-      fill(s, 'playLabel', !a || a.au === 'idle' ? 'Play' : a.au === 'playing' ? 'Pause' : a.au === 'paused' ? 'Play' : 'Played');
-      fill(s, 'stealLabel', g.arming === t || g.steal?.by === t ? 'Cancel steal' : 'Steal');
+      fill(s, 'playLabel', tr(!a || a.au === 'idle' ? 'Play' : a.au === 'playing' ? 'Pause' : a.au === 'paused' ? 'Play' : 'Played'));
+      fill(s, 'stealLabel', tr(g.arming === t || g.steal?.by === t ? 'Cancel steal' : 'Steal'));
       s.dataset.audio = me ? a.au : 'none';
+      // warning tape on the side that has to act: still when the rival needs one card, moving while that card is in play
+      const up = near1(1 - t) && (a ? a.team === 1 - t && a.st !== 'revealed' : g.turn === 1 - t); s.dataset.alarm = !up ? '' : a ? 'now' : 'soon'; s.dataset.near = near1(t) ? '1' : '';
     });
     root.dataset.turn = g.active?.team ?? g.turn; root.dataset.phase = g.phase;
     deckEl.classList.toggle('locked', !!a || !g.deck.length); fill(deckEl, 'deck', g.deck.length); deckEl.style.setProperty('--left', g.deck.length);
@@ -264,7 +272,7 @@ export function createGame(skin) {
     const a = g.active = { s, el, team: null, k: null, st: 'loose', au: 'idle', left: 0, t0: 0 };
     el.addEventListener('pointerdown', grab); g.progress = 0; emit('draw', { card: el }); refresh(); return a;
   }
-  function take(a, t) { if (a.team === t) return; a.team = t; g.turn = t; emit('take', { team: t, card: a.el }); }
+  function take(a, t) { if (a.team === t) return; a.team = t; g.turn = t; emit('take', { team: t, card: a.el }); if (near1(t)) for (const w of [0, .22, .9, 1.12]) sfx.tone(74, .16, { vol: .42, slide: 46, when: w }); }
   function grab(e) {
     const a = g.active; if (!a || a.st === 'revealed' || g.phase !== 'play') return;
     const el = a.el, locked = !!g.steal || a.st === 'window';
@@ -379,14 +387,14 @@ export function createGame(skin) {
   function win(t, note = '') {
     endClip(); g.active = null; g.phase = 'over'; refresh();
     const info = { winner: t, note, teams: g.teams.map(x => ({ name: x.name, cards: x.cards.length, songs: x.cards })), target: set.target };
-    winEl.innerHTML = skin.winHTML(info); winEl.hidden = false; emit('win', { ...info, root: winEl });
+    info.note = note && tr(note); winEl.innerHTML = skin.winHTML(info); localize(winEl, 'ol,.fan,.lml,[data-song]'); winEl.hidden = false; emit('win', { ...info, root: winEl });
   }
   function reset() { sfx.hush(); g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; }
   /** opts (tests, demos): deal: [cards, cards], tokens: [n, n], songs */
   function start(opts = {}) {
     scrollTo(0, 0); root.querySelector('#tidalAuth')?.remove();
     const pool = opts.songs || pick(songs, set); if (pool.length < 6) return;
-    reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || 'Team ' + (i + 1), cards: [] }));
+    reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || tr('Team ' + (i + 1)), cards: [] }));
     measure(); root.classList.add('still'); root.dataset.controls = set.controls; g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
     const deal = opts.deal || [1, 1]; g.teams.forEach((T, t) => { for (let i = 0; i < deal[t]; i++) { const s = g.deck.pop(); if (!s) break; T.cards.push(s); mkCard(s, true); place(s.el, g.L.deck.x, g.L.deck.y, 0); } T.cards.sort((a, b) => a.y - b.y); });
     const tk = opts.tokens || [set.tokens, set.tokens]; for (let i = 0; i < 12; i++) { const k = mkTok(i < tk[0] ? 0 : i < tk[0] + tk[1] ? 1 : null); place(k.el, g.L.bank.x, g.L.bank.y); }
@@ -408,10 +416,11 @@ export function createGame(skin) {
     /** songs per year at this difficulty, for a histogram: [[year, count], ...] over the whole span */
     get histogram() { const n = {}; for (const s of pick(songs, { ...set, y0: 0, y1: 9999 })) n[s.y] = (n[s.y] || 0) + 1; const [a, b] = m.span; return Array.from({ length: b - a + 1 }, (_, i) => [a + i, n[a + i] || 0]); },
     get count() { return pick(songs, set).length; }, get loading() { return loading; }, get ready() { return !loading && m.count >= 6; },
-    get status() { return loading ? 'Loading songs…' : loadErr || `${m.count} songs`; },
-    get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : __DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'; },
+    get status() { return loading ? tr('Loading songs…') : loadErr ? tr(loadErr) : tr('{n} songs', { n: m.count }); },
+    get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : tr(__DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'); },
     async change(key, val) {
       set[key] = val; if (key === 'cat' && val) openCat = openOf(val); if (key === 'mix' && !val.length && !set.cat) set.cat = DEF.cat;
+      if (key === 'lang') applyLang(val);
       if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val;
       try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ }
       if (key === 'mix' || key === 'cat') await loadCat();
@@ -426,12 +435,20 @@ export function createGame(skin) {
     try { const l = await loadSongs(activeCats()); if (sig !== catSig()) return; songs = l; const [a, b] = m.span; if (set.yCat !== sig || set.y0 < a || set.y1 > b || !set.y0) { set.y0 = a; set.y1 = b; set.yCat = sig; } } catch (e) { songs = []; loadErr = 'Songs could not be loaded'; console.warn(e); }
     loading = false; syncMenu();
   }
+  function applyLang(l) {
+    setLang(l); set.lang = l; teamNames(); for (const c of cats) c.label = tr(c.en);
+    for (const i of menuEl.querySelectorAll('[data-input]')) i.value = set[i.dataset.input];
+    localize(root, '#win'); refresh(); emit('lang');
+  }
   // Generic bindings so every skin's menu works the same: see CONTRACT.md
   function buildMenu() {
     menuEl.innerHTML = skin.menuHTML(m);
     // Settings: the skin's own panel of extra options, shown as a window over the menu
     const more = menuEl.querySelector('[data-more]');
     if (more) {
+      // the language comes first, in the same dress as the skin's other settings
+      const like = more.querySelector('[data-opts="sound"]').parentElement, row = like.cloneNode(true), first = more.querySelector('[data-opts="clip"]').parentElement;
+      row.querySelector('[data-opts]').dataset.opts = 'lang'; row.querySelector('h2,h3,.lb').textContent = 'Language'; first.before(row);
       const pop = h('<div id="settings" data-settings hidden><div class="set-box" role="dialog" aria-modal="true" aria-label="Settings"><header><h2>Settings</h2><button type="button" class="set-x" data-act="more" aria-label="Close settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header></div></div>');
       more.removeAttribute('data-more'); more.hidden = false; more.classList.add('set-body'); pop.firstChild.append(more); menuEl.append(pop);
       pop.addEventListener('click', e => { if (e.target === pop) pop.hidden = true; });
@@ -442,13 +459,13 @@ export function createGame(skin) {
     const lookBtns = list => list.map(([id, l]) => `<button type="button" data-look="${id}" aria-pressed="${id === skin.id}">${l}</button>`).join('');
     menuEl.querySelectorAll('[data-looks]').forEach(e => { e.setAttribute('role', 'group'); e.innerHTML = lookBtns(LOOKS); });
     menuEl.querySelectorAll('[data-legacy]').forEach(e => { e.setAttribute('role', 'group'); e.innerHTML = lookBtns(LEGACY); });
-    skin.menuMount?.(menuEl, m, g);
+    skin.menuMount?.(menuEl, m, g); localize(root);
   }
   function syncMenu() {
     if (!menuEl.firstChild) return;
     const mixed = new Set(set.mix), openNow = openCat;
     menuEl.querySelectorAll('[data-cats]').forEach(e => {
-      const sig = cats.length + ''; if (e.dataset.sig !== sig) { e.dataset.sig = sig; e.innerHTML = '<button type="button" class="cat-back" data-act="catback" aria-label="Back to all genres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4M11 5l-7 7 7 7"/></svg></button>' + cats.map(c => `<button type="button" data-cat="${esc(c.id)}"${c.parent ? ` data-parent="${esc(c.parent)}"` : ''}>${skin.catHTML?.(c) ?? `${esc(c.label)}`}</button>`).join(''); }
+      const sig = cats.length + set.lang; if (e.dataset.sig !== sig) { e.dataset.sig = sig; e.innerHTML = `<button type="button" class="cat-back" data-act="catback" aria-label="${tr('Back to all genres')}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4M11 5l-7 7 7 7"/></svg></button>` + cats.map(c => `<button type="button" data-cat="${esc(c.id)}"${c.parent ? ` data-parent="${esc(c.parent)}"` : ''}>${skin.catHTML?.(c) ?? `${esc(c.label)}`}</button>`).join(''); }
       e.querySelectorAll('[data-cat]').forEach(b => {
         const id = b.dataset.cat, up = b.dataset.parent;
         b.setAttribute('aria-pressed', id === set.cat || (!openNow && !!set.cat && m.cat?.parent === id));
@@ -465,8 +482,8 @@ export function createGame(skin) {
       box.dataset.active = set.mix.length > 0;
       const pick = set.cat && !mixed.has(set.cat) ? set.cat : null;
       box.innerHTML = set.mix.length
-        ? [...set.mix, ...(pick ? [pick] : [])].map(id => { const lb = cats.find(c => c.id === id)?.label || id; return `<span class="mix-chip${id === pick ? ' pick' : ''}" data-mix-id="${esc(id)}"><b>${esc(lb)}</b><button type="button" class="mix-x" data-unmix="${esc(id)}" aria-label="Remove ${esc(lb)}">×</button></span>`; }).join('')
-        : '<span class="mix-hint">Drag here to play with multiple genres</span>';
+        ? [...set.mix, ...(pick ? [pick] : [])].map(id => { const lb = cats.find(c => c.id === id)?.label || id; return `<span class="mix-chip${id === pick ? ' pick' : ''}" data-mix-id="${esc(id)}"><b>${esc(lb)}</b><button type="button" class="mix-x" data-unmix="${esc(id)}" aria-label="${esc(tr('Remove {o}', { o: lb }))}">×</button></span>`; }).join('')
+        : `<span class="mix-hint">${tr('Drag here to play with multiple genres')}</span>`;
     });
     menuEl.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', OPTS[b.dataset.set][+b.dataset.i][0] === set[b.dataset.set]));
     menuEl.querySelectorAll('[data-years]').forEach(e => {
@@ -475,7 +492,7 @@ export function createGame(skin) {
       const hs = m.histogram, mx = Math.max(1, ...hs.map(x => x[1])); e.querySelector('.yr-hist').innerHTML = hs.map(([y, n]) => `<i class="${y >= set.y0 && y <= set.y1 ? 'on' : ''}" style="height:${(n / mx * 100).toFixed(0)}%"></i>`).join('');
       e.style.setProperty('--a', (set.y0 - a) / Math.max(1, b - a)); e.style.setProperty('--b', (set.y1 - a) / Math.max(1, b - a));
     });
-    for (const [f, v] of [['y0', set.y0 || '…'], ['y1', set.y1 || '…'], ['status', m.status], ['count', m.count], ['account', m.account], ['catLabel', m.catLabel], ['go', m.inGame ? 'New game' : 'Deal'], ['tidalBtn', tidalUser ? 'Log out of TIDAL' : 'Log in with TIDAL']]) fill(menuEl, f, v);
+    for (const [f, v] of [['y0', set.y0 || '…'], ['y1', set.y1 || '…'], ['status', m.status], ['count', m.count], ['account', m.account], ['catLabel', m.catLabel], ['go', tr(m.inGame ? 'New game' : 'Deal')], ['tidalBtn', tr(tidalUser ? 'Log out of TIDAL' : 'Log in with TIDAL')]]) fill(menuEl, f, v);
     menuEl.querySelectorAll('[data-act="tidal"]').forEach(b => { b.hidden = __DEMO__; });
     menuEl.querySelectorAll('[data-act="deal"]').forEach(b => { b.disabled = !m.ready; }); menuEl.querySelectorAll('[data-act="resume"],[data-ingame]').forEach(b => { b.hidden = !m.inGame; });
     menuEl.dataset.ingame = m.inGame; skin.menuSync?.(menuEl, m, g);
@@ -485,16 +502,17 @@ export function createGame(skin) {
 
   function showTidalAuth(mode = 'login') {
     root.querySelector('#tidalAuth')?.remove();
-    const box = h(`<section id="tidalAuth" role="dialog" aria-modal="true"><div class="ta-box"><h2>${mode === 'handoff' ? 'Almost done!' : 'Log in with TIDAL'}</h2>
+    const box = h(`<section id="tidalAuth" role="dialog" aria-modal="true"><div class="ta-box"><div class="ta-lang" role="group" aria-label="Language / Nyelv">${LANGS.map(([l, n]) => `<button type="button" data-ta="lang" data-l="${l}" lang="${l}" aria-pressed="${l === set.lang}">${n}</button>`).join('')}</div><h2>${tr(mode === 'handoff' ? 'Almost done!' : 'Log in with TIDAL')}</h2>
       ${mode === 'handoff'
-        ? `<p>iPadOS finished the TIDAL login in Safari, which can't see the home-screen app's data.</p><ol><li>Tap <b>Copy login code</b>.</li><li>Open the <b>Throwback</b> icon on your home screen.</li></ol><div class="ta-row"><button type="button" class="pri" data-ta="copy">Copy login code</button><button type="button" data-ta="start">Log in in Safari</button></div>`
-        : `<p>Sign in with your TIDAL account to play real music clips. No subscription is necessary.</p><div class="ta-row"><button type="button" class="pri" data-ta="start">Log in with TIDAL</button></div>`}
+        ? `<p>${tr('iPadOS finished the TIDAL login in Safari, which can\'t see the home-screen app\'s data.')}</p><ol><li>${tr('Tap <b>Copy login code</b>.')}</li><li>${tr('Open the <b>Throwback</b> icon on your home screen.')}</li></ol><div class="ta-row"><button type="button" class="pri" data-ta="copy">${tr('Copy login code')}</button><button type="button" data-ta="start">${tr('Log in in Safari')}</button></div>`
+        : `<p>${tr('Sign in with your TIDAL account to play real music clips. No subscription is necessary.')}</p><div class="ta-row"><button type="button" class="pri" data-ta="start">${tr('Log in with TIDAL')}</button></div>`}
     </div></section>`);
     root.append(box);
     box.addEventListener('click', async ev => {
       const act = ev.target.closest('[data-ta]')?.dataset.ta; if (!act) return;
+      if (act === 'lang') { await m.change('lang', ev.target.closest('[data-l]').dataset.l); return showTidalAuth(mode); }
       if (act === 'start') { tidalMod?.startLogin(skin.id === 'posterwar' ? '' : `designs/${skin.id}.html`); return; }
-      if (act === 'copy') { try { await navigator.clipboard.writeText(location.origin + location.pathname + location.search); ev.target.textContent = 'Copied ✓ Open home-screen app'; } catch {} }
+      if (act === 'copy') { try { await navigator.clipboard.writeText(location.origin + location.pathname + location.search); ev.target.textContent = tr('Copied ✓ Open home-screen app'); } catch {} }
     });
   }
 
@@ -638,7 +656,7 @@ export function createGame(skin) {
       } catch (e) { console.warn('TIDAL not available', e); }
       if (!tidalUser && !root.querySelector('#tidalAuth')) showTidalAuth('login');
     }
-    try { cats = await loadCategories(); set.mix = set.mix.filter(id => cats.some(c => c.id === id)); if (!cats.some(c => c.id === set.cat)) set.cat = set.mix.length ? null : 'global'; } catch (e) { console.warn(e); } await loadCat();
+    try { cats = (await loadCategories()).map(c => ({ ...c, en: c.label, label: tr(c.label) })); set.mix = set.mix.filter(id => cats.some(c => c.id === id)); if (!cats.some(c => c.id === set.cat)) set.cat = set.mix.length ? null : 'global'; } catch (e) { console.warn(e); } await loadCat();
   }
   g.ready = boot();
 
@@ -656,7 +674,7 @@ export function createGame(skin) {
     if (name === 'steal' || name === 'stolen') { commitSteal(1, a.good); await wait(900); if (name === 'steal') return; }
     g.target !== 10 && (set.target = 10); return reveal();
   };
-  Object.assign(g, { start, win, openMenu, update, reveal, armSteal, commitSteal, place, syncBg });
+  Object.assign(g, { near1, start, win, openMenu, update, reveal, armSteal, commitSteal, place, syncBg });
   window.__tb = g;
   return g;
 }

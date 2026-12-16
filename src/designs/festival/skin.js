@@ -1,5 +1,6 @@
 // Festival: an open-air festival seen from above, two crowds who live with the game. See ../CONTRACT.md
 import './skin.css';
+import { tr } from '../../core/lang.js';
 import { esc, sfx } from '../../core/engine.js';
 import { winJingle } from '../../core/jingle.js';
 import { Crowd, TEAM } from './crowd.js';
@@ -73,7 +74,7 @@ export default {
       <button type="button" class="sg wood pass-b" data-act="pass">Let it flip <span class="cd" data-f="count"></span></button><button type="button" class="sg main st" data-act="steal" data-f="stealLabel"></button></div>`,
 
   winHTML(i) {
-    const w = i.winner, side = t => `<div class="wh" data-team="${t}"><div class="wp"><b class="c${t}">${i.teams[t].cards}</b><h1>${w < 0 ? 'It is a draw' : `${esc(i.teams[w].name)} ${/s$/i.test(i.teams[w].name) ? 'win' : 'wins'}!`}</h1><b class="c${1 - t}">${i.teams[1 - t].cards}</b></div>
+    const w = i.winner, side = t => `<div class="wh" data-team="${t}"><div class="wp"><b class="c${t}">${i.teams[t].cards}</b><h1>${w < 0 ? tr('It is a draw') : tr(/s$/i.test(i.teams[w].name) ? '{o} win!' : '{o} wins!', { o: esc(i.teams[w].name) })}</h1><b class="c${1 - t}">${i.teams[1 - t].cards}</b></div>
       ${w === t ? ['', ' f2'].map(c => `<div class="wf${c}"><i><svg viewBox="-12 -12 24 24">${t ? BOLT : STAR}</svg></i></div>`).join('') : ''}<div class="wb"><button type="button" class="sg wood" data-act="tomenu">Menu</button><button type="button" class="sg main" data-act="again">Rematch</button></div></div>`;
     return side(0) + side(1);
   },

@@ -1,5 +1,6 @@
 // Poster War, Swiss: two flat fields of colour and one straight diagonal that the score tilts and slides.
 import './skin.css';
+import { tr } from '../../core/lang.js';
 import { esc } from '../../core/engine.js';
 import { fit, forget } from './type.js';
 import { INK, setPalette, faceSVG, stripSVG, shortTitle, shortArtist, BACK, sticker } from './art.js';
@@ -78,10 +79,10 @@ export default {
   menuSync(root, m) { const n = root.querySelectorAll('[data-cat]:not([hidden])').length; $('[data-cats]', root).dataset.size = n > 13 ? 's' : n > 7 ? 'm' : 'l'; menuType(root); $('[data-act="dev"]', root).setAttribute('aria-pressed', m.set.dev); },
   winHTML(i) {
     const w = i.winner, btn = '<button class="b" type="button" data-act="tomenu">Menu</button><button class="b main" type="button" data-act="again">Rematch</button>';
-    if (w < 0) return [0, 1].map(t => `<div class="wd" data-team="${t}"><b class="big" style="font-size:${fit('Draw', W - 60 * U, 230 * U).toFixed(1)}px">Draw</b><p>${esc(i.teams[t].name)}: ${i.teams[t].cards} cards. ${esc(i.note)}</p>${t ? '' : `<div class="wb">${btn}</div>`}</div>`).join('');
+    if (w < 0) return [0, 1].map(t => `<div class="wd" data-team="${t}"><b class="big" style="font-size:${fit(tr('A draw'), W - 60 * U, 230 * U).toFixed(1)}px">${tr('A draw')}</b><p>${esc(i.teams[t].name)}: ${tr('{n} cards.', { n: i.teams[t].cards })} ${esc(i.note)}</p>${t ? '' : `<div class="wb">${btn}</div>`}</div>`).join('');
     const T = i.teams[w], O = i.teams[1 - w], list = T.songs.slice(0, 15), n = list.length > 10 ? 3 : 2;
-    return `<div class="ws" data-team="${w}"><div class="wt" style="font-size:${fit(T.name, W - 56 * U, 190 * U, 800, -.04).toFixed(1)}px">${esc(T.name)}</div><div class="wl" style="grid-template-columns:repeat(${n},1fr);grid-template-rows:repeat(${Math.ceil(list.length / n)},auto)">${list.map(s => `<p><b>${s.y}</b><span>${esc(shortArtist(s.a))} <i>${esc(shortTitle(s.t))}</i></span></p>`).join('')}</div>
-      <div class="wf"><div class="wh"><b>Wins</b><span>${T.cards} of ${i.target} cards${i.note ? '. ' + esc(i.note) : ''}</span></div><div class="wb">${btn}</div></div></div><div class="wo" data-team="${1 - w}"><b>${esc(O.name)}</b><span>${O.cards} of ${i.target} cards</span></div>`;
+    return `<div class="ws" data-team="${w}"><div class="wt" style="font-size:${fit(T.name, W - 56 * U, 190 * U, 800, -.04).toFixed(1)}px">${esc(T.name)}</div><div class="wl" style="grid-template-columns:repeat(${n},1fr);grid-template-rows:repeat(${Math.ceil(list.length / n)},auto)">${list.map(s => `<p data-song><b>${s.y}</b><span>${esc(shortArtist(s.a))} <i>${esc(shortTitle(s.t))}</i></span></p>`).join('')}</div>
+      <div class="wf"><div class="wh"><b>Wins</b><span>${tr('{n} of {m} cards', { n: T.cards, m: i.target })}${i.note ? '. ' + esc(i.note) : ''}</span></div><div class="wb">${btn}</div></div></div><div class="wo" data-team="${1 - w}"><b>${esc(O.name)}</b><span>${tr('{n} of {m} cards', { n: O.cards, m: i.target })}</span></div>`;
   },
   menuButtonHTML: 'Menu',
   mount(scene, g) {

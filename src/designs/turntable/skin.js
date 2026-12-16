@@ -1,6 +1,7 @@
 // Turntable: a twin-arm record player built into a walnut table, seen from straight above.
 // A record has no upside down, so the middle of the table reads the same for both teams.
 import './skin.css';
+import { tr } from '../../core/lang.js';
 import { sfx, esc, clamp, wait } from '../../core/engine.js';
 import { winJingle } from '../../core/jingle.js';
 import { sleeve, look } from './art.js';
@@ -179,7 +180,7 @@ export default {
   winHTML({ winner, note, teams, target }) {
     const draw = winner < 0, T = draw ? null : teams[winner], all = draw ? null : T.songs, cut = draw ? 0 : Math.ceil(all.length / 2), halves = draw ? teams.map(t => t.songs) : [all.slice(0, cut), all.slice(cut)];
     const fan = (list, t) => list.map((o, i) => { const d = i - (list.length - 1) / 2, st = Math.min(134, 1010 / list.length); return `<div class="wc" style="--x:${(d * st).toFixed(1)};--y:${(d * d * 1.5).toFixed(1)};--r:${(d * 2.3).toFixed(1)};--i:${i + t * .5}">${sleeve(o)}</div>`; }).join('');
-    const head = draw ? 'Draw' : `${esc(T.name)} wins`, score = draw ? `${teams[0].cards} cards each` : `${T.cards} cards to ${teams[1 - winner].cards}`, gold = draw ? 'Draw' : esc(T.name), gs = gold.length > 11 ? 23 : gold.length > 7 ? 30 : 40;
+    const head = draw ? tr('A draw') : tr('{o} wins', { o: esc(T.name) }), score = draw ? tr('{n} cards each', { n: teams[0].cards }) : tr('{n} cards to {m}', { n: T.cards, m: teams[1 - winner].cards }), gold = draw ? tr('A draw') : esc(T.name), gs = gold.length > 11 ? 23 : gold.length > 7 ? 30 : 40;
     return [0, 1].map(t => `<div class="side" data-team="${t}"><div class="fan">${fan(halves[t], t)}</div><div class="wl"><b>${head}</b><span>${score}</span>${note ? `<small>${esc(note)}</small>` : ''}</div><div class="wr">${key('again', 'go', 'Rematch')}${key('tomenu', 'al', 'Menu')}</div></div>`).join('')
       + `<div class="gold"><i class="gd"></i><i class="gs"></i><div class="gl" style="--gs:${gs}"><b class="up">${gold}</b><em>${draw ? teams[0].cards : T.cards}</em><b>${gold}</b></div></div>`;
   },

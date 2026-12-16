@@ -1,6 +1,7 @@
 // Mixtape: the tablet is one big moulded two-player cassette toy.
 // Light hangs over the middle of the table, so every half is lit "from the top" in its own reading direction.
 import './skin.css';
+import { tr } from '../../core/lang.js';
 import { esc, clamp } from '../../core/engine.js';
 import { snd } from './sounds.js';
 import { hub, gear, screw, ICON, scribble, traces } from './art.js';
@@ -183,7 +184,7 @@ export default {
     const draw = i.winner < 0, jcard = t => {
       const w = i.teams[draw ? t : i.winner], l = w.songs;
       return `<section class="end" data-team="${t}"><div class="jc" data-team="${draw ? t : i.winner}">
-        <div class="flap"><h1>${esc(w.name)}</h1><p class="res">${draw ? 'Draw' : 'wins'}</p><p class="num"><b>${i.teams[t].cards}</b><i>:</i><b>${i.teams[1 - t].cards}</b></p><p class="who"><span>${esc(i.teams[t].name)}</span><span>${esc(i.teams[1 - t].name)}</span></p></div>
+        <div class="flap"><h1>${esc(w.name)}</h1><p class="res">${tr(draw ? 'A draw' : 'wins')}</p><p class="num"><b>${i.teams[t].cards}</b><i>:</i><b>${i.teams[1 - t].cards}</b></p><p class="who"><span>${esc(i.teams[t].name)}</span><span>${esc(i.teams[1 - t].name)}</span></p></div>
         <ol class="${l.length > 10 ? 'many' : ''}">${l.map(s => `<li><b>${s.y}</b><span><em>${esc(s.a)}</em> ${esc(s.t)}</span></li>`).join('')}</ol></div>
         <div class="endk">${i.note ? `<p>${esc(i.note)}</p>` : ''}${key('tomenu', 'menu', '<em>Menu</em>')}${key('again', 'again', '<em>Rematch</em>')}</div></section>`;
     };
