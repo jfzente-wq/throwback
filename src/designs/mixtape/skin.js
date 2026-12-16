@@ -210,7 +210,7 @@ export default {
   },
   menuMount(root) { root.querySelectorAll('.dial').forEach(d => d.querySelector('.knob').addEventListener('click', () => { const b = [...d.querySelectorAll('[data-set]')], i = b.findIndex(x => x.getAttribute('aria-pressed') === 'true'); b[(i + 1) % b.length].click(); })); },
   menuSync(root, m) {
-    root.querySelectorAll('.dial').forEach(d => { const i = [...d.querySelectorAll('[data-set]')].findIndex(x => x.getAttribute('aria-pressed') === 'true'); d.querySelector('.knob').style.setProperty('--t', (i - 1) * 62 + 'deg'); });
+    root.querySelectorAll('.dial').forEach(d => { const i = [...d.querySelectorAll('[data-set]')].findIndex(x => x.getAttribute('aria-pressed') === 'true'), n = d.querySelectorAll('[data-set]').length; d.querySelector('.knob').style.setProperty('--t', (n === 4 ? [-72, -28, 28, 72][i] : (i - 1) * 62) + 'deg'); });
     root.querySelectorAll('.trk').forEach(d => { const b = [...d.children]; d.style.setProperty('--n', b.length); d.style.setProperty('--i', b.findIndex(x => x.getAttribute('aria-pressed') === 'true')); });
     root.querySelector('.k-sml[data-act="dev"]')?.setAttribute('aria-pressed', m.set.dev);
   },

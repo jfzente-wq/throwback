@@ -143,7 +143,7 @@ b,h1,h2{font-weight:400}
 .yrs input{bottom:-.2rem!important;height:4.2rem!important}.yrs input::-webkit-slider-runnable-track{height:4.2rem!important}.yrs input::-webkit-slider-thumb{width:4.2rem!important;height:4.2rem!important;background:var(--paper)!important;border:.9rem solid var(--c0)!important}
 .two,.grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 2.2rem}h2{font:700 1.8rem/1 var(--txt);margin:0 0 .6rem}
 .opts{display:flex;gap:.5rem}.opts button,.xt button{flex:1;min-height:4.9rem;border:0;border-radius:.7rem;background:#24506A;font:2.1rem/1 var(--disp);color:var(--paper);padding:0 .6rem .3rem;white-space:nowrap}:is(.opts,.xt) button[aria-pressed=true]{background:var(--sun);color:var(--ink)}
-.opts[data-opts=start] button{font-size:1.75rem;padding-inline:.2rem}
+.opts[data-opts=start] button,.opts[data-opts=diff] button{font-size:1.75rem;padding-inline:.2rem}.opts[data-opts=diff] button{flex:1 1 auto}
 .more{height:100%;overflow-y:auto;display:flex;flex-direction:column;justify-content:safe center;gap:1.6rem}.grid{gap:1.4rem 2.2rem}.lk{grid-column:1/-1}.lk .opts{flex-wrap:wrap}.lk .opts button{flex:1 0 auto;padding:0 1.1rem}.xt{display:flex;gap:.8rem}.more p{margin:0;font-size:1.8rem;text-align:center}.more p:empty{display:none}
 .mg footer{position:absolute;left:50%;bottom:1.6rem;width:63.6rem;margin-left:-31.8rem;display:flex;justify-content:center;gap:1.6rem}.mg footer .sg{min-height:7.4rem}.mg footer .main{flex:1;font-size:5rem}.mg footer .sg:not(.main){min-width:13rem}.sg:disabled{opacity:.5}
 [data-act=more] .b,.mg:has(.more:not([hidden])) [data-act=more] .a{display:none}.mg:has(.more:not([hidden])) [data-act=more] .b{display:inline}

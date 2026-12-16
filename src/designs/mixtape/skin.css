@@ -225,6 +225,8 @@ header{display:flex;align-items:center;gap:2.400rem}.logo{flex:1;font-size:7rem;
 .stick [aria-pressed=true]{transform:scale(1.1);box-shadow:0 0 0 .55rem var(--ink),0 .6rem 1rem #0006;z-index:1}
 .dial{border-radius:2.600rem;background:#0000000f;box-shadow:inset 0 .3rem .6rem #8a560055,0 .18rem 0 #fff8;text-align:center;padding-top:1.200rem;position:relative}
 .dopts button{position:absolute;min-width:max(48px,7rem);height:max(48px,5rem);border:0;border-radius:1.400rem;background:none;font-size:2.100rem;color:#7a4c00;padding:0 .4rem}.dopts button:nth-child(1){left:.4rem;top:calc(50% - 5.2rem)}.dopts button:nth-child(2){left:50%;translate:-50% 0;top:calc(50% - 9.8rem)}.dopts button:nth-child(3){right:.4rem;top:calc(50% - 5.2rem)}
+/* four stops: two on each side of the knob */
+.dopts:has(:nth-child(4)) button:nth-child(1){left:.2rem;top:calc(50% - 4.4rem)}.dopts:has(:nth-child(4)) button:nth-child(2){left:27%;top:calc(50% - 9.8rem)}.dopts:has(:nth-child(4)) button:nth-child(3){left:73%;right:auto;translate:-50% 0;top:calc(50% - 9.8rem)}.dopts button:nth-child(4){right:.2rem;top:calc(50% - 4.4rem)}
 .dopts [aria-pressed=true]{background:#fffdf2;color:#d42c10;box-shadow:0 .2rem .4rem #8a560077}
 .knob{position:absolute;left:50%;top:calc(50% - 2.8rem);width:14rem;height:14rem;margin-left:-7rem;translate:0 0;border-radius:50%;cursor:pointer;background:repeating-conic-gradient(#e33a20 0 7deg,#b82409 7deg 12deg);box-shadow:0 1rem 1.400rem #8a5600aa,0 0 0 .5rem #ffe27a,0 0 0 .7rem #d99200}
 .dial[data-dial="target"] .knob{background:repeating-conic-gradient(#1b8de0 0 7deg,#0b5ea6 7deg 12deg)}.dial[data-dial="target"] .dopts [aria-pressed=true]{color:#0a5fae}.dial[data-dial="target"] .dopts button{font-size:2.800rem}

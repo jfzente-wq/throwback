@@ -90,7 +90,15 @@ function loadCandidates(genres = null) {
   if (!existsSync(dir)) return byKey;
   for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
     const c = readJson(join(dir, f), null);
-    if (!c || (genres && !genres.includes(c.genre))) continue;
+    if (!c || (genres && c.kind !== 'artists' && !genres.includes(c.genre))) continue;
+    if (c.kind === 'artists') { // most popular songs of known artists (artists.mjs): no playlists behind them
+      for (const s of c.songs) {
+        const of = Object.fromEntries(s.genres.filter((g) => GENRES[g] && (!genres || genres.includes(g))).map((g) => [g, { ...s, genres: undefined, genreAgree: null, playlistCount: 0, bySource: {}, viaArtist: true }]));
+        const cur = byKey.get(s.key);
+        if (cur) { for (const g in of) cur.genres[g] ??= of[g]; } else if (Object.keys(of).length) byKey.set(s.key, { key: s.key, artist: s.artist, title: s.title, isrc: s.isrc, ids: { ...s.ids }, genres: of });
+      }
+      continue;
+    }
     for (const s of c.songs) {
       const cur = byKey.get(s.key);
       if (cur) { cur.genres[c.genre] = s; continue; }
@@ -197,10 +205,11 @@ const familyOf = (g) => { const p = GENRES[g].parent ?? g; return p === 'metal' 
 function wrongGenres(cand, tags) {
   const own = new Set(Object.keys(tags).map(normTag));
   const known = [...own].some((t) => ALL_TAGS.has(t));
-  const gs = Object.keys(cand.genres).filter((g) => GENRES[g]);
+  const via = Object.keys(cand.genres).filter((g) => GENRES[g] && cand.genres[g].viaArtist); // the artist's genres: a tag of the song or artist must agree when there are genre tags
+  const gs = Object.keys(cand.genres).filter((g) => GENRES[g] && !cand.genres[g].viaArtist);
   const score = Object.fromEntries(gs.map((g) => [g, homeScore(cand.genres[g])]));
-  const spam = gs.every((g) => Object.keys(cand.genres[g].bySource ?? {}).every((k) => k === 'youtube')) && new Set(gs.map(familyOf)).size >= (known ? 3 : 2);
-  const out = [];
+  const spam = gs.length > 0 && gs.every((g) => Object.keys(cand.genres[g].bySource ?? {}).every((k) => k === 'youtube')) && new Set(gs.map(familyOf)).size >= (known ? 3 : 2);
+  const out = via.filter((g) => known && ![...own].some((t) => TAGS_OF[g].has(t)));
   for (const g of gs) {
     if ([...own].some((t) => TAGS_OF[g].has(t))) continue;
     const rival = Math.max(0, ...gs.filter((o) => !related(o, g)).map((o) => score[o]));
@@ -251,6 +260,18 @@ function discogsConfirms(s, masters, genreIds) {
   if (gap >= 2 && gap <= 15 && genreIds.some((g) => GENRES[g]?.onePerSong)) return;
   s.year = { status: 'verified', year, by: s.year.by, note: 'one source + first Discogs release' };
   s.sources.add('discogs');
+}
+// Hungarian songs (owner, 2026-12-16): the sources are thin, one date is enough. One year source, unless an album is older;
+// without any, the shops' release date when Deezer and TIDAL agree, from 2010 on (older dates there are often reissues).
+function hungarianSingle(s, genreIds) {
+  if (s.year.status === 'verified' || !genreIds.some((g) => g === 'hungarian' || GENRES[g]?.parent === 'hungarian')) return;
+  const albums = s.years.filter((y) => y.kind === 'album').map((y) => y.year), first = Math.min(...albums);
+  if (s.year.reason === 'only one source has a year') {
+    const year = Object.values(s.year.by)[0];
+    if (first >= year) s.year = { status: 'verified', year, by: s.year.by, note: 'single source (Hungarian)' };
+  } else if (s.year.reason === 'no year from any source' && albums.length >= 2 && first >= 2010 && first === Math.max(...albums)) {
+    s.year = { status: 'verified', year: first, by: { album: first }, note: 'shop release date (Hungarian)' };
+  }
 }
 // Derived subgenres (GENRES[..].derived): a playable song of the parent genre gets the subgenre when two independent
 // signs agree. One stray user tag is not enough (it put Eminem in West Coast and AC/DC in blues). Signs:
@@ -319,9 +340,10 @@ function build() {
     s.year = yearVerdict(s);
     discogsConfirms(s, discogs[s.key], Object.keys(c.genres));
     albumBeforeSingle(s);
-    s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount }]));
+    s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount, ...(x.viaArtist && { viaArtist: true }) }]));
     s.wrongGenres = wrongGenres(c, s.tags);
     for (const g of s.wrongGenres) delete s.genres[g];
+    hungarianSingle(s, Object.keys(s.genres));
     songs.push(s);
   }
 
@@ -345,7 +367,7 @@ function build() {
 
     if (!Object.keys(s.genres).length) reasons.push('genre unclear');
     else if (!okGenres.length) reasons.push(Object.values(s.genres).every((g) => g.droppedAsVersion) ? 'another version of this song is used' : 'outside the genre years');
-    if (!reasons.length && tooObscure(s)) reasons.push('too obscure');
+    s.deep = tooObscure(s); // only fans know it: Fan difficulty, never Hard
     if (reasons.length) { review.push({ artist: s.artist, title: s.title, genres: [...Object.keys(s.genres), ...(Object.keys(s.genres).length ? [] : s.wrongGenres)], reasons, years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null }); continue; }
     s.okGenres = okGenres;
     playable.push(s);
@@ -389,7 +411,8 @@ function build() {
   console.log('derived subgenres:', JSON.stringify(derived));
 
   // Popularity within each genre: mean percentile of the signals the song has (needs 2+), then band per genre and
-  // decade: easy = top 30 %, normal = top 70 %, hard = all.
+  // decade: easy = top 30 %, normal = top 70 %, hard = all. Songs found through their artist (no playlist) do not move these
+  // borders: they join a level when they score as high as its songs, else they are `fan`. Too obscure = always fan.
   const out = [];
   const perGenre = {};
   for (const gid of new Set(playable.flatMap((s) => s.okGenres))) {
@@ -402,7 +425,11 @@ function build() {
     }
     for (const d of decadesOf({ years: [1900, 2030] })) {
       const inD = inG.filter((s) => Math.floor(s.year.year / 10) * 10 === d).sort((a, b) => b.genres[gid].score - a.genres[gid].score);
-      inD.forEach((s, i) => { const q = i / inD.length; /* 0 = the decade's top song (always easy) */ s.genres[gid].band = q <= 0.3 ? 'easy' : q <= 0.7 ? 'normal' : 'hard'; });
+      const core = inD.filter((s) => !s.deep && !s.genres[gid].viaArtist);
+      core.forEach((s, i) => { const q = i / core.length; /* 0 = the decade's top song (always easy) */ s.genres[gid].band = q <= 0.3 ? 'easy' : q <= 0.7 ? 'normal' : 'hard'; });
+      const low = (b) => Math.min(...core.filter((s) => s.genres[gid].band === b).map((s) => s.genres[gid].score));
+      const cut = { easy: low('easy'), normal: low('normal'), hard: core.length ? core[Math.floor(core.length * 0.85)].genres[gid].score : Infinity };
+      for (const s of inD) if (!core.includes(s)) { const x = s.genres[gid].score; s.genres[gid].band = s.deep ? 'fan' : x >= cut.easy ? 'easy' : x >= cut.normal ? 'normal' : x >= cut.hard ? 'hard' : 'fan'; }
     }
     perGenre[gid] = inG.length;
   }

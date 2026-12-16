@@ -15,7 +15,7 @@ const fits = (cs, i, y) => (i === 0 || cs[i - 1].y <= y) && (i === cs.length || 
 
 const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', mix: [], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false };
 const OPTS = {
-  diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard']],
+  diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard'], ['fan', 'Fan']],
   clip: [[8, '8 s'], [15, '15 s'], [25, '25 s']],
   start: [[-1, 'Random'], [0, 'From 0 s'], [15, 'From 15 s']],
   target: [[5, '5'], [10, '10'], [15, '15']],

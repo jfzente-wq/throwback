@@ -12,8 +12,8 @@ const capPoolArtists = list => {
   for (const g of by.values()) { if (g.length > MAX_PER_ARTIST) g.sort((a, b) => (b.sc ?? -1) - (a.sc ?? -1)); out.push(...g.slice(0, MAX_PER_ARTIST)); }
   return out;
 };
-const BANDS = { easy: ['easy'], normal: ['easy', 'normal'], hard: ['easy', 'normal', 'hard'] };
-const BAND_RANK = { easy: 0, normal: 1, hard: 2 };
+const BANDS = { easy: ['easy'], normal: ['easy', 'normal'], hard: ['easy', 'normal', 'hard'], fan: ['easy', 'normal', 'hard', 'fan'] };
+const BAND_RANK = { easy: 0, normal: 1, hard: 2, fan: 3 };
 export const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
 let db = null, v1 = null, blocked = null;

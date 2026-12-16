@@ -20,7 +20,7 @@ const capPoolArtists=list=>{
 // Rule: one game's deck holds at most MAX_PER_YEAR songs per year and MAX_ARTIST_PER_DECK per artist (from top MAX_PER_ARTIST per artist in genre pools).
 const buildDeck=pool=>shuffle(capCount(capCount(shuffle(capPoolArtists(pool)),s=>s.y,MAX_PER_YEAR),artistKey,MAX_ARTIST_PER_DECK));
 let tidalSongs=[],resolving=false,startSec=-1,kind=null,dbInfo='';
-const BANDS={easy:['easy'],normal:['easy','normal'],hard:['easy','normal','hard']};
+const BANDS={easy:['easy'],normal:['easy','normal'],hard:['easy','normal','hard'],fan:['easy','normal','hard','fan']};
 // songs a new deck may use: difficulty band and the chosen year range
 const OBS_KEY='throwback.obscure';
 const obscure=()=>JSON.parse(localStorage.getItem(OBS_KEY)||'[]');

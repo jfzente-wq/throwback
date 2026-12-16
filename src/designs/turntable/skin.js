@@ -195,7 +195,7 @@ export default {
         <div class="deal"><button type="button" class="key go" data-act="deal"><span data-f="go"></span></button><div class="two"><button type="button" class="key al" data-act="resume"><span>Resume</span></button><button type="button" class="key al" data-act="more"><span class="m1">More</span><span class="m2">Close</span></button></div></div></div></div>`;
   },
   menuSync(root, m) {
-    $$(root, '.sel').forEach(e => { const i = $$(e, '[data-set]').findIndex(b => b.getAttribute('aria-pressed') === 'true'); setU(e, '--kn', (i - 1) * 62 + 'deg'); });
+    $$(root, '.sel').forEach(e => { const b = $$(e, '[data-set]'), i = b.findIndex(x => x.getAttribute('aria-pressed') === 'true'); setU(e, '--kn', (b.length === 4 ? [-72, -28, 28, 72][i] : (i - 1) * 62) + 'deg'); });
     const [a, b] = m.span, sig = a + '-' + b, tk = root.querySelector('.ticks'); if (tk.dataset.sig !== sig) { tk.dataset.sig = sig; let o = ''; const step = b - a > 34 ? 10 : 5; for (let y = a; y <= b; y++) { const p = (y - a) / Math.max(1, b - a), n = y % step === 0 && p > .02 && p < .98; o += `<i class="${n ? 'n' : y % 5 === 0 ? 'h' : ''}" style="left:${(p * 100).toFixed(2)}%">${n ? `<b>${y}</b>` : ''}</i>`; } tk.innerHTML = o; }
   },
 };
