@@ -249,6 +249,20 @@ function albumBeforeSingle(s) {
   s.year = { status: 'verified', year: x.year, by: s.year.by, note: 'album before single' };
   s.sources.add(x.url);
 }
+// The year sources date a compilation, a reissue or the album, but the recording was out earlier.
+// [{ artist, title, year, url, evidence }] counts only when the quoted page names that year AND a second source fits it: the
+// earliest Discogs release, a shop or year source, or the year in the ISRC. A song without that second source is held.
+const FIRST = new Map(readJson(new URL('./first-release.json', import.meta.url), []).map((x) => [normKey(x.artist, x.title), x]));
+function firstRelease(s, masters) {
+  const x = FIRST.get(normKey(s.artist, s.title));
+  if (!x || s.year.status !== 'verified' || s.year.year === x.year) return;
+  const known = (masters ?? []).map((m) => m.year).filter(Boolean), m = /^[A-Z]{2}[A-Z0-9]{3}(\d\d)\d{5}$/.exec(s.isrc ?? '');
+  const coded = m && (+m[1] > 26 ? 1900 : 2000) + +m[1];
+  const fits = Math.min(...known) === x.year || s.years.some((y) => y.year === x.year) || (coded && Math.abs(coded - x.year) <= 1);
+  if (!x.evidence.includes(String(x.year)) || !fits) { s.year = { ...s.year, status: 'unclear', reason: 'held: first release year unclear' }; return; }
+  s.year = { status: 'verified', year: x.year, by: s.year.by, note: 'documented first release' };
+  s.sources.add(x.url);
+}
 // Too obscure even for "Hard" (owner, 2026-12-15): every popularity signal is low. One decent signal keeps the song
 // (Deezer ranks a compilation copy low, ListenBrainz hardly knows Hungarian music). Hungarian songs: lower bar.
 function tooObscure(s) {
@@ -369,6 +383,7 @@ function build() {
     s.wrongGenres = wrongGenres(c, s.tags);
     for (const g of s.wrongGenres) delete s.genres[g];
     hungarianSingle(s, Object.keys(s.genres));
+    firstRelease(s, discogs[s.key]);
     songs.push(s);
   }
 
