@@ -28,7 +28,7 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 .card{box-shadow:calc(var(--u)*-2) 0 0 #0009}.card.live{box-shadow:0 0 0 calc(var(--u)*2) var(--soft)}
 .vy{display:none;position:absolute;left:0;top:0;height:100%;width:35%}.tight .vy{display:block}
 .dsc{position:absolute;left:9%;top:20.5%;width:82%;height:59%;border-radius:50%;border:calc(var(--u)*1.5) solid #cbbfa699}
-.gl{position:absolute;inset:17%;fill:var(--soft)}.gl .gp{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
+.gl{position:absolute;left:17%;top:17%;width:66%;height:66%;fill:var(--soft)}.gl .gp{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
 .card.gone{opacity:0}.card.binned{scale:.46;box-shadow:none}.card.good{box-shadow:0 0 0 calc(var(--u)*3) var(--paper)}
 .torn{width:var(--cw);height:var(--ch);z-index:130;pointer-events:none}.torn div{position:absolute;inset:0}
 #deck .under{position:absolute;inset:0;background:#2B1A1E;border:calc(var(--u)*1.5) solid rgba(242,232,216,.38)}
@@ -54,7 +54,7 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 .gap i{position:absolute;left:50%;top:3%;bottom:3%;width:calc(var(--u)*4);margin-left:calc(var(--u)*-2);background:var(--paper)}.gap i::after{content:'';position:absolute;left:50%;top:50%;width:calc(var(--u)*22);height:calc(var(--u)*22);translate:-50% -50%;rotate:45deg;background:var(--paper)}
 
 /* ---- seats: headline, who, buttons. Secondary = text with a thin line; the one filled button is the main action. ---- */
-.seat{--row:calc(var(--u)*184);color:var(--dim);transition:color .4s}[data-turn="0"] .seat[data-team="0"],[data-turn="1"] .seat[data-team="1"]{color:var(--paper)}
+.seat{--row:calc(var(--u)*184 + var(--lift));color:var(--dim);transition:color .4s}[data-turn="0"] .seat[data-team="0"],[data-turn="1"] .seat[data-team="1"]{color:var(--paper)}
 .seat.act{color:var(--paper)}[data-turn="0"] .seat[data-team="1"]:not(.act) .sub,[data-turn="1"] .seat[data-team="0"]:not(.act) .sub{display:none}.left{position:absolute;left:calc(var(--u)*24);bottom:calc(var(--row) + calc(var(--u)*48));width:calc(var(--u)*470)}.head{margin-bottom:calc(var(--u)*6)}.sub{min-height:calc(var(--u)*22);font-size:calc(var(--u)*22);font-weight:800;white-space:nowrap;line-height:1.05}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;white-space:nowrap;clip-path:inset(50%)}
 .who{position:absolute;left:calc(var(--u)*24);bottom:calc(var(--row) + calc(var(--u)*8));height:calc(var(--u)*34);display:flex;align-items:baseline;gap:calc(var(--u)*16);text-transform:uppercase}.who>b{white-space:nowrap;font-weight:900;line-height:1}.who>span{font-size:calc(var(--u)*24);font-weight:800;letter-spacing:.04em}

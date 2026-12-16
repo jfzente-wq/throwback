@@ -9,8 +9,12 @@
 export function pwBandLayout(w, h, safe = {}, opts = {}) {
   const U = Math.min(w / 1180, h / 820);
   const cw = 123 * U, ch = 172.2 * U, tw = 40 * U;
-  const safeTop = Math.min(safe?.top || 0, 28 * U);
-  const safeBot = Math.min(safe?.bottom || 0, 20 * U);
+  // Cards stand 12 U from the edge; on a screen with a status bar or home bar they move up just enough to clear it.
+  // The names, score and buttons of each seat move by the same amount (--lift0/--lift1 in pw-band.css).
+  const lift = (inset, max) => Math.max(0, Math.min((inset || 0) - 10 * U, max * U));
+  const safeTop = lift(safe?.top, 28), safeBot = lift(safe?.bottom, 20);
+  document.documentElement.style.setProperty('--lift0', safeBot + 'px');
+  document.documentElement.style.setProperty('--lift1', safeTop + 'px');
   const rowY0 = h - (ch / 2 + 12 * U + safeBot);
   const rowY1 = ch / 2 + 12 * U + safeTop;
   const tray0 = h - (ch + 34 * U + safeBot);

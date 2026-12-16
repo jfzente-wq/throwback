@@ -33,3 +33,6 @@
 @media (prefers-reduced-motion:reduce){
   .pwb-edge{animation:none!important;transform:none!important}
 }
+
+/* Seats follow the cards when those are lifted over a home bar or status bar (set in pwBandLayout). */
+.seat[data-team="0"]{--lift:var(--lift0,0px)}.seat[data-team="1"]{--lift:var(--lift1,0px)}

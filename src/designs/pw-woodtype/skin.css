@@ -50,7 +50,7 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 .gap i{position:absolute;left:50%;top:3%;bottom:3%;width:calc(var(--u)*8);margin-left:calc(var(--u)*-4);background:var(--paper);box-shadow:0 0 0 calc(var(--u)*3) var(--ink)}
 
 /* ---- seats: type on the field, buttons are labels of card ---- */
-.seat{--row:calc(var(--u)*184);color:var(--ink);transition:color .25s}[data-turn="0"] .seat[data-team="0"],[data-turn="1"] .seat[data-team="1"]{color:var(--paper)}
+.seat{--row:calc(var(--u)*184 + var(--lift));color:var(--ink);transition:color .25s}[data-turn="0"] .seat[data-team="0"],[data-turn="1"] .seat[data-team="1"]{color:var(--paper)}
 .left{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*44));width:calc(var(--u)*470)}.head{margin-bottom:calc(var(--u)*7)}.sub{min-height:calc(var(--u)*24);font-size:calc(var(--u)*23);font-weight:800;font-stretch:72%;white-space:nowrap;line-height:1.05}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;white-space:nowrap;clip-path:inset(50%)}
 .who{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*6));height:calc(var(--u)*36);display:flex;align-items:center;gap:calc(var(--u)*14);text-transform:uppercase}.who>b{white-space:nowrap;font-weight:900;line-height:1}.who>span{font-size:calc(var(--u)*26);font-weight:900;font-stretch:80%}

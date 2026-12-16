@@ -25,7 +25,7 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 .art{position:absolute;inset:0;width:100%;height:100%}.bk,.fc{overflow:hidden}.fc{isolation:isolate}
 .vy{display:none;position:absolute;left:0;top:0;height:100%;width:100%}.tight .vy{display:block}
 .dsc{position:absolute;left:9%;top:20.5%;width:82%;height:59%;border-radius:50%;background:conic-gradient(#DDA640 calc(var(--p,0)*1turn),var(--paper) 0)}
-.gl{position:absolute;inset:17%;fill:var(--paper)}.gl .gp{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
+.gl{position:absolute;left:17%;top:17%;width:66%;height:66%;fill:var(--paper)}.gl .gp{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
 .card.gone{opacity:0}.card.binned{scale:.46;box-shadow:none}.card.good{box-shadow:0 0 0 calc(var(--u)*5) var(--paper)}
 .torn{width:var(--cw);height:var(--ch);z-index:130;pointer-events:none}.torn div{position:absolute;inset:0}
 #deck .under{position:absolute;inset:0;background:#FAF5EB;border:calc(var(--u)*2) solid #201C24}
@@ -49,7 +49,7 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 .gap i{position:absolute;left:50%;top:3%;bottom:3%;width:calc(var(--u)*8);margin-left:calc(var(--u)*-4);background:var(--paper)}
 
 /* ---- seats ---- */
-.seat{--row:calc(var(--u)*184);color:var(--ink);transition:color .2s}[data-turn="0"] .seat[data-team="0"],[data-turn="1"] .seat[data-team="1"]{color:var(--paper)}
+.seat{--row:calc(var(--u)*184 + var(--lift));color:var(--ink);transition:color .2s}[data-turn="0"] .seat[data-team="0"],[data-turn="1"] .seat[data-team="1"]{color:var(--paper)}
 .left{position:absolute;left:calc(var(--u)*24);bottom:calc(var(--row) + calc(var(--u)*46));width:calc(var(--u)*450)}
 .hint{font-size:calc(var(--u)*40);font-stretch:70%;line-height:.94;font-weight:900;text-transform:uppercase}.sub{margin-top:calc(var(--u)*5);font-size:calc(var(--u)*22);font-weight:800;font-stretch:80%;line-height:1.05}
 [data-state=idle] .hint,[data-state=stealing] .hint,[data-state=arming] .hint,[data-q="1"] .hint{font-size:calc(var(--u)*24);font-stretch:80%}[data-state=idle] .sub,[data-state=stealing] .sub,[data-state=arming] .sub,[data-q="1"] .sub{display:none}

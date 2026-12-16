@@ -51,9 +51,9 @@ export async function loadSongs(catOrCats) {
 export const pick = (songs, { diff, y0, y1 }) => songs.filter(s => BANDS[diff].includes(s.band) && s.y >= Math.min(y0, y1) && s.y <= Math.max(y0, y1));
 /**
  * Shuffled deck with at most 2 songs per year and 3 per artist (from each artist's top 12 in genre pools).
- * Several categories: they take turns, so each one gets the same number of cards whatever its size. The deck is
- * drawn from the end, so the turns are laid out from the end too: when a small category runs out, only the last
- * cards of a long game come from the others alone.
+ * Several categories: each one gets the same number of cards whatever its size, and the order is mixed by mixTurns().
+ * The deck is drawn from the end, so the order is laid out from the end too: when a small category runs out, only
+ * the last cards of a long game come from the others alone.
  */
 export function buildDeck(pool) {
   const ids = [...new Set(pool.flatMap(s => Object.keys(s.cats || {})))];
@@ -72,7 +72,25 @@ export function buildDeck(pool) {
     turn = turn.filter(c => c.left.length);
   }
   for (const c of all) shuffle(c.got); // rare years are picked last: spread them over the category's turns
-  const deck = [];
-  for (let i = 0; all.some(c => c.got[i]); i++) deck.push(...shuffle(all.map(c => c.got[i]).filter(Boolean)));
-  return deck.reverse();
+  return mixTurns(all.map(c => c.got)).reverse();
+}
+/**
+ * One random order for the cards of several categories. The teams draw in turns, so each team sees every second card:
+ * the same category comes at most twice in a row on the table AND at most twice in a row for one team, and no
+ * category gets more than two cards ahead of another while both have cards left.
+ */
+export function mixTurns(piles) {
+  const n = piles.map(() => 0), from = [], out = [];
+  for (;;) {
+    const left = piles.map((_, c) => c).filter(c => n[c] < piles[c].length); if (!left.length) return out;
+    const low = Math.min(...left.map(c => n[c])), i = from.length, was = (c, k) => from[i - k] === c;
+    const fresh = c => !(was(c, 1) && was(c, 2)) && !(was(c, 2) && was(c, 4));
+    // a song can be in several of the chosen genres (pop and rock): avoid streaks of those too where possible
+    const has = (g, k) => out[i - k]?.cats && g in out[i - k].cats;
+    const pure = c => !Object.keys(piles[c][n[c]].cats || {}).some(g => (has(g, 1) && has(g, 2)) || (has(g, 2) && has(g, 4)));
+    let can = left.filter(c => fresh(c) && pure(c) && n[c] <= low + 1); if (!can.length) can = left.filter(c => fresh(c) && n[c] <= low + 1); if (!can.length) can = left.filter(fresh); if (!can.length) can = left;
+    const w = can.map(c => (was(c, 1) ? .4 : 1) * (was(c, 2) ? .4 : 1)); let r = Math.random() * w.reduce((a, b) => a + b, 0), k = 0;
+    while (k < can.length - 1 && (r -= w[k]) >= 0) k++;
+    const c = can[k]; from.push(c); out.push(piles[c][n[c]++]);
+  }
 }
