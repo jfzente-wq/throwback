@@ -84,6 +84,8 @@ async function collect() {
 }
 
 // ------------------------------------------------------------------ enrich
+// a later re-recording listed under the song's own name: "[2018]", "(2024 Rework)"
+const REMADE_RE = /[([][^)\]]*(\b20\d\d\b|rework|re-?record)[^)\]]*[)\]]/i;
 function loadCandidates(genres = null) {
   const dir = join(DB, 'candidates');
   const byKey = new Map();
@@ -101,7 +103,10 @@ function loadCandidates(genres = null) {
     }
     for (const s of c.songs) {
       const cur = byKey.get(s.key);
-      if (cur) { cur.genres[c.genre] = s; continue; }
+      if (cur) {
+        if (REMADE_RE.test(cur.title) && !REMADE_RE.test(s.title)) Object.assign(cur, { artist: s.artist, title: s.title, isrc: s.isrc, ids: { ...s.ids } });
+        cur.genres[c.genre] = s; continue;
+      }
       byKey.set(s.key, { key: s.key, artist: s.artist, title: s.title, isrc: s.isrc, ids: { ...s.ids }, genres: { [c.genre]: s } });
     }
   }
@@ -287,7 +292,7 @@ function hungarianSingle(s, genreIds) {
 function deriveGenres(playable, discogs) {
   const own = new Map(playable.map((s) => [s, { song: new Set(Object.keys(s.tags).filter((t) => !/^artist:/i.test(t)).map(normTag)), both: s.tagsBoth,
     artist: new Set(Object.keys(s.tags).filter((t) => /^artist:/i.test(t)).map(normTag)), dc: new Set((discogs[s.key] ?? []).filter((m) => m.kind !== 'album').flatMap((m) => m.styles ?? []).map(normTag)) }]));
-  const added = {}, MIN = 60; // a smaller subgenre stays out of the menu until a collect run finds it more songs
+  const added = {};
   for (const [gid, g] of Object.entries(GENRES)) {
     if (!g.derived) continue;
     const tags = new Set(g.tags.map(normTag)), styles = new Set((g.styles ?? []).map(normTag));
@@ -304,12 +309,20 @@ function deriveGenres(playable, discogs) {
       s.okGenres.push(gid); s.genres[gid] = { genreAgree: null, playlists: 0, derived: true };
       added[gid] = (added[gid] ?? 0) + 1;
     }
-    if (playable.filter((s) => s.okGenres.includes(gid)).length < MIN) {
-      for (const s of playable) if (s.okGenres.includes(gid)) { delete s.genres[gid]; s.okGenres = s.okGenres.filter((x) => x !== gid); }
-      added[gid] = `too few (${added[gid] ?? 0})`;
-    }
   }
   return added;
+}
+// A smaller subgenre stays out of the menu until a collect run finds it more songs; its songs stay in the parent genre.
+const MIN_SUBGENRE = 60;
+function hideSmall(playable) {
+  const hidden = {};
+  for (const [gid, g] of Object.entries(GENRES)) {
+    const inG = g.parent ? playable.filter((s) => s.okGenres.includes(gid)) : [];
+    if (!inG.length || inG.length >= MIN_SUBGENRE) continue;
+    for (const s of inG) { delete s.genres[gid]; s.okGenres = s.okGenres.filter((x) => x !== gid); }
+    hidden[gid] = inG.length;
+  }
+  return hidden;
 }
 const maxAgree = (s) => Math.max(0, ...Object.values(s.genres).map((g) => g.genreAgree ?? 0));
 
@@ -322,7 +335,11 @@ function build() {
   for (const c of cands.values()) {
     const recs = Object.values(enriched).map((m) => m.get(c.key)).filter(Boolean);
     if (!recs.some((r) => r.worker !== 'tidal')) continue; // not looked up yet
-    const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, years: [], tags: {}, metrics: {}, sources: new Set(), tagsBoth: new Set() };
+    // Title, code and shop ids come from the recording that was looked up: a later collect can list another version
+    // of the same song first (Dracula / Dracula with JENNIE), and then the card would name one and play the other
+    const looked = recs.find((r) => r.worker !== 'tidal' && r.isrc)?.isrc;
+    const rec = [c, ...Object.values(c.genres)].find((x) => x.isrc && x.isrc === looked) ?? c;
+    const s = { key: c.key, artist: rec.artist ?? c.artist, title: rec.title ?? c.title, isrc: rec.isrc, ids: { ...(rec.ids ?? c.ids) }, years: [], tags: {}, metrics: {}, sources: new Set(), tagsBoth: new Set() };
     for (const g of Object.values(c.genres)) for (const [m, v] of Object.entries(g.metrics ?? {})) if (v != null && v !== -Infinity) s.metrics[m] = Math.max(s.metrics[m] ?? -Infinity, v);
     for (const r of recs) {
       for (const [k, v] of Object.entries(r.ids ?? {})) if (v != null && s.ids[k] == null) s.ids[k] = v;
@@ -413,6 +430,7 @@ function build() {
 
   const derived = deriveGenres(playable, discogs);
   console.log('derived subgenres:', JSON.stringify(derived));
+  console.log('too small for the menu:', JSON.stringify(hideSmall(playable)));
 
   // Popularity within each genre: mean percentile of the signals the song has (needs 2+), then band per genre and
   // decade: easy = top 30 %, normal = top 70 %, hard = all. Songs found through their artist (no playlist) do not move these

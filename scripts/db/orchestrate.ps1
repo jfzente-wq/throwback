@@ -2,8 +2,8 @@
 # lookups (enrich parts 1..N-1 of N, each its own runner and MusicBrainz limit; TIDAL pass for part 0) and the PC worker
 # (part 0/N), waits for all of them, then builds
 # and commits the database. Keeps the PC awake (Sleepguard hold) until it ends. Log: probe-out\orchestrate.log
-#   powershell -ExecutionPolicy Bypass -File scripts\db\orchestrate.ps1 -CollectRuns <id>,<id> [-Parts 4]
-param([string]$CollectRuns, [int]$Parts = 4)
+#   powershell -ExecutionPolicy Bypass -File scripts\db\orchestrate.ps1 -CollectRuns <id>,<id> [-Parts 4] [-NoBuild]
+param([string]$CollectRuns, [int]$Parts = 4, [switch]$NoBuild)
 # -File passes "a,b,c" as one string (a [long[]] parameter made the script die at start on 15 Dec: no hold, PC slept)
 $runIds = @($CollectRuns -split '[,\s]+' | Where-Object { $_ })
 Set-Location (Join-Path $PSScriptRoot '..\..')
@@ -39,6 +39,7 @@ try {
   } while (@($runs).Count -gt 0)
   git pull --rebase -q 2>&1 | Out-File -Append -Encoding utf8 $log
   node scripts/db/run.mjs status 2>&1 | Out-File -Append -Encoding utf8 $log
+  if ($NoBuild) { L 'done: lookups finished, build left to the review'; return }
   # no Select-Object -First here: it stops the pipeline early and kills node before its commit (15 Dec)
   node scripts/db/run.mjs build --commit 2>&1 | Out-File -Append -Encoding utf8 $log
   L 'done: database built and committed'
