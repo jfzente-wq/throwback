@@ -63,4 +63,5 @@ export function stripSVG(song) {
   let a = shortArtist(song.a).toUpperCase(), n = oneLine(a, 124, 10.8, 50, 110);
   while (a.length > 4 && n.fs < 10.8) { a = a.slice(0, -2) + '…'; n = oneLine(a, 124, 10.8, 50, 110); }
   return `<svg class="vy" viewBox="0 0 100 140" aria-hidden="true"><path d="M0 0h100v140H0z" fill="${S}"/><g transform="translate(20 135) rotate(-90)">${digits(song.y, 0, 116, 0, l, BLACK, r2)}</g><g transform="translate(34 135) rotate(-90)">${svgText(n, 0, 0, BLACK)}</g><path d="M.5 0V140" stroke="${BLACK}" stroke-opacity=".28"/></svg>`;
-}export const sticker = '<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="#F3EBDA"/><circle cx="50" cy="50" r="31" class="own"/></svg>';
+}
+export const sticker = '<svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="35.5,10 72.5,8 97.5,33 99.5,72 74.5,99 34.5,97 9.5,74 7.5,34" fill="#17101F" opacity=".42"/><polygon points="32,6 69,4 94,29 96,68 71,95 31,93 6,70 4,30" fill="#FAF5EB"/><polygon points="35,15 67,13 86,33 87,66 67,86 34,85 14,66 13,34" class="own"/><polygon points="50,35 64,49 49,65 36,51" fill="#FAF5EB"/></svg>';

@@ -1,8 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;800&display=swap');
+@import '../pw-band.css';
 /* Sizes are in rem: layout() sets the root font size to 10px * U, so 1rem = 10px on an 1180 x 820 screen. */
-:root{--red:#C8281E;--blue:#1E3F9E;--paper:#F1ECE0;--ink:#16150F;--yel:#F2B91B;--dk:124px}
+:root{--red:#C8281E;--blue:#1E3F9E;--paper:#F1ECE0;--ink:#16150F;--yel:#F2B91B;--table-bg:#111111;--u:1px;
+  --ew:240;--et:44s;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 12' preserveAspectRatio='none'%3E%3Cpath d='M0 12V7H60V2H120V10H180V5H240V12z'/%3E%3C/svg%3E");--band-bg:#111111;--band-line:rgba(255,255,255,.55);--band-cell-bg:rgba(255,255,255,.04);--band-bw:calc(var(--u)*2);
+  --band-fg:#FFFFFF;--band-track:rgba(255,255,255,.2);--band-fill:var(--yel)}
 html{font-size:10px}
-body{background:var(--red);color:var(--paper);font:500 2.2rem/1.1 'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-.01em}
+body{background:var(--table-bg);color:var(--paper);font:500 2.2rem/1.1 'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-.01em}
 svg{display:block}svg text{font-family:'Inter Tight','Helvetica Neue',Helvetica,Arial,sans-serif}.yr{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
 button{border:0;border-radius:0;background:none;font-weight:800;letter-spacing:-.01em}
 .seat[data-team="0"],.tok[data-owner="0"]{--own:var(--red)}.seat[data-team="1"],.tok[data-owner="1"]{--own:var(--blue)}
@@ -10,43 +13,48 @@ button{border:0;border-radius:0;background:none;font-weight:800;letter-spacing:-
 #table{--fr:var(--red);--fb:var(--blue)}#table[data-turn="0"]{--fb:var(--fb-dim,#142B66)}#table[data-turn="1"]{--fr:var(--fr-dim,#8A1C15)}
 
 /* ---- the two fields and their one edge ---- */
-#scene{background:var(--fr);overflow:hidden;transition:background-color .25s}.rig,.rr{position:absolute;inset:0;will-change:transform}.fb{position:absolute;background:var(--fb);transition:background-color .25s}
+#scene{background:var(--fr);overflow:hidden;transition:background-color .25s}.rig,.rr{position:absolute;inset:0;will-change:transform}
+.fb{position:absolute;background:var(--fb);transition:background-color .25s;animation:swissEdge 14s ease-in-out infinite}
+@keyframes swissEdge{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,calc(var(--u)*3),0)}}
+.pwb-lbl{font-weight:800;letter-spacing:.06em}
+@media (prefers-reduced-motion:reduce){.fb{animation:none!important}}
 
 /* ---- cards ---- */
 .art{position:absolute;inset:0;width:100%;height:100%}.bk,.fc{overflow:hidden}.fc{isolation:isolate}
 .vy{display:none;position:absolute;left:0;top:0;height:100%;width:100%}.tight .vy{display:block}.tight .fc>.art{display:none}
 .gl{position:absolute;left:24%;top:31.4%;width:52%;aspect-ratio:1;fill:var(--ink)}.gl svg{width:100%;height:100%}.gl .gp,.gl .ga{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
-.card.live.drag{scale:1.04}.card.gone{opacity:0}.card.binned{scale:.55}.card.good{outline:.6rem solid var(--paper)}
+.card.live.drag{scale:1.04}.card.gone{opacity:0}.card.binned{scale:.46;box-shadow:none}.card.good{outline:.6rem solid var(--paper)}
 .torn{width:var(--cw);height:var(--ch);z-index:130;pointer-events:none}.torn div{position:absolute;inset:0}
 
-/* ---- deck: a plain circle, the clip fills it as a ring ---- */
-#deck{width:var(--dk)!important;height:var(--dk)!important;border-radius:50%;background:var(--paper);overflow:hidden;color:var(--ink)}
-.pie{position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--tc,var(--ink)) calc(var(--p,0)*360deg),#16150f1a 0)}
-[data-st=window][data-turn="0"] .pie{--tc:var(--blue)}[data-st=window][data-turn="1"] .pie{--tc:var(--red)}
-.hole{position:absolute;inset:1.5rem;border-radius:50%;background:var(--paper);display:grid;place-items:center}
-.dk{position:absolute;inset:0;opacity:0}[data-phase=play][data-st=none] .dk{opacity:1}[data-turn="1"] .dk{rotate:180deg}
-.qm{position:absolute;left:0;right:0;top:50%;translate:0 -66%;text-align:center;font-size:5.4rem;font-weight:800;line-height:1}.dir{position:absolute;left:50%;bottom:1.5rem;width:2rem;margin-left:-1rem;fill:var(--ink)}
-#deck>b{position:absolute;left:0;right:0;bottom:2.8rem;text-align:center;font-size:1.8rem;font-weight:500;opacity:.55}[data-st=none] #deck>b{display:none}
-[data-turn="1"] #deck>b{rotate:180deg}
+/* ---- deck: card stack in Cell 3 ---- */
+#deck .under{position:absolute;inset:0;background:var(--paper);border:calc(var(--u)*2) solid #111111}
+#deck .under.u1{translate:calc(var(--u)*3.5) calc(var(--u)*-3.5)}
+#deck .under.u2{translate:calc(var(--u)*7) calc(var(--u)*-7);opacity:.72}
+#deck .gl{rotate:-90deg}[data-turn="1"] #deck .gl{rotate:90deg}
+#deck>b{position:absolute;right:calc(var(--u)*-10);top:calc(var(--u)*-10);min-width:calc(var(--u)*38);height:calc(var(--u)*38);padding:0 calc(var(--u)*6);border:calc(var(--u)*2) solid #FFFFFF;display:grid;place-items:center;background:#111111;color:#FFFFFF;font-size:calc(var(--u)*18);font-weight:800;font-variant-numeric:tabular-nums;rotate:-90deg}[data-turn="1"] #deck>b{rotate:90deg}
 
 /* ---- bin, bank, tokens, steal marks ---- */
-#bin,#bank{position:absolute;display:grid;place-items:center;border:.3rem solid var(--paper);transition:scale .15s}#bank{border-radius:50%}
-.lb{position:absolute;left:50%;bottom:.7rem;translate:-50% 0;color:var(--paper);font-size:1.8rem;font-weight:800;line-height:1;letter-spacing:0}.lb.u{bottom:auto;top:.7rem;rotate:180deg}
-#bin svg{width:50%;fill:none;stroke:var(--paper);stroke-width:5}#bin.hot,#bank.hot{scale:1.12}
+#bin,#bank{background:rgba(255,255,255,.06);border:var(--band-bw) solid var(--band-line);color:#FFFFFF;display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:0 calc(var(--u)*4);transition:scale .15s,background-color .15s}
+#bin b,#bank b{font-size:calc(var(--u)*13);font-weight:800;letter-spacing:.08em;text-transform:uppercase;line-height:1;opacity:.85;writing-mode:vertical-rl}
+#bin b:first-child,#bank b:first-child{rotate:180deg}
+#bin b.u,#bank b.u{rotate:180deg}
+#bin svg{width:calc(var(--u)*24);fill:none;stroke:#FFFFFF;stroke-width:2.5;stroke-linecap:square;opacity:.32}
+#bin.hot,#bank.hot{scale:1.03;background:#FFFFFF;color:#111111;border-color:#FFFFFF}
+#bin.hot svg{stroke:#111111;opacity:.85}
 .tok{--own:var(--ink)}.tok svg{width:100%;height:100%;overflow:visible}.tok .own{fill:var(--own)}.tok.drag{scale:1.2}
 .zone::after{content:'';position:absolute;inset:0;background:var(--paper);opacity:0;transition:opacity .12s}.zone.hot::after{opacity:.16}
 #mark{width:calc(var(--tw)*1.4)}.strip{position:absolute;left:50%;top:50%;width:calc(var(--ch)*1.05);height:calc(var(--tw)*1.1);transform:translate(-50%,-50%) rotate(-90deg);background:var(--paper);display:grid;place-items:center}.strip span{color:var(--ink);font-size:2.8rem;font-weight:800}
 .gap i{position:absolute;left:50%;top:3%;bottom:3%;width:.8rem;margin-left:-.4rem;background:var(--paper)}.gap i::after{content:'';position:absolute;left:50%;top:50%;width:3.4rem;height:3.4rem;translate:-50% -50%;border-radius:50%;background:var(--paper)}
 
 /* ---- seats: the same few lines every time ---- */
-.left{position:absolute;left:2.8rem;bottom:19.4rem;width:44rem}
-[data-f=hint]{font-size:4.2rem;line-height:1.04;font-weight:800;letter-spacing:-.035em;text-wrap:balance}[data-f=hint][data-n=l]{font-size:3.6rem}
-.sub{font-size:2.2rem;font-weight:500;margin-top:.6rem;line-height:1.15}.sub:empty{display:none}
+.left{position:absolute;left:2.8rem;bottom:19.2rem;width:44rem}
+[data-f=hint]{font-size:3.8rem;line-height:1.02;font-weight:800;letter-spacing:-.035em;text-wrap:balance}[data-f=hint][data-n=l]{font-size:3.2rem}
+.sub{font-size:2rem;font-weight:500;margin-top:.4rem;line-height:1.1}.sub:empty{display:none}
 .seat:is([data-state=idle],[data-state=window],[data-state=stealing],[data-state=reveal],[data-state=over]) [data-f=hint],[data-st=placed] .seat[data-state=rival] [data-f=hint]{font-size:2.4rem;font-weight:500;opacity:.8;letter-spacing:-.01em}
 .seat:is([data-state=idle],[data-state=window],[data-state=stealing],[data-state=reveal],[data-state=over]) .sub,[data-st=placed] .seat[data-state=rival] .sub{display:none}
-.who{display:flex;align-items:center;gap:1rem;margin-top:1.4rem;font-size:2.2rem;font-weight:800;opacity:.6;line-height:1;white-space:nowrap}.who i{flex:none;display:block;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--paper);opacity:0}.who span{font-weight:500}.who span b{font-weight:500}
+.who{display:flex;align-items:center;gap:1rem;margin-top:.9rem;font-size:2.1rem;font-weight:800;opacity:.6;line-height:1;white-space:nowrap}.who i{flex:none;display:block;width:1.4rem;height:1.4rem;border-radius:50%;background:var(--paper);opacity:0}.who span{font-weight:500}.who span b{font-weight:500}
 [data-st=window] .who,[data-turn="0"] .seat[data-team="0"] .who,[data-turn="1"] .seat[data-team="1"] .who{opacity:1}[data-turn="0"] .seat[data-team="0"] .who i,[data-turn="1"] .seat[data-team="1"] .who i{opacity:1}
-.btns{position:absolute;right:2.8rem;bottom:24.4rem;display:flex;gap:1rem;align-items:flex-end;justify-content:flex-end}.btns>*{display:none}
+.btns{position:absolute;right:2.8rem;bottom:23.6rem;display:flex;gap:1rem;align-items:flex-end;justify-content:flex-end}.btns>*{display:none}
 .b,.deal,.mb,.op button,#menuBtn{font-weight:800}.mb,.op button{font-weight:500}
 .b{min-width:max(48px,10rem);min-height:max(48px,6rem);padding:0 2rem;border:.3rem solid var(--paper);color:var(--paper);font-size:2.4rem;line-height:1}.b:active{opacity:.7}
 .b.main,.b.fl,.b.st{background:var(--paper);color:var(--ink)}.b.fl{min-height:max(48px,8rem);min-width:19rem;font-size:3.6rem}.b.st{min-height:max(48px,8rem);min-width:19rem;font-size:3.6rem}
@@ -54,7 +62,7 @@ button{border:0;border-radius:0;background:none;font-weight:800;letter-spacing:-
 [data-state=listen] .sk,[data-state=placed] .sk,[data-state=listen] .b.pl,[data-state=placed] .b.pl,[data-state=placed] .fl,[data-state=rival] .st,[data-state=arming] .st,[data-state=stealing] .st,[data-state=rival] .ps{display:block}
 .btns>button:disabled{display:none!important}
 .cnt{min-width:7rem;text-align:right;align-self:center;font-size:6rem;font-weight:800;line-height:1;margin-right:1rem}[data-st=window] [data-state=rival] .cnt{display:block}
-#menuBtn{left:calc(50% + 9.6rem);top:50%;translate:0 -50%;min-height:max(48px,5rem);padding:0 2rem;border:.3rem solid var(--paper);color:var(--paper);font-size:2.2rem}#devbar{left:26%;background:var(--paper);padding:4px}#devbar button{background:var(--ink);color:var(--paper);padding:0 10px}
+#menuBtn{min-height:48px;padding:0 calc(var(--u)*14);background:#FFFFFF;border:var(--band-bw) solid #FFFFFF;border-radius:0;color:#111111;font-size:calc(var(--u)*18);font-weight:800;letter-spacing:.06em;text-transform:uppercase;transition:scale .12s}#menuBtn:active{scale:.96}#devbar{left:26%;background:var(--paper);padding:4px}#devbar button{background:var(--ink);color:var(--paper);padding:0 10px}
 
 /* ---- reveal: the year slides in, cropped by the edge of the field ---- */
 #rv{position:absolute;inset:0;z-index:120;overflow:hidden;background:var(--fr)}.rh{position:absolute;left:0;right:0;height:50%;overflow:hidden;bottom:0}.rh[data-team="1"]{bottom:auto;top:0;rotate:180deg}

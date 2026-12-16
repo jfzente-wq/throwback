@@ -4,16 +4,19 @@ import { esc, clamp } from '../../core/engine.js';
 import { setType, oneLine, htmlLines, forget } from './type.js';
 import { INK, MUTE, BLACK, setPalette, faceSVG, stripSVG, sticker, shortTitle, rng } from './art.js';
 import { pickPalette } from '../pw-palettes.js';
+import { pwBandLayout, createBand, createTornPile } from '../pw-band.js';
 import { snd } from './sound.js';
 
-let G = null, U = 1, W = 1180, H = 820, rig, rv, tape, deckDisc = null, pos = 0, vel = 0, goal = 0, flood = 0, lastTick = 0, lastRig = '', wasWin = false, lvlOf = null, lvl = null, lastLvl = -1, palIdx = -1;
+let G = null, U = 1, W = 1180, H = 820, rig, rv, tape, bandUI = null, bandGeom = null, pos = 0, vel = 0, goal = 0, flood = 0, lastTick = 0, lastRig = '', lvlOf = null, lvl = null, lastLvl = -1, palIdx = -1;
+const pile = createTornPile(4);
 const $ = (s, r = G.root) => r.querySelector(s), later = (ms, f) => { const run = G.run; setTimeout(() => { if (run === G.run) f(); }, ms); };
 const still = matchMedia('(prefers-reduced-motion:reduce)');
 function nextPalette() {
   const { idx, p } = pickPalette(palIdx); palIdx = idx; setPalette(p);
   const st = document.documentElement.style;
   st.setProperty('--red', p.cut[0]); st.setProperty('--teal', p.cut[1]); st.setProperty('--acc', p.acc);
-  st.backgroundColor = p.cut[1]; const tm = document.querySelector('meta[name="theme-color"]'); if (tm) tm.content = p.cut[1];
+  st.setProperty('--table-bg', '#201C24');
+  G?.syncBg?.('#201C24');
   if (rig) buildScene();
   if (G) { const tp = $('#menu .top .tb'); if (tp) { const ps = tp.querySelectorAll('path'); if (ps.length >= 3) { ps[0].setAttribute('fill', p.cut[1]); ps[2].setAttribute('fill', p.cut[0]); } } }
 }
@@ -31,7 +34,7 @@ function buildScene() {
   lastRig = '';
 }
 // the leader's colour moves into the other half; the first cards of a lead move it most
-const lead = () => { if (!G.teams.length) return 0; const d = G.teams[0].cards.length - G.teams[1].cards.length; return -Math.sign(d) * 58 * (1 - Math.pow(.68, Math.abs(d))) * U; };
+const lead = () => { if (!G.teams.length) return 0; const d = G.teams[0].cards.length - G.teams[1].cards.length; return -Math.sign(d) * 22 * (1 - Math.pow(.68, Math.abs(d))) * U; };
 
 // ---------- menu type ----------
 const setLine = (e, l) => { e.style.fontSize = l.fs.toFixed(1) + 'px'; e.style.fontStretch = l.wd.toFixed(1) + '%'; };
@@ -43,37 +46,24 @@ function menuType(root) {
 }
 
 // ---------- reveal and verdicts ----------
-const BACK = `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><path d="M0 0h100v140H0z" fill="#26212B"/></svg>
+const BACK = `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><path d="M0 0h100v140H0z" fill="#26212B"/><path d="M1.2 1.2h97.6v137.6H1.2z" fill="none" stroke="#FAF5EB" stroke-width="2.4"/></svg>
   <div class="dsc"><svg class="gl" viewBox="0 0 100 100"><circle cx="50" cy="50" r="30" fill="${BLACK}"/><g class="q"><path d="M22 36C22 12 78 10 78 37C78 56 58 54 58 69H40C40 47 58 49 58 37C58 27 41 27 41 36zM40 75h18v18H40z" transform="translate(50 50) scale(.5) translate(-50 -50)"/></g><path class="gp" d="M40 34L68 50L40 66z"/><path class="ga" d="M38 34h8v32h-8zM54 34h8v32h-8z"/></svg></div>`;
-// the poster is cut in two with one straight stroke of the scissors
-function cutCard(card, song, team) {
-  const r = team ? 180 : 0, L = G.L, b = L.bin, k = rng(song.t)(), c0 = 36 + k * 24, c1 = 100 - c0; card.classList.add('gone');
-  [[`0 0,100% 0,100% ${c1}%,0 ${c0}%`, 1], [`0 ${c0}%,100% ${c1}%,100% 100%,0 100%`, 0]].forEach(([clip, up]) => {
-    const e = document.createElement('div'); e.className = 'torn abs'; e.innerHTML = `<div style="clip-path:polygon(${clip})">${faceSVG(song)}</div>`; G.play.append(e);
-    const x = card._x - L.cw / 2, y = card._y - L.ch / 2, s = (up ? -1 : 1) * (r ? -1 : 1), tx = b.x - L.cw / 2, ty = b.y - L.ch / 2;
-    e.animate([{ transform: `translate(${x}px,${y}px) rotate(${r}deg)` }, { transform: `translate(${x - s * 14}px,${y + s * 24}px) rotate(${r + s * 7}deg)`, offset: .3, easing: 'cubic-bezier(.5,0,.8,.6)' }, { transform: `translate(${tx + s * 6}px,${ty + s * 8}px) rotate(${r + s * 40}deg) scale(.55)` }], { duration: still.matches ? 10 : 820, fill: 'forwards', easing: 'cubic-bezier(.2,1,.4,1)' });
-    later(1650, () => e.remove());
-  });
-}
 function closeSheet() {
   if (rv.hidden) return; rv.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 190, fill: 'forwards' });
   later(195, () => { rv.hidden = true; rv.innerHTML = ''; rv.getAnimations().forEach(a => a.cancel()); });
 }
 export default {
   id: 'pw-cutout', name: 'Poster War: Cut Paper', verdictMs: 1800,
-  layout(w, h) {
-    W = w; H = h; U = Math.min(w / 1180, h / 820); document.documentElement.style.setProperty('--u', U + 'px');
-    const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, tw = 44 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
-    return {
-      cw, ch, tw, spine: cw * .35, gap: cw * .07, rows: [{ y: h - y, ...r }, { y, ...r }], deck: { x: w / 2, y: h / 2, r: 90 },
-      bin: { x: w - 70 * U, y: h / 2, w: 84 * U, h: 84 * U }, bank: { x: 78 * U, y: h / 2, r: 50 * U },
-      trays: [{ x: w - 42 * U, y: h - tray, w: 520 * U, align: 'end' }, { x: 42 * U, y: tray, w: 520 * U, align: 'end' }],
-      loose: [{ x: w / 2, y: h / 2 + 113 * U }, { x: w / 2, y: h / 2 - 113 * U }],
-      bankPos: (i, n) => ({ x: (78 + (n > 1 ? (i / (n - 1) - .5) * Math.min(58, n * 12) : 0)) * U, y: h / 2 }),
-    };
+  layout(w, h, safe) {
+    W = w; H = h;
+    const res = pwBandLayout(w, h, safe, { spine: .35 });
+    U = res.U; bandGeom = res.band;
+    document.documentElement.style.setProperty('--u', U + 'px');
+    return res.layout;
   },
+  afterLayout(g) { if (bandUI && bandGeom) bandUI.layout(bandGeom); pile.relayout(g); },
   backHTML: () => BACK, faceHTML: s => faceSVG(s) + stripSVG(s), tokenHTML: () => sticker,
-  deckHTML: () => `<i class="disc"><svg class="gl" viewBox="0 0 100 100"><path d="M22 36C22 12 78 10 78 37C78 56 58 54 58 69H40C40 47 58 49 58 37C58 27 41 27 41 36zM40 75h18v18H40z"/></svg></i>`,
+  deckHTML: () => '<i class="under u2"></i><i class="under u1"></i><div class="bk">' + BACK + '</div>',
   binHTML: () => '<b>Bin</b><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M10 10L30 30M30 10L10 30"/></svg><b>Bin</b>', bankHTML: () => '<b>Bank</b><b>Bank</b>',
   gapHTML: '<i></i>', markHTML: '<div class="strip"><span>Stolen?</span></div>',
   seatHTML: () => `<div class="left"><div class="hint" data-f="hint"></div><div class="sub" data-f="sub"></div></div>
@@ -97,21 +87,21 @@ export default {
   },
   menuButtonHTML: 'Menu',
   mount(scene, g) {
-    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); nextPalette();
+    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); bandUI = createBand(g); nextPalette();
     rv = document.createElement('div'); rv.id = 'rv'; rv.hidden = true; tape = document.createElement('div'); tape.id = 'tape'; tape.hidden = true; tape.innerHTML = '<div><b>Stolen</b></div>'; g.root.append(rv, tape);
+    if (bandGeom) bandUI.layout(bandGeom);
     document.fonts?.load('900 40px Anybody', 'Aő1').then(() => document.fonts.ready).then(() => {
       forget(); menuType($('#menu'));
       for (const s of [...g.teams.flatMap(t => t.cards), ...g.bin]) $('.fc', s.el).innerHTML = faceSVG(s) + stripSVG(s);
     }).catch(() => {});
   },
-  onResize() { buildScene(); menuType($('#menu')); goal = lead(); },
-  frame({ dt, playing }) {
+  onResize() { buildScene(); if (bandUI && bandGeom) bandUI.layout(bandGeom); pile.relayout(G); menuType($('#menu')); goal = lead(); },
+  frame({ dt }) {
     const n = Math.max(1, Math.round(dt / .008)), h = dt / n; for (let i = 0; i < n; i++) { vel += (((flood || goal) - pos) * 190 - vel * 13) * h; pos += vel * h; }
-    if (!flood) pos = clamp(pos, -96 * U, 96 * U);
+    if (!flood) pos = clamp(pos, -22 * U, 22 * U);
     const s = `translate3d(0,${pos.toFixed(1)}px,0)`; if (s !== lastRig) rig.style.transform = lastRig = s;
-    const win = G.active?.st === 'window'; deckDisc = deckDisc?.isConnected ? deckDisc : G.root.querySelector('#deck .disc');
-    if (win && deckDisc) { deckDisc.style.transform = `scale(${(.55 + .45 * (G.windowLeft || 0) / (G.set.window || 5)).toFixed(3)})`; wasWin = true; }
-    else if (wasWin && deckDisc) { wasWin = false; deckDisc.style.transform = ''; }
+    const win = G.active?.st === 'window';
+    bandUI?.frame(G);
     const a = G.active; if (a) { if (a !== lvlOf) { lvlOf = a; lvl = a.el.querySelector('.dsc'); lastLvl = -1; } const p = Math.round(G.progress * 400) / 400; if (lvl && p !== lastLvl) { lastLvl = p; lvl.style.setProperty('--p', p); } }
     if (win && G.arming == null) { const c = Math.ceil(G.windowLeft || 0); if (c !== lastTick && c > 0) { lastTick = c; snd.tick(c <= 2); } }
   },
@@ -128,7 +118,7 @@ export default {
     if (!still.matches) [...y.children].forEach((rw2, ri) => [...rw2.children].forEach((b, i) => { const from = (ri ? 1 : -1) * (H * .6) + 'px'; b.animate([{ transform: `translateY(${from}) rotate(${(i % 2 ? 14 : -14)}deg)` }, { transform: 'none' }], { duration: 230, delay: i * 90, easing: 'cubic-bezier(.35,0,.6,1)', fill: 'backwards' }); }));
     for (let i = 0; i < 4; i++) later(i * 90 + 220, () => snd.tile()); await wait(1900);
   },  on: {
-    refresh(_, g) { if (!G || !g.teams.length) return; goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; for (const s of g.seats) s.dataset.q = s.dataset.state === 'rival' && g.active?.st !== 'window' ? '1' : ''; },
+    refresh(_, g) { if (!G || !g.teams.length) return; goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; for (const s of g.seats) s.dataset.q = s.dataset.state === 'rival' && g.active?.st !== 'window' ? '1' : ''; bandUI?.sync(g); },
     press: () => snd.press(), draw: () => snd.draw(), place: () => snd.place(), token: () => snd.token(),
     window() { lastTick = 0; },
     steal(d) {
@@ -139,15 +129,18 @@ export default {
     skip({ card }) { card.classList.add('binned'); snd.skip(); },
     verdict(v) {
       closeSheet(); snd[v.kind]();
-      if (v.kind === 'wrong') later(620, () => cutCard(v.card, v.song, v.team));
+      if (v.kind === 'wrong') later(620, () => pile.tearIntoBin(G, v.card, v.song, v.team, s => {
+        const k = rng(s.t)(), c0 = 36 + k * 24, c1 = 100 - c0;
+        return [`polygon(0 0,100% 0,100% ${c1}%,0 ${c0}%)`, `polygon(0 ${c0}%,100% ${c1}%,100% 100%,0 100%)`];
+      }, faceSVG, still.matches));
       else { const w = v.kind === 'correct' ? v.team : v.by; vel = (w ? 1 : -1) * 1500 * U; }
     },
     settled({ winner, card }) {
-      if (winner == null) { card.classList.add('binned', 'gone'); later(540, () => card.classList.remove('gone')); return; }
+      if (winner == null) { card.classList.add('binned'); if (card.dataset.torn === '1') card.hidden = true; return; }
       vel += (winner ? 1 : -1) * 700 * U; snd.place();
     },
     win(i) { snd.win(); flood = i.winner < 0 ? 0 : (i.winner ? 1 : -1) * (H / 2 + 120 * U); i.root.dataset.winner = i.winner; if (!still.matches) i.root.animate([{ transform: `translateY(${i.winner === 1 ? '-' : ''}104%)` }, { transform: 'none' }], { duration: 420, easing: 'cubic-bezier(.2,.9,.2,1)' }); },
-    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; tape.hidden = true; g.play.querySelectorAll('.torn').forEach(e => e.remove()); nextPalette(); },
+    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; tape.hidden = true; pile.clear(g); nextPalette(); },
     start: () => snd.draw(), menu: () => menuType($('#menu')),
   },
 };

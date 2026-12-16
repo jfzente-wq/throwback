@@ -67,9 +67,32 @@ export function createGame(skin) {
   const emit = (name, d = {}) => { try { skin.on?.[name]?.(d, g); } catch (e) { console.error('skin.on.' + name, e); } };
 
   // ---------- layout ----------
+  function viewportSize() {
+    const standalone = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches || matchMedia('(display-mode: fullscreen)').matches;
+    let W = Math.round(visualViewport?.width || innerWidth || document.documentElement.clientWidth || 1180);
+    let H = Math.round(visualViewport?.height || innerHeight || document.documentElement.clientHeight || 820);
+    if (standalone && screen?.width && screen?.height) {
+      const land = W >= H;
+      const sw = land ? Math.max(screen.width, screen.height) : Math.min(screen.width, screen.height);
+      const sh = land ? Math.min(screen.width, screen.height) : Math.max(screen.width, screen.height);
+      if (Math.abs(W - sw) <= 4 && H < sh && sh - H <= 64) H = sh;
+    }
+    if (editing() && g.L && Math.abs(g.L.W - W) < 2) H = Math.max(H, g.L.H); // the on-screen keyboard must not squash the table
+    return [W, H];
+  }
   function measure() {
-    const W = root.clientWidth || innerWidth, H = root.clientHeight || innerHeight, L = skin.layout(W, H);
-    g.L = { W, H, gap: L.cw * .12, spine: L.cw * .34, ...L };
+    const [W, H] = viewportSize();
+    const dStyle = document.documentElement.style;
+    dStyle.setProperty('--app-w', W + 'px'); dStyle.setProperty('--app-h', H + 'px');
+    const cs = getComputedStyle(document.documentElement);
+    const safe = {
+      top: parseFloat(cs.getPropertyValue('--sat')) || 0,
+      bottom: parseFloat(cs.getPropertyValue('--sab')) || 0,
+      left: parseFloat(cs.getPropertyValue('--sal')) || 0,
+      right: parseFloat(cs.getPropertyValue('--sar')) || 0,
+    };
+    const L = skin.layout(W, H, safe);
+    g.L = { W, H, safe, gap: L.cw * .12, spine: L.cw * .34, ...L };
     const st = root.style; for (const k of ['cw', 'ch', 'tw']) st.setProperty('--' + k, g.L[k] + 'px');
     root.classList.toggle('portrait', W < H);
   }
@@ -129,10 +152,17 @@ export function createGame(skin) {
     if (!(hover?.kind === 'tok') && !g.steal) mark.hidden = true;
     layoutTeam(0); layoutTeam(1); layoutTokens();
     zones.forEach((z, t) => { z.style.width = (L.rows[t].x1 - L.rows[t].x0) + 'px'; z.style.height = (L.rows[t].h || L.ch + 18) + 'px'; place(z, (L.rows[t].x0 + L.rows[t].x1) / 2, L.rows[t].y, t ? 180 : 0); });
-    deckEl.style.width = L.cw + 'px'; deckEl.style.height = L.ch + 'px'; place(deckEl, L.deck.x, L.deck.y, L.deck.r || 0);
+    deckEl.style.width = (L.deck.w || L.cw) + 'px'; deckEl.style.height = (L.deck.h || L.ch) + 'px'; place(deckEl, L.deck.x, L.deck.y, L.deck.r || 0);
     binEl.style.width = (L.bin.w || L.cw * 1.4) + 'px'; binEl.style.height = (L.bin.h || L.ch * 1.2) + 'px'; place(binEl, L.bin.x, L.bin.y);
-    bankEl.style.width = bankEl.style.height = L.bank.r * 2 + 'px'; place(bankEl, L.bank.x, L.bank.y);
-    g.bin.forEach((s, i) => { s.el.style.zIndex = 3 + i; s.el.classList.remove('tight'); s.el.hidden = i < g.bin.length - 4; place(s.el, L.bin.x + s.bx * L.cw, L.bin.y + s.by * L.cw, s.br); });
+    bankEl.style.width = (L.bank.w || L.bank.r * 2) + 'px'; bankEl.style.height = (L.bank.h || L.bank.r * 2) + 'px'; place(bankEl, L.bank.x, L.bank.y);
+    const mb = $('#menuBtn');
+    if (mb && L.menu) {
+      mb.style.left = '0'; mb.style.top = '0'; mb.style.right = 'auto'; mb.style.bottom = 'auto';
+      if (L.menu.w) mb.style.width = L.menu.w + 'px';
+      if (L.menu.h) mb.style.height = L.menu.h + 'px';
+      place(mb, L.menu.x, L.menu.y);
+    }
+    g.bin.forEach((s, i) => { s.el.style.zIndex = 3 + i; s.el.classList.remove('tight'); s.el.hidden = s.el.dataset.torn === '1' || i < g.bin.length - 4; place(s.el, L.bin.x + s.bx * L.cw, L.bin.y + s.by * L.cw, s.br); });
     const a = g.active; if (a && a.k == null && !a.drag) { const p = a.team == null ? L.deck : L.loose?.[a.team] || { x: L.W / 2, y: L.H / 2 + (a.team ? -1 : 1) * L.ch * .8 }; place(a.el, a.x ?? p.x, a.y ?? p.y, a.team ? 180 : 0); }
     layoutGaps(); skin.afterLayout?.(g);
   }
@@ -207,16 +237,19 @@ export function createGame(skin) {
   const update = () => { layout(); refresh(); };
 
   // ---------- dragging (one gesture per pointer) ----------
+  let lastDragEnd = 0;
   function drag(el, e, o) {
     e.preventDefault(); e.stopPropagation(); unlock();
     const sx = e.clientX, sy = e.clientY, ox = sx - el._x, oy = sy - el._y, id = e.pointerId; let moved = false;
     const mv = ev => { if (ev.pointerId !== id) return; if (!moved) { if (Math.hypot(ev.clientX - sx, ev.clientY - sy) < 8) return; moved = true; el.classList.add('drag'); o.start?.(); } o.move(ev.clientX - ox, ev.clientY - oy, ev.clientX, ev.clientY); };
-    const up = ev => { if (ev.pointerId !== id) return; removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); el.classList.remove('drag'); unlock(); moved && ev.type !== 'pointercancel' ? o.drop(ev.clientX - ox, ev.clientY - oy, ev.clientX, ev.clientY) : moved ? o.cancel?.() : o.tap?.(); };
+    const up = ev => { if (ev.pointerId !== id) return; removeEventListener('pointermove', mv); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); el.classList.remove('drag'); unlock(); if (moved) lastDragEnd = performance.now(); moved && ev.type !== 'pointercancel' ? o.drop(ev.clientX - ox, ev.clientY - oy, ev.clientX, ev.clientY) : moved ? o.cancel?.() : o.tap?.(); };
     addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
   }
   const L_ = () => g.L, near = (t, py) => Math.abs(py - L_().rows[t].y) < (L_().rows[t].grab || L_().ch * .85);
-  const inBin = (x, y) => Math.abs(x - L_().bin.x) < (L_().bin.w || L_().cw * 1.4) / 2 + 12 && Math.abs(y - L_().bin.y) < (L_().bin.h || L_().ch * 1.2) / 2 + 12;
-  const inBank = (x, y) => Math.hypot(x - L_().bank.x, y - L_().bank.y) < L_().bank.r + 14;
+  const inBin = (x, y) => Math.abs(x - L_().bin.x) < (L_().bin.w || L_().cw * 1.4) / 2 + 16 && Math.abs(y - L_().bin.y) < (L_().bin.h || L_().ch * 1.2) / 2 + 16;
+  const inBank = (x, y) => L_().bank.w
+    ? Math.abs(x - L_().bank.x) < L_().bank.w / 2 + 16 && Math.abs(y - L_().bank.y) < (L_().bank.h || L_().bank.r * 2) / 2 + 16
+    : Math.hypot(x - L_().bank.x, y - L_().bank.y) < L_().bank.r + 14;
   const same = (a, b) => (!a && !b) || (a && b && a.t === b.t && a.k === b.k && a.kind === b.kind);
   function setHover(n) { if (same(n, hover)) return; hover = n; zones.forEach((z, t) => z.classList.toggle('hot', hover?.t === t)); if (hover) emit('hover', hover); mark.hidden = !(hover?.kind === 'tok') && !g.steal; layoutTeam(0); layoutTeam(1); }
 
@@ -486,6 +519,23 @@ export function createGame(skin) {
     };
     addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
   });
+  const isFS = () => !!(document.fullscreenElement || document.webkitFullscreenElement);
+  function tryFullscreen() {
+    if (isFS() || navigator.webdriver) return;
+    const d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen;
+    if (!f) return;
+    try { const p = f.call(d, { navigationUI: 'hide' }); p?.catch?.(() => {}); } catch { try { f.call(d); } catch {} }
+  }
+  function toggleFullscreen() {
+    if (isFS()) {
+      const ex = document.exitFullscreen || document.webkitExitFullscreen;
+      try { ex?.call(document)?.catch?.(() => {}); } catch {}
+    } else {
+      const d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen;
+      if (!f) return;
+      try { const p = f.call(d, { navigationUI: 'hide' }); p?.catch?.(() => {}); } catch { try { f.call(d); } catch {} }
+    }
+  }
   root.addEventListener('click', e => {
     const b = e.target.closest('[data-act],[data-set],[data-cat],[data-unmix],[data-look]'); if (!b || b.disabled) return; unlock();
     if (b.dataset.look) {
@@ -498,11 +548,13 @@ export function createGame(skin) {
     if (b.dataset.unmix) { emit('press', { el: b }); return m.change('mix', set.mix.filter(c => c !== b.dataset.unmix)); }
     if (b.dataset.cat) { if (performance.now() < suppressCatClick) return; emit('press', { el: b }); return m.change('cat', b.dataset.cat); }
     if (b.dataset.set) { emit('press', { el: b }); return m.change(b.dataset.set, OPTS[b.dataset.set][+b.dataset.i][0]); }
-    const t = +(b.closest('.seat')?.dataset.team ?? 0), act = b.dataset.act; emit('press', { el: b, act, team: t });
+    const t = +(b.closest('.seat')?.dataset.team ?? 0), act = b.dataset.act;
+    if (act === 'menu' && performance.now() - lastDragEnd < 350) return;
+    emit('press', { el: b, act, team: t });
     ({
       play: toggleClip, flip: askFlip, skip: discard, steal: () => armSteal(t), pass: () => { winLeft = 0; }, draw: () => { const a = draw(); if (a) { take(a, t); update(); startClip(); } },
-      menu: openMenu, resume: () => { menuEl.hidden = true; refresh(); }, deal: () => start(), again: () => start(), tomenu: () => { winEl.hidden = true; openMenu(); },
-      fullscreen: () => { const d = document.documentElement, f = d.requestFullscreen || d.webkitRequestFullscreen; document.fullscreenElement ? document.exitFullscreen() : f?.call(d)?.catch?.(() => {}); },
+      menu: openMenu, resume: () => { menuEl.hidden = true; refresh(); }, deal: () => { tryFullscreen(); start(); }, again: () => { tryFullscreen(); start(); }, tomenu: () => { winEl.hidden = true; openMenu(); },
+      fullscreen: toggleFullscreen,
       tidal: () => { if (!tidalMod) return; if (tidalUser) { tidalMod.doLogout(); tidalUser = null; source.tidal = null; syncMenu(); } else showTidalAuth('login'); },
       more: () => { const d = menuEl.querySelector('[data-more]'); if (d) d.hidden = !d.hidden; },
       dev: () => { if (set.dev) return m.change('dev', false); if (window.prompt('Developer password:') === '69420') m.change('dev', true); },
@@ -525,10 +577,11 @@ export function createGame(skin) {
     requestAnimationFrame(frame);
   }
   const editing = () => ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName);
-  function syncBg() {
-    const bg = getComputedStyle(document.body).backgroundColor;
+  function syncBg(explicitColor) {
+    const bg = explicitColor || skin.bgColor?.(g) || getComputedStyle(document.documentElement).getPropertyValue('--table-bg').trim() || getComputedStyle(document.body).backgroundColor;
     if (bg && bg !== 'rgba(0, 0, 0, 0)' && bg !== 'transparent') {
       document.documentElement.style.backgroundColor = bg;
+      document.body.style.backgroundColor = bg;
       const m = document.querySelector('meta[name="theme-color"]'); if (m) m.content = bg;
     }
   }
@@ -538,11 +591,16 @@ export function createGame(skin) {
   }
   addEventListener('resize', resync);
   addEventListener('orientationchange', () => { resync(); setTimeout(resync, 150); setTimeout(resync, 400); });
+  addEventListener('pageshow', () => { resync(); setTimeout(resync, 150); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { resync(); setTimeout(resync, 150); } });
+  document.addEventListener('fullscreenchange', () => { resync(); setTimeout(resync, 150); });
+  document.addEventListener('webkitfullscreenchange', () => { resync(); setTimeout(resync, 150); });
   visualViewport?.addEventListener('resize', resync);
   visualViewport?.addEventListener('scroll', () => { if (!editing()) scrollTo(0, 0); });
   addEventListener('focusout', () => { setTimeout(resync, 60); setTimeout(resync, 250); });
   async function boot() {
     measure(); syncBg(); skin.mount?.(scene, g); buildMenu(); menuEl.hidden = false; syncMenu(); requestAnimationFrame(frame);
+    setTimeout(resync, 150); setTimeout(resync, 500);
     if (!__DEMO__) {
       try {
         tidalMod = await import('../tidal.js'); await tidalMod.initTidal();
@@ -571,7 +629,7 @@ export function createGame(skin) {
     if (name === 'steal' || name === 'stolen') { commitSteal(1, a.good); await wait(900); if (name === 'steal') return; }
     g.target !== 10 && (set.target = 10); return reveal();
   };
-  Object.assign(g, { start, win, openMenu, update, reveal, armSteal, commitSteal, place });
+  Object.assign(g, { start, win, openMenu, update, reveal, armSteal, commitSteal, place, syncBg });
   window.__tb = g;
   return g;
 }
