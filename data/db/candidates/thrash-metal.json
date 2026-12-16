@@ -1,0 +1,6992 @@
+{
+ "genre": "thrash-metal",
+ "generatedAt": "2026-12-16T12:27:50.022Z",
+ "ranOn": "GitHub Actions",
+ "merged": 2422,
+ "afterOnePerSong": 2422,
+ "candidates": 250,
+ "seconds": 83,
+ "sources": {
+  "tidal": {
+   "playlists": 3,
+   "tracks": 42,
+   "time": "3 s"
+  },
+  "deezer": {
+   "playlists": 25,
+   "tracks": 3147,
+   "time": "34 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 217,
+   "time": "35 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 15,
+   "tracks": 528,
+   "time": "11 s"
+  }
+ },
+ "playlists": {
+  "tidal": [
+   {
+    "id": "bf865b84-9f36-4d3e-b68e-02abcff0ca28",
+    "title": "Thrash Metal’s Year Zero",
+    "decade": null
+   },
+   {
+    "id": "d658ed37-49e0-4908-b9e8-05c194089289",
+    "title": "Orphaned Land: Essential Thrash Metal ",
+    "decade": null
+   },
+   {
+    "id": "ded77fd5-82aa-4a44-8eca-f4775f6f1219",
+    "title": "Thrash Metal 101",
+    "decade": null
+   }
+  ],
+  "deezer": [
+   {
+    "id": "1020440771",
+    "title": "Thrash Legacy",
+    "decade": null
+   },
+   {
+    "id": "13434541283",
+    "title": "80s thrash metal classics",
+    "decade": null
+   },
+   {
+    "id": "11078116602",
+    "title": "Speed Metal",
+    "decade": null
+   },
+   {
+    "id": "756265233",
+    "title": "thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "12083348311",
+    "title": "80s Thrash and Metal",
+    "decade": null
+   },
+   {
+    "id": "10816336722",
+    "title": "speed metal",
+    "decade": null
+   },
+   {
+    "id": "15423819681",
+    "title": "Thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "9822195762",
+    "title": "Thrash Metal Classics",
+    "decade": null
+   },
+   {
+    "id": "10475001842",
+    "title": "80s Thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "15025252563",
+    "title": "Speed Metal",
+    "decade": null
+   },
+   {
+    "id": "5224336008",
+    "title": "Thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "13433759143",
+    "title": "Thrash Metal Classics",
+    "decade": null
+   },
+   {
+    "id": "10210768362",
+    "title": "80s thrash",
+    "decade": null
+   },
+   {
+    "id": "15906893563",
+    "title": "Speed Metal",
+    "decade": null
+   },
+   {
+    "id": "15557803763",
+    "title": "THRASH METAL",
+    "decade": null
+   },
+   {
+    "id": "7674799",
+    "title": "Speed Metal",
+    "decade": null
+   },
+   {
+    "id": "12952149083",
+    "title": "Thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "15841881241",
+    "title": "Thrash Metal Classics",
+    "decade": null
+   },
+   {
+    "id": "15965681043",
+    "title": "speed metal",
+    "decade": null
+   },
+   {
+    "id": "13645174781",
+    "title": "thrash metal",
+    "decade": null
+   },
+   {
+    "id": "14972392563",
+    "title": "Thrash metal",
+    "decade": null
+   },
+   {
+    "id": "16059878943",
+    "title": "Speed metal",
+    "decade": null
+   },
+   {
+    "id": "9788531102",
+    "title": "THRASH METAL",
+    "decade": null
+   },
+   {
+    "id": "16071925803",
+    "title": "Speed Metal",
+    "decade": null
+   },
+   {
+    "id": "1641962613",
+    "title": "Thrash Metal",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLkp4guyWzKIroS4g6ppCIax0tXkGUmRt0",
+    "title": "The Best Thrash Metal Songs of All Time",
+    "decade": null
+   },
+   {
+    "id": "PLda0Q821IKALrCrC0hs7G9qgW8sslXG_m",
+    "title": "Thrash Metal 80&#39;s",
+    "decade": null
+   },
+   {
+    "id": "PLPNW3EBDtQy5F8eDI95y_lXEGbW0yye8j",
+    "title": "100 thrash metal songs",
+    "decade": null
+   },
+   {
+    "id": "PL7s5LdKIZiB1Pusttrx5svpKnSSEcOgxQ",
+    "title": "Very Best of 80&#39;s Thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "PLaO6lcoJ7MtYxOfH9ZMQxClcV-kNOFIVh",
+    "title": "Top 100 thrash metal songs",
+    "decade": null
+   },
+   {
+    "id": "PLbv7mXePyMhtFXtia9d158DIah4k3frW0",
+    "title": "old school thrash metal",
+    "decade": null
+   },
+   {
+    "id": "PLgd2i9j7KMfRUw5CaukwMcstWrFhW9e0Q",
+    "title": "Old School Thrash Métal compilation 80s",
+    "decade": null
+   },
+   {
+    "id": "PL3vNr1OC7Kq-gYnjLTDRt3MbJt59U3bHH",
+    "title": "Old School Thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "PLUXD3CmpxHWMXncgMPY6_PavTixSGNHH3",
+    "title": "new wave of thrash metal",
+    "decade": null
+   },
+   {
+    "id": "PLafKh5hA5TElA-A0UEOJ5uEvMVo_cwIh4",
+    "title": "CLASICOS THRASH METAL",
+    "decade": null
+   },
+   {
+    "id": "PLcgWjSyqtGHhGmrOnbPbANfRBNdR3AKqu",
+    "title": "80s/90s Underrated Technical/Progressive and Melodic Thrash Metal",
+    "decade": null
+   },
+   {
+    "id": "PLAIX_dA7XT4ykGnwY6i1fTUCzKc1GmtIO",
+    "title": "Thrash Metal Mega Playlist (New And Old School)",
+    "decade": null
+   },
+   {
+    "id": "PLM2rgrcxv3t0",
+    "title": "80s thrash metallica and dm",
+    "decade": null
+   },
+   {
+    "id": "PLcmt2VD58pb5n1eQ06DAxSbsp3zfIbQLQ",
+    "title": "Thrash Metal Classics",
+    "decade": null
+   },
+   {
+    "id": "PLXfzR5v4nk6I5x5Z3Nuk165m_FG_aMRhR",
+    "title": "80s and 90s THRASH METAL COMPILATION",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "exodus|toxic waltz",
+   "artist": "Exodus",
+   "title": "The Toxic Waltz",
+   "rawTitle": "The Toxic Waltz",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 15,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.43993145602724293,
+    "deezerRank": 352313,
+    "wikiLangs": 3,
+    "youtubeViews": 7412538
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 1.01,
+   "playlistCount": 14,
+   "isrc": "USSM11501870"
+  },
+  {
+   "key": "testament|practice what you preach",
+   "artist": "Testament",
+   "title": "Practice What You Preach",
+   "rawTitle": "Practice What You Preach",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 15,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.07257126610448197,
+    "deezerRank": 404702,
+    "wikiLangs": 1,
+    "youtubeViews": 4312192
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.97,
+   "playlistCount": 13,
+   "isrc": "USAT20102967"
+  },
+  {
+   "key": "metallica|master of puppets",
+   "artist": "Metallica",
+   "title": "Master of Puppets",
+   "rawTitle": "Master of Puppets (Remastered)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 25,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5083280530922897,
+    "deezerRank": 781207,
+    "wikiLangs": 0,
+    "youtubeViews": 154692095
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.917,
+   "playlistCount": 13,
+   "isrc": "QMKHM1600219"
+  },
+  {
+   "key": "megadeth|peace sells",
+   "artist": "Megadeth",
+   "title": "Peace Sells",
+   "rawTitle": "Peace Sells",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 15,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6154768139160041,
+    "deezerRank": 563089,
+    "wikiLangs": 14,
+    "youtubeViews": 41170325
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.903,
+   "playlistCount": 12,
+   "isrc": "USCA21101251"
+  },
+  {
+   "key": "annihilator|alison hell",
+   "artist": "Annihilator",
+   "title": "Alison Hell",
+   "rawTitle": "Alison Hell",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 15,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5272976498826933,
+    "deezerRank": 397383,
+    "youtubeViews": 10960451
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.893,
+   "playlistCount": 13,
+   "isrc": "NLA329880205"
+  },
+  {
+   "key": "slayer|angel of death",
+   "artist": "Slayer",
+   "title": "Angel Of Death",
+   "rawTitle": "Angel Of Death",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 11,
+     "nPl": 25,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4873619969933453,
+    "deezerRank": 616722,
+    "wikiLangs": 24,
+    "youtubeViews": 35858186
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.89,
+   "playlistCount": 13,
+   "isrc": "USSM18600233"
+  },
+  {
+   "key": "exodus|bonded by blood",
+   "artist": "Exodus",
+   "title": "Bonded by Blood",
+   "rawTitle": "Bonded by Blood",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 12,
+     "nPl": 25,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.49210692533241535,
+    "deezerRank": 334023,
+    "youtubeViews": 3315532
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.88,
+   "playlistCount": 14,
+   "isrc": "USSM11501836"
+  },
+  {
+   "key": "overkill|elimination",
+   "artist": "Overkill",
+   "title": "Elimination",
+   "rawTitle": "Elimination",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 15,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.46865262265785923,
+    "deezerRank": 330674,
+    "youtubeViews": 5326144
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.853,
+   "playlistCount": 12,
+   "isrc": "USAT20102802"
+  },
+  {
+   "key": "metallica|creeping death",
+   "artist": "Metallica",
+   "title": "Creeping Death",
+   "rawTitle": "Creeping Death (Remastered)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 26
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2972473532632175,
+    "deezerRank": 631885,
+    "wikiLangs": 22,
+    "youtubeViews": 3376682
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.837,
+   "playlistCount": 11,
+   "isrc": "QMKHM1600100"
+  },
+  {
+   "key": "anthrax|caught in a mosh",
+   "artist": "Anthrax",
+   "title": "Caught In A Mosh",
+   "rawTitle": "Caught In A Mosh",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5000903624543209,
+    "deezerRank": 431846,
+    "youtubeViews": 7940344
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.827,
+   "playlistCount": 12,
+   "isrc": "USIR28600018"
+  },
+  {
+   "key": "megadeth|wake up dead",
+   "artist": "Megadeth",
+   "title": "Wake Up Dead",
+   "rawTitle": "Wake Up Dead",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 81
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 15,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4452134165081135,
+    "deezerRank": 409813,
+    "wikiLangs": 10,
+    "youtubeViews": 9953028
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.823,
+   "playlistCount": 10,
+   "isrc": "USCA20400654"
+  },
+  {
+   "key": "nuclear assault|critical mass",
+   "artist": "Nuclear Assault",
+   "title": "Critical Mass",
+   "rawTitle": "Critical Mass",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3564896418702696,
+    "deezerRank": 238401,
+    "youtubeViews": 1260536
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.76,
+   "playlistCount": 11,
+   "isrc": "USSM11501596"
+  },
+  {
+   "key": "destruction|bestial invasion",
+   "artist": "DESTRUCTION",
+   "title": "Bestial Invasion",
+   "rawTitle": "Bestial Invasion",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3544349165215601,
+    "deezerRank": 145625,
+    "youtubeViews": 618036
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.707,
+   "playlistCount": 9,
+   "isrc": "DELJ81742772"
+  },
+  {
+   "key": "slayer|black magic",
+   "artist": "Slayer",
+   "title": "Black Magic",
+   "rawTitle": "Black Magic",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5149600776402975,
+    "deezerRank": 448677,
+    "youtubeViews": 10894889
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.68,
+   "playlistCount": 9,
+   "isrc": "USMBR1309934"
+  },
+  {
+   "key": "anthrax|madhouse",
+   "artist": "Anthrax",
+   "title": "Madhouse",
+   "rawTitle": "Madhouse",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 15,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 453269,
+    "wikiLangs": 5,
+    "youtubeViews": 23304977
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.677,
+   "playlistCount": 13,
+   "isrc": "USIR20000364"
+  },
+  {
+   "key": "destruction|curse the gods",
+   "artist": "DESTRUCTION",
+   "title": "Curse The Gods",
+   "rawTitle": "Curse The Gods",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2804023765482404,
+    "deezerRank": 203990
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.653,
+   "playlistCount": 9,
+   "isrc": "DELJ81743503"
+  },
+  {
+   "key": "death angel|thrashers",
+   "artist": "DEATH ANGEL",
+   "title": "Thrashers",
+   "rawTitle": "Thrashers",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3361046005183036,
+    "deezerRank": 175898,
+    "youtubeViews": 416645
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.64,
+   "playlistCount": 8,
+   "isrc": "USRY20410119"
+  },
+  {
+   "key": "anthrax|indians",
+   "artist": "Anthrax",
+   "title": "Indians",
+   "rawTitle": "Indians",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 15
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 15,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 385289,
+    "wikiLangs": 4,
+    "youtubeViews": 15849954
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.637,
+   "playlistCount": 12,
+   "isrc": "USIR28600022"
+  },
+  {
+   "key": "slayer|south of heaven",
+   "artist": "Slayer",
+   "title": "South Of Heaven",
+   "rawTitle": "South Of Heaven",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4197635380740788,
+    "deezerRank": 621515
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.613,
+   "playlistCount": 8,
+   "isrc": "USSM18800154"
+  },
+  {
+   "key": "slayer|repentless",
+   "artist": "Slayer",
+   "title": "Repentless",
+   "rawTitle": "Repentless",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 24
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5752344782073884,
+    "deezerRank": 542721,
+    "wikiLangs": 1,
+    "youtubeViews": 49326120
+   },
+   "decadeHints": {
+    "2010": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.61,
+   "playlistCount": 6,
+   "isrc": "DED831500595"
+  },
+  {
+   "key": "sepultura|dead embryonic cells",
+   "artist": "Sepultura",
+   "title": "Dead Embryonic Cells",
+   "rawTitle": "Dead Embryonic Cells",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 15,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 534168,
+    "wikiLangs": 3,
+    "youtubeViews": 22428065
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.61,
+   "playlistCount": 12,
+   "isrc": "NLA329780652"
+  },
+  {
+   "key": "slayer|raining blood",
+   "artist": "Slayer",
+   "title": "Raining Blood",
+   "rawTitle": "Raining Blood",
+   "bySource": {
+    "deezer": {
+     "playlists": 14,
+     "nPl": 25,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 641755,
+    "wikiLangs": 17
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.61,
+   "playlistCount": 14,
+   "isrc": "USSM18600241"
+  },
+  {
+   "key": "slayer|seasons in the abyss",
+   "artist": "Slayer",
+   "title": "Seasons In The Abyss",
+   "rawTitle": "Seasons In The Abyss",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 25,
+     "bestPos": 5
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 559273,
+    "wikiLangs": 2,
+    "youtubeViews": 63376420
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.583,
+   "playlistCount": 12,
+   "isrc": "USSM19000330"
+  },
+  {
+   "key": "sepultura|arise",
+   "artist": "Sepultura",
+   "title": "Arise",
+   "rawTitle": "Arise",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 25,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 473284,
+    "wikiLangs": 4,
+    "youtubeViews": 23040972
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.583,
+   "playlistCount": 12,
+   "isrc": "NLA329780651"
+  },
+  {
+   "key": "kreator|pleasure to kill",
+   "artist": "Kreator",
+   "title": "Pleasure to Kill",
+   "rawTitle": "Pleasure to Kill",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 154411,
+    "youtubeViews": 914224
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.573,
+   "playlistCount": 13,
+   "isrc": "GBAJE8600556"
+  },
+  {
+   "key": "sepultura|inner self",
+   "artist": "Sepultura",
+   "title": "Inner Self",
+   "rawTitle": "Inner Self",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 25,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 428892,
+    "youtubeViews": 14170849
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.573,
+   "playlistCount": 13,
+   "isrc": "NLA329780626"
+  },
+  {
+   "key": "anthrax|metal thrashing mad",
+   "artist": "Anthrax",
+   "title": "Metal Thrashing Mad",
+   "rawTitle": "Metal Thrashing Mad",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 78
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.030504483056971746,
+    "deezerRank": 249924,
+    "youtubeViews": 894576
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.56,
+   "playlistCount": 6,
+   "isrc": "USME30900497"
+  },
+  {
+   "key": "sepultura|refuse resist",
+   "artist": "Sepultura",
+   "title": "Refuse / Resist",
+   "rawTitle": "Refuse / Resist",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5928785730984265,
+    "deezerRank": 583188,
+    "youtubeViews": 36967438
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.56,
+   "playlistCount": 6,
+   "isrc": "NLA329301550"
+  },
+  {
+   "key": "testament|over the wall",
+   "artist": "Testament",
+   "title": "Over the Wall",
+   "rawTitle": "Over the Wall",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 15,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 328676,
+    "youtubeViews": 1175970
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.56,
+   "playlistCount": 12,
+   "isrc": "USAT29900641"
+  },
+  {
+   "key": "testament|into the pit",
+   "artist": "Testament",
+   "title": "Into the Pit",
+   "rawTitle": "Into the Pit",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 15,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 286618,
+    "youtubeViews": 909539
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.547,
+   "playlistCount": 11,
+   "isrc": "USAT20001116"
+  },
+  {
+   "key": "megadeth|hangar 18",
+   "artist": "Megadeth",
+   "title": "Hangar 18",
+   "rawTitle": "Hangar 18",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 115
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5178859729985832,
+    "deezerRank": 433427,
+    "wikiLangs": 14,
+    "youtubeViews": 5532044
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.53,
+   "playlistCount": 4,
+   "isrc": "USCA29000005"
+  },
+  {
+   "key": "slayer|die by the sword",
+   "artist": "Slayer",
+   "title": "Die by the Sword",
+   "rawTitle": "Die by the Sword",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.43571620268289524,
+    "deezerRank": 353166
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.493,
+   "playlistCount": 5,
+   "isrc": "USMBR1309931"
+  },
+  {
+   "key": "metallica|fight fire",
+   "artist": "Metallica",
+   "title": "Fight Fire With Fire",
+   "rawTitle": "Fight Fire With Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 25
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 15,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 549000,
+    "wikiLangs": 8,
+    "youtubeViews": 16485158
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.49,
+   "playlistCount": 9,
+   "isrc": "QMKHM1600094"
+  },
+  {
+   "key": "metallica|phantom lord",
+   "artist": "Metallica",
+   "title": "Phantom Lord",
+   "rawTitle": "Phantom Lord (Remastered)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 43
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.07499767348394505,
+    "deezerRank": 431359,
+    "wikiLangs": 7
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.463,
+   "playlistCount": 3,
+   "isrc": "QMKHM1600032"
+  },
+  {
+   "key": "megadeth|in my darkest hour",
+   "artist": "Megadeth",
+   "title": "In My Darkest Hour",
+   "rawTitle": "In My Darkest Hour",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 70
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 384465,
+    "wikiLangs": 7,
+    "youtubeViews": 14806443
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.463,
+   "playlistCount": 9,
+   "isrc": "USCA20400607"
+  },
+  {
+   "key": "megadeth|last rites loved to deth",
+   "artist": "Megadeth",
+   "title": "Last Rites / Loved to Deth",
+   "rawTitle": "Last Rites / Loved to Deth",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.19733222631788552,
+    "deezerRank": 225402
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.453,
+   "playlistCount": 4,
+   "isrc": "USLR50100412"
+  },
+  {
+   "key": "anthrax|got the time",
+   "artist": "Anthrax",
+   "title": "Got The Time",
+   "rawTitle": "Got The Time",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 454862,
+    "youtubeViews": 15970005
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.453,
+   "playlistCount": 10,
+   "isrc": "USIR29000064"
+  },
+  {
+   "key": "suicidal tendencies|trip at the brain",
+   "artist": "Suicidal Tendencies",
+   "title": "Trip at the Brain",
+   "rawTitle": "Trip at the Brain",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 15
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3195664432141355,
+    "wikiLangs": 2,
+    "youtubeViews": 4845194
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.45,
+   "playlistCount": 2,
+   "isrc": "USSM10020148"
+  },
+  {
+   "key": "metallica|whiplash",
+   "artist": "Metallica",
+   "title": "Whiplash",
+   "rawTitle": "Whiplash",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 25,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 526411,
+    "wikiLangs": 21
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 10,
+   "isrc": "QMKHM1600031"
+  },
+  {
+   "key": "forbidden|step by step",
+   "artist": "Forbidden",
+   "title": "Step by Step",
+   "rawTitle": "Step by Step",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 97
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11947620573034824,
+    "deezerRank": 176039,
+    "youtubeViews": 316234
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.44,
+   "playlistCount": 3,
+   "isrc": "USSM11501927"
+  },
+  {
+   "key": "sodom|agent orange",
+   "artist": "Sodom",
+   "title": "Agent Orange",
+   "rawTitle": "Agent Orange",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 25,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 390203
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.44,
+   "playlistCount": 11,
+   "isrc": "DEA451001580"
+  },
+  {
+   "key": "dark angel|merciless death",
+   "artist": "Dark Angel",
+   "title": "Merciless Death",
+   "rawTitle": "Merciless Death",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 35
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 190857,
+    "wikiLangs": 0,
+    "youtubeViews": 832495
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.437,
+   "playlistCount": 9,
+   "isrc": "USSM11501768"
+  },
+  {
+   "key": "sepultura|roots bloody roots",
+   "artist": "Sepultura",
+   "title": "Roots Bloody Roots",
+   "rawTitle": "Roots Bloody Roots",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 17
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 674000,
+    "wikiLangs": 9,
+    "youtubeViews": 66465714
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.423,
+   "playlistCount": 8,
+   "isrc": "NLA329513650"
+  },
+  {
+   "key": "slayer|war ensemble",
+   "artist": "Slayer",
+   "title": "War Ensemble",
+   "rawTitle": "War Ensemble",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 21
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 494319,
+    "wikiLangs": 2,
+    "youtubeViews": 16366701
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.423,
+   "playlistCount": 8,
+   "isrc": "USSM19000321"
+  },
+  {
+   "key": "anthrax|medusa",
+   "artist": "Anthrax",
+   "title": "Medusa",
+   "rawTitle": "Medusa",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.40318248477444435,
+    "deezerRank": 271404
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.413,
+   "playlistCount": 3,
+   "isrc": "USIR20000370"
+  },
+  {
+   "key": "xentrix|for whose advantage",
+   "artist": "Xentrix",
+   "title": "For Whose Advantage?",
+   "rawTitle": "For Whose Advantage?",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.18170364450014767,
+    "deezerRank": 157979
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.413,
+   "playlistCount": 3,
+   "isrc": "NLA321700322"
+  },
+  {
+   "key": "megadeth|life in hell",
+   "artist": "Megadeth",
+   "title": "Life In Hell",
+   "rawTitle": "Life In Hell",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4010509035108097,
+    "youtubeViews": 2360068
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.4,
+   "playlistCount": 2,
+   "isrc": "USUM72204400"
+  },
+  {
+   "key": "metallica|ride the lightning",
+   "artist": "Metallica",
+   "title": "Ride The Lightning",
+   "rawTitle": "Ride The Lightning",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 623171,
+    "wikiLangs": 8,
+    "youtubeViews": 874210
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.397,
+   "playlistCount": 8,
+   "isrc": "QMKHM1600095"
+  },
+  {
+   "key": "megadeth|symphony of destruction",
+   "artist": "Megadeth",
+   "title": "Symphony Of Destruction",
+   "rawTitle": "Symphony Of Destruction",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 685627,
+    "youtubeViews": 25561237
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.387,
+   "playlistCount": 9,
+   "isrc": "USCA20400616"
+  },
+  {
+   "key": "kreator|extreme aggression",
+   "artist": "Kreator",
+   "title": "Extreme Aggression",
+   "rawTitle": "Extreme Aggression",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 322498,
+    "youtubeViews": 554358
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.387,
+   "playlistCount": 9,
+   "isrc": "GBAJE8900160"
+  },
+  {
+   "key": "annihilator|fun palace",
+   "artist": "Annihilator",
+   "title": "The Fun Palace",
+   "rawTitle": "The Fun Palace",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 107
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.29212439162738707,
+    "deezerRank": 259483
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.373,
+   "playlistCount": 2,
+   "isrc": "NLA329880190"
+  },
+  {
+   "key": "sacred reich|who s to blame",
+   "artist": "Sacred Reich",
+   "title": "Who's to Blame",
+   "rawTitle": "Who's to Blame",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13995427482738587,
+    "deezerRank": 91123
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.373,
+   "playlistCount": 2,
+   "isrc": "USI4R0901508"
+  },
+  {
+   "key": "megadeth|she wolf",
+   "artist": "Megadeth",
+   "title": "She-Wolf",
+   "rawTitle": "She-Wolf",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.47920980824952164,
+    "deezerRank": 397016
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.373,
+   "playlistCount": 2,
+   "isrc": "USCA20400587"
+  },
+  {
+   "key": "sodom|electrocution",
+   "artist": "Sodom",
+   "title": "Electrocution",
+   "rawTitle": "Electrocution",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 3,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.21025362968692277,
+    "deezerRank": 210823
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.373,
+   "playlistCount": 2,
+   "isrc": "DEA450717350"
+  },
+  {
+   "key": "metallica|for whom the bell tolls",
+   "artist": "Metallica",
+   "title": "For Whom The Bell Tolls",
+   "rawTitle": "For Whom The Bell Tolls",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 757257,
+    "youtubeViews": 140504156
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.373,
+   "playlistCount": 8,
+   "isrc": "QMKHM1600096"
+  },
+  {
+   "key": "testament|new order",
+   "artist": "Testament",
+   "title": "The New Order",
+   "rawTitle": "The New Order",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 197829,
+    "youtubeViews": 895990
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.373,
+   "playlistCount": 8,
+   "isrc": "USAT20001114"
+  },
+  {
+   "key": "testament|souls of black",
+   "artist": "Testament",
+   "title": "Souls of Black",
+   "rawTitle": "Souls of Black",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 25,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 314235
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.36,
+   "playlistCount": 9,
+   "isrc": "USAT20102984"
+  },
+  {
+   "key": "metallica|seek and destroy",
+   "artist": "Metallica",
+   "title": "Seek & Destroy",
+   "rawTitle": "Seek & Destroy",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 709564,
+    "wikiLangs": 17,
+    "youtubeViews": 98385092
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.357,
+   "playlistCount": 7,
+   "isrc": "QMKHM1600034"
+  },
+  {
+   "key": "metallica|blackened",
+   "artist": "Metallica",
+   "title": "Blackened",
+   "rawTitle": "Blackened",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 610676,
+    "youtubeViews": 15772642
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.333,
+   "playlistCount": 7,
+   "isrc": "GBAMC8800003"
+  },
+  {
+   "key": "sadus|certain death",
+   "artist": "Sadus",
+   "title": "Certain Death",
+   "rawTitle": "Certain Death",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 42
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 172107,
+    "youtubeViews": 291100
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.333,
+   "playlistCount": 7,
+   "isrc": "NLA329717905"
+  },
+  {
+   "key": "slayer|hell awaits",
+   "artist": "Slayer",
+   "title": "Hell Awaits",
+   "rawTitle": "Hell Awaits",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 480717
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.32,
+   "playlistCount": 8,
+   "isrc": "USMBR1309922"
+  },
+  {
+   "key": "destruction|mad butcher",
+   "artist": "Destruction",
+   "title": "Mad Butcher",
+   "rawTitle": "Mad Butcher",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 163410
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.32,
+   "playlistCount": 8,
+   "isrc": "DELJ81742302"
+  },
+  {
+   "key": "whiplash|power thrashing death",
+   "artist": "Whiplash",
+   "title": "Power Thrashing Death",
+   "rawTitle": "Power Thrashing Death",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 25,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 149930
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.32,
+   "playlistCount": 8,
+   "isrc": "NLA329099963"
+  },
+  {
+   "key": "sodom|nuclear winter",
+   "artist": "Sodom",
+   "title": "Nuclear Winter",
+   "rawTitle": "Nuclear Winter",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 217943,
+    "youtubeViews": 1083192
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.307,
+   "playlistCount": 7,
+   "isrc": "DEA450717340"
+  },
+  {
+   "key": "anthrax|among the living",
+   "artist": "Anthrax",
+   "title": "Among The Living",
+   "rawTitle": "Among The Living",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 43
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 361503,
+    "youtubeViews": 2735131
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.307,
+   "playlistCount": 7,
+   "isrc": "USIR28600017"
+  },
+  {
+   "key": "megadeth|killing is my business and business is good",
+   "artist": "Megadeth",
+   "title": "Killing Is My Business...And Business Is Good!",
+   "rawTitle": "Killing Is My Business...And Business Is Good!",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 285081,
+    "youtubeViews": 3109810
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.307,
+   "playlistCount": 7,
+   "isrc": "USLR50100415"
+  },
+  {
+   "key": "vio lence|eternal nightmare",
+   "artist": "Vio-Lence",
+   "title": "Eternal Nightmare",
+   "rawTitle": "Eternal Nightmare",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 35
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 288736,
+    "youtubeViews": 386324
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.307,
+   "playlistCount": 7,
+   "isrc": "USMBR2215431"
+  },
+  {
+   "key": "testament|trial by fire",
+   "artist": "Testament",
+   "title": "Trial by Fire",
+   "rawTitle": "Trial by Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 216438,
+    "youtubeViews": 880788
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.307,
+   "playlistCount": 7,
+   "isrc": "USAT20001115"
+  },
+  {
+   "key": "megadeth|sweating bullets",
+   "artist": "Megadeth",
+   "title": "Sweating Bullets",
+   "rawTitle": "Sweating Bullets",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 33
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 495640,
+    "youtubeViews": 39238821
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.293,
+   "playlistCount": 6,
+   "isrc": "USCA20400622"
+  },
+  {
+   "key": "kreator|betrayer",
+   "artist": "Kreator",
+   "title": "Betrayer",
+   "rawTitle": "Betrayer",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 298233,
+    "youtubeViews": 711308
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.293,
+   "playlistCount": 6,
+   "isrc": "GBAJE8900159"
+  },
+  {
+   "key": "death angel|voracious souls",
+   "artist": "Death Angel",
+   "title": "Voracious Souls",
+   "rawTitle": "Voracious Souls",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 92
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 205373,
+    "youtubeViews": 999590
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.293,
+   "playlistCount": 6,
+   "isrc": "USRY20410121"
+  },
+  {
+   "key": "metallica|battery",
+   "artist": "Metallica",
+   "title": "Battery",
+   "rawTitle": "Battery",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 646256,
+    "wikiLangs": 18
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.29,
+   "playlistCount": 6,
+   "isrc": "QMKHM1600218"
+  },
+  {
+   "key": "slayer|dead skin mask",
+   "artist": "Slayer",
+   "title": "Dead Skin Mask",
+   "rawTitle": "Dead Skin Mask",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 32
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 519145,
+    "wikiLangs": 0
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.29,
+   "playlistCount": 6,
+   "isrc": "USSM19000325"
+  },
+  {
+   "key": "sacred reich|american way",
+   "artist": "Sacred Reich",
+   "title": "The American Way",
+   "rawTitle": "The American Way",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 293822
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.28,
+   "playlistCount": 7,
+   "isrc": "USI4R0901504"
+  },
+  {
+   "key": "exodus|a lesson in violence",
+   "artist": "Exodus",
+   "title": "A Lesson in Violence",
+   "rawTitle": "A Lesson in Violence",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 330934
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.28,
+   "playlistCount": 7,
+   "isrc": "USSM11501839"
+  },
+  {
+   "key": "death angel|ultra violence",
+   "artist": "Death Angel",
+   "title": "The Ultra-Violence",
+   "rawTitle": "The Ultra-Violence",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 300189
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.28,
+   "playlistCount": 7,
+   "isrc": "USRY20410123"
+  },
+  {
+   "key": "dark angel|darkness descends",
+   "artist": "Dark Angel",
+   "title": "Darkness Descends",
+   "rawTitle": "Darkness Descends",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 249152
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.28,
+   "playlistCount": 7,
+   "isrc": "USSM11501765"
+  },
+  {
+   "key": "overkill|coma",
+   "artist": "Overkill",
+   "title": "Coma",
+   "rawTitle": "Coma",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 25,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 307639
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.28,
+   "playlistCount": 7,
+   "isrc": "USAT20001242"
+  },
+  {
+   "key": "metallica|four horsemen",
+   "artist": "Metallica",
+   "title": "The Four Horsemen",
+   "rawTitle": "The Four Horsemen",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 13
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 557835,
+    "wikiLangs": 6,
+    "youtubeViews": 36009566
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.277,
+   "playlistCount": 5,
+   "isrc": "QMKHM1600027"
+  },
+  {
+   "key": "metallica|hit the lights",
+   "artist": "Metallica",
+   "title": "Hit The Lights",
+   "rawTitle": "Hit The Lights",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 22
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 481546,
+    "wikiLangs": 8,
+    "youtubeViews": 5206575
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.277,
+   "playlistCount": 5,
+   "isrc": "QMKHM1600026"
+  },
+  {
+   "key": "megadeth|conjuring",
+   "artist": "Megadeth",
+   "title": "The Conjuring",
+   "rawTitle": "The Conjuring",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 95
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 367717,
+    "wikiLangs": 1,
+    "youtubeViews": 4477659
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.277,
+   "playlistCount": 5,
+   "isrc": "USCA20400657"
+  },
+  {
+   "key": "exciter|violence and force",
+   "artist": "Exciter",
+   "title": "Violence & Force",
+   "rawTitle": "Violence & Force",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 107131,
+    "youtubeViews": 254300
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "USME30900560"
+  },
+  {
+   "key": "kreator|people of the lie",
+   "artist": "Kreator",
+   "title": "People of the Lie",
+   "rawTitle": "People of the Lie",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 445360,
+    "youtubeViews": 706511
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "GBAJE0615345"
+  },
+  {
+   "key": "exodus|strike of the beast",
+   "artist": "Exodus",
+   "title": "Strike Of The Beast",
+   "rawTitle": "Strike Of The Beast",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 267176,
+    "youtubeViews": 1181072
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "USSM11501844"
+  },
+  {
+   "key": "kreator|coma of souls",
+   "artist": "Kreator",
+   "title": "Coma of Souls",
+   "rawTitle": "Coma of Souls",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 77
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 120
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 303266,
+    "youtubeViews": 231602
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "GBAJE0615343"
+  },
+  {
+   "key": "coroner|masked jackal",
+   "artist": "Coroner",
+   "title": "Masked Jackal",
+   "rawTitle": "Masked Jackal",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 213840,
+    "youtubeViews": 319192
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "CH0011600064"
+  },
+  {
+   "key": "testament|disciples of the watch",
+   "artist": "Testament",
+   "title": "Disciples of the Watch",
+   "rawTitle": "Disciples of the Watch",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 245029,
+    "youtubeViews": 944838
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "USAT20001118"
+  },
+  {
+   "key": "anthrax|deathrider",
+   "artist": "Anthrax",
+   "title": "Deathrider",
+   "rawTitle": "Deathrider",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 250759,
+    "youtubeViews": 1000609
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "USME30900496"
+  },
+  {
+   "key": "forbidden|through eyes of glass",
+   "artist": "Forbidden",
+   "title": "Through Eyes of Glass",
+   "rawTitle": "Through Eyes of Glass",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 213659,
+    "youtubeViews": 677652
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 6,
+   "isrc": "USSM11501897"
+  },
+  {
+   "key": "megadeth|holy wars the punishment due",
+   "artist": "Megadeth",
+   "title": "Holy Wars...The Punishment Due",
+   "rawTitle": "Holy Wars...The Punishment Due",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 5
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 455387,
+    "wikiLangs": 19,
+    "youtubeViews": 90254947
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.263,
+   "playlistCount": 4,
+   "isrc": "USCA20400647"
+  },
+  {
+   "key": "anthrax|antisocial",
+   "artist": "Anthrax",
+   "title": "Antisocial",
+   "rawTitle": "Antisocial",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 417765,
+    "youtubeViews": 6546869
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.253,
+   "playlistCount": 5,
+   "isrc": "USIR28800029"
+  },
+  {
+   "key": "megadeth|mechanix",
+   "artist": "Megadeth",
+   "title": "Mechanix",
+   "rawTitle": "Mechanix",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 48
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 363414,
+    "wikiLangs": 0
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 5,
+   "isrc": "USLR50100417"
+  },
+  {
+   "key": "metallica|metal militia",
+   "artist": "Metallica",
+   "title": "Metal Militia",
+   "rawTitle": "Metal Militia",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 44
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 435260,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 5,
+   "isrc": "QMKHM1600035"
+  },
+  {
+   "key": "sodom|m 16",
+   "artist": "Sodom",
+   "title": "M-16",
+   "rawTitle": "M-16",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 200034
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.24,
+   "playlistCount": 6,
+   "isrc": "DEA450107630"
+  },
+  {
+   "key": "slayer|evil has no boundaries",
+   "artist": "Slayer",
+   "title": "Evil Has No Boundaries",
+   "rawTitle": "Evil Has No Boundaries",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 360427
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.24,
+   "playlistCount": 6,
+   "isrc": "USMBR1309929"
+  },
+  {
+   "key": "sepultura|desperate cry",
+   "artist": "Sepultura",
+   "title": "Desperate Cry",
+   "rawTitle": "Desperate Cry",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 410284
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.24,
+   "playlistCount": 6,
+   "isrc": "NLA329780653"
+  },
+  {
+   "key": "kreator|terrible certainty",
+   "artist": "Kreator",
+   "title": "Terrible Certainty",
+   "rawTitle": "Terrible Certainty",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 119736
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.24,
+   "playlistCount": 6,
+   "isrc": "GBAJE8700134"
+  },
+  {
+   "key": "exodus|piranha",
+   "artist": "Exodus",
+   "title": "Piranha",
+   "rawTitle": "Piranha",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 25,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 263057
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.24,
+   "playlistCount": 6,
+   "isrc": "USSM11501841"
+  },
+  {
+   "key": "metallica|orion",
+   "artist": "Metallica",
+   "title": "Orion",
+   "rawTitle": "Orion",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 37
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 633962,
+    "wikiLangs": 15,
+    "youtubeViews": 2090377
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.237,
+   "playlistCount": 4,
+   "isrc": "QMKHM1600224"
+  },
+  {
+   "key": "suicidal tendencies|you can t bring me down",
+   "artist": "Suicidal Tendencies",
+   "title": "You Can't Bring Me Down",
+   "rawTitle": "You Can't Bring Me Down",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 60
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 122
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 440289,
+    "wikiLangs": 1,
+    "youtubeViews": 35888510
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.237,
+   "playlistCount": 4,
+   "isrc": "USSM19000164"
+  },
+  {
+   "key": "sepultura|territory",
+   "artist": "Sepultura",
+   "title": "Territory",
+   "rawTitle": "Territory",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 62
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 570066,
+    "wikiLangs": 1,
+    "youtubeViews": 50063580
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.237,
+   "playlistCount": 4,
+   "isrc": "NLA329301560"
+  },
+  {
+   "key": "megadeth|tornado of souls",
+   "artist": "Megadeth",
+   "title": "Tornado Of Souls",
+   "rawTitle": "Tornado Of Souls",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 57
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 506219,
+    "wikiLangs": 7,
+    "youtubeViews": 42479686
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.237,
+   "playlistCount": 4,
+   "isrc": "USCA29000010"
+  },
+  {
+   "key": "d r i|thrashard",
+   "artist": "D.R.I.",
+   "title": "Thrashard",
+   "rawTitle": "Thrashard",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 236172,
+    "youtubeViews": 3137040
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USMBR0400272"
+  },
+  {
+   "key": "metallica|harvester of sorrow",
+   "artist": "Metallica",
+   "title": "Harvester Of Sorrow",
+   "rawTitle": "Harvester Of Sorrow",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 40
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21897,
+    "youtubeViews": 12904690
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "GBAMC8800008"
+  },
+  {
+   "key": "metallica|fade to black",
+   "artist": "Metallica",
+   "title": "Fade To Black",
+   "rawTitle": "Fade To Black",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 54
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 766049,
+    "youtubeViews": 3339694
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "QMKHM1600097"
+  },
+  {
+   "key": "megadeth|a tout le monde",
+   "artist": "Megadeth",
+   "title": "A Tout Le Monde",
+   "rawTitle": "A Tout Le Monde",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 89
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 645244,
+    "youtubeViews": 33759664
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USCA20400543"
+  },
+  {
+   "key": "laaz rockit|fire in the hole",
+   "artist": "Laaz Rockit",
+   "title": "Fire in the Hole",
+   "rawTitle": "Fire in the Hole",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 52
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 112564,
+    "youtubeViews": 272501
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "DER370962101"
+  },
+  {
+   "key": "destruction|life without sense",
+   "artist": "Destruction",
+   "title": "Life Without Sense",
+   "rawTitle": "Life Without Sense",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 37
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 99045,
+    "youtubeViews": 208339
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "DEU600700706"
+  },
+  {
+   "key": "demolition hammer|skull fracturing nightmare",
+   "artist": "Demolition Hammer",
+   "title": "Skull Fracturing Nightmare",
+   "rawTitle": "Skull Fracturing Nightmare",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 184014,
+    "youtubeViews": 333916
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "US4E40737210"
+  },
+  {
+   "key": "demolition hammer|infectious hospital waste",
+   "artist": "Demolition Hammer",
+   "title": "Infectious Hospital Waste",
+   "rawTitle": "Infectious Hospital Waste",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 189464,
+    "youtubeViews": 806990
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "US4E40571305"
+  },
+  {
+   "key": "flotsam|hammerhead",
+   "artist": "Flotsam And Jetsam",
+   "title": "Hammerhead",
+   "rawTitle": "Hammerhead",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 30
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 242963,
+    "youtubeViews": 357059
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USMBR0400913"
+  },
+  {
+   "key": "overkill|hello from the gutter",
+   "artist": "Overkill",
+   "title": "Hello from the Gutter",
+   "rawTitle": "Hello from the Gutter",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 175069,
+    "youtubeViews": 1255531
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USAT20002011"
+  },
+  {
+   "key": "flotsam|no place for disgrace",
+   "artist": "Flotsam And Jetsam",
+   "title": "No Place for Disgrace",
+   "rawTitle": "No Place for Disgrace",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 35
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 219734,
+    "youtubeViews": 495895
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USEE10503031"
+  },
+  {
+   "key": "kreator|tormentor",
+   "artist": "Kreator",
+   "title": "Tormentor",
+   "rawTitle": "Tormentor",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 82
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230043,
+    "youtubeViews": 276679
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "GBAJE8500261"
+  },
+  {
+   "key": "death angel|seemingly endless time",
+   "artist": "Death Angel",
+   "title": "Seemingly Endless Time",
+   "rawTitle": "Seemingly Endless Time",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 78
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 106
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 291066,
+    "youtubeViews": 418146
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USIR10500481"
+  },
+  {
+   "key": "heathen|death by hanging",
+   "artist": "Heathen",
+   "title": "Death By Hanging",
+   "rawTitle": "Death By Hanging",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 54
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 114355,
+    "youtubeViews": 78455
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USSM11501918"
+  },
+  {
+   "key": "exodus|fabulous disaster",
+   "artist": "Exodus",
+   "title": "Fabulous Disaster",
+   "rawTitle": "Fabulous Disaster",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230851,
+    "youtubeViews": 1196028
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "USSM11501869"
+  },
+  {
+   "key": "onslaught|let there be death",
+   "artist": "Onslaught",
+   "title": "Let There Be Death",
+   "rawTitle": "Let There Be Death",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 146016,
+    "youtubeViews": 87296
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.227,
+   "playlistCount": 5,
+   "isrc": "GBDHS0810801"
+  },
+  {
+   "key": "metallica|one",
+   "artist": "Metallica",
+   "title": "One",
+   "rawTitle": "One",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 29
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 13179,
+    "wikiLangs": 31
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.21,
+   "playlistCount": 4,
+   "isrc": "GBAMC9400003"
+  },
+  {
+   "key": "metallica|damage inc",
+   "artist": "Metallica",
+   "title": "Damage, Inc.",
+   "rawTitle": "Damage, Inc.",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 54
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 466204,
+    "wikiLangs": 4
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.21,
+   "playlistCount": 4,
+   "isrc": "QMKHM1600225"
+  },
+  {
+   "key": "slayer|mandatory suicide",
+   "artist": "Slayer",
+   "title": "Mandatory Suicide",
+   "rawTitle": "Mandatory Suicide",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 31
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 468699,
+    "wikiLangs": 2
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.21,
+   "playlistCount": 4,
+   "isrc": "USSM18800158"
+  },
+  {
+   "key": "slayer|postmortem",
+   "artist": "Slayer",
+   "title": "Postmortem",
+   "rawTitle": "Postmortem",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 10
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 485964,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.21,
+   "playlistCount": 4,
+   "isrc": "USSM18600240"
+  },
+  {
+   "key": "pantera|mouth for war",
+   "artist": "Pantera",
+   "title": "Mouth for War",
+   "rawTitle": "Mouth for War",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 20
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 541797,
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.21,
+   "playlistCount": 4,
+   "isrc": "USEE10170086"
+  },
+  {
+   "key": "megadeth|set the world afire",
+   "artist": "Megadeth",
+   "title": "Set The World Afire",
+   "rawTitle": "Set The World Afire",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 155
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230129,
+    "wikiLangs": 2
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.21,
+   "playlistCount": 4,
+   "isrc": "USCA20400602"
+  },
+  {
+   "key": "sodom|napalm in the morning",
+   "artist": "Sodom",
+   "title": "Napalm in the Morning",
+   "rawTitle": "Napalm in the Morning",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 169738
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "DEA450107590"
+  },
+  {
+   "key": "venom|black metal",
+   "artist": "Venom",
+   "title": "Black Metal",
+   "rawTitle": "Black Metal",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 95189
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "GBAJE8200082"
+  },
+  {
+   "key": "sepultura|beneath the remains",
+   "artist": "Sepultura",
+   "title": "Beneath the Remains",
+   "rawTitle": "Beneath the Remains",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 367411
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "NLA329780625"
+  },
+  {
+   "key": "sepultura|mass hypnosis",
+   "artist": "Sepultura",
+   "title": "Mass Hypnosis",
+   "rawTitle": "Mass Hypnosis",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 313065
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "NLA329780628"
+  },
+  {
+   "key": "slayer|antichrist",
+   "artist": "Slayer",
+   "title": "The Antichrist",
+   "rawTitle": "The Antichrist",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 425285
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "USMBR1309930"
+  },
+  {
+   "key": "sacred reich|surf nicaragua",
+   "artist": "Sacred Reich",
+   "title": "Surf Nicaragua",
+   "rawTitle": "Surf Nicaragua",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 233611
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "USMBR1310030"
+  },
+  {
+   "key": "pantera|cowboys from hell",
+   "artist": "Pantera",
+   "title": "Cowboys from Hell",
+   "rawTitle": "Cowboys from Hell",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 687403
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "USEE10170414"
+  },
+  {
+   "key": "exodus|metal command",
+   "artist": "Exodus",
+   "title": "Metal Command",
+   "rawTitle": "Metal Command",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 260221
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "USSM11501840"
+  },
+  {
+   "key": "nuclear assault|something wicked",
+   "artist": "Nuclear Assault",
+   "title": "Something Wicked",
+   "rawTitle": "Something Wicked",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 195123
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "USCA20801568"
+  },
+  {
+   "key": "pantera|walk",
+   "artist": "Pantera",
+   "title": "Walk",
+   "rawTitle": "Walk",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 729022
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "USEE10170088"
+  },
+  {
+   "key": "demolition hammer|44 caliber brain surgery",
+   "artist": "Demolition Hammer",
+   "title": ".44 Caliber Brain Surgery",
+   "rawTitle": ".44 Caliber Brain Surgery",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 154416
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "US4E40571301"
+  },
+  {
+   "key": "whiplash|burning of atlanta",
+   "artist": "Whiplash",
+   "title": "The Burning of Atlanta",
+   "rawTitle": "The Burning of Atlanta",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 147614
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "NLA328799996"
+  },
+  {
+   "key": "sepultura|slaves of pain",
+   "artist": "Sepultura",
+   "title": "Slaves of Pain",
+   "rawTitle": "Slaves of Pain",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 295124
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "NLA329780630"
+  },
+  {
+   "key": "exumer|possessed by fire",
+   "artist": "Exumer",
+   "title": "Possessed by Fire",
+   "rawTitle": "Possessed by Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 25,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 215408
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 5,
+   "isrc": "QZFZ31999519"
+  },
+  {
+   "key": "metallica|and justice for all",
+   "artist": "Metallica",
+   "title": "...And Justice For All",
+   "rawTitle": "...And Justice For All",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 39
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 552049,
+    "wikiLangs": 18,
+    "youtubeViews": 17912600
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.197,
+   "playlistCount": 3,
+   "isrc": "GBAMC8800004"
+  },
+  {
+   "key": "metallica|pulling teeth",
+   "artist": "Metallica",
+   "title": "(Anesthesia) Pulling Teeth",
+   "rawTitle": "(Anesthesia) Pulling Teeth",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 62
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 445899,
+    "wikiLangs": 7,
+    "youtubeViews": 3771214
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.197,
+   "playlistCount": 3,
+   "isrc": "QMKHM1600030"
+  },
+  {
+   "key": "slayer|dittohead",
+   "artist": "Slayer",
+   "title": "Dittohead",
+   "rawTitle": "Dittohead",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 90
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 71
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 319466,
+    "wikiLangs": 0,
+    "youtubeViews": 2519219
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.197,
+   "playlistCount": 3,
+   "isrc": "USSM19400806"
+  },
+  {
+   "key": "death angel|moth",
+   "artist": "Death Angel",
+   "title": "The Moth",
+   "rawTitle": "The Moth",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 25
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 71
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 277400,
+    "youtubeViews": 462499
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "DED831600056"
+  },
+  {
+   "key": "slayer|bloodline",
+   "artist": "Slayer",
+   "title": "Bloodline",
+   "rawTitle": "Bloodline",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 34
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 448282,
+    "youtubeViews": 28818530
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "USDJ20110970"
+  },
+  {
+   "key": "testament|brotherhood of the snake",
+   "artist": "Testament",
+   "title": "Brotherhood of the Snake",
+   "rawTitle": "Brotherhood of the Snake",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 335646,
+    "youtubeViews": 3218090
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "DED831600750"
+  },
+  {
+   "key": "toxic holocaust|nuke the cross",
+   "artist": "Toxic Holocaust",
+   "title": "Nuke The Cross",
+   "rawTitle": "Nuke The Cross",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 74
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 282675,
+    "youtubeViews": 6081528
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "US2640811002"
+  },
+  {
+   "key": "possessed|exorcist",
+   "artist": "Possessed",
+   "title": "The Exorcist",
+   "rawTitle": "The Exorcist",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 302455,
+    "youtubeViews": 2347529
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "USSM11501492"
+  },
+  {
+   "key": "testament|electric crown",
+   "artist": "Testament",
+   "title": "Electric Crown",
+   "rawTitle": "Electric Crown",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 101
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 50
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 344048,
+    "youtubeViews": 4885788
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "USAT20003030"
+  },
+  {
+   "key": "toxik|heart attack",
+   "artist": "Toxik",
+   "title": "Heart Attack",
+   "rawTitle": "Heart Attack",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 47
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 58
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 123606,
+    "youtubeViews": 83105
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "NLA328899963"
+  },
+  {
+   "key": "death angel|bored",
+   "artist": "Death Angel",
+   "title": "Bored",
+   "rawTitle": "Bored",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 56
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 152692,
+    "youtubeViews": 839316
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "USRY20410133"
+  },
+  {
+   "key": "destruction|invincible force",
+   "artist": "Destruction",
+   "title": "Invincible Force",
+   "rawTitle": "Invincible Force",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 42
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 164072,
+    "youtubeViews": 306686
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "DELJ81742768"
+  },
+  {
+   "key": "megadeth|angry again",
+   "artist": "Megadeth",
+   "title": "Angry Again",
+   "rawTitle": "Angry Again",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 46
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 93
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 512003,
+    "youtubeViews": 13460
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "USNPD9500002"
+  },
+  {
+   "key": "sanctuary|future tense",
+   "artist": "Sanctuary",
+   "title": "Future Tense",
+   "rawTitle": "Future Tense",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 199883,
+    "youtubeViews": 2036882
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.187,
+   "playlistCount": 4,
+   "isrc": "USSM19000902"
+  },
+  {
+   "key": "accept|fast as a shark",
+   "artist": "Accept",
+   "title": "Fast as a Shark (feat. Phil Anselmo, Kirk Hammett, Billy Sheehan, Mikkey Dee, Harmoniemusik Hindelang)",
+   "rawTitle": "Fast as a Shark (feat. Phil Anselmo, Kirk Hammett, Billy Sheehan, Mikkey Dee, Harmoniemusik Hindelang)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 37
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 367098,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.17,
+   "playlistCount": 3,
+   "isrc": "USSM18300718"
+  },
+  {
+   "key": "judas priest|painkiller",
+   "artist": "Judas Priest",
+   "title": "Painkiller",
+   "rawTitle": "Painkiller",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 5
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 650506,
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.17,
+   "playlistCount": 3,
+   "isrc": "GBBBN0102557"
+  },
+  {
+   "key": "slayer|jesus saves",
+   "artist": "Slayer",
+   "title": "Jesus Saves",
+   "rawTitle": "Jesus Saves",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 487659,
+    "wikiLangs": 2
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.17,
+   "playlistCount": 3,
+   "isrc": "USSM18600237"
+  },
+  {
+   "key": "anthrax|i am the law",
+   "artist": "Anthrax",
+   "title": "I Am The Law",
+   "rawTitle": "I Am The Law",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 11
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 355088,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.17,
+   "playlistCount": 3,
+   "isrc": "USIR28600019"
+  },
+  {
+   "key": "d r i|beneath the wheel",
+   "artist": "D.R.I.",
+   "title": "Beneath the Wheel",
+   "rawTitle": "Beneath the Wheel",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 264464
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USMBR0400273"
+  },
+  {
+   "key": "sepultura|ratamahatta",
+   "artist": "Sepultura",
+   "title": "Ratamahatta",
+   "rawTitle": "Ratamahatta",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 571193
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "NLA329513680"
+  },
+  {
+   "key": "venom|welcome to hell",
+   "artist": "Venom",
+   "title": "Welcome To Hell",
+   "rawTitle": "Welcome To Hell",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 300947
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "GBAJE8100091"
+  },
+  {
+   "key": "slayer|chemical warfare",
+   "artist": "Slayer",
+   "title": "Chemical Warfare",
+   "rawTitle": "Chemical Warfare",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 206479
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USMBR0704841"
+  },
+  {
+   "key": "venom|witching hour",
+   "artist": "Venom",
+   "title": "Witching Hour",
+   "rawTitle": "Witching Hour",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 171114
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "GBAJE8100093"
+  },
+  {
+   "key": "metal church|metal church",
+   "artist": "Metal Church",
+   "title": "Metal Church",
+   "rawTitle": "Metal Church",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 89
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 287525
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USEE10000131"
+  },
+  {
+   "key": "nuclear assault|radiation sickness",
+   "artist": "Nuclear Assault",
+   "title": "Radiation Sickness",
+   "rawTitle": "Radiation Sickness",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 108103
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USSM11501646"
+  },
+  {
+   "key": "razor|cross me fool",
+   "artist": "Razor",
+   "title": "Cross Me Fool",
+   "rawTitle": "Cross Me Fool",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 135796
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "CAU118508049"
+  },
+  {
+   "key": "agent steel|agents of steel",
+   "artist": "Agent Steel",
+   "title": "Agents of Steel",
+   "rawTitle": "Agents of Steel",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 160156
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USSM11501156"
+  },
+  {
+   "key": "exciter|heavy metal maniac",
+   "artist": "Exciter",
+   "title": "Heavy Metal Maniac",
+   "rawTitle": "Heavy Metal Maniac",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 108
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 214518
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USME30900570"
+  },
+  {
+   "key": "kreator|enemy of god",
+   "artist": "Kreator",
+   "title": "Enemy Of God",
+   "rawTitle": "Enemy Of God",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 437215
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "DEA450404300"
+  },
+  {
+   "key": "evile|thrasher",
+   "artist": "Evile",
+   "title": "Thrasher",
+   "rawTitle": "Thrasher",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 281433
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "GBBPB0702150"
+  },
+  {
+   "key": "slayer|altar of sacrifice",
+   "artist": "Slayer",
+   "title": "Altar Of Sacrifice",
+   "rawTitle": "Altar Of Sacrifice",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 490907
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USSM18600236"
+  },
+  {
+   "key": "exhorder|desecrator",
+   "artist": "Exhorder",
+   "title": "Desecrator",
+   "rawTitle": "Desecrator",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161620
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "NLA320320439"
+  },
+  {
+   "key": "slayer|at dawn they sleep",
+   "artist": "Slayer",
+   "title": "At Dawn They Sleep",
+   "rawTitle": "At Dawn They Sleep",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 104
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 303451
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USMBR1309924"
+  },
+  {
+   "key": "slayer|necrophiliac",
+   "artist": "Slayer",
+   "title": "Necrophiliac",
+   "rawTitle": "Necrophiliac",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 112
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 306106
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USMBR1309926"
+  },
+  {
+   "key": "celtic frost|into the crypts of rays",
+   "artist": "Celtic Frost",
+   "title": "Into the Crypts of Rays",
+   "rawTitle": "Into the Crypts of Rays",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 211509
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "DEA249917002"
+  },
+  {
+   "key": "slayer|silent scream",
+   "artist": "Slayer",
+   "title": "Silent Scream",
+   "rawTitle": "Silent Scream",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 413995
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USSM18800155"
+  },
+  {
+   "key": "artillery|khomaniac",
+   "artist": "Artillery",
+   "title": "Khomaniac",
+   "rawTitle": "Khomaniac",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 200040
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "NLA321400002"
+  },
+  {
+   "key": "tankard|zombie attack",
+   "artist": "Tankard",
+   "title": "Zombie Attack",
+   "rawTitle": "Zombie Attack",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 122819
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "GB5KW1703074"
+  },
+  {
+   "key": "forbidden|chalice of blood",
+   "artist": "Forbidden",
+   "title": "Chalice of Blood",
+   "rawTitle": "Chalice of Blood",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 194287
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USSM11501895"
+  },
+  {
+   "key": "vio lence|phobophobia",
+   "artist": "Vio-Lence",
+   "title": "Phobophobia",
+   "rawTitle": "Phobophobia",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 183344
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USME31400101"
+  },
+  {
+   "key": "vio lence|calling in the coroner",
+   "artist": "Vio-Lence",
+   "title": "Calling in the Coroner",
+   "rawTitle": "Calling in the Coroner",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 165394
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USME31400102"
+  },
+  {
+   "key": "toxik|think this",
+   "artist": "Toxik",
+   "title": "Think This",
+   "rawTitle": "Think This",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 128702
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "NLA329099979"
+  },
+  {
+   "key": "heathen|goblins blade",
+   "artist": "Heathen",
+   "title": "Goblins Blade",
+   "rawTitle": "Goblins Blade",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 90352
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USSM11501917"
+  },
+  {
+   "key": "anthrax|keep it in the family",
+   "artist": "Anthrax",
+   "title": "Keep It In The Family",
+   "rawTitle": "Keep It In The Family",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 115
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31836
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USIR29000059"
+  },
+  {
+   "key": "onslaught|metal forces",
+   "artist": "Onslaught",
+   "title": "Metal Forces",
+   "rawTitle": "Metal Forces",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 146040
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "GBDHS0810802"
+  },
+  {
+   "key": "sodom|tired and red",
+   "artist": "Sodom",
+   "title": "Tired and Red",
+   "rawTitle": "Tired and Red",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 278192
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "DEA451001590"
+  },
+  {
+   "key": "voivod|tornado",
+   "artist": "Voivod",
+   "title": "Tornado",
+   "rawTitle": "Tornado",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 235839
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "GBAJE0612988"
+  },
+  {
+   "key": "sacred reich|death squad",
+   "artist": "Sacred Reich",
+   "title": "Death Squad",
+   "rawTitle": "Death Squad",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 184752
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "USMBR2114613"
+  },
+  {
+   "key": "sepultura|troops of doom",
+   "artist": "Sepultura",
+   "title": "Troops of Doom",
+   "rawTitle": "Troops of Doom",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 291580
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "NLA329780621"
+  },
+  {
+   "key": "kreator|hail to the hordes",
+   "artist": "Kreator",
+   "title": "Hail to the Hordes",
+   "rawTitle": "Hail to the Hordes",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 25,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 413696
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.16,
+   "playlistCount": 4,
+   "isrc": "DED831601456"
+  },
+  {
+   "key": "metallica|thing that should not be",
+   "artist": "Metallica",
+   "title": "The Thing That Should Not Be",
+   "rawTitle": "The Thing That Should Not Be",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 69
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 518133,
+    "wikiLangs": 7,
+    "youtubeViews": 611655
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.157,
+   "playlistCount": 2,
+   "isrc": "QMKHM1600220"
+  },
+  {
+   "key": "slayer|eyes of the insane",
+   "artist": "Slayer",
+   "title": "Eyes Of The Insane",
+   "rawTitle": "Eyes Of The Insane",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 20
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 229815,
+    "wikiLangs": 13,
+    "youtubeViews": 1636848
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.157,
+   "playlistCount": 2,
+   "isrc": "USLIC0700764"
+  },
+  {
+   "key": "metallica|escape",
+   "artist": "Metallica",
+   "title": "Escape",
+   "rawTitle": "Escape",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 177
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 435297,
+    "wikiLangs": 4,
+    "youtubeViews": 387860
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.157,
+   "playlistCount": 2,
+   "isrc": "QMKHM1600099"
+  },
+  {
+   "key": "sepultura|slave new world",
+   "artist": "Sepultura",
+   "title": "Slave New World",
+   "rawTitle": "Slave New World",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 69
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 114
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 276771,
+    "wikiLangs": 4,
+    "youtubeViews": 15518578
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.157,
+   "playlistCount": 2,
+   "isrc": "USRH11701932"
+  },
+  {
+   "key": "metallica|day that never comes",
+   "artist": "Metallica",
+   "title": "The Day That Never Comes",
+   "rawTitle": "The Day That Never Comes",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 25,
+     "bestPos": 72
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 730593,
+    "wikiLangs": 24,
+    "youtubeViews": 29910089
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.157,
+   "playlistCount": 2,
+   "isrc": "GBUM70812419"
+  },
+  {
+   "key": "metallica|welcome home",
+   "artist": "Metallica",
+   "title": "Welcome Home (Sanitarium)",
+   "rawTitle": "Welcome Home (Sanitarium)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 45
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 635264,
+    "youtubeViews": 615379
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "QMKHM1600221"
+  },
+  {
+   "key": "metallica|am i evil",
+   "artist": "Metallica",
+   "title": "Am I Evil?",
+   "rawTitle": "Am I Evil?",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 100
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 472070,
+    "youtubeViews": 13463302
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "QMKHM1600092"
+  },
+  {
+   "key": "hallows eve|plunging to megadeath",
+   "artist": "Hallows Eve",
+   "title": "Plunging to Megadeath",
+   "rawTitle": "Plunging to Megadeath",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 110044,
+    "youtubeViews": 141744
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USMBR0400896"
+  },
+  {
+   "key": "kreator|violent revolution",
+   "artist": "Kreator",
+   "title": "Violent Revolution",
+   "rawTitle": "Violent Revolution",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 123
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 421282,
+    "youtubeViews": 1608083
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "DEA450103200"
+  },
+  {
+   "key": "slayer|you against you",
+   "artist": "Slayer",
+   "title": "You Against You",
+   "rawTitle": "You Against You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 41
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 99
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 359025,
+    "youtubeViews": 19810520
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "DED831500604"
+  },
+  {
+   "key": "lost society|trash all over you",
+   "artist": "Lost Society",
+   "title": "Trash All Over You",
+   "rawTitle": "Trash All Over You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 46
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 154961,
+    "youtubeViews": 2344164
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "DED831200594"
+  },
+  {
+   "key": "kreator|toxic trace",
+   "artist": "Kreator",
+   "title": "Toxic Trace",
+   "rawTitle": "Toxic Trace",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 109
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 138641,
+    "youtubeViews": 379053
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "GBAJE8700138"
+  },
+  {
+   "key": "megadeth|dystopia",
+   "artist": "Megadeth",
+   "title": "Dystopia",
+   "rawTitle": "Dystopia",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 51
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 478059,
+    "youtubeViews": 9311225
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USUM71514125"
+  },
+  {
+   "key": "testament|first strike is deadly",
+   "artist": "Testament",
+   "title": "First Strike Is Deadly",
+   "rawTitle": "First Strike Is Deadly",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 162
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 227348,
+    "youtubeViews": 217620
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USAT29900646"
+  },
+  {
+   "key": "megadeth|rattlehead",
+   "artist": "Megadeth",
+   "title": "Rattlehead",
+   "rawTitle": "Rattlehead",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 47
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 220978,
+    "youtubeViews": 132215
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USLR50100426"
+  },
+  {
+   "key": "overkill|hammerhead",
+   "artist": "Overkill",
+   "title": "Hammerhead",
+   "rawTitle": "Hammerhead",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 66
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 98185,
+    "youtubeViews": 102700
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USRH11904845"
+  },
+  {
+   "key": "xentrix|balance of power",
+   "artist": "XentriX",
+   "title": "Balance of Power",
+   "rawTitle": "Balance of Power",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 111
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 126988,
+    "youtubeViews": 100458
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "NLA321700313"
+  },
+  {
+   "key": "testament|low",
+   "artist": "Testament",
+   "title": "Low",
+   "rawTitle": "Low",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 263452,
+    "youtubeViews": 1198241
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USAT20181147"
+  },
+  {
+   "key": "onslaught|damnation onslaught",
+   "artist": "Onslaught",
+   "title": "Damnation/Onslaught (Power from Hell)",
+   "rawTitle": "Damnation/Onslaught (Power from Hell)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 91
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 33375,
+    "youtubeViews": 253763
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "GBDHS0810701"
+  },
+  {
+   "key": "overkill|time to kill",
+   "artist": "Overkill",
+   "title": "Time to Kill",
+   "rawTitle": "Time to Kill",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 127
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 234587,
+    "youtubeViews": 789702
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USAT20102800"
+  },
+  {
+   "key": "forbidden|march into fire",
+   "artist": "Forbidden",
+   "title": "March Into Fire",
+   "rawTitle": "March Into Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 131
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 109442,
+    "youtubeViews": 96700
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USSM11501899"
+  },
+  {
+   "key": "suicidal tendencies|war inside my head",
+   "artist": "Suicidal Tendencies",
+   "title": "War Inside My Head",
+   "rawTitle": "War Inside My Head",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 145
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 112
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10047,
+    "youtubeViews": 10034697
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USCN38700018"
+  },
+  {
+   "key": "dark angel|hunger of the undead",
+   "artist": "Dark Angel",
+   "title": "Hunger of the Undead",
+   "rawTitle": "Hunger of the Undead",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 52
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 171738,
+    "youtubeViews": 187801
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USSM11501767"
+  },
+  {
+   "key": "crisix|g m m",
+   "artist": "Crisix",
+   "title": "G.M.M.",
+   "rawTitle": "G.M.M.",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 15,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 273137,
+    "youtubeViews": 550346
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "FR1PP1501980"
+  },
+  {
+   "key": "anthrax|i m the man",
+   "artist": "Anthrax",
+   "title": "I'm The Man",
+   "rawTitle": "I'm The Man",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 15,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 6591823
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.133,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "metallica|jump in the fire",
+   "artist": "Metallica",
+   "title": "Jump In The Fire",
+   "rawTitle": "Jump In The Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 52
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 487314,
+    "wikiLangs": 19
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "QMKHM1600029"
+  },
+  {
+   "key": "metallica|frayed ends of sanity",
+   "artist": "Metallica",
+   "title": "The Frayed Ends Of Sanity",
+   "rawTitle": "The Frayed Ends Of Sanity",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 59
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1138,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "GBAMC8800009"
+  },
+  {
+   "key": "metallica|trapped under ice",
+   "artist": "Metallica",
+   "title": "Trapped Under Ice",
+   "rawTitle": "Trapped Under Ice",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 60
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 515310,
+    "wikiLangs": 5
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "QMKHM1600098"
+  },
+  {
+   "key": "metallica|motorbreath",
+   "artist": "Metallica",
+   "title": "Motorbreath",
+   "rawTitle": "Motorbreath",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 41
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 478898,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "QMKHM1600028"
+  },
+  {
+   "key": "megadeth|skin o my teeth",
+   "artist": "Megadeth",
+   "title": "Skin O' My Teeth",
+   "rawTitle": "Skin O' My Teeth",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 79
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 410827,
+    "wikiLangs": 12
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "USCA20400615"
+  },
+  {
+   "key": "running wild|victim of states power",
+   "artist": "Running Wild",
+   "title": "Victim of States Power",
+   "rawTitle": "Victim of States Power",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 13
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 95388,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "GBAJE8400270"
+  },
+  {
+   "key": "megadeth|head crusher",
+   "artist": "Megadeth",
+   "title": "Head Crusher",
+   "rawTitle": "Head Crusher",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 43
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 286092,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "NLA320988998"
+  },
+  {
+   "key": "metallica|moth into flame",
+   "artist": "Metallica",
+   "title": "Moth Into Flame",
+   "rawTitle": "Moth Into Flame",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 508131,
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "2010": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "QMKHM1600380"
+  },
+  {
+   "key": "slayer|necrophobic",
+   "artist": "Slayer",
+   "title": "Necrophobic",
+   "rawTitle": "Necrophobic",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 464351,
+    "wikiLangs": 2
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "USSM18600235"
+  },
+  {
+   "key": "slayer|criminally insane",
+   "artist": "Slayer",
+   "title": "Criminally Insane",
+   "rawTitle": "Criminally Insane",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 7
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 476415,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "USSM18600238"
+  },
+  {
+   "key": "kreator|flag of hate",
+   "artist": "Kreator",
+   "title": "Flag of Hate",
+   "rawTitle": "Flag of Hate",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 25,
+     "bestPos": 68
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 16018,
+    "wikiLangs": 0
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.13,
+   "playlistCount": 2,
+   "isrc": "GBAJE8500275"
+  },
+  {
+   "key": "destruction|thrash till death",
+   "artist": "Destruction",
+   "title": "Thrash Till Death",
+   "rawTitle": "Thrash Till Death",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230493
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "DED831801587"
+  },
+  {
+   "key": "exodus|blacklist",
+   "artist": "Exodus",
+   "title": "Blacklist",
+   "rawTitle": "Blacklist",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 433558
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "DED830369603"
+  },
+  {
+   "key": "municipal waste|sadistic magician",
+   "artist": "Municipal Waste",
+   "title": "Sadistic Magician",
+   "rawTitle": "Sadistic Magician",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 308905
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "GBBPB0702073"
+  },
+  {
+   "key": "overkill|necroshine",
+   "artist": "Overkill",
+   "title": "Necroshine",
+   "rawTitle": "Necroshine",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 179045
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "DED831500301"
+  },
+  {
+   "key": "sepultura|orgasmatron",
+   "artist": "Sepultura",
+   "title": "Orgasmatron",
+   "rawTitle": "Orgasmatron",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 534788
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "NLA329780660"
+  },
+  {
+   "key": "venom|countess bathory",
+   "artist": "Venom",
+   "title": "Countess Bathory",
+   "rawTitle": "Countess Bathory",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 345834
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "GBAJE8200087"
+  },
+  {
+   "key": "suicidal tendencies|subliminal",
+   "artist": "Suicidal Tendencies",
+   "title": "Subliminal",
+   "rawTitle": "Subliminal",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 97
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 382013
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USA6P0800019"
+  },
+  {
+   "key": "razor|evil invaders",
+   "artist": "Razor",
+   "title": "Evil Invaders",
+   "rawTitle": "Evil Invaders",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 147935
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "CAU118508051"
+  },
+  {
+   "key": "death angel|humanicide",
+   "artist": "Death Angel",
+   "title": "Humanicide",
+   "rawTitle": "Humanicide",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 287215
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "DED831900048"
+  },
+  {
+   "key": "deliverance|weapons of our warfare",
+   "artist": "Deliverance",
+   "title": "Weapons of our Warfare",
+   "rawTitle": "Weapons of our Warfare",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 180112
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USACX1002125"
+  },
+  {
+   "key": "slayer|metal storm face the slayer",
+   "artist": "Slayer",
+   "title": "Metal Storm / Face the Slayer",
+   "rawTitle": "Metal Storm / Face the Slayer",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 309131
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USMBR1309933"
+  },
+  {
+   "key": "annihilator|wicked mystic",
+   "artist": "Annihilator",
+   "title": "Wicked Mystic",
+   "rawTitle": "Wicked Mystic",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 226779
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "NLA329880207"
+  },
+  {
+   "key": "slayer|cult",
+   "artist": "Slayer",
+   "title": "Cult",
+   "rawTitle": "Cult",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 343354
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USLIC0700769"
+  },
+  {
+   "key": "morbid saint|lock up your children",
+   "artist": "Morbid Saint",
+   "title": "Lock up Your Children",
+   "rawTitle": "Lock up Your Children",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 137601
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "US4E41633801"
+  },
+  {
+   "key": "kreator|satan is real",
+   "artist": "Kreator",
+   "title": "Satan Is Real",
+   "rawTitle": "Satan Is Real",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 432505
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "DED831601452"
+  },
+  {
+   "key": "havok|prepare for attack",
+   "artist": "HAVOK",
+   "title": "Prepare For Attack",
+   "rawTitle": "Prepare For Attack",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 246067
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "GBADD1134001"
+  },
+  {
+   "key": "sepultura|attitude",
+   "artist": "Sepultura",
+   "title": "Attitude",
+   "rawTitle": "Attitude",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 493245
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "NLA329513660"
+  },
+  {
+   "key": "razor|hypertension",
+   "artist": "Razor",
+   "title": "Hypertension",
+   "rawTitle": "Hypertension",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 123663
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "US2641527102"
+  },
+  {
+   "key": "death|pull the plug",
+   "artist": "Death",
+   "title": "Pull the Plug",
+   "rawTitle": "Pull the Plug",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 446693
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "US2641322805"
+  },
+  {
+   "key": "pantera|fucking hostile",
+   "artist": "Pantera",
+   "title": "Fucking Hostile",
+   "rawTitle": "Fucking Hostile",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 488116
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USEE10170089"
+  },
+  {
+   "key": "dark angel|black prophecies",
+   "artist": "Dark Angel",
+   "title": "Black Prophecies",
+   "rawTitle": "Black Prophecies",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 189158
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USSM11501770"
+  },
+  {
+   "key": "dark angel|death is certain",
+   "artist": "Dark Angel",
+   "title": "Death is Certain (Life is Not)",
+   "rawTitle": "Death is Certain (Life is Not)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 165627
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USSM11501769"
+  },
+  {
+   "key": "megadeth|trust",
+   "artist": "Megadeth",
+   "title": "Trust",
+   "rawTitle": "Trust",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 426791
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USCA20400552"
+  },
+  {
+   "key": "sadus|undead",
+   "artist": "Sadus",
+   "title": "Undead",
+   "rawTitle": "Undead",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 162
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 76497
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "NLA321393072"
+  },
+  {
+   "key": "kreator|riot of violence",
+   "artist": "Kreator",
+   "title": "Riot of Violence",
+   "rawTitle": "Riot of Violence",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25139
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "GBAJE8700145"
+  },
+  {
+   "key": "slayer|spill the blood",
+   "artist": "Slayer",
+   "title": "Spill The Blood",
+   "rawTitle": "Spill The Blood",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 25,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 371531
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.12,
+   "playlistCount": 3,
+   "isrc": "USSM18800163"
+  }
+ ]
+}
