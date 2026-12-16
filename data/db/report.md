@@ -1,22 +1,22 @@
 # Song database
 
-Built 2026-12-16T11:13:28.761Z from 10602 candidate songs (10602 looked up so far).
+Built 2026-12-16T11:44:52.738Z from 10602 candidate songs (10602 looked up so far).
 
-- Playable: **7914**
-- Review (never in the game): 2688: 796 × only one source has a year, 473 × no year from any source, 422 × not on TIDAL, 419 × played recording may be a later re-recording, 364 × too obscure, 286 × sources disagree, 67 × outside the genre years, 55 × held by hand, 9 × another version of this song is used, 8 × genre unclear, 6 × duplicate
+- Playable: **7911**
+- Review (never in the game): 2691: 796 × only one source has a year, 473 × no year from any source, 422 × not on TIDAL, 419 × played recording may be a later re-recording, 365 × too obscure, 286 × sources disagree, 66 × outside the genre years, 58 × held by hand, 9 × another version of this song is used, 8 × genre unclear, 6 × duplicate
 
 ## Per genre and decade (playable songs)
 
 | Genre | Total | 1940s | 1950s | 1960s | 1970s | 1980s | 1990s | 2000s | 2010s | 2020s |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Grunge & Alternative | 295 |  |  |  |  | 13 | 214 | 68 |  |  |
-| Rock | 1618 |  |  | 92 | 241 | 314 | 363 | 460 | 117 | 31 |
+| Rock | 1618 |  |  | 92 | 241 | 314 | 363 | 461 | 116 | 31 |
 | Hard rock & Glam | 266 |  |  |  | 25 | 173 | 54 | 10 | 4 |  |
 | Metal | 866 |  |  |  | 37 | 178 | 141 | 365 | 99 | 46 |
 | Alternative & Industrial metal | 272 |  |  |  |  | 4 | 73 | 172 | 18 | 5 |
 | Indie | 295 |  |  |  |  |  | 19 | 227 | 45 | 4 |
 | Pop | 1140 |  |  | 72 | 97 | 156 | 190 | 229 | 263 | 133 |
-| Pop rock | 333 |  |  | 44 | 92 | 91 | 51 | 33 | 20 | 2 |
+| Pop rock | 333 |  |  | 44 | 92 | 91 | 51 | 34 | 19 | 2 |
 | Punk & Pop-punk | 241 |  |  |  | 34 | 17 | 41 | 142 | 5 | 2 |
 | Folk & Country rock | 70 |  |  | 16 | 26 | 5 | 5 | 9 | 7 | 2 |
 | Electronic | 1361 |  |  |  | 1 | 77 | 310 | 256 | 462 | 255 |
@@ -36,11 +36,11 @@ Built 2026-12-16T11:13:28.761Z from 10602 candidate songs (10602 looked up so fa
 | Latin pop | 208 |  |  |  |  | 7 | 36 | 75 | 62 | 28 |
 | Latin | 645 |  |  | 8 | 4 | 23 | 49 | 178 | 158 | 225 |
 | Reggaeton | 202 |  |  |  |  |  |  | 98 | 52 | 52 |
-| Reggae | 154 |  |  | 7 | 33 | 26 | 20 | 30 | 31 | 7 |
+| Reggae | 153 |  |  | 7 | 33 | 26 | 20 | 30 | 31 | 6 |
 | Christmas | 213 |  | 12 | 28 | 19 | 13 | 18 | 13 | 54 | 56 |
 | Teen pop & Boy bands | 83 |  |  | 1 | 2 |  | 24 | 35 | 19 | 2 |
 | Modern R&B | 175 |  |  |  |  |  |  |  | 25 | 150 |
-| R&B & Soul | 936 |  |  | 113 | 121 | 83 | 117 | 251 | 97 | 154 |
+| R&B & Soul | 936 |  |  | 113 | 121 | 83 | 118 | 250 | 97 | 154 |
 | Classic rock | 250 |  |  | 39 | 139 | 72 |  |  |  |  |
 | Disco & Funk | 285 |  |  | 3 | 181 | 100 | 1 |  |  |  |
 | Disco | 182 |  |  |  | 126 | 56 |  |  |  |  |
@@ -51,7 +51,7 @@ Built 2026-12-16T11:13:28.761Z from 10602 candidate songs (10602 looked up so fa
 | House | 229 |  |  |  |  | 8 | 52 | 59 | 77 | 33 |
 | Techno & Trance | 177 |  |  |  |  | 2 | 66 | 60 | 12 | 37 |
 | Dance-pop | 121 |  |  |  |  | 17 | 22 | 22 | 44 | 16 |
-| 90s & 2000s R&B | 275 |  |  |  |  | 1 | 70 | 202 | 2 |  |
+| 90s & 2000s R&B | 275 |  |  |  |  | 1 | 71 | 201 | 2 |  |
 | Pop rap | 88 |  |  |  |  | 6 | 17 | 42 | 16 | 7 |
 | Drum & bass | 151 |  |  |  |  |  | 27 | 25 | 36 | 63 |
 | Soul & Motown | 218 |  |  | 98 | 97 | 23 |  |  |  |  |
@@ -59,9 +59,9 @@ Built 2026-12-16T11:13:28.761Z from 10602 candidate songs (10602 looked up so fa
 | Trap & Southern rap | 100 |  |  |  |  |  | 9 | 24 | 40 | 27 |
 | Thrash metal | 76 |  |  |  |  | 42 | 22 | 6 | 5 | 1 |
 | Metalcore | 225 |  |  |  |  |  |  | 130 | 62 | 33 |
-| Magyar pop | 150 |  |  |  | 1 | 9 | 20 | 27 | 57 | 36 |
-| Magyar | 435 |  |  | 2 | 9 | 38 | 52 | 100 | 155 | 79 |
-| Magyar rock | 171 |  |  | 1 | 2 | 9 | 13 | 52 | 76 | 18 |
+| Magyar pop | 149 |  |  |  | 1 | 9 | 20 | 27 | 57 | 35 |
+| Magyar | 433 |  |  | 2 | 9 | 38 | 52 | 100 | 157 | 75 |
+| Magyar rock | 170 |  |  | 1 | 2 | 9 | 13 | 52 | 79 | 14 |
 
 Songs in more than one genre: 1722 (e.g. Skeeter Davis – The End of the World: country + pop + classic-country; The Beatles & Tiffany – I Saw Her Standing There: pop + rock + pop-rock; Roy Orbison – Oh, Pretty Woman: classic-rock + rock + pop-rock; The Animals – House Of The Rising Sun: classic-rock + pop + rock + folk-rock + blues-rock + pop-rock; The Beach Boys – I Get Around: classic-rock + rock + pop-rock; The Drifters – Under the Boardwalk: pop + soul + rnb)
 
@@ -413,7 +413,7 @@ Songs in more than one genre: 1722 (e.g. Skeeter Davis – The End of the World:
 2. Metallica – Master of Puppets (1986, easy)
 3. Evanescence – Bring Me To Life (2002, easy)
 4. AC/DC – Thunderstruck (1990, easy)
-5. Metallica – One (1989, easy)
+5. Metallica – One (1988, easy)
 6. Metallica – For Whom The Bell Tolls (1984, easy)
 7. Rage Against the Machine – Killing In the Name (1992, easy)
 8. AC/DC – Back In Black (1980, easy)
@@ -931,7 +931,7 @@ Songs in more than one genre: 1722 (e.g. Skeeter Davis – The End of the World:
 
 ### Thrash metal: top 15 by popularity in the genre
 
-1. Metallica – One (1989, easy)
+1. Metallica – One (1988, easy)
 2. System Of A Down – B.Y.O.B. (2005, easy)
 3. Metallica – Fade to Black (1984, easy)
 4. Megadeth – Symphony Of Destruction (1992, easy)
@@ -979,8 +979,8 @@ Songs in more than one genre: 1722 (e.g. Skeeter Davis – The End of the World:
 10. Magna Cum Laude – Palinka dal (2009, easy)
 11. Valmar – SZÍNVAK (2022, easy)
 12. Quimby – Most múlik pontosan (2005, easy)
-13. Azahriah – gát (2023, easy)
-14. Halott Pénz – Amikor Feladnád (2019, easy)
+13. Halott Pénz – Amikor Feladnád (2019, easy)
+14. Azahriah – gát (2023, easy)
 15. Desh – Osztriga (2023, easy)
 
 ### Magyar: top 15 by popularity in the genre
@@ -1010,8 +1010,8 @@ Songs in more than one genre: 1722 (e.g. Skeeter Davis – The End of the World:
 5. Vad Fruttik – Lehetek Én Is (2010, easy)
 6. Tankcsapda – Ez Az A Ház (2000, easy)
 7. Tankcsapda – Egyszerű Dal (1995, easy)
-8. Road – Nem kell más (2004, easy)
-9. Bagossy Brothers Company – Visszajövök (2021, easy)
+8. Bagossy Brothers Company – Visszajövök (2019, easy)
+9. Road – Nem kell más (2004, easy)
 10. Depresszió – Nem akarok elszakadni (2004, easy)
 11. Tankcsapda – Mindig Péntek (2001, easy)
 12. Tankcsapda – Rock A Nevem (2006, easy)

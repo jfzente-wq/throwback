@@ -221,6 +221,16 @@ for (const x of readJson(new URL('./confirm.json', import.meta.url), [])) {
   if (!CONFIRM.has(k)) CONFIRM.set(k, []);
   CONFIRM.get(k).push(x);
 }
+// Album before single: the year sources date the single, but the recording was on sale 1-3 years earlier on the album.
+// [{ artist, title, year, url, evidence }] counts only when the quoted page names that year AND Deezer or TIDAL has an album of it.
+const EARLIER = new Map(readJson(new URL('./earlier.json', import.meta.url), []).map((x) => [normKey(x.artist, x.title), x]));
+function albumBeforeSingle(s) {
+  const x = EARLIER.get(normKey(s.artist, s.title));
+  if (!x || s.year.status !== 'verified' || x.year >= s.year.year || s.year.year - x.year > 3) return;
+  if (!x.evidence.includes(String(x.year)) || !s.years.some((y) => y.kind === 'album' && y.year === x.year)) return;
+  s.year = { status: 'verified', year: x.year, by: s.year.by, note: 'album before single' };
+  s.sources.add(x.url);
+}
 // Too obscure even for "Hard" (owner, 2026-12-15): every popularity signal is low. One decent signal keeps the song
 // (Deezer ranks a compilation copy low, ListenBrainz hardly knows Hungarian music). Hungarian songs: lower bar.
 function tooObscure(s) {
@@ -308,6 +318,7 @@ function build() {
     }
     s.year = yearVerdict(s);
     discogsConfirms(s, discogs[s.key], Object.keys(c.genres));
+    albumBeforeSingle(s);
     s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount }]));
     s.wrongGenres = wrongGenres(c, s.tags);
     for (const g of s.wrongGenres) delete s.genres[g];

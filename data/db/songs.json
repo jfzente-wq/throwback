@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T11:13:28.593Z",
+ "generatedAt": "2026-12-16T11:44:52.596Z",
  "genres": {
   "alt-rock": {
    "label": "Grunge & Alternative",
@@ -424,7 +424,7 @@
     1965,
     2026
    ],
-   "songs": 154,
+   "songs": 153,
    "span": [
     1967,
     2023
@@ -756,7 +756,7 @@
     1960,
     2026
    ],
-   "songs": 150,
+   "songs": 149,
    "span": [
     1979,
     2026
@@ -770,7 +770,7 @@
     1960,
     2026
    ],
-   "songs": 435,
+   "songs": 433,
    "span": [
     1969,
     2026
@@ -787,7 +787,7 @@
     1960,
     2026
    ],
-   "songs": 171,
+   "songs": 170,
    "span": [
     1969,
     2025
@@ -5287,7 +5287,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.234,
+     "score": 0.232,
      "band": "normal"
     }
    },
@@ -5513,7 +5513,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.484,
+     "score": 0.483,
      "band": "easy"
     }
    },
@@ -8039,7 +8039,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.194,
+     "score": 0.191,
      "band": "hard"
     }
    },
@@ -8277,7 +8277,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.211,
+     "score": 0.21,
      "band": "normal"
     }
    },
@@ -8299,7 +8299,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.167,
+     "score": 0.166,
      "band": "hard"
     }
    },
@@ -8591,7 +8591,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.904,
+     "score": 0.903,
      "band": "easy"
     },
     "hungarian": {
@@ -8617,7 +8617,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.426,
+     "score": 0.425,
      "band": "normal"
     }
    },
@@ -9593,6 +9593,40 @@
     "first-release": 1970,
     "publication": 1970,
     "infobox": 1970
+   }
+  },
+  {
+   "id": "USRH10401528",
+   "artist": "Curtis Mayfield",
+   "title": "Move on Up",
+   "year": 1970,
+   "yearNote": "album before single",
+   "isrc": "USRH10401528",
+   "tidalId": "3044309",
+   "durationSec": 535,
+   "clipStartSec": 45,
+   "genres": {
+    "disco-funk": {
+     "score": 0.628,
+     "band": "easy"
+    },
+    "rnb": {
+     "score": 0.61,
+     "band": "easy"
+    },
+    "soul": {
+     "score": 0.687,
+     "band": "easy"
+    },
+    "funk": {
+     "score": 0.671,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1971,
+    "publication": 1971,
+    "infobox": 1971
    }
   },
   {
@@ -10776,40 +10810,6 @@
     "classic-country": {
      "score": 0.478,
      "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 1971,
-    "publication": 1971,
-    "infobox": 1971
-   }
-  },
-  {
-   "id": "USRH10401528",
-   "artist": "Curtis Mayfield",
-   "title": "Move on Up",
-   "year": 1971,
-   "yearNote": null,
-   "isrc": "USRH10401528",
-   "tidalId": "3044309",
-   "durationSec": 535,
-   "clipStartSec": 45,
-   "genres": {
-    "disco-funk": {
-     "score": 0.628,
-     "band": "easy"
-    },
-    "rnb": {
-     "score": 0.61,
-     "band": "easy"
-    },
-    "soul": {
-     "score": 0.687,
-     "band": "easy"
-    },
-    "funk": {
-     "score": 0.671,
-     "band": "easy"
     }
    },
    "yearSources": {
@@ -12556,7 +12556,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.214,
+     "score": 0.213,
      "band": "hard"
     }
    },
@@ -12577,7 +12577,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.529,
+     "score": 0.528,
      "band": "normal"
     }
    },
@@ -12603,7 +12603,7 @@
      "band": "normal"
     },
     "reggae": {
-     "score": 0.713,
+     "score": 0.712,
      "band": "easy"
     }
    },
@@ -15178,7 +15178,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.859,
+     "score": 0.857,
      "band": "easy"
     }
    },
@@ -15200,7 +15200,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.632,
+     "score": 0.631,
      "band": "normal"
     }
    },
@@ -16213,7 +16213,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.536,
+     "score": 0.535,
      "band": "normal"
     }
    },
@@ -16893,7 +16893,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.31,
+     "score": 0.309,
      "band": "hard"
     }
    },
@@ -17297,7 +17297,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.379,
+     "score": 0.377,
      "band": "hard"
     }
    },
@@ -17808,7 +17808,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.69,
+     "score": 0.689,
      "band": "easy"
     }
    },
@@ -18183,7 +18183,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.156,
+     "score": 0.154,
      "band": "hard"
     }
    },
@@ -18454,6 +18454,44 @@
     "first-release": 1976,
     "publication": 1976,
     "infobox": 1976
+   }
+  },
+  {
+   "id": "GBBBM9999966",
+   "artist": "Heatwave",
+   "title": "Boogie Nights",
+   "year": 1976,
+   "yearNote": "album before single",
+   "isrc": "GBBBM9999966",
+   "tidalId": "164313977",
+   "durationSec": 304,
+   "clipStartSec": 45,
+   "genres": {
+    "disco-funk": {
+     "score": 0.514,
+     "band": "normal"
+    },
+    "rnb": {
+     "score": 0.458,
+     "band": "normal"
+    },
+    "soul": {
+     "score": 0.448,
+     "band": "normal"
+    },
+    "disco": {
+     "score": 0.435,
+     "band": "normal"
+    },
+    "funk": {
+     "score": 0.455,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1977,
+    "publication": 1977,
+    "infobox": 1977
    }
   },
   {
@@ -18862,7 +18900,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.351,
+     "score": 0.35,
      "band": "hard"
     }
    },
@@ -18912,7 +18950,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.25,
+     "score": 0.248,
      "band": "hard"
     }
    },
@@ -18933,7 +18971,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.741,
+     "score": 0.74,
      "band": "easy"
     }
    },
@@ -19723,12 +19761,32 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.454,
+     "score": 0.452,
      "band": "normal"
     }
    },
    "yearSources": {
     "first-release": 1976
+   }
+  },
+  {
+   "id": "CAU117701653",
+   "artist": "Universal Robot Band",
+   "title": "Dance and Shake Your Tambourine",
+   "year": 1976,
+   "yearNote": "album before single",
+   "isrc": "CAU117701653",
+   "tidalId": "26087173",
+   "durationSec": 380,
+   "clipStartSec": 45,
+   "genres": {
+    "disco-funk": {
+     "score": 0.107,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1977
    }
   },
   {
@@ -19892,7 +19950,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.542,
+     "score": 0.541,
      "band": "normal"
     }
    },
@@ -20098,7 +20156,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.768,
+     "score": 0.767,
      "band": "easy"
     }
    },
@@ -20120,7 +20178,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.735,
+     "score": 0.734,
      "band": "easy"
     }
    },
@@ -20872,44 +20930,6 @@
    }
   },
   {
-   "id": "GBBBM9999966",
-   "artist": "Heatwave",
-   "title": "Boogie Nights",
-   "year": 1977,
-   "yearNote": null,
-   "isrc": "GBBBM9999966",
-   "tidalId": "164313977",
-   "durationSec": 304,
-   "clipStartSec": 45,
-   "genres": {
-    "disco-funk": {
-     "score": 0.514,
-     "band": "normal"
-    },
-    "rnb": {
-     "score": 0.458,
-     "band": "normal"
-    },
-    "soul": {
-     "score": 0.448,
-     "band": "normal"
-    },
-    "disco": {
-     "score": 0.435,
-     "band": "normal"
-    },
-    "funk": {
-     "score": 0.455,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 1977,
-    "publication": 1977,
-    "infobox": 1977
-   }
-  },
-  {
    "id": "USVI20700278",
    "artist": "Iggy Pop",
    "title": "The Passenger",
@@ -21408,7 +21428,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.417,
+     "score": 0.416,
      "band": "normal"
     }
    },
@@ -21429,11 +21449,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.622,
+     "score": 0.621,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.643,
+     "score": 0.642,
      "band": "easy"
     }
    },
@@ -21974,7 +21994,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.51,
+     "score": 0.508,
      "band": "normal"
     }
    },
@@ -22103,26 +22123,6 @@
    }
   },
   {
-   "id": "CAU117701653",
-   "artist": "Universal Robot Band",
-   "title": "Dance and Shake Your Tambourine",
-   "year": 1977,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "CAU117701653",
-   "tidalId": "26087173",
-   "durationSec": 380,
-   "clipStartSec": 45,
-   "genres": {
-    "disco-funk": {
-     "score": 0.107,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 1977
-   }
-  },
-  {
    "id": "USRN19600113",
    "artist": "Waylon Jennings",
    "title": "Luckenbach, Texas (Back to the Basics of Love) (feat. Willie Nelson)",
@@ -22209,7 +22209,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.513,
+     "score": 0.512,
      "band": "normal"
     }
    },
@@ -22541,7 +22541,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.838,
+     "score": 0.837,
      "band": "easy"
     }
    },
@@ -22563,7 +22563,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.551,
+     "score": 0.549,
      "band": "normal"
     }
    },
@@ -22942,7 +22942,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.302,
+     "score": 0.299,
      "band": "hard"
     }
    },
@@ -23728,11 +23728,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.4,
+     "score": 0.399,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.411,
+     "score": 0.41,
      "band": "normal"
     }
    },
@@ -24039,7 +24039,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.508,
+     "score": 0.507,
      "band": "normal"
     }
    },
@@ -24536,7 +24536,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.394,
+     "score": 0.391,
      "band": "hard"
     }
    },
@@ -25030,7 +25030,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.16,
+     "score": 0.159,
      "band": "hard"
     }
    },
@@ -25076,7 +25076,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.48,
+     "score": 0.479,
      "band": "normal"
     }
    },
@@ -25891,7 +25891,7 @@
    "clipStartSec": 41,
    "genres": {
     "reggae": {
-     "score": 0.613,
+     "score": 0.612,
      "band": "normal"
     }
    },
@@ -26161,7 +26161,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.392,
+     "score": 0.391,
      "band": "normal"
     }
    },
@@ -26203,11 +26203,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.606,
+     "score": 0.603,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.76,
+     "score": 0.759,
      "band": "easy"
     }
    },
@@ -26920,7 +26920,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.554,
+     "score": 0.553,
      "band": "normal"
     }
    },
@@ -27141,7 +27141,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.404,
+     "score": 0.403,
      "band": "normal"
     }
    },
@@ -27163,7 +27163,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.654,
+     "score": 0.653,
      "band": "easy"
     }
    },
@@ -27349,7 +27349,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.175,
+     "score": 0.171,
      "band": "hard"
     }
    },
@@ -27753,13 +27753,39 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.437,
+     "score": 0.436,
      "band": "normal"
     }
    },
    "yearSources": {
     "first-release": 1980,
     "publication": 1980
+   }
+  },
+  {
+   "id": "USCH30100092",
+   "artist": "Blondie",
+   "title": "Rapture",
+   "year": 1980,
+   "yearNote": "album before single",
+   "isrc": "USCH30100092",
+   "tidalId": "1398817",
+   "durationSec": 393,
+   "clipStartSec": 45,
+   "genres": {
+    "disco-funk": {
+     "score": 0.57,
+     "band": "normal"
+    },
+    "disco": {
+     "score": 0.64,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1981,
+    "publication": 1981,
+    "infobox": 1981
    }
   },
   {
@@ -27774,7 +27800,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.867,
+     "score": 0.866,
      "band": "easy"
     }
    },
@@ -27818,7 +27844,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.417,
+     "score": 0.416,
      "band": "hard"
     }
    },
@@ -27891,7 +27917,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.312,
+     "score": 0.31,
      "band": "hard"
     }
    },
@@ -28235,11 +28261,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.663,
+     "score": 0.661,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.584,
+     "score": 0.583,
      "band": "easy"
     }
    },
@@ -29670,7 +29696,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.542,
+     "score": 0.54,
      "band": "normal"
     }
    },
@@ -29678,6 +29704,32 @@
     "first-release": 1980,
     "publication": 1980,
     "infobox": 1980
+   }
+  },
+  {
+   "id": "GBAYK0800167",
+   "artist": "Ultravox",
+   "title": "Vienna",
+   "year": 1980,
+   "yearNote": "album before single",
+   "isrc": "GBAYK0800167",
+   "tidalId": "234636699",
+   "durationSec": 296,
+   "clipStartSec": 45,
+   "genres": {
+    "pop": {
+     "score": 0.184,
+     "band": "hard"
+    },
+    "synth-pop": {
+     "score": 0.126,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1981,
+    "publication": 1981,
+    "infobox": 1981
    }
   },
   {
@@ -30000,32 +30052,6 @@
    },
    "yearSources": {
     "first-release": 1981
-   }
-  },
-  {
-   "id": "USCH30100092",
-   "artist": "Blondie",
-   "title": "Rapture",
-   "year": 1981,
-   "yearNote": null,
-   "isrc": "USCH30100092",
-   "tidalId": "1398817",
-   "durationSec": 393,
-   "clipStartSec": 45,
-   "genres": {
-    "disco-funk": {
-     "score": 0.57,
-     "band": "normal"
-    },
-    "disco": {
-     "score": 0.64,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 1981,
-    "publication": 1981,
-    "infobox": 1981
    }
   },
   {
@@ -30365,7 +30391,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.516,
+     "score": 0.514,
      "band": "normal"
     }
    },
@@ -30793,11 +30819,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.476,
+     "score": 0.475,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.438,
+     "score": 0.437,
      "band": "hard"
     }
    },
@@ -31103,7 +31129,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.172,
+     "score": 0.169,
      "band": "hard"
     }
    },
@@ -31682,32 +31708,6 @@
    }
   },
   {
-   "id": "GBAYK0800167",
-   "artist": "Ultravox",
-   "title": "Vienna",
-   "year": 1981,
-   "yearNote": null,
-   "isrc": "GBAYK0800167",
-   "tidalId": "234636699",
-   "durationSec": 296,
-   "clipStartSec": 45,
-   "genres": {
-    "pop": {
-     "score": 0.184,
-     "band": "hard"
-    },
-    "synth-pop": {
-     "score": 0.126,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 1981,
-    "publication": 1981,
-    "infobox": 1981
-   }
-  },
-  {
    "id": "USWB11500783",
    "artist": "Van Halen",
    "title": "Unchained",
@@ -32153,7 +32153,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.247,
+     "score": 0.245,
      "band": "hard"
     }
    },
@@ -32506,7 +32506,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.633,
+     "score": 0.631,
      "band": "normal"
     }
    },
@@ -32527,7 +32527,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.606,
+     "score": 0.604,
      "band": "normal"
     }
    },
@@ -33256,7 +33256,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.734,
+     "score": 0.733,
      "band": "easy"
     }
    },
@@ -33559,7 +33559,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.647,
+     "score": 0.645,
      "band": "normal"
     }
    },
@@ -33579,7 +33579,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.574,
+     "score": 0.571,
      "band": "normal"
     }
    },
@@ -34202,6 +34202,44 @@
    }
   },
   {
+   "id": "USCH38400023",
+   "artist": "Billy Idol",
+   "title": "Eyes Without A Face",
+   "year": 1983,
+   "yearNote": "album before single",
+   "isrc": "USCH38400023",
+   "tidalId": "77662157",
+   "durationSec": 299,
+   "clipStartSec": 45,
+   "genres": {
+    "classic-rock": {
+     "score": 0.635,
+     "band": "normal"
+    },
+    "electronic": {
+     "score": 0.811,
+     "band": "easy"
+    },
+    "pop": {
+     "score": 0.674,
+     "band": "easy"
+    },
+    "rock": {
+     "score": 0.755,
+     "band": "easy"
+    },
+    "pop-rock": {
+     "score": 0.754,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1984,
+    "publication": 1984,
+    "infobox": 1984
+   }
+  },
+  {
    "id": "USSM18300270",
    "artist": "Billy Joel",
    "title": "Uptown Girl",
@@ -34247,7 +34285,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.848,
+     "score": 0.846,
      "band": "easy"
     }
    },
@@ -35573,7 +35611,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.71,
+     "score": 0.709,
      "band": "easy"
     }
    },
@@ -36278,7 +36316,7 @@
      "band": "normal"
     },
     "reggae": {
-     "score": 0.851,
+     "score": 0.85,
      "band": "easy"
     }
    },
@@ -36341,7 +36379,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.48,
+     "score": 0.479,
      "band": "normal"
     }
    },
@@ -36647,44 +36685,6 @@
    },
    "yearSources": {
     "first-release": 1984,
-    "infobox": 1984
-   }
-  },
-  {
-   "id": "USCH38400023",
-   "artist": "Billy Idol",
-   "title": "Eyes Without A Face",
-   "year": 1984,
-   "yearNote": null,
-   "isrc": "USCH38400023",
-   "tidalId": "77662157",
-   "durationSec": 299,
-   "clipStartSec": 45,
-   "genres": {
-    "classic-rock": {
-     "score": 0.635,
-     "band": "normal"
-    },
-    "electronic": {
-     "score": 0.811,
-     "band": "easy"
-    },
-    "pop": {
-     "score": 0.674,
-     "band": "easy"
-    },
-    "rock": {
-     "score": 0.755,
-     "band": "easy"
-    },
-    "pop-rock": {
-     "score": 0.754,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 1984,
-    "publication": 1984,
     "infobox": 1984
    }
   },
@@ -37713,7 +37713,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.416,
+     "score": 0.414,
      "band": "normal"
     },
     "hungarian": {
@@ -39366,7 +39366,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.433,
+     "score": 0.432,
      "band": "hard"
     }
    },
@@ -40382,7 +40382,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.65,
+     "score": 0.649,
      "band": "easy"
     }
    },
@@ -40800,7 +40800,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.448,
+     "score": 0.446,
      "band": "normal"
     }
    },
@@ -41895,11 +41895,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.554,
+     "score": 0.553,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.43,
+     "score": 0.428,
      "band": "hard"
     }
    },
@@ -41920,7 +41920,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.57,
+     "score": 0.569,
      "band": "normal"
     }
    },
@@ -41941,11 +41941,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.326,
+     "score": 0.321,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.589,
+     "score": 0.587,
      "band": "easy"
     }
    },
@@ -41966,11 +41966,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.302,
+     "score": 0.299,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.497,
+     "score": 0.495,
      "band": "normal"
     }
    },
@@ -42430,11 +42430,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.584,
+     "score": 0.581,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.505,
+     "score": 0.504,
      "band": "normal"
     }
    },
@@ -43012,11 +43012,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.575,
+     "score": 0.572,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.535,
+     "score": 0.534,
      "band": "normal"
     }
    },
@@ -43545,7 +43545,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.352,
+     "score": 0.351,
      "band": "hard"
     }
    },
@@ -44171,11 +44171,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.384,
+     "score": 0.38,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.58,
+     "score": 0.579,
      "band": "normal"
     }
    },
@@ -45373,7 +45373,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.717,
+     "score": 0.716,
      "band": "easy"
     }
    },
@@ -45595,6 +45595,28 @@
     "first-release": 1987,
     "publication": 1987,
     "infobox": 1987
+   }
+  },
+  {
+   "id": "GBARL9300136",
+   "artist": "Rick Astley",
+   "title": "Together Forever",
+   "year": 1987,
+   "yearNote": "album before single",
+   "isrc": "GBARL9300136",
+   "tidalId": "491206014",
+   "durationSec": 206,
+   "clipStartSec": 45,
+   "genres": {
+    "electronic": {
+     "score": 0.494,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1988,
+    "publication": 1988,
+    "infobox": 1988
    }
   },
   {
@@ -46339,7 +46361,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.471,
+     "score": 0.469,
      "band": "normal"
     }
    },
@@ -47713,6 +47735,36 @@
    }
   },
   {
+   "id": "GBAMC9400003",
+   "artist": "Metallica",
+   "title": "One",
+   "year": 1988,
+   "yearNote": "album before single",
+   "isrc": "GBAMC9400003",
+   "tidalId": "145434446",
+   "durationSec": 446,
+   "clipStartSec": 45,
+   "genres": {
+    "heavy-metal": {
+     "score": 0.923,
+     "band": "easy"
+    },
+    "metal": {
+     "score": 0.926,
+     "band": "easy"
+    },
+    "thrash-metal": {
+     "score": 0.992,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1989,
+    "publication": 1989,
+    "infobox": 1989
+   }
+  },
+  {
    "id": "USEE10170103",
    "artist": "Metallica",
    "title": "Harvester of Sorrow",
@@ -48051,11 +48103,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.325,
+     "score": 0.322,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.344,
+     "score": 0.343,
      "band": "hard"
     }
    },
@@ -48462,28 +48514,6 @@
    "yearSources": {
     "first-release": 1988,
     "publication": 1988
-   }
-  },
-  {
-   "id": "GBARL9300136",
-   "artist": "Rick Astley",
-   "title": "Together Forever",
-   "year": 1988,
-   "yearNote": null,
-   "isrc": "GBARL9300136",
-   "tidalId": "491206014",
-   "durationSec": 206,
-   "clipStartSec": 45,
-   "genres": {
-    "electronic": {
-     "score": 0.494,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 1988,
-    "publication": 1988,
-    "infobox": 1988
    }
   },
   {
@@ -49228,11 +49258,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.386,
+     "score": 0.385,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.566,
+     "score": 0.565,
      "band": "normal"
     }
    },
@@ -49530,7 +49560,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.834,
+     "score": 0.833,
      "band": "easy"
     }
    },
@@ -49755,11 +49785,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.703,
+     "score": 0.701,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.856,
+     "score": 0.855,
      "band": "easy"
     }
    },
@@ -49780,7 +49810,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.633,
+     "score": 0.63,
      "band": "easy"
     },
     "hungarian": {
@@ -49857,11 +49887,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.193,
+     "score": 0.191,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.412,
+     "score": 0.413,
      "band": "hard"
     }
    },
@@ -50416,36 +50446,6 @@
    }
   },
   {
-   "id": "GBAMC9400003",
-   "artist": "Metallica",
-   "title": "One",
-   "year": 1989,
-   "yearNote": null,
-   "isrc": "GBAMC9400003",
-   "tidalId": "145434446",
-   "durationSec": 446,
-   "clipStartSec": 45,
-   "genres": {
-    "heavy-metal": {
-     "score": 0.923,
-     "band": "easy"
-    },
-    "metal": {
-     "score": 0.926,
-     "band": "easy"
-    },
-    "thrash-metal": {
-     "score": 0.992,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 1989,
-    "publication": 1989,
-    "infobox": 1989
-   }
-  },
-  {
    "id": "GBBPB0401553",
    "artist": "Morbid Angel",
    "title": "Chapel Of Ghouls",
@@ -50837,7 +50837,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.469,
+     "score": 0.468,
      "band": "normal"
     },
     "hungarian": {
@@ -50866,7 +50866,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.426,
+     "score": 0.425,
      "band": "hard"
     }
    },
@@ -50886,11 +50886,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.454,
+     "score": 0.453,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.445,
+     "score": 0.444,
      "band": "normal"
     }
    },
@@ -51670,7 +51670,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.686,
+     "score": 0.685,
      "band": "easy"
     }
    },
@@ -54921,7 +54921,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.226,
+     "score": 0.225,
      "band": "hard"
     }
    },
@@ -56012,6 +56012,32 @@
    }
   },
   {
+   "id": "GBF089190020",
+   "artist": "Metallica",
+   "title": "Nothing Else Matters",
+   "year": 1991,
+   "yearNote": "album before single",
+   "isrc": "GBF089190020",
+   "tidalId": "196435453",
+   "durationSec": 389,
+   "clipStartSec": 45,
+   "genres": {
+    "hard-rock": {
+     "score": 0.827,
+     "band": "easy"
+    },
+    "rock": {
+     "score": 0.866,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1992,
+    "publication": 1992,
+    "infobox": 1992
+   }
+  },
+  {
    "id": "USEE10001995",
    "artist": "Metallica",
    "title": "The Unforgiven",
@@ -56618,6 +56644,32 @@
     "first-release": 1991,
     "publication": 1991,
     "infobox": 1991
+   }
+  },
+  {
+   "id": "USSM19100674",
+   "artist": "Pearl Jam",
+   "title": "Jeremy",
+   "year": 1991,
+   "yearNote": "album before single",
+   "isrc": "USSM19100674",
+   "tidalId": "5120028",
+   "durationSec": 318,
+   "clipStartSec": 45,
+   "genres": {
+    "alt-rock": {
+     "score": 0.823,
+     "band": "easy"
+    },
+    "rock": {
+     "score": 0.763,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1992,
+    "publication": 1992,
+    "infobox": 1992
    }
   },
   {
@@ -58174,7 +58226,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.384,
+     "score": 0.382,
      "band": "normal"
     }
    },
@@ -58537,7 +58589,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.17,
+     "score": 0.168,
      "band": "hard"
     }
    },
@@ -58608,7 +58660,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.643,
+     "score": 0.642,
      "band": "easy"
     }
    },
@@ -59477,7 +59529,7 @@
      "band": "easy"
     },
     "reggae": {
-     "score": 0.811,
+     "score": 0.81,
      "band": "easy"
     }
    },
@@ -60096,32 +60148,6 @@
    }
   },
   {
-   "id": "GBF089190020",
-   "artist": "Metallica",
-   "title": "Nothing Else Matters",
-   "year": 1992,
-   "yearNote": null,
-   "isrc": "GBF089190020",
-   "tidalId": "196435453",
-   "durationSec": 389,
-   "clipStartSec": 45,
-   "genres": {
-    "hard-rock": {
-     "score": 0.827,
-     "band": "easy"
-    },
-    "rock": {
-     "score": 0.866,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 1992,
-    "publication": 1992,
-    "infobox": 1992
-   }
-  },
-  {
    "id": "USWB19904152",
    "artist": "Ministry",
    "title": "Just One Fix",
@@ -60322,32 +60348,6 @@
     "metal": {
      "score": 0.463,
      "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 1992,
-    "publication": 1992,
-    "infobox": 1992
-   }
-  },
-  {
-   "id": "USSM19100674",
-   "artist": "Pearl Jam",
-   "title": "Jeremy",
-   "year": 1992,
-   "yearNote": null,
-   "isrc": "USSM19100674",
-   "tidalId": "5120028",
-   "durationSec": 318,
-   "clipStartSec": 45,
-   "genres": {
-    "alt-rock": {
-     "score": 0.823,
-     "band": "easy"
-    },
-    "rock": {
-     "score": 0.763,
-     "band": "easy"
     }
    },
    "yearSources": {
@@ -60597,11 +60597,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.406,
+     "score": 0.404,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.593,
+     "score": 0.592,
      "band": "easy"
     }
    },
@@ -60621,11 +60621,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.41,
+     "score": 0.407,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.655,
+     "score": 0.654,
      "band": "easy"
     }
    },
@@ -61013,7 +61013,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.229,
+     "score": 0.225,
      "band": "hard"
     }
    },
@@ -61107,7 +61107,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.701,
+     "score": 0.702,
      "band": "easy"
     },
     "hungarian": {
@@ -61136,7 +61136,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.444,
+     "score": 0.443,
      "band": "normal"
     }
    },
@@ -61156,11 +61156,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.479,
+     "score": 0.478,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.438,
+     "score": 0.437,
      "band": "normal"
     }
    },
@@ -61180,11 +61180,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.471,
+     "score": 0.469,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.43,
+     "score": 0.429,
      "band": "normal"
     }
    },
@@ -63184,7 +63184,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.828,
+     "score": 0.827,
      "band": "easy"
     }
    },
@@ -63981,7 +63981,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.318,
+     "score": 0.317,
      "band": "hard"
     }
    },
@@ -64032,7 +64032,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.224,
+     "score": 0.222,
      "band": "hard"
     }
    },
@@ -64449,7 +64449,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.371,
+     "score": 0.367,
      "band": "normal"
     }
    },
@@ -64862,7 +64862,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.374,
+     "score": 0.372,
      "band": "normal"
     }
    },
@@ -65307,7 +65307,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.313,
+     "score": 0.312,
      "band": "hard"
     }
    },
@@ -65877,7 +65877,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.741,
+     "score": 0.74,
      "band": "easy"
     }
    },
@@ -65897,7 +65897,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.415,
+     "score": 0.414,
      "band": "normal"
     }
    },
@@ -66261,7 +66261,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.743,
+     "score": 0.742,
      "band": "easy"
     }
    },
@@ -67013,7 +67013,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.532,
+     "score": 0.531,
      "band": "normal"
     }
    },
@@ -68855,11 +68855,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.664,
+     "score": 0.663,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.762,
+     "score": 0.764,
      "band": "easy"
     },
     "hungarian": {
@@ -69361,7 +69361,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.502,
+     "score": 0.503,
      "band": "normal"
     }
    },
@@ -69759,11 +69759,11 @@
     },
     "rnb-classic": {
      "score": 0.557,
-     "band": "easy"
+     "band": "normal"
     },
     "rnb": {
      "score": 0.621,
-     "band": "easy"
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -70111,7 +70111,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.418,
+     "score": 0.416,
      "band": "easy"
     },
     "hungarian": {
@@ -70135,7 +70135,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.197,
+     "score": 0.196,
      "band": "hard"
     }
    },
@@ -70544,11 +70544,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.435,
+     "score": 0.432,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.725,
+     "score": 0.724,
      "band": "easy"
     }
    },
@@ -70896,7 +70896,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.498,
+     "score": 0.497,
      "band": "normal"
     }
    },
@@ -71130,7 +71130,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.594,
+     "score": 0.592,
      "band": "normal"
     }
    },
@@ -71208,11 +71208,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.23,
+     "score": 0.228,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.353,
+     "score": 0.352,
      "band": "hard"
     }
    },
@@ -71232,7 +71232,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.349,
+     "score": 0.347,
      "band": "hard"
     }
    },
@@ -71252,7 +71252,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.32,
+     "score": 0.318,
      "band": "normal"
     },
     "hungarian": {
@@ -73279,7 +73279,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.814,
+     "score": 0.813,
      "band": "easy"
     }
    },
@@ -73560,11 +73560,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.835,
+     "score": 0.837,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.733,
+     "score": 0.734,
      "band": "easy"
     }
    },
@@ -73588,7 +73588,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.574,
+     "score": 0.573,
      "band": "normal"
     }
    },
@@ -73754,6 +73754,32 @@
     "first-release": 1995,
     "publication": 1995,
     "infobox": 1995
+   }
+  },
+  {
+   "id": "USVI21200910",
+   "artist": "The Smashing Pumpkins",
+   "title": "1979",
+   "year": 1995,
+   "yearNote": "album before single",
+   "isrc": "USVI21200910",
+   "tidalId": "79279108",
+   "durationSec": 266,
+   "clipStartSec": 45,
+   "genres": {
+    "alt-rock": {
+     "score": 0.8,
+     "band": "easy"
+    },
+    "rock": {
+     "score": 0.777,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1996,
+    "publication": 1996,
+    "infobox": 1996
    }
   },
   {
@@ -74329,7 +74355,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.408,
+     "score": 0.407,
      "band": "normal"
     }
    },
@@ -75299,7 +75325,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.391,
+     "score": 0.39,
      "band": "normal"
     },
     "hungarian": {
@@ -76855,6 +76881,28 @@
    }
   },
   {
+   "id": "GBAAA9600216",
+   "artist": "Spice Girls",
+   "title": "Who Do You Think You Are",
+   "year": 1996,
+   "yearNote": "album before single",
+   "isrc": "GBAAA9600216",
+   "tidalId": "1212322",
+   "durationSec": 241,
+   "clipStartSec": 45,
+   "genres": {
+    "pop": {
+     "score": 0.374,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1997,
+    "publication": 1997,
+    "infobox": 1997
+   }
+  },
+  {
    "id": "USEE10000897",
    "artist": "Stereolab",
    "title": "Cybele's Reverie",
@@ -77263,32 +77311,6 @@
    },
    "yearSources": {
     "first-release": 1996
-   }
-  },
-  {
-   "id": "USVI21200910",
-   "artist": "The Smashing Pumpkins",
-   "title": "1979",
-   "year": 1996,
-   "yearNote": null,
-   "isrc": "USVI21200910",
-   "tidalId": "79279108",
-   "durationSec": 266,
-   "clipStartSec": 45,
-   "genres": {
-    "alt-rock": {
-     "score": 0.8,
-     "band": "easy"
-    },
-    "rock": {
-     "score": 0.777,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 1996,
-    "publication": 1996,
-    "infobox": 1996
    }
   },
   {
@@ -78135,7 +78157,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.098,
+     "score": 0.097,
      "band": "hard"
     }
    },
@@ -78421,7 +78443,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.755,
+     "score": 0.753,
      "band": "easy"
     },
     "hungarian": {
@@ -78926,7 +78948,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.508,
+     "score": 0.507,
      "band": "normal"
     }
    },
@@ -80427,6 +80449,28 @@
    }
   },
   {
+   "id": "USEE19900312",
+   "artist": "Sixpence None The Richer",
+   "title": "Kiss Me",
+   "year": 1997,
+   "yearNote": "album before single",
+   "isrc": "USEE19900312",
+   "tidalId": "65790599",
+   "durationSec": 209,
+   "clipStartSec": 45,
+   "genres": {
+    "pop": {
+     "score": 0.664,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 1998,
+    "publication": 1998,
+    "infobox": 1998
+   }
+  },
+  {
    "id": "USIR19701434",
    "artist": "Smash Mouth",
    "title": "Walkin' On The Sun",
@@ -80481,25 +80525,25 @@
    }
   },
   {
-   "id": "GBAAA9600216",
+   "id": "GBAAA9710060",
    "artist": "Spice Girls",
-   "title": "Who Do You Think You Are",
+   "title": "Viva Forever",
    "year": 1997,
-   "yearNote": null,
-   "isrc": "GBAAA9600216",
-   "tidalId": "1212322",
-   "durationSec": 241,
+   "yearNote": "album before single",
+   "isrc": "GBAAA9710060",
+   "tidalId": "1212335",
+   "durationSec": 311,
    "clipStartSec": 45,
    "genres": {
     "pop": {
-     "score": 0.374,
+     "score": 0.472,
      "band": "normal"
     }
    },
    "yearSources": {
-    "first-release": 1997,
-    "publication": 1997,
-    "infobox": 1997
+    "first-release": 1998,
+    "publication": 1998,
+    "infobox": 1998
    }
   },
   {
@@ -80562,11 +80606,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.609,
+     "score": 0.608,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.547,
+     "score": 0.546,
      "band": "normal"
     }
    },
@@ -81125,7 +81169,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.102,
+     "score": 0.101,
      "band": "hard"
     },
     "hungarian": {
@@ -81580,11 +81624,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.362,
+     "score": 0.36,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.565,
+     "score": 0.564,
      "band": "normal"
     }
    },
@@ -81788,7 +81832,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.277,
+     "score": 0.275,
      "band": "hard"
     },
     "hungarian": {
@@ -82394,7 +82438,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.141,
+     "score": 0.137,
      "band": "hard"
     }
    },
@@ -82440,7 +82484,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.278,
+     "score": 0.276,
      "band": "hard"
     },
     "hungarian": {
@@ -83244,7 +83288,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.634,
+     "score": 0.635,
      "band": "easy"
     }
    },
@@ -83317,6 +83361,32 @@
    }
   },
   {
+   "id": "USUR19902023",
+   "artist": "Lil' Troy",
+   "title": "Wanna Be A Baller",
+   "year": 1998,
+   "yearNote": "album before single",
+   "isrc": "USUR19902023",
+   "tidalId": "35718930",
+   "durationSec": 355,
+   "clipStartSec": 45,
+   "genres": {
+    "hip-hop": {
+     "score": 0.389,
+     "band": "normal"
+    },
+    "gangsta-rap": {
+     "score": 0.378,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 1999,
+    "publication": 1999,
+    "infobox": 1999
+   }
+  },
+  {
    "id": "USWB19701741",
    "artist": "Madonna",
    "title": "Nothing Really Matters",
@@ -83370,6 +83440,31 @@
     "first-release": 1998,
     "publication": 1998,
     "infobox": 1998
+   }
+  },
+  {
+   "id": "DEPI82210782",
+   "artist": "Mellow Trax",
+   "title": "Phuture Vibes",
+   "year": 1998,
+   "yearNote": "album before single",
+   "isrc": "DEPI82210782",
+   "tidalId": "244778369",
+   "durationSec": 225,
+   "clipStartSec": 45,
+   "genres": {
+    "techno-trance": {
+     "score": 0.193,
+     "band": "hard"
+    },
+    "electronic": {
+     "score": 0.172,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 1999,
+    "infobox": 1999
    }
   },
   {
@@ -83581,6 +83676,31 @@
    "yearSources": {
     "first-release": 1998,
     "publication": 1998,
+    "infobox": 1999
+   }
+  },
+  {
+   "id": "USLF20200017",
+   "artist": "Outkast",
+   "title": "Da Art of Storytellin' (Pt. 1)",
+   "year": 1998,
+   "yearNote": "album before single",
+   "isrc": "USLF20200017",
+   "tidalId": "43965",
+   "durationSec": 223,
+   "clipStartSec": 45,
+   "genres": {
+    "hip-hop": {
+     "score": 0.301,
+     "band": "hard"
+    },
+    "trap": {
+     "score": 0.139,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "publication": 1999,
     "infobox": 1999
    }
   },
@@ -83985,28 +84105,6 @@
    }
   },
   {
-   "id": "USEE19900312",
-   "artist": "Sixpence None The Richer",
-   "title": "Kiss Me",
-   "year": 1998,
-   "yearNote": null,
-   "isrc": "USEE19900312",
-   "tidalId": "65790599",
-   "durationSec": 209,
-   "clipStartSec": 45,
-   "genres": {
-    "pop": {
-     "score": 0.664,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 1998,
-    "publication": 1998,
-    "infobox": 1998
-   }
-  },
-  {
    "id": "HUAC60401117",
    "artist": "Soho Party",
    "title": "Az Éjjel Soha Nem Ér Véget",
@@ -84018,7 +84116,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.397,
+     "score": 0.395,
      "band": "normal"
     },
     "hungarian": {
@@ -84191,28 +84289,6 @@
    },
    "yearSources": {
     "first-release": 1998
-   }
-  },
-  {
-   "id": "GBAAA9710060",
-   "artist": "Spice Girls",
-   "title": "Viva Forever",
-   "year": 1998,
-   "yearNote": null,
-   "isrc": "GBAAA9710060",
-   "tidalId": "1212335",
-   "durationSec": 311,
-   "clipStartSec": 45,
-   "genres": {
-    "pop": {
-     "score": 0.472,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 1998,
-    "publication": 1998,
-    "infobox": 1998
    }
   },
   {
@@ -84734,11 +84810,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.283,
+     "score": 0.282,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.552,
+     "score": 0.553,
      "band": "normal"
     }
    },
@@ -84758,7 +84834,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.274,
+     "score": 0.273,
      "band": "hard"
     }
    },
@@ -85014,7 +85090,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.227,
+     "score": 0.226,
      "band": "hard"
     },
     "hungarian": {
@@ -86338,7 +86414,7 @@
    "genres": {
     "rnb-classic": {
      "score": 0.247,
-     "band": "normal"
+     "band": "hard"
     },
     "rnb": {
      "score": 0.315,
@@ -86743,7 +86819,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.515,
+     "score": 0.514,
      "band": "easy"
     },
     "hungarian": {
@@ -87047,7 +87123,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.386,
+     "score": 0.385,
      "band": "normal"
     }
    },
@@ -87704,32 +87780,6 @@
    }
   },
   {
-   "id": "USUR19902023",
-   "artist": "Lil' Troy",
-   "title": "Wanna Be A Baller",
-   "year": 1999,
-   "yearNote": null,
-   "isrc": "USUR19902023",
-   "tidalId": "35718930",
-   "durationSec": 355,
-   "clipStartSec": 45,
-   "genres": {
-    "hip-hop": {
-     "score": 0.389,
-     "band": "normal"
-    },
-    "gangsta-rap": {
-     "score": 0.378,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 1999,
-    "publication": 1999,
-    "infobox": 1999
-   }
-  },
-  {
    "id": "USIR19902309",
    "artist": "Limp Bizkit",
    "title": "Break Stuff",
@@ -88058,31 +88108,6 @@
    },
    "yearSources": {
     "first-release": 1999
-   }
-  },
-  {
-   "id": "DEPI82210782",
-   "artist": "Mellow Trax",
-   "title": "Phuture Vibes",
-   "year": 1999,
-   "yearNote": null,
-   "isrc": "DEPI82210782",
-   "tidalId": "244778369",
-   "durationSec": 225,
-   "clipStartSec": 45,
-   "genres": {
-    "techno-trance": {
-     "score": 0.193,
-     "band": "hard"
-    },
-    "electronic": {
-     "score": 0.172,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 1999,
-    "infobox": 1999
    }
   },
   {
@@ -88448,7 +88473,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.256,
+     "score": 0.254,
      "band": "hard"
     },
     "hungarian": {
@@ -88458,31 +88483,6 @@
    },
    "yearSources": {
     "first-release": 1999
-   }
-  },
-  {
-   "id": "USLF20200017",
-   "artist": "Outkast",
-   "title": "Da Art of Storytellin' (Pt. 1)",
-   "year": 1999,
-   "yearNote": "no MusicBrainz recording",
-   "isrc": "USLF20200017",
-   "tidalId": "43965",
-   "durationSec": 223,
-   "clipStartSec": 45,
-   "genres": {
-    "hip-hop": {
-     "score": 0.301,
-     "band": "hard"
-    },
-    "trap": {
-     "score": 0.139,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "publication": 1999,
-    "infobox": 1999
    }
   },
   {
@@ -89140,6 +89140,32 @@
    }
   },
   {
+   "id": "USDJ29905218",
+   "artist": "Sisqó",
+   "title": "Thong Song",
+   "year": 1999,
+   "yearNote": "album before single",
+   "isrc": "USDJ29905218",
+   "tidalId": "2530336",
+   "durationSec": 254,
+   "clipStartSec": 45,
+   "genres": {
+    "rnb-classic": {
+     "score": 0.686,
+     "band": "easy"
+    },
+    "rnb": {
+     "score": 0.715,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2000,
+    "publication": 2000,
+    "infobox": 2000
+   }
+  },
+  {
    "id": "USDJ29905215",
    "artist": "Sisqó",
    "title": "Incomplete",
@@ -89512,7 +89538,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.616,
+     "score": 0.615,
      "band": "easy"
     }
    },
@@ -89558,15 +89584,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.523,
+     "score": 0.521,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.769,
+     "score": 0.772,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.727,
+     "score": 0.728,
      "band": "easy"
     }
    },
@@ -89926,11 +89952,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.36,
+     "score": 0.358,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.564,
+     "score": 0.563,
      "band": "normal"
     }
    },
@@ -90314,7 +90340,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.185,
+     "score": 0.182,
      "band": "hard"
     },
     "hungarian": {
@@ -90782,7 +90808,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.227,
+     "score": 0.225,
      "band": "hard"
     }
    },
@@ -91098,7 +91124,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.514,
+     "score": 0.513,
      "band": "normal"
     }
    },
@@ -92298,7 +92324,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.532,
+     "score": 0.531,
      "band": "normal"
     }
    },
@@ -93581,11 +93607,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.338,
+     "score": 0.336,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.336,
+     "score": 0.334,
      "band": "hard"
     }
    },
@@ -94258,7 +94284,7 @@
      "band": "normal"
     },
     "reggae": {
-     "score": 0.78,
+     "score": 0.779,
      "band": "easy"
     },
     "rnb-classic": {
@@ -94348,32 +94374,6 @@
     "first-release": 2000,
     "publication": 2001,
     "infobox": 2001
-   }
-  },
-  {
-   "id": "USDJ29905218",
-   "artist": "Sisqó",
-   "title": "Thong Song",
-   "year": 2000,
-   "yearNote": null,
-   "isrc": "USDJ29905218",
-   "tidalId": "2530336",
-   "durationSec": 254,
-   "clipStartSec": 45,
-   "genres": {
-    "rnb-classic": {
-     "score": 0.686,
-     "band": "easy"
-    },
-    "rnb": {
-     "score": 0.715,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2000,
-    "publication": 2000,
-    "infobox": 2000
    }
   },
   {
@@ -94686,11 +94686,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.459,
+     "score": 0.457,
      "band": "normal"
     },
     "hu-rock": {
-     "score": 0.844,
+     "score": 0.845,
      "band": "easy"
     },
     "hungarian": {
@@ -94948,7 +94948,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.329,
+     "score": 0.328,
      "band": "normal"
     },
     "hungarian": {
@@ -95098,7 +95098,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.591,
+     "score": 0.59,
      "band": "normal"
     },
     "hungarian": {
@@ -95274,7 +95274,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.282,
+     "score": 0.281,
      "band": "hard"
     }
    },
@@ -95556,7 +95556,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.356,
+     "score": 0.354,
      "band": "normal"
     }
    },
@@ -95576,11 +95576,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.238,
+     "score": 0.235,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.225,
+     "score": 0.223,
      "band": "hard"
     }
    },
@@ -96723,6 +96723,36 @@
    }
   },
   {
+   "id": "USAT20110293",
+   "artist": "Fat Joe",
+   "title": "What's Luv? (feat. Ashanti)",
+   "year": 2001,
+   "yearNote": "album before single",
+   "isrc": "USAT20110293",
+   "tidalId": "1297989",
+   "durationSec": 267,
+   "clipStartSec": 45,
+   "genres": {
+    "hip-hop": {
+     "score": 0.729,
+     "band": "easy"
+    },
+    "rnb-classic": {
+     "score": 0.65,
+     "band": "easy"
+    },
+    "rnb": {
+     "score": 0.75,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2002,
+    "publication": 2002,
+    "infobox": 2002
+   }
+  },
+  {
    "id": "NLA320119383",
    "artist": "Fear Factory",
    "title": "Linchpin",
@@ -97664,6 +97694,50 @@
    }
   },
   {
+   "id": "GBAYE0101381",
+   "artist": "Kylie Minogue",
+   "title": "In Your Eyes",
+   "year": 2001,
+   "yearNote": "album before single",
+   "isrc": "GBAYE0101381",
+   "tidalId": "480165",
+   "durationSec": 198,
+   "clipStartSec": 45,
+   "genres": {
+    "electronic": {
+     "score": 0.697,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2002,
+    "publication": 2002,
+    "infobox": 2002
+   }
+  },
+  {
+   "id": "GBAYE0201416",
+   "artist": "Kylie Minogue",
+   "title": "Come into My World",
+   "year": 2001,
+   "yearNote": "album before single",
+   "isrc": "GBAYE0201416",
+   "tidalId": "480163",
+   "durationSec": 247,
+   "clipStartSec": 45,
+   "genres": {
+    "electronic": {
+     "score": 0.581,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2002,
+    "publication": 2002,
+    "infobox": 2002
+   }
+  },
+  {
    "id": "MXF150100127",
    "artist": "La Ley",
    "title": "Mentira",
@@ -98194,7 +98268,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.304,
+     "score": 0.303,
      "band": "hard"
     }
    },
@@ -98218,7 +98292,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.291,
+     "score": 0.29,
      "band": "hard"
     }
    },
@@ -98764,7 +98838,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.468,
+     "score": 0.466,
      "band": "normal"
     },
     "rnb-classic": {
@@ -99881,11 +99955,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.807,
+     "score": 0.808,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.722,
+     "score": 0.721,
      "band": "easy"
     }
    },
@@ -99905,11 +99979,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.618,
+     "score": 0.617,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.54,
+     "score": 0.539,
      "band": "normal"
     }
    },
@@ -99929,11 +100003,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.477,
+     "score": 0.476,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.42,
+     "score": 0.419,
      "band": "normal"
     }
    },
@@ -99953,11 +100027,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.506,
+     "score": 0.505,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.451,
+     "score": 0.45,
      "band": "normal"
     }
    },
@@ -100403,7 +100477,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.368,
+     "score": 0.367,
      "band": "normal"
     }
    },
@@ -100535,7 +100609,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.526,
+     "score": 0.525,
      "band": "normal"
     }
    },
@@ -100564,7 +100638,7 @@
     },
     "pop-rock": {
      "score": 0.719,
-     "band": "normal"
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -101183,11 +101257,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.567,
+     "score": 0.564,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.631,
+     "score": 0.63,
      "band": "easy"
     }
    },
@@ -101720,6 +101794,28 @@
    }
   },
   {
+   "id": "USRC10201065",
+   "artist": "Christina Aguilera",
+   "title": "The Voice Within",
+   "year": 2002,
+   "yearNote": "album before single",
+   "isrc": "USRC10201065",
+   "tidalId": "48936",
+   "durationSec": 304,
+   "clipStartSec": 45,
+   "genres": {
+    "pop": {
+     "score": 0.254,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 2003,
+    "publication": 2003,
+    "infobox": 2003
+   }
+  },
+  {
    "id": "USRC10201077",
    "artist": "Christina Aguilera",
    "title": "Can't Hold Us Down (feat. Lil' Kim)",
@@ -101904,11 +102000,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.315,
+     "score": 0.313,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.461,
+     "score": 0.46,
      "band": "normal"
     }
    },
@@ -102331,36 +102427,6 @@
     "first-release": 2002,
     "publication": 2003,
     "infobox": 2003
-   }
-  },
-  {
-   "id": "USAT20110293",
-   "artist": "Fat Joe",
-   "title": "What's Luv? (feat. Ashanti)",
-   "year": 2002,
-   "yearNote": null,
-   "isrc": "USAT20110293",
-   "tidalId": "1297989",
-   "durationSec": 267,
-   "clipStartSec": 45,
-   "genres": {
-    "hip-hop": {
-     "score": 0.729,
-     "band": "easy"
-    },
-    "rnb-classic": {
-     "score": 0.65,
-     "band": "normal"
-    },
-    "rnb": {
-     "score": 0.75,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 2002,
-    "publication": 2002,
-    "infobox": 2002
    }
   },
   {
@@ -103214,50 +103280,6 @@
    }
   },
   {
-   "id": "GBAYE0101381",
-   "artist": "Kylie Minogue",
-   "title": "In Your Eyes",
-   "year": 2002,
-   "yearNote": null,
-   "isrc": "GBAYE0101381",
-   "tidalId": "480165",
-   "durationSec": 198,
-   "clipStartSec": 45,
-   "genres": {
-    "electronic": {
-     "score": 0.697,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 2002,
-    "publication": 2002,
-    "infobox": 2002
-   }
-  },
-  {
-   "id": "GBAYE0201416",
-   "artist": "Kylie Minogue",
-   "title": "Come into My World",
-   "year": 2002,
-   "yearNote": null,
-   "isrc": "GBAYE0201416",
-   "tidalId": "480163",
-   "durationSec": 247,
-   "clipStartSec": 45,
-   "genres": {
-    "electronic": {
-     "score": 0.581,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 2002,
-    "publication": 2002,
-    "infobox": 2002
-   }
-  },
-  {
    "id": "ES5110204224",
    "artist": "Las Ketchup",
    "title": "The Ketchup Song",
@@ -103835,11 +103857,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.337,
+     "score": 0.334,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.34,
+     "score": 0.339,
      "band": "hard"
     }
    },
@@ -103984,11 +104006,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.572,
+     "score": 0.571,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.46,
+     "score": 0.459,
      "band": "normal"
     }
    },
@@ -104008,11 +104030,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.254,
+     "score": 0.253,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.295,
+     "score": 0.294,
      "band": "hard"
     }
    },
@@ -104660,6 +104682,40 @@
     "first-release": 2002,
     "publication": 2002,
     "infobox": 2002
+   }
+  },
+  {
+   "id": "USPO10200092",
+   "artist": "Snoop Dogg",
+   "title": "Beautiful",
+   "year": 2002,
+   "yearNote": "album before single",
+   "isrc": "USPO10200092",
+   "tidalId": "68344806",
+   "durationSec": 298,
+   "clipStartSec": 45,
+   "genres": {
+    "hip-hop": {
+     "score": 0.694,
+     "band": "easy"
+    },
+    "rnb-classic": {
+     "score": 0.581,
+     "band": "normal"
+    },
+    "rnb": {
+     "score": 0.719,
+     "band": "normal"
+    },
+    "west-coast": {
+     "score": 0.529,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2003,
+    "publication": 2003,
+    "infobox": 2003
    }
   },
   {
@@ -105595,7 +105651,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.493,
+     "score": 0.491,
      "band": "normal"
     }
    },
@@ -106243,7 +106299,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.27,
+     "score": 0.266,
      "band": "hard"
     }
    },
@@ -106363,7 +106419,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.455,
+     "score": 0.453,
      "band": "normal"
     },
     "hungarian": {
@@ -106387,7 +106443,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.28,
+     "score": 0.278,
      "band": "normal"
     }
    },
@@ -107087,28 +107143,6 @@
    }
   },
   {
-   "id": "USRC10201065",
-   "artist": "Christina Aguilera",
-   "title": "The Voice Within",
-   "year": 2003,
-   "yearNote": null,
-   "isrc": "USRC10201065",
-   "tidalId": "48936",
-   "durationSec": 304,
-   "clipStartSec": 45,
-   "genres": {
-    "pop": {
-     "score": 0.254,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2003,
-    "publication": 2003,
-    "infobox": 2003
-   }
-  },
-  {
    "id": "USIR10300117",
    "artist": "Cold",
    "title": "Stupid Girl",
@@ -107426,7 +107460,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.41,
+     "score": 0.408,
      "band": "normal"
     }
    },
@@ -107942,7 +107976,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.509,
+     "score": 0.508,
      "band": "normal"
     }
    },
@@ -108258,11 +108292,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.393,
+     "score": 0.392,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.327,
+     "score": 0.326,
      "band": "hard"
     }
    },
@@ -109319,11 +109353,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.607,
+     "score": 0.605,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.72,
+     "score": 0.719,
      "band": "easy"
     }
    },
@@ -109393,11 +109427,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.248,
+     "score": 0.247,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.263,
+     "score": 0.262,
      "band": "hard"
     }
    },
@@ -109482,6 +109516,36 @@
    }
   },
   {
+   "id": "USAR10301000",
+   "artist": "Outkast",
+   "title": "Roses",
+   "year": 2003,
+   "yearNote": "album before single",
+   "isrc": "USAR10301000",
+   "tidalId": "1772296",
+   "durationSec": 370,
+   "clipStartSec": 45,
+   "genres": {
+    "hip-hop": {
+     "score": 0.577,
+     "band": "normal"
+    },
+    "trap": {
+     "score": 0.668,
+     "band": "easy"
+    },
+    "alt-hip-hop": {
+     "score": 0.699,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 2004,
+    "publication": 2004,
+    "infobox": 2004
+   }
+  },
+  {
    "id": "DEW760300013",
    "artist": "Paul van Dyk",
    "title": "Nothing but You",
@@ -109545,7 +109609,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.579,
+     "score": 0.58,
      "band": "normal"
     },
     "hungarian": {
@@ -109806,40 +109870,6 @@
     "metal": {
      "score": 0.218,
      "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2003,
-    "publication": 2003,
-    "infobox": 2003
-   }
-  },
-  {
-   "id": "USPO10200092",
-   "artist": "Snoop Dogg",
-   "title": "Beautiful",
-   "year": 2003,
-   "yearNote": null,
-   "isrc": "USPO10200092",
-   "tidalId": "68344806",
-   "durationSec": 298,
-   "clipStartSec": 45,
-   "genres": {
-    "hip-hop": {
-     "score": 0.694,
-     "band": "easy"
-    },
-    "rnb-classic": {
-     "score": 0.581,
-     "band": "normal"
-    },
-    "rnb": {
-     "score": 0.719,
-     "band": "normal"
-    },
-    "west-coast": {
-     "score": 0.529,
-     "band": "easy"
     }
    },
    "yearSources": {
@@ -110193,15 +110223,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.657,
+     "score": 0.656,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.937,
+     "score": 0.939,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.849,
+     "score": 0.85,
      "band": "easy"
     }
    },
@@ -110245,11 +110275,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.779,
+     "score": 0.78,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.69,
+     "score": 0.689,
      "band": "easy"
     }
    },
@@ -110269,11 +110299,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.424,
+     "score": 0.422,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.391,
+     "score": 0.39,
      "band": "normal"
     }
    },
@@ -110294,11 +110324,11 @@
    "clipStartSec": 40,
    "genres": {
     "hu-rock": {
-     "score": 0.299,
+     "score": 0.296,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.309,
+     "score": 0.308,
      "band": "hard"
     }
    },
@@ -110318,11 +110348,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.396,
+     "score": 0.393,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.368,
+     "score": 0.366,
      "band": "normal"
     }
    },
@@ -110342,7 +110372,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.614,
+     "score": 0.613,
      "band": "easy"
     }
    },
@@ -111020,7 +111050,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.165,
+     "score": 0.163,
      "band": "hard"
     }
    },
@@ -111556,7 +111586,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.263,
+     "score": 0.261,
      "band": "hard"
     }
    },
@@ -112222,7 +112252,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.813,
+     "score": 0.812,
      "band": "easy"
     },
     "hungarian": {
@@ -112270,11 +112300,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.268,
+     "score": 0.265,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.292,
+     "score": 0.291,
      "band": "hard"
     }
    },
@@ -112661,7 +112691,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.435,
+     "score": 0.433,
      "band": "normal"
     }
    },
@@ -112853,6 +112883,32 @@
    },
    "yearSources": {
     "first-release": 2004,
+    "publication": 2005,
+    "infobox": 2005
+   }
+  },
+  {
+   "id": "USRE10400983",
+   "artist": "Green Day",
+   "title": "Jesus of Suburbia",
+   "year": 2004,
+   "yearNote": "album before single",
+   "isrc": "USRE10400983",
+   "tidalId": "292678",
+   "durationSec": 548,
+   "clipStartSec": 45,
+   "genres": {
+    "punk": {
+     "score": 0.624,
+     "band": "normal"
+    },
+    "rock": {
+     "score": 0.589,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 2005,
     "publication": 2005,
     "infobox": 2005
    }
@@ -113980,7 +114036,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.511,
+     "score": 0.512,
      "band": "normal"
     }
    },
@@ -114196,11 +114252,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.198,
+     "score": 0.194,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.368,
+     "score": 0.366,
      "band": "normal"
     }
    },
@@ -114752,7 +114808,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.162,
+     "score": 0.161,
      "band": "hard"
     },
     "hungarian": {
@@ -114762,36 +114818,6 @@
    },
    "yearSources": {
     "first-release": 2004
-   }
-  },
-  {
-   "id": "USAR10301000",
-   "artist": "Outkast",
-   "title": "Roses",
-   "year": 2004,
-   "yearNote": null,
-   "isrc": "USAR10301000",
-   "tidalId": "1772296",
-   "durationSec": 370,
-   "clipStartSec": 45,
-   "genres": {
-    "hip-hop": {
-     "score": 0.577,
-     "band": "normal"
-    },
-    "trap": {
-     "score": 0.668,
-     "band": "easy"
-    },
-    "alt-hip-hop": {
-     "score": 0.699,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2004,
-    "publication": 2004,
-    "infobox": 2004
    }
   },
   {
@@ -115116,11 +115142,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.819,
+     "score": 0.818,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.704,
+     "score": 0.703,
      "band": "easy"
     }
    },
@@ -115140,11 +115166,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.3,
+     "score": 0.297,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.311,
+     "score": 0.31,
      "band": "hard"
     }
    },
@@ -115164,7 +115190,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.385,
+     "score": 0.383,
      "band": "normal"
     },
     "hungarian": {
@@ -116783,7 +116809,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.613,
+     "score": 0.61,
      "band": "easy"
     }
    },
@@ -117165,6 +117191,32 @@
    },
    "yearSources": {
     "first-release": 2005
+   }
+  },
+  {
+   "id": "MXF110500232",
+   "artist": "Belanova",
+   "title": "Rosa Pastel",
+   "year": 2005,
+   "yearNote": "album before single",
+   "isrc": "MXF110500232",
+   "tidalId": "102037924",
+   "durationSec": 186,
+   "clipStartSec": 45,
+   "genres": {
+    "latin-pop": {
+     "score": 0.642,
+     "band": "easy"
+    },
+    "latin": {
+     "score": 0.705,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2006,
+    "publication": 2006,
+    "infobox": 2006
    }
   },
   {
@@ -118418,32 +118470,6 @@
    }
   },
   {
-   "id": "USRE10400983",
-   "artist": "Green Day",
-   "title": "Jesus of Suburbia",
-   "year": 2005,
-   "yearNote": null,
-   "isrc": "USRE10400983",
-   "tidalId": "292678",
-   "durationSec": 548,
-   "clipStartSec": 45,
-   "genres": {
-    "punk": {
-     "score": 0.624,
-     "band": "normal"
-    },
-    "rock": {
-     "score": 0.589,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2005,
-    "publication": 2005,
-    "infobox": 2005
-   }
-  },
-  {
    "id": "HUA611401040",
    "artist": "Groovehouse",
    "title": "Ébredj Mellettem",
@@ -118682,7 +118708,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.581,
+     "score": 0.58,
      "band": "normal"
     },
     "hungarian": {
@@ -118706,7 +118732,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.411,
+     "score": 0.41,
      "band": "normal"
     },
     "hungarian": {
@@ -118840,7 +118866,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.276,
+     "score": 0.275,
      "band": "hard"
     }
    },
@@ -118916,6 +118942,28 @@
    },
    "yearSources": {
     "first-release": 2005
+   }
+  },
+  {
+   "id": "USWB10504974",
+   "artist": "Madonna",
+   "title": "Sorry",
+   "year": 2005,
+   "yearNote": "album before single",
+   "isrc": "USWB10504974",
+   "tidalId": "1669836",
+   "durationSec": 282,
+   "clipStartSec": 45,
+   "genres": {
+    "electronic": {
+     "score": 0.702,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2006,
+    "publication": 2006,
+    "infobox": 2006
    }
   },
   {
@@ -119180,11 +119228,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.11,
+     "score": 0.108,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.283,
+     "score": 0.282,
      "band": "hard"
     }
    },
@@ -119423,7 +119471,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.634,
+     "score": 0.633,
      "band": "easy"
     }
    },
@@ -119764,7 +119812,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.876,
+     "score": 0.875,
      "band": "easy"
     },
     "hu-rock": {
@@ -119792,15 +119840,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.787,
+     "score": 0.785,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.715,
+     "score": 0.714,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.738,
+     "score": 0.737,
      "band": "easy"
     }
    },
@@ -119820,11 +119868,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.339,
+     "score": 0.338,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.451,
+     "score": 0.45,
      "band": "normal"
     }
    },
@@ -120099,7 +120147,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.206,
+     "score": 0.205,
      "band": "hard"
     }
    },
@@ -120127,7 +120175,7 @@
      "band": "normal"
     },
     "reggae": {
-     "score": 0.881,
+     "score": 0.88,
      "band": "easy"
     },
     "rnb-classic": {
@@ -121963,7 +122011,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.506,
+     "score": 0.505,
      "band": "normal"
     }
    },
@@ -122190,32 +122238,6 @@
    "yearSources": {
     "first-release": 2006,
     "publication": 2007,
-    "infobox": 2006
-   }
-  },
-  {
-   "id": "MXF110500232",
-   "artist": "Belanova",
-   "title": "Rosa Pastel",
-   "year": 2006,
-   "yearNote": null,
-   "isrc": "MXF110500232",
-   "tidalId": "102037924",
-   "durationSec": 186,
-   "clipStartSec": 45,
-   "genres": {
-    "latin-pop": {
-     "score": 0.642,
-     "band": "easy"
-    },
-    "latin": {
-     "score": 0.705,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 2006,
-    "publication": 2006,
     "infobox": 2006
    }
   },
@@ -122826,7 +122848,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.451,
+     "score": 0.449,
      "band": "normal"
     }
    },
@@ -122890,7 +122912,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.532,
+     "score": 0.531,
      "band": "normal"
     }
    },
@@ -123039,7 +123061,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.368,
+     "score": 0.367,
      "band": "normal"
     },
     "hungarian": {
@@ -123063,7 +123085,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.268,
+     "score": 0.266,
      "band": "hard"
     },
     "hungarian": {
@@ -123808,7 +123830,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.374,
+     "score": 0.373,
      "band": "normal"
     }
    },
@@ -124271,11 +124293,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.446,
+     "score": 0.444,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.593,
+     "score": 0.592,
      "band": "normal"
     }
    },
@@ -124581,28 +124603,6 @@
    }
   },
   {
-   "id": "USWB10504974",
-   "artist": "Madonna",
-   "title": "Sorry",
-   "year": 2006,
-   "yearNote": null,
-   "isrc": "USWB10504974",
-   "tidalId": "1669836",
-   "durationSec": 282,
-   "clipStartSec": 45,
-   "genres": {
-    "electronic": {
-     "score": 0.702,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 2006,
-    "publication": 2006,
-    "infobox": 2006
-   }
-  },
-  {
    "id": "HUMAG2005636",
    "artist": "Magna Cum Laude",
    "title": "Videki sanzon",
@@ -124614,7 +124614,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.82,
+     "score": 0.819,
      "band": "easy"
     },
     "hungarian": {
@@ -125242,7 +125242,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.451,
+     "score": 0.45,
      "band": "normal"
     }
    },
@@ -126031,7 +126031,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.86,
+     "score": 0.861,
      "band": "easy"
     },
     "hungarian": {
@@ -126055,11 +126055,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.807,
+     "score": 0.808,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.694,
+     "score": 0.693,
      "band": "easy"
     }
    },
@@ -126103,11 +126103,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.322,
+     "score": 0.32,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.316,
+     "score": 0.315,
      "band": "hard"
     }
    },
@@ -126127,11 +126127,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.371,
+     "score": 0.368,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.355,
+     "score": 0.354,
      "band": "hard"
     }
    },
@@ -126151,11 +126151,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.284,
+     "score": 0.283,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.304,
+     "score": 0.303,
      "band": "hard"
     }
    },
@@ -126175,11 +126175,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.381,
+     "score": 0.38,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.365,
+     "score": 0.364,
      "band": "normal"
     }
    },
@@ -126199,7 +126199,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.456,
+     "score": 0.454,
      "band": "normal"
     },
     "hungarian": {
@@ -126223,11 +126223,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.412,
+     "score": 0.41,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.378,
+     "score": 0.377,
      "band": "normal"
     }
    },
@@ -127040,7 +127040,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.196,
+     "score": 0.194,
      "band": "hard"
     }
    },
@@ -127805,7 +127805,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.601,
+     "score": 0.6,
      "band": "easy"
     }
    },
@@ -128561,7 +128561,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.4,
+     "score": 0.398,
      "band": "normal"
     }
    },
@@ -128605,7 +128605,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.31,
+     "score": 0.309,
      "band": "hard"
     }
    },
@@ -130363,7 +130363,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.69,
+     "score": 0.688,
      "band": "easy"
     },
     "hungarian": {
@@ -130954,7 +130954,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.856,
+     "score": 0.855,
      "band": "easy"
     },
     "hungarian": {
@@ -130978,11 +130978,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.569,
+     "score": 0.566,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.726,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -131120,7 +131120,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.296,
+     "score": 0.293,
      "band": "normal"
     }
    },
@@ -131453,11 +131453,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.29,
+     "score": 0.288,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.388,
+     "score": 0.387,
      "band": "normal"
     }
    },
@@ -132724,7 +132724,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.222,
+     "score": 0.22,
      "band": "hard"
     }
    },
@@ -133211,11 +133211,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.312,
+     "score": 0.309,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.403,
+     "score": 0.402,
      "band": "normal"
     }
    },
@@ -133235,7 +133235,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.599,
+     "score": 0.598,
      "band": "easy"
     }
    },
@@ -133487,7 +133487,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.188,
+     "score": 0.186,
      "band": "hard"
     },
     "hungarian": {
@@ -133511,7 +133511,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.156,
+     "score": 0.154,
      "band": "hard"
     },
     "hungarian": {
@@ -133559,11 +133559,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.368,
+     "score": 0.367,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.318,
+     "score": 0.319,
      "band": "hard"
     }
    },
@@ -133728,7 +133728,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.263,
+     "score": 0.262,
      "band": "hard"
     }
    },
@@ -134233,7 +134233,7 @@
     },
     "rnb": {
      "score": 0.455,
-     "band": "hard"
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -135151,11 +135151,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.637,
+     "score": 0.636,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.582,
+     "score": 0.581,
      "band": "normal"
     }
    },
@@ -136942,7 +136942,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.356,
+     "score": 0.353,
      "band": "normal"
     },
     "hungarian": {
@@ -138312,6 +138312,32 @@
    }
   },
   {
+   "id": "USSM10905701",
+   "artist": "John Mayer & Taylor Swift",
+   "title": "Half of My Heart",
+   "year": 2009,
+   "yearNote": "album before single",
+   "isrc": "USSM10905701",
+   "tidalId": "3170768",
+   "durationSec": 250,
+   "clipStartSec": 45,
+   "genres": {
+    "rock": {
+     "score": 0.333,
+     "band": "hard"
+    },
+    "pop-rock": {
+     "score": 0.262,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 2010,
+    "publication": 2010,
+    "infobox": 2010
+   }
+  },
+  {
    "id": "GBLZC0900001",
    "artist": "Joker",
    "title": "Digidesign",
@@ -138704,7 +138730,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.81,
+     "score": 0.809,
      "band": "easy"
     },
     "hungarian": {
@@ -139379,11 +139405,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.612,
+     "score": 0.611,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.651,
+     "score": 0.652,
      "band": "easy"
     },
     "hungarian": {
@@ -140469,11 +140495,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.599,
+     "score": 0.596,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.732,
+     "score": 0.731,
      "band": "easy"
     }
    },
@@ -140669,7 +140695,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.468,
+     "score": 0.466,
      "band": "normal"
     },
     "hungarian": {
@@ -140894,11 +140920,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.315,
+     "score": 0.313,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.397,
+     "score": 0.396,
      "band": "normal"
     }
    },
@@ -141298,7 +141324,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.076,
+     "score": 0.075,
      "band": "hard"
     },
     "hungarian": {
@@ -141893,7 +141919,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.57,
+     "score": 0.568,
      "band": "easy"
     }
    },
@@ -141915,11 +141941,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.544,
+     "score": 0.545,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.421,
+     "score": 0.422,
      "band": "normal"
     }
    },
@@ -142034,32 +142060,6 @@
    "genres": {
     "pop": {
      "score": 0.29,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2010,
-    "publication": 2010,
-    "infobox": 2010
-   }
-  },
-  {
-   "id": "USSM10905701",
-   "artist": "John Mayer & Taylor Swift",
-   "title": "Half of My Heart",
-   "year": 2010,
-   "yearNote": null,
-   "isrc": "USSM10905701",
-   "tidalId": "3170768",
-   "durationSec": 250,
-   "clipStartSec": 45,
-   "genres": {
-    "rock": {
-     "score": 0.333,
-     "band": "hard"
-    },
-    "pop-rock": {
-     "score": 0.262,
      "band": "hard"
     }
    },
@@ -142571,7 +142571,7 @@
    "genres": {
     "rock": {
      "score": 0.565,
-     "band": "easy"
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -142900,7 +142900,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.379,
+     "score": 0.378,
      "band": "normal"
     }
    },
@@ -144194,7 +144194,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.39,
+     "score": 0.388,
      "band": "normal"
     },
     "hungarian": {
@@ -144382,15 +144382,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.579,
+     "score": 0.576,
      "band": "easy"
     },
     "hu-rock": {
-     "score": 0.852,
+     "score": 0.855,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.774,
+     "score": 0.775,
      "band": "easy"
     }
    },
@@ -144891,7 +144891,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.387,
+     "score": 0.386,
      "band": "normal"
     },
     "hungarian": {
@@ -145641,7 +145641,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.388,
+     "score": 0.387,
      "band": "normal"
     }
    },
@@ -146530,7 +146530,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.35,
+     "score": 0.347,
      "band": "normal"
     }
    },
@@ -147390,6 +147390,27 @@
    }
   },
   {
+   "id": "QZRP52295914",
+   "artist": "Ott Lepland",
+   "title": "Kuula",
+   "year": 2011,
+   "yearNote": "album before single",
+   "isrc": "QZRP52295914",
+   "tidalId": "254681876",
+   "durationSec": 262,
+   "clipStartSec": 45,
+   "genres": {
+    "pop": {
+     "score": 0.16,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 2012,
+    "publication": 2012
+   }
+  },
+  {
    "id": "USJAY1100032",
    "artist": "Pitbull",
    "title": "Give Me Everything (feat. Nayer)",
@@ -147430,7 +147451,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.268,
+     "score": 0.265,
      "band": "hard"
     }
    },
@@ -147475,7 +147496,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.834,
+     "score": 0.833,
      "band": "easy"
     },
     "hungarian": {
@@ -147519,7 +147540,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.113,
+     "score": 0.109,
      "band": "hard"
     }
    },
@@ -148524,7 +148545,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.188,
+     "score": 0.186,
      "band": "hard"
     }
    },
@@ -148764,8 +148785,8 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.57,
-     "band": "easy"
+     "score": 0.569,
+     "band": "normal"
     },
     "hungarian": {
      "score": 0.712,
@@ -148788,7 +148809,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.275,
+     "score": 0.271,
      "band": "hard"
     }
    },
@@ -149074,7 +149095,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.391,
+     "score": 0.388,
      "band": "normal"
     }
    },
@@ -149094,7 +149115,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.316,
+     "score": 0.312,
      "band": "normal"
     }
    },
@@ -150192,7 +150213,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.368,
+     "score": 0.367,
      "band": "normal"
     },
     "hungarian": {
@@ -150705,7 +150726,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.392,
+     "score": 0.391,
      "band": "normal"
     }
    },
@@ -151389,27 +151410,6 @@
    }
   },
   {
-   "id": "QZRP52295914",
-   "artist": "Ott Lepland",
-   "title": "Kuula",
-   "year": 2012,
-   "yearNote": null,
-   "isrc": "QZRP52295914",
-   "tidalId": "254681876",
-   "durationSec": 262,
-   "clipStartSec": 45,
-   "genres": {
-    "pop": {
-     "score": 0.16,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2012,
-    "publication": 2012
-   }
-  },
-  {
    "id": "GBJ4B1200096",
    "artist": "Otto Knows",
    "title": "Million Voices",
@@ -151705,7 +151705,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.331,
+     "score": 0.329,
      "band": "normal"
     },
     "hungarian": {
@@ -151923,7 +151923,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.495,
+     "score": 0.493,
      "band": "normal"
     },
     "hungarian": {
@@ -151947,7 +151947,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.605,
+     "score": 0.606,
      "band": "easy"
     }
    },
@@ -152158,7 +152158,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.55,
+     "score": 0.549,
      "band": "normal"
     },
     "hungarian": {
@@ -152852,7 +152852,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.143,
+     "score": 0.142,
      "band": "hard"
     }
    },
@@ -154549,11 +154549,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.253,
+     "score": 0.252,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.411,
+     "score": 0.41,
      "band": "normal"
     }
    },
@@ -154573,7 +154573,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.414,
+     "score": 0.412,
      "band": "normal"
     },
     "hungarian": {
@@ -154709,7 +154709,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.291,
+     "score": 0.29,
      "band": "hard"
     }
    },
@@ -154794,7 +154794,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.153,
+     "score": 0.152,
      "band": "hard"
     }
    },
@@ -155090,7 +155090,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.63,
+     "score": 0.631,
      "band": "easy"
     },
     "hungarian": {
@@ -155139,7 +155139,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.413,
+     "score": 0.415,
      "band": "normal"
     },
     "hungarian": {
@@ -155616,11 +155616,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.364,
+     "score": 0.361,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.528,
+     "score": 0.527,
      "band": "easy"
     }
    },
@@ -155872,7 +155872,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.431,
+     "score": 0.427,
      "band": "normal"
     }
    },
@@ -156273,7 +156273,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.725,
+     "score": 0.728,
      "band": "easy"
     },
     "hungarian": {
@@ -156302,7 +156302,7 @@
     },
     "pop-rock": {
      "score": 0.356,
-     "band": "normal"
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -156391,7 +156391,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.315,
+     "score": 0.314,
      "band": "normal"
     }
    },
@@ -156433,11 +156433,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.309,
+     "score": 0.306,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.49,
+     "score": 0.489,
      "band": "normal"
     }
    },
@@ -156477,7 +156477,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.76,
+     "score": 0.763,
      "band": "easy"
     },
     "hungarian": {
@@ -156769,7 +156769,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.371,
+     "score": 0.368,
      "band": "normal"
     }
    },
@@ -156911,7 +156911,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.265,
+     "score": 0.264,
      "band": "hard"
     }
    },
@@ -157283,7 +157283,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.32,
+     "score": 0.319,
      "band": "normal"
     }
    },
@@ -157510,11 +157510,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.385,
+     "score": 0.383,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.353,
+     "score": 0.352,
      "band": "normal"
     }
    },
@@ -157538,7 +157538,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.243,
+     "score": 0.242,
      "band": "hard"
     }
    },
@@ -157558,11 +157558,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.162,
+     "score": 0.16,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.154,
+     "score": 0.153,
      "band": "hard"
     }
    },
@@ -157902,7 +157902,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.538,
+     "score": 0.534,
      "band": "easy"
     }
    },
@@ -157993,6 +157993,40 @@
    }
   },
   {
+   "id": "GB28K1400058",
+   "artist": "David Guetta",
+   "title": "Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack)",
+   "year": 2014,
+   "yearNote": "album before single",
+   "isrc": "GB28K1400058",
+   "tidalId": "37870598",
+   "durationSec": 193,
+   "clipStartSec": 45,
+   "genres": {
+    "edm": {
+     "score": 0.767,
+     "band": "easy"
+    },
+    "electronic": {
+     "score": 0.761,
+     "band": "easy"
+    },
+    "pop": {
+     "score": 0.429,
+     "band": "hard"
+    },
+    "dance-pop": {
+     "score": 0.401,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 2015,
+    "publication": 2015,
+    "infobox": 2015
+   }
+  },
+  {
    "id": "CH3131340319",
    "artist": "Deorro",
    "title": "Five Hours",
@@ -158030,11 +158064,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.272,
+     "score": 0.271,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.25,
+     "score": 0.249,
      "band": "hard"
     }
    },
@@ -158054,11 +158088,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.329,
+     "score": 0.326,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.392,
+     "score": 0.391,
      "band": "normal"
     }
    },
@@ -158553,7 +158587,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.756,
+     "score": 0.755,
      "band": "easy"
     },
     "hungarian": {
@@ -158578,7 +158612,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.487,
+     "score": 0.485,
      "band": "normal"
     },
     "hungarian": {
@@ -158648,7 +158682,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.647,
+     "score": 0.646,
      "band": "easy"
     }
    },
@@ -158803,11 +158837,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.536,
+     "score": 0.537,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.437,
+     "score": 0.438,
      "band": "normal"
     }
    },
@@ -158827,7 +158861,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.686,
+     "score": 0.684,
      "band": "easy"
     },
     "hungarian": {
@@ -158947,11 +158981,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.672,
+     "score": 0.671,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.487,
+     "score": 0.486,
      "band": "normal"
     }
    },
@@ -159043,7 +159077,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.339,
+     "score": 0.338,
      "band": "normal"
     },
     "hungarian": {
@@ -159355,7 +159389,7 @@
     },
     "pop-rock": {
      "score": 0.638,
-     "band": "easy"
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -159828,6 +159862,26 @@
    },
    "yearSources": {
     "first-release": 2014
+   }
+  },
+  {
+   "id": "GBCLQ1502052",
+   "artist": "Protoje",
+   "title": "Who Knows",
+   "year": 2014,
+   "yearNote": "album before single",
+   "isrc": "GBCLQ1502052",
+   "tidalId": "435736966",
+   "durationSec": 208,
+   "clipStartSec": 45,
+   "genres": {
+    "reggae": {
+     "score": 0.627,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2015
    }
   },
   {
@@ -160513,11 +160567,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.633,
+     "score": 0.63,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.54,
+     "score": 0.539,
      "band": "easy"
     }
    },
@@ -160541,7 +160595,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.438,
+     "score": 0.437,
      "band": "normal"
     }
    },
@@ -160561,11 +160615,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.228,
+     "score": 0.226,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.21,
+     "score": 0.209,
      "band": "hard"
     }
    },
@@ -160609,11 +160663,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.172,
+     "score": 0.17,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.146,
+     "score": 0.145,
      "band": "hard"
     }
    },
@@ -160633,11 +160687,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.156,
+     "score": 0.154,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.139,
+     "score": 0.138,
      "band": "hard"
     }
    },
@@ -161093,7 +161147,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.824,
+     "score": 0.823,
      "band": "easy"
     },
     "hungarian": {
@@ -161317,7 +161371,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.27,
+     "score": 0.269,
      "band": "hard"
     }
    },
@@ -161670,7 +161724,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.497,
+     "score": 0.495,
      "band": "easy"
     }
    },
@@ -161783,40 +161837,6 @@
     },
     "modern-country": {
      "score": 0.333,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2015,
-    "publication": 2015,
-    "infobox": 2015
-   }
-  },
-  {
-   "id": "GB28K1400058",
-   "artist": "David Guetta",
-   "title": "Hey Mama (feat. Nicki Minaj, Bebe Rexha & Afrojack)",
-   "year": 2015,
-   "yearNote": null,
-   "isrc": "GB28K1400058",
-   "tidalId": "37870598",
-   "durationSec": 193,
-   "clipStartSec": 45,
-   "genres": {
-    "edm": {
-     "score": 0.767,
-     "band": "easy"
-    },
-    "electronic": {
-     "score": 0.761,
-     "band": "easy"
-    },
-    "pop": {
-     "score": 0.429,
-     "band": "hard"
-    },
-    "dance-pop": {
-     "score": 0.401,
      "band": "hard"
     }
    },
@@ -163051,11 +163071,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.159,
+     "score": 0.158,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.159,
+     "score": 0.158,
      "band": "hard"
     }
    },
@@ -163219,36 +163239,12 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.121,
+     "score": 0.12,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.165,
+     "score": 0.166,
      "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2015
-   }
-  },
-  {
-   "id": "HUB791200002",
-   "artist": "Little Cow",
-   "title": "Ezt is elviszem magammal",
-   "year": 2015,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "HUB791200002",
-   "tidalId": "51571312",
-   "durationSec": 238,
-   "clipStartSec": 45,
-   "genres": {
-    "hu-pop": {
-     "score": 0.253,
-     "band": "hard"
-    },
-    "hungarian": {
-     "score": 0.367,
-     "band": "normal"
     }
    },
    "yearSources": {
@@ -163417,7 +163413,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.576,
+     "score": 0.574,
      "band": "easy"
     },
     "hungarian": {
@@ -163695,26 +163691,6 @@
    }
   },
   {
-   "id": "GBCLQ1502052",
-   "artist": "Protoje",
-   "title": "Who Knows",
-   "year": 2015,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "GBCLQ1502052",
-   "tidalId": "435736966",
-   "durationSec": 208,
-   "clipStartSec": 45,
-   "genres": {
-    "reggae": {
-     "score": 0.629,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 2015
-   }
-  },
-  {
    "id": "HUA031500003",
    "artist": "Quimby",
    "title": "Hasta La Ganxsta",
@@ -163726,11 +163702,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.114,
+     "score": 0.113,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.218,
+     "score": 0.217,
      "band": "hard"
     }
    },
@@ -163864,11 +163840,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.676,
+     "score": 0.678,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.542,
+     "score": 0.543,
      "band": "easy"
     }
    },
@@ -163888,11 +163864,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.396,
+     "score": 0.395,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.31,
+     "score": 0.309,
      "band": "normal"
     }
    },
@@ -163912,11 +163888,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.446,
+     "score": 0.445,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.353,
+     "score": 0.352,
      "band": "normal"
     }
    },
@@ -164034,11 +164010,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.554,
+     "score": 0.551,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.604,
+     "score": 0.602,
      "band": "easy"
     }
    },
@@ -164540,11 +164516,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.121,
+     "score": 0.12,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.215,
+     "score": 0.214,
      "band": "hard"
     }
    },
@@ -164564,7 +164540,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.292,
+     "score": 0.291,
      "band": "normal"
     },
     "hungarian": {
@@ -164684,11 +164660,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.126,
+     "score": 0.123,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.176,
+     "score": 0.175,
      "band": "hard"
     }
    },
@@ -164708,7 +164684,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.559,
+     "score": 0.558,
      "band": "easy"
     }
    },
@@ -164750,11 +164726,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.788,
+     "score": 0.791,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.596,
+     "score": 0.597,
      "band": "easy"
     }
    },
@@ -165067,11 +165043,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.416,
+     "score": 0.414,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.382,
+     "score": 0.381,
      "band": "normal"
     }
    },
@@ -165115,11 +165091,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.199,
+     "score": 0.198,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.184,
+     "score": 0.183,
      "band": "hard"
     }
    },
@@ -165425,7 +165401,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.197,
+     "score": 0.196,
      "band": "hard"
     }
    },
@@ -165585,7 +165561,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.201,
+     "score": 0.199,
      "band": "hard"
     }
    },
@@ -166170,11 +166146,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.188,
+     "score": 0.184,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.264,
+     "score": 0.263,
      "band": "hard"
     }
    },
@@ -166345,7 +166321,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.28,
+     "score": 0.277,
      "band": "normal"
     },
     "hungarian": {
@@ -166393,7 +166369,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.448,
+     "score": 0.449,
      "band": "normal"
     },
     "hungarian": {
@@ -166822,7 +166798,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.585,
+     "score": 0.584,
      "band": "easy"
     }
    },
@@ -166866,7 +166842,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.413,
+     "score": 0.414,
      "band": "normal"
     },
     "hungarian": {
@@ -166890,7 +166866,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.406,
+     "score": 0.405,
      "band": "normal"
     },
     "hungarian": {
@@ -166918,7 +166894,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.351,
+     "score": 0.35,
      "band": "normal"
     }
    },
@@ -166942,7 +166918,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.165,
+     "score": 0.164,
      "band": "hard"
     }
    },
@@ -166963,7 +166939,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.272,
+     "score": 0.271,
      "band": "hard"
     },
     "hungarian": {
@@ -166987,7 +166963,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.365,
+     "score": 0.364,
      "band": "normal"
     },
     "hungarian": {
@@ -167102,7 +167078,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.396,
+     "score": 0.395,
      "band": "normal"
     }
    },
@@ -167470,7 +167446,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.26,
+     "score": 0.259,
      "band": "hard"
     }
    },
@@ -167515,7 +167491,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.039,
+     "score": 0.038,
      "band": "hard"
     }
    },
@@ -167703,11 +167679,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.264,
-     "band": "normal"
+     "score": 0.262,
+     "band": "hard"
     },
     "hungarian": {
-     "score": 0.408,
+     "score": 0.409,
      "band": "normal"
     }
    },
@@ -167753,7 +167729,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.726,
+     "score": 0.724,
      "band": "easy"
     }
    },
@@ -167935,7 +167911,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.518,
+     "score": 0.517,
      "band": "easy"
     }
    },
@@ -167955,11 +167931,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.165,
+     "score": 0.163,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.168,
+     "score": 0.167,
      "band": "hard"
     }
    },
@@ -168296,7 +168272,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.32,
+     "score": 0.317,
      "band": "normal"
     }
    },
@@ -168688,15 +168664,15 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.529,
+     "score": 0.528,
      "band": "normal"
     },
     "hu-rock": {
-     "score": 0.732,
+     "score": 0.736,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.661,
+     "score": 0.662,
      "band": "easy"
     }
    },
@@ -169072,7 +169048,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.541,
+     "score": 0.537,
      "band": "easy"
     }
    },
@@ -169114,7 +169090,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.669,
+     "score": 0.667,
      "band": "easy"
     }
    },
@@ -169182,7 +169158,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.579,
+     "score": 0.578,
      "band": "easy"
     },
     "hungarian": {
@@ -169206,11 +169182,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.394,
+     "score": 0.393,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.341,
+     "score": 0.34,
      "band": "normal"
     }
    },
@@ -169230,7 +169206,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.535,
+     "score": 0.536,
      "band": "easy"
     },
     "hungarian": {
@@ -169554,7 +169530,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.296,
+     "score": 0.295,
      "band": "normal"
     }
    },
@@ -169788,6 +169764,26 @@
    },
    "yearSources": {
     "first-release": 2017
+   }
+  },
+  {
+   "id": "HUB291200784",
+   "artist": "Horváth Tamás",
+   "title": "Meggyfa",
+   "year": 2017,
+   "yearNote": "album before single",
+   "isrc": "HUB291200784",
+   "tidalId": "277767990",
+   "durationSec": 177,
+   "clipStartSec": 45,
+   "genres": {
+    "hungarian": {
+     "score": 0.56,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2018
    }
   },
   {
@@ -170384,11 +170380,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.346,
+     "score": 0.345,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.294,
+     "score": 0.293,
      "band": "normal"
     }
    },
@@ -170408,11 +170404,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.266,
+     "score": 0.265,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.236,
+     "score": 0.235,
      "band": "hard"
     }
    },
@@ -170432,11 +170428,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.199,
+     "score": 0.197,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.194,
+     "score": 0.193,
      "band": "hard"
     }
    },
@@ -170456,11 +170452,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.166,
+     "score": 0.164,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.149,
+     "score": 0.148,
      "band": "hard"
     }
    },
@@ -170652,7 +170648,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.732,
+     "score": 0.731,
      "band": "easy"
     },
     "hungarian": {
@@ -171160,7 +171156,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.514,
+     "score": 0.515,
      "band": "easy"
     },
     "hungarian": {
@@ -171448,7 +171444,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.292,
+     "score": 0.288,
      "band": "normal"
     }
    },
@@ -171524,7 +171520,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.326,
+     "score": 0.323,
      "band": "normal"
     },
     "hungarian": {
@@ -171548,7 +171544,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.195,
+     "score": 0.194,
      "band": "hard"
     }
    },
@@ -171813,6 +171809,30 @@
    }
   },
   {
+   "id": "HUUM71700061",
+   "artist": "Soulwave",
+   "title": "Nehezen Múlik",
+   "year": 2017,
+   "yearNote": "album before single",
+   "isrc": "HUUM71700061",
+   "tidalId": "80221951",
+   "durationSec": 197,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.186,
+     "band": "hard"
+    },
+    "hungarian": {
+     "score": 0.302,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 2018
+   }
+  },
+  {
    "id": "HUUM71700003",
    "artist": "Soulwave",
    "title": "Szaladok",
@@ -172074,6 +172094,26 @@
    }
   },
   {
+   "id": "JMA271700258",
+   "artist": "Vybz Kartel",
+   "title": "Wine to the Top",
+   "year": 2017,
+   "yearNote": "album before single",
+   "isrc": "JMA271700258",
+   "tidalId": "146722959",
+   "durationSec": 219,
+   "clipStartSec": 45,
+   "genres": {
+    "reggae": {
+     "score": 0.281,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 2018
+   }
+  },
+  {
    "id": "US5261722539",
    "artist": "Wage War",
    "title": "Stitch",
@@ -172134,11 +172174,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.243,
+     "score": 0.24,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.343,
+     "score": 0.342,
      "band": "normal"
     }
    },
@@ -172158,11 +172198,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.134,
+     "score": 0.132,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.254,
+     "score": 0.253,
      "band": "hard"
     }
    },
@@ -172534,11 +172574,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.529,
+     "score": 0.53,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.425,
+     "score": 0.424,
      "band": "normal"
     }
    },
@@ -172558,11 +172598,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.656,
+     "score": 0.655,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.56,
+     "score": 0.559,
      "band": "easy"
     }
    },
@@ -172582,11 +172622,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.375,
+     "score": 0.374,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.308,
+     "score": 0.307,
      "band": "normal"
     }
    },
@@ -172606,11 +172646,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.334,
+     "score": 0.333,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.281,
+     "score": 0.28,
      "band": "hard"
     }
    },
@@ -172630,11 +172670,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.513,
+     "score": 0.512,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.46,
+     "score": 0.459,
      "band": "normal"
     }
    },
@@ -172655,11 +172695,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.44,
+     "score": 0.439,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.376,
+     "score": 0.375,
      "band": "normal"
     }
    },
@@ -173243,6 +173283,30 @@
    }
   },
   {
+   "id": "USHM91833548",
+   "artist": "Down for Whatever",
+   "title": "Művilág",
+   "year": 2018,
+   "yearNote": "album before single",
+   "isrc": "USHM91833548",
+   "tidalId": "154643149",
+   "durationSec": 205,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.37,
+     "band": "normal"
+    },
+    "hungarian": {
+     "score": 0.311,
+     "band": "normal"
+    }
+   },
+   "yearSources": {
+    "first-release": 2020
+   }
+  },
+  {
    "id": "USCM51800004",
    "artist": "Drake",
    "title": "God's Plan",
@@ -173476,7 +173540,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.695,
+     "score": 0.694,
      "band": "easy"
     },
     "hungarian": {
@@ -173630,26 +173694,6 @@
     "electronic": {
      "score": 0.379,
      "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2018
-   }
-  },
-  {
-   "id": "HUB291200784",
-   "artist": "Horváth Tamás",
-   "title": "Meggyfa",
-   "year": 2018,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "HUB291200784",
-   "tidalId": "277767990",
-   "durationSec": 177,
-   "clipStartSec": 45,
-   "genres": {
-    "hungarian": {
-     "score": 0.56,
-     "band": "easy"
     }
    },
    "yearSources": {
@@ -174408,11 +174452,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.612,
+     "score": 0.609,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.63,
+     "score": 0.629,
      "band": "easy"
     }
    },
@@ -174709,30 +174753,6 @@
    }
   },
   {
-   "id": "HUUM71700061",
-   "artist": "Soulwave",
-   "title": "Nehezen Múlik",
-   "year": 2018,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "HUUM71700061",
-   "tidalId": "80221951",
-   "durationSec": 197,
-   "clipStartSec": 45,
-   "genres": {
-    "hu-pop": {
-     "score": 0.186,
-     "band": "hard"
-    },
-    "hungarian": {
-     "score": 0.302,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2018
-   }
-  },
-  {
    "id": "GBUM71806016",
    "artist": "Sub Focus",
    "title": "Desire",
@@ -174935,26 +174955,6 @@
    }
   },
   {
-   "id": "JMA271700258",
-   "artist": "Vybz Kartel",
-   "title": "Wine to the Top",
-   "year": 2018,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "JMA271700258",
-   "tidalId": "146722959",
-   "durationSec": 219,
-   "clipStartSec": 45,
-   "genres": {
-    "reggae": {
-     "score": 0.285,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2018
-   }
-  },
-  {
    "id": "HUAMV1800014",
    "artist": "Wellhello",
    "title": "Az Utolsó Hibám",
@@ -174966,11 +174966,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.065,
+     "score": 0.064,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.148,
+     "score": 0.147,
      "band": "hard"
     }
    },
@@ -174990,7 +174990,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.393,
+     "score": 0.392,
      "band": "normal"
     }
    },
@@ -175221,11 +175221,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.357,
+     "score": 0.358,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.331,
+     "score": 0.33,
      "band": "normal"
     }
    },
@@ -175271,7 +175271,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.874,
+     "score": 0.873,
      "band": "easy"
     },
     "hungarian": {
@@ -175281,6 +175281,34 @@
    },
    "yearSources": {
     "first-release": 2019
+   }
+  },
+  {
+   "id": "HUA611903081",
+   "artist": "Bagossy Brothers Company",
+   "title": "Visszajövök",
+   "year": 2019,
+   "yearNote": "album before single",
+   "isrc": "HUA611903081",
+   "tidalId": "344036108",
+   "durationSec": 234,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-pop": {
+     "score": 0.716,
+     "band": "easy"
+    },
+    "hu-rock": {
+     "score": 0.819,
+     "band": "easy"
+    },
+    "hungarian": {
+     "score": 0.782,
+     "band": "easy"
+    }
+   },
+   "yearSources": {
+    "first-release": 2021
    }
   },
   {
@@ -175295,7 +175323,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.716,
+     "score": 0.72,
      "band": "easy"
     },
     "hungarian": {
@@ -175459,7 +175487,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.188,
+     "score": 0.184,
      "band": "hard"
     }
    },
@@ -175696,7 +175724,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.422,
+     "score": 0.421,
      "band": "normal"
     }
    },
@@ -175799,6 +175827,30 @@
    }
   },
   {
+   "id": "USCGJ1903661",
+   "artist": "Down for Whatever",
+   "title": "Ennyi Volt",
+   "year": 2019,
+   "yearNote": "album before single",
+   "isrc": "USCGJ1903661",
+   "tidalId": "154643144",
+   "durationSec": 204,
+   "clipStartSec": 45,
+   "genres": {
+    "hu-rock": {
+     "score": 0.176,
+     "band": "hard"
+    },
+    "hungarian": {
+     "score": 0.188,
+     "band": "hard"
+    }
+   },
+   "yearSources": {
+    "first-release": 2020
+   }
+  },
+  {
    "id": "HUMAG1900145",
    "artist": "DR BRS",
    "title": "Koccintós",
@@ -175810,7 +175862,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.535,
+     "score": 0.534,
      "band": "normal"
     },
     "hungarian": {
@@ -175877,7 +175929,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.436,
+     "score": 0.434,
      "band": "normal"
     },
     "hungarian": {
@@ -175901,7 +175953,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.435,
+     "score": 0.432,
      "band": "normal"
     },
     "hungarian": {
@@ -176001,7 +176053,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.694,
+     "score": 0.693,
      "band": "easy"
     }
    },
@@ -176487,7 +176539,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.35,
+     "score": 0.347,
      "band": "normal"
     }
    },
@@ -176555,7 +176607,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.072,
+     "score": 0.069,
      "band": "hard"
     }
    },
@@ -176575,11 +176627,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.255,
+     "score": 0.254,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.226,
+     "score": 0.225,
      "band": "hard"
     }
    },
@@ -176624,11 +176676,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.601,
+     "score": 0.602,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.529,
+     "score": 0.528,
      "band": "easy"
     }
    },
@@ -176652,7 +176704,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.154,
+     "score": 0.155,
      "band": "hard"
     }
    },
@@ -176676,7 +176728,7 @@
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.177,
+     "score": 0.178,
      "band": "hard"
     }
    },
@@ -176696,7 +176748,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.178,
+     "score": 0.176,
      "band": "hard"
     },
     "hungarian": {
@@ -177068,7 +177120,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.418,
+     "score": 0.417,
      "band": "normal"
     },
     "hungarian": {
@@ -177096,7 +177148,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.361,
+     "score": 0.36,
      "band": "normal"
     }
    },
@@ -177116,7 +177168,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.143,
+     "score": 0.142,
      "band": "hard"
     },
     "hungarian": {
@@ -177348,7 +177400,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.611,
+     "score": 0.61,
      "band": "easy"
     },
     "hungarian": {
@@ -178088,11 +178140,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.049,
+     "score": 0.047,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.122,
+     "score": 0.121,
      "band": "hard"
     }
    },
@@ -178248,7 +178300,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.324,
+     "score": 0.321,
      "band": "normal"
     }
    },
@@ -178360,7 +178412,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.498,
+     "score": 0.499,
      "band": "hard"
     }
    },
@@ -178821,30 +178873,6 @@
    }
   },
   {
-   "id": "USHM91833548",
-   "artist": "Down for Whatever",
-   "title": "Művilág",
-   "year": 2020,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "USHM91833548",
-   "tidalId": "154643149",
-   "durationSec": 205,
-   "clipStartSec": 45,
-   "genres": {
-    "hu-rock": {
-     "score": 0.371,
-     "band": "normal"
-    },
-    "hungarian": {
-     "score": 0.311,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2020
-   }
-  },
-  {
    "id": "USL4Q2029975",
    "artist": "Down for Whatever",
    "title": "Zuhanás",
@@ -178861,30 +178889,6 @@
     },
     "hungarian": {
      "score": 0.258,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2020
-   }
-  },
-  {
-   "id": "USCGJ1903661",
-   "artist": "Down for Whatever",
-   "title": "Ennyi Volt",
-   "year": 2020,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "USCGJ1903661",
-   "tidalId": "154643144",
-   "durationSec": 204,
-   "clipStartSec": 45,
-   "genres": {
-    "hu-rock": {
-     "score": 0.176,
-     "band": "hard"
-    },
-    "hungarian": {
-     "score": 0.188,
      "band": "hard"
     }
    },
@@ -179007,7 +179011,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.66,
+     "score": 0.661,
      "band": "normal"
     }
    },
@@ -179057,11 +179061,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.428,
+     "score": 0.426,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.581,
+     "score": 0.58,
      "band": "normal"
     }
    },
@@ -179085,7 +179089,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.669,
+     "score": 0.67,
      "band": "normal"
     }
    },
@@ -179205,11 +179209,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.096,
+     "score": 0.095,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.194,
+     "score": 0.193,
      "band": "hard"
     }
    },
@@ -179528,30 +179532,6 @@
    }
   },
   {
-   "id": "FRX201700241",
-   "artist": "Kowalsky meg a Vega",
-   "title": "MIT MONDJAK MÉG?",
-   "year": 2020,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "FRX201700241",
-   "tidalId": "565851352",
-   "durationSec": 264,
-   "clipStartSec": 45,
-   "genres": {
-    "hu-rock": {
-     "score": 0.457,
-     "band": "normal"
-    },
-    "hungarian": {
-     "score": 0.472,
-     "band": "hard"
-    }
-   },
-   "yearSources": {
-    "first-release": 2020
-   }
-  },
-  {
    "id": "SEBGA2000676",
    "artist": "Kygo",
    "title": "What's Love Got to Do with It",
@@ -179613,7 +179593,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.541,
+     "score": 0.542,
      "band": "normal"
     },
     "hungarian": {
@@ -179665,7 +179645,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.334,
+     "score": 0.333,
      "band": "hard"
     }
    },
@@ -179685,11 +179665,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.187,
+     "score": 0.185,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.184,
+     "score": 0.183,
      "band": "hard"
     }
    },
@@ -179709,11 +179689,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.265,
+     "score": 0.263,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.225,
+     "score": 0.224,
      "band": "hard"
     }
    },
@@ -179733,11 +179713,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.212,
+     "score": 0.21,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.183,
+     "score": 0.182,
      "band": "hard"
     }
    },
@@ -179959,7 +179939,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.334,
+     "score": 0.333,
      "band": "hard"
     }
    },
@@ -180047,11 +180027,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.564,
+     "score": 0.566,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.459,
+     "score": 0.458,
      "band": "hard"
     }
    },
@@ -180550,11 +180530,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.452,
+     "score": 0.455,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.366,
+     "score": 0.367,
      "band": "hard"
     }
    },
@@ -180803,11 +180783,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.718,
+     "score": 0.717,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.874,
+     "score": 0.875,
      "band": "easy"
     }
    },
@@ -180895,34 +180875,6 @@
     "first-release": 2021,
     "publication": 2021,
     "infobox": 2021
-   }
-  },
-  {
-   "id": "HUA611903081",
-   "artist": "Bagossy Brothers Company",
-   "title": "Visszajövök",
-   "year": 2021,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "HUA611903081",
-   "tidalId": "344036108",
-   "durationSec": 234,
-   "clipStartSec": 45,
-   "genres": {
-    "hu-pop": {
-     "score": 0.716,
-     "band": "easy"
-    },
-    "hu-rock": {
-     "score": 0.819,
-     "band": "easy"
-    },
-    "hungarian": {
-     "score": 0.782,
-     "band": "easy"
-    }
-   },
-   "yearSources": {
-    "first-release": 2021
    }
   },
   {
@@ -181975,26 +181927,6 @@
    }
   },
   {
-   "id": "QMEZE1801438",
-   "artist": "Masicka",
-   "title": "They Don't Know",
-   "year": 2021,
-   "yearNote": "MusicBrainz + album date",
-   "isrc": "QMEZE1801438",
-   "tidalId": "174457881",
-   "durationSec": 176,
-   "clipStartSec": 45,
-   "genres": {
-    "reggae": {
-     "score": 0.275,
-     "band": "normal"
-    }
-   },
-   "yearSources": {
-    "first-release": 2021
-   }
-  },
-  {
    "id": "USAT22105014",
    "artist": "Meek Mill",
    "title": "Sharing Locations (feat. Lil Baby & Lil Durk)",
@@ -182779,7 +182711,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.665,
+     "score": 0.664,
      "band": "easy"
     }
    },
@@ -182915,11 +182847,11 @@
    "clipStartSec": 44,
    "genres": {
     "hu-pop": {
-     "score": 0.273,
+     "score": 0.27,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.44,
+     "score": 0.439,
      "band": "hard"
     }
    },
@@ -182985,12 +182917,12 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.357,
+     "score": 0.355,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.516,
-     "band": "normal"
+     "score": 0.515,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -183183,7 +183115,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.749,
+     "score": 0.75,
      "band": "easy"
     }
    },
@@ -183203,11 +183135,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.6,
+     "score": 0.599,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.733,
+     "score": 0.734,
      "band": "easy"
     }
    },
@@ -183691,7 +183623,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.754,
+     "score": 0.757,
      "band": "easy"
     },
     "hungarian": {
@@ -183955,7 +183887,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.684,
+     "score": 0.685,
      "band": "normal"
     }
    },
@@ -184404,8 +184336,8 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.389,
-     "band": "easy"
+     "score": 0.387,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -185024,8 +184956,8 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.232,
-     "band": "hard"
+     "score": 0.233,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -185322,7 +185254,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.039,
+     "score": 0.038,
      "band": "hard"
     }
    },
@@ -185608,7 +185540,7 @@
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.862,
+     "score": 0.861,
      "band": "easy"
     }
    },
@@ -185628,7 +185560,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.721,
+     "score": 0.72,
      "band": "easy"
     },
     "hungarian": {
@@ -185931,7 +185863,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.894,
+     "score": 0.893,
      "band": "easy"
     },
     "hungarian": {
@@ -185955,7 +185887,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.651,
+     "score": 0.649,
      "band": "normal"
     },
     "hungarian": {
@@ -185979,11 +185911,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.783,
+     "score": 0.782,
      "band": "easy"
     },
     "hungarian": {
-     "score": 0.785,
+     "score": 0.784,
      "band": "easy"
     }
    },
@@ -186003,7 +185935,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.706,
+     "score": 0.704,
      "band": "normal"
     },
     "hungarian": {
@@ -186400,7 +186332,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.597,
+     "score": 0.598,
      "band": "easy"
     },
     "hungarian": {
@@ -186834,10 +186766,10 @@
    "genres": {
     "hu-pop": {
      "score": 0.705,
-     "band": "normal"
+     "band": "easy"
     },
     "hungarian": {
-     "score": 0.703,
+     "score": 0.705,
      "band": "normal"
     }
    },
@@ -186885,7 +186817,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.724,
+     "score": 0.725,
      "band": "easy"
     }
    },
@@ -186905,7 +186837,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.477,
+     "score": 0.476,
      "band": "hard"
     },
     "hungarian": {
@@ -186929,7 +186861,7 @@
    "clipStartSec": 39,
    "genres": {
     "hu-pop": {
-     "score": 0.513,
+     "score": 0.512,
      "band": "normal"
     },
     "hungarian": {
@@ -186993,7 +186925,7 @@
    "clipStartSec": 41,
    "genres": {
     "hungarian": {
-     "score": 0.633,
+     "score": 0.634,
      "band": "normal"
     }
    },
@@ -187427,12 +187359,12 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.37,
+     "score": 0.368,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.528,
-     "band": "normal"
+     "score": 0.527,
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -187475,7 +187407,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.609,
+     "score": 0.61,
      "band": "normal"
     }
    },
@@ -188393,7 +188325,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.69,
+     "score": 0.691,
      "band": "normal"
     }
    },
@@ -188772,11 +188704,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.282,
+     "score": 0.28,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.424,
+     "score": 0.423,
      "band": "hard"
     }
    },
@@ -188796,7 +188728,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.484,
+     "score": 0.485,
      "band": "hard"
     }
    },
@@ -189154,11 +189086,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.615,
+     "score": 0.614,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.7,
+     "score": 0.701,
      "band": "normal"
     }
    },
@@ -189345,7 +189277,7 @@
    "clipStartSec": 45,
    "genres": {
     "reggae": {
-     "score": 0.633,
+     "score": 0.631,
      "band": "easy"
     }
    },
@@ -189773,7 +189705,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.576,
+     "score": 0.579,
      "band": "easy"
     },
     "hungarian": {
@@ -190113,7 +190045,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.542,
+     "score": 0.541,
      "band": "normal"
     },
     "hungarian": {
@@ -190141,7 +190073,7 @@
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.705,
+     "score": 0.706,
      "band": "normal"
     }
    },
@@ -190161,11 +190093,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.518,
+     "score": 0.517,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.636,
+     "score": 0.637,
      "band": "normal"
     }
    },
@@ -190185,7 +190117,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.741,
+     "score": 0.742,
      "band": "easy"
     }
    },
@@ -190604,7 +190536,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.764,
+     "score": 0.763,
      "band": "easy"
     }
    },
@@ -192074,11 +192006,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.512,
+     "score": 0.511,
      "band": "hard"
     },
     "hungarian": {
-     "score": 0.662,
+     "score": 0.663,
      "band": "normal"
     }
    },
@@ -192118,7 +192050,7 @@
    "clipStartSec": 45,
    "genres": {
     "hungarian": {
-     "score": 0.684,
+     "score": 0.685,
      "band": "normal"
     }
    },
@@ -193056,11 +192988,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.627,
+     "score": 0.626,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.716,
+     "score": 0.717,
      "band": "normal"
     }
    },
@@ -195850,7 +195782,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-rock": {
-     "score": 0.675,
+     "score": 0.678,
      "band": "easy"
     },
     "hungarian": {
@@ -197992,11 +197924,11 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.513,
+     "score": 0.512,
      "band": "normal"
     },
     "hungarian": {
-     "score": 0.631,
+     "score": 0.632,
      "band": "normal"
     }
    },
@@ -198483,7 +198415,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.452,
+     "score": 0.45,
      "band": "hard"
     },
     "hungarian": {
@@ -201270,7 +201202,7 @@
    "clipStartSec": 45,
    "genres": {
     "hu-pop": {
-     "score": 0.695,
+     "score": 0.694,
      "band": "normal"
     },
     "hungarian": {
