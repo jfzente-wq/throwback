@@ -43,9 +43,11 @@ jobs:
           TIDAL_CLIENT_ID: ${{ secrets.TIDAL_CLIENT_ID }}
           TIDAL_CLIENT_SECRET: ${{ secrets.TIDAL_CLIENT_SECRET }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GENRE: ${{ inputs.genre }}
+          TOP: ${{ inputs.top }}
+          SOURCES: ${{ inputs.sources }}
         run: |
-          if [ -n "${{ inputs.sources }}" ]; then S="--sources ${{ inputs.sources }}"; fi
-          node scripts/probe/probe.mjs "${{ inputs.genre }}" --top "${{ inputs.top }}" $S
+          node scripts/probe/probe.mjs "$GENRE" --top "$TOP" ${SOURCES:+--sources "$SOURCES"}
       - name: Upload full probe data
         if: always()
         uses: actions/upload-artifact@v4
@@ -54,10 +56,12 @@ jobs:
           path: probe-out/
       - name: Commit report
         if: always()
+        env:
+          GENRE: ${{ inputs.genre }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/probe || exit 0
           git diff --cached --quiet && exit 0
-          git commit -m "Probe report: ${{ inputs.genre }}"
+          git commit -m "Probe report: $GENRE"
           git pull --rebase origin main && git push origin HEAD:main

@@ -20,7 +20,7 @@ boot().catch((e) => error('Boot failed', e));
 async function boot() {
   $('mode').textContent = isStandalone ? 'Running as home-screen app' : 'Running in a Safari tab';
   $('queryLabel').textContent = SEARCH_QUERY;
-  info('Boot', { build: __BUILD__, standalone: isStandalone, url: location.href, redirectUri: REDIRECT_URI, ua: navigator.userAgent });
+  info('Boot', { build: __BUILD__, standalone: isStandalone, url: location.href.split('?')[0], redirectUri: REDIRECT_URI, ua: navigator.userAgent });
   info('SDK versions', { player: Player.getPlayerVersion() });
 
   const clientId = TIDAL_CLIENT_ID || localStorage.getItem(CLIENT_ID_KEY) || '';

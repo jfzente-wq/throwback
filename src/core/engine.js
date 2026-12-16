@@ -4,6 +4,7 @@
 import './core.css';
 import { sfx, source, unlock, signal, clipStart, clipPause, clipResume, clipStop } from './audio.js';
 import { loadCategories, loadSongs, pick, buildDeck } from './songs.js';
+import { heard, newGame } from './heard.js';
 import { LANGS, firstLang, setLang, tr, localize, spellings } from './lang.js';
 
 export { sfx };
@@ -305,7 +306,7 @@ export function createGame(skin) {
   function startClip() {
     const a = g.active; if (!a || a.au !== 'idle') return; a.left = set.clip * 1000; a.au = 'playing'; a.loading = true; a.el.classList.add('play', 'paused');
     clipStart(a.s, set.clip, set.start, {
-      playing() { if (g.active !== a || a.au === 'done') return; a.loading = false; a.t0 = Date.now(); a.el.classList.remove('paused'); clearTimeout(stopT); stopT = setTimeout(finish, a.left); emit('play', { team: a.team, card: a.el }); refresh(); },
+      playing() { if (g.active !== a || a.au === 'done') return; heard(a.s); a.loading = false; a.t0 = Date.now(); a.el.classList.remove('paused'); clearTimeout(stopT); stopT = setTimeout(finish, a.left); emit('play', { team: a.team, card: a.el }); refresh(); },
       ended() { if (g.active === a) finish(); }, failed() { console.warn('TIDAL playback failed, playing a stand-in tune'); },
     });
     refresh();
@@ -394,7 +395,7 @@ export function createGame(skin) {
   function start(opts = {}) {
     scrollTo(0, 0); root.querySelector('#tidalAuth')?.remove();
     const pool = opts.songs || pick(songs, set); if (pool.length < 6) return;
-    reset(); emit('reset'); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || tr('Team ' + (i + 1)), cards: [] }));
+    reset(); emit('reset'); newGame(); g.deck = buildDeck(pool); g.teams = [0, 1].map(i => ({ name: set['n' + i].trim() || tr('Team ' + (i + 1)), cards: [] }));
     measure(); root.classList.add('still'); root.dataset.controls = set.controls; g.phase = 'play'; g.turn = opts.turn ?? (Math.random() < .5 ? 0 : 1);
     const deal = opts.deal || [1, 1]; g.teams.forEach((T, t) => { for (let i = 0; i < deal[t]; i++) { const s = g.deck.pop(); if (!s) break; T.cards.push(s); mkCard(s, true); place(s.el, g.L.deck.x, g.L.deck.y, 0); } T.cards.sort((a, b) => a.y - b.y); });
     const tk = opts.tokens || [set.tokens, set.tokens]; for (let i = 0; i < 12; i++) { const k = mkTok(i < tk[0] ? 0 : i < tk[0] + tk[1] ? 1 : null); place(k.el, g.L.bank.x, g.L.bank.y); }

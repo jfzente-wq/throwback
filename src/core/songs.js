@@ -1,5 +1,6 @@
 // Song data for the design prototypes: same files, difficulty bands and deck rule as src/game.js.
 /* global __DEMO__ */
+import { freshFirst } from './heard.js';
 const BASE = __DEMO__ ? './data/' : import.meta.env.BASE_URL + 'data/';
 const MAX_PER_YEAR = 2, MAX_PER_ARTIST = 12, MAX_ARTIST_PER_DECK = 3;
 const artistKey = s => String(s.a || '').trim().toLowerCase();
@@ -51,27 +52,28 @@ export async function loadSongs(catOrCats) {
 export const pick = (songs, { diff, y0, y1 }) => songs.filter(s => BANDS[diff].includes(s.band) && s.y >= Math.min(y0, y1) && s.y <= Math.max(y0, y1));
 /**
  * Shuffled deck with at most 2 songs per year and 3 per artist (from each artist's top 12 in genre pools).
+ * Songs heard in earlier games on this device come last (heard.js), and only fill the places new songs leave.
  * Several categories: each one gets the same number of cards whatever its size, and the order is mixed by mixTurns().
  * The deck is drawn from the end, so the order is laid out from the end too: when a small category runs out, only
  * the last cards of a long game come from the others alone.
  */
 export function buildDeck(pool) {
   const ids = [...new Set(pool.flatMap(s => Object.keys(s.cats || {})))];
-  // second shuffle: the filters push rare years/artists to the end, where cards are drawn first
-  if (ids.length < 2) return shuffle(capCount(capCount(shuffle(capPoolArtists(pool)), s => s.y, MAX_PER_YEAR), artistKey, MAX_ARTIST_PER_DECK));
+  // second shuffle: the filters push rare years/artists to one end
+  if (ids.length < 2) return freshFirst(shuffle(capCount(capCount(freshFirst(shuffle(capPoolArtists(pool))), s => s.y, MAX_PER_YEAR), artistKey, MAX_ARTIST_PER_DECK))).reverse();
   const used = new Set(), years = {}, artists = {};
   const open = s => !used.has(s.tid) && (years[s.y] || 0) < MAX_PER_YEAR && (artists[artistKey(s)] || 0) < MAX_ARTIST_PER_DECK;
-  let turn = ids.map(id => ({ got: [], left: shuffle(capPoolArtists(pool.filter(s => id in s.cats).map(s => ({ ...s, sc: s.cats[id] })))) }));
+  let turn = ids.map(id => ({ got: [], left: freshFirst(shuffle(capPoolArtists(pool.filter(s => id in s.cats).map(s => ({ ...s, sc: s.cats[id] }))))) }));
   const all = turn;
   while (turn.length) {
     for (const c of shuffle(turn)) {
       c.left = c.left.filter(open);
-      const s = c.left.pop(); if (!s) continue;
+      const s = c.left.shift(); if (!s) continue;
       used.add(s.tid); years[s.y] = (years[s.y] || 0) + 1; artists[artistKey(s)] = (artists[artistKey(s)] || 0) + 1; c.got.push(s);
     }
     turn = turn.filter(c => c.left.length);
   }
-  for (const c of all) shuffle(c.got); // rare years are picked last: spread them over the category's turns
+  for (const c of all) c.got = freshFirst(shuffle(c.got)); // rare years are picked last: spread them over the category's turns
   return mixTurns(all.map(c => c.got)).reverse();
 }
 /**

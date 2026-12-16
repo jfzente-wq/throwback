@@ -3,7 +3,12 @@ import { resolve } from 'node:path';
 
 // Served from https://jfzente-wq.github.io/throwback/ on GitHub Pages.
 // Two pages: the game (/) and the TIDAL test page (/test/).
+// Only the game's own script files may run: text that slips into a page can never become code.
+const CSP = "script-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'";
+const csp = { name: 'csp', apply: 'build', transformIndexHtml: (html) => html.replace(/<meta charset=[^>]*>/i, (m) => `${m}<meta http-equiv="Content-Security-Policy" content="${CSP}"><meta name="referrer" content="strict-origin-when-cross-origin">`) };
+
 export default defineConfig({
+  plugins: [csp],
   base: '/throwback/',
   define: { __DEMO__: 'false', __BUILD__: JSON.stringify(new Date().toISOString().slice(0, 16)) },
   build: {

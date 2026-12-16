@@ -34,16 +34,22 @@ jobs:
       - name: Run step
         env:
           TIDAL_CLIENT_SECRET: ${{ secrets.TIDAL_CLIENT_SECRET }}
-          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          STEP: ${{ inputs.step }}
+          CATEGORY: ${{ inputs.category }}
+          YEARS: ${{ inputs.years }}
         run: |
-          if [ "${{ inputs.step }}" = "coverage" ]; then node scripts/coverage.mjs
-          elif [ "${{ inputs.step }}" = "probe" ]; then node scripts/probe.mjs
-          else node scripts/build.mjs "${{ inputs.category }}" "${{ inputs.years }}"; fi
+          if [ "$STEP" = "coverage" ]; then node scripts/coverage.mjs
+          elif [ "$STEP" = "probe" ]; then node scripts/probe.mjs
+          else node scripts/build.mjs "$CATEGORY" "$YEARS"; fi
       - name: Commit data
+        env:
+          STEP: ${{ inputs.step }}
+          CATEGORY: ${{ inputs.category }}
+          YEARS: ${{ inputs.years }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet && exit 0
-          git commit -m "Song database: ${{ inputs.step }} ${{ inputs.category }} ${{ inputs.years }}"
+          git commit -m "Song database: $STEP $CATEGORY $YEARS"
           git pull --rebase origin main && git push origin HEAD:main

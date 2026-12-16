@@ -59,20 +59,27 @@ jobs:
           TIDAL_CLIENT_ID: ${{ secrets.TIDAL_CLIENT_ID }}
           TIDAL_CLIENT_SECRET: ${{ secrets.TIDAL_CLIENT_SECRET }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          STEP: ${{ inputs.step }}
+          GENRES: ${{ inputs.genres }}
+          PART: ${{ inputs.part }}
+          HOURS: ${{ inputs.hours }}
           PROBE_WIDE: '1'
           PROBE_YT_SEARCHES: '3'   # 100 searches/day across every genre of a big collect
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          case "${{ inputs.step }}" in
-            collect) node scripts/db/run.mjs collect "${{ inputs.genres }}" --commit ;;
-            enrich)  node scripts/db/run.mjs enrich --worker "gh-$(echo '${{ inputs.part }}' | tr / -)" --part "${{ inputs.part }}" --hours "${{ inputs.hours }}" --commit ;;
-            tidal)   node scripts/db/run.mjs enrich --worker tidal --part "${{ inputs.part }}" --hours "${{ inputs.hours }}" --commit ;;
+          case "$STEP" in
+            collect) node scripts/db/run.mjs collect "$GENRES" --commit ;;
+            enrich)  node scripts/db/run.mjs enrich --worker "gh-$(echo "$PART" | tr / -)" --part "$PART" --hours "$HOURS" --commit ;;
+            tidal)   node scripts/db/run.mjs enrich --worker tidal --part "$PART" --hours "$HOURS" --commit ;;
             build)   node scripts/db/run.mjs build --commit ;;
-            *) echo "unknown step ${{ inputs.step }}"; exit 1 ;;
+            *) echo "unknown step $STEP"; exit 1 ;;
           esac
       - name: Continue in a new run
         if: inputs.chain == 'yes' && steps.run.outputs.remaining != '' && steps.run.outputs.remaining != '0'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run db.yml --ref main -f step=${{ inputs.step }} -f part=${{ inputs.part }} -f hours=${{ inputs.hours }} -f chain=yes
+          STEP: ${{ inputs.step }}
+          PART: ${{ inputs.part }}
+          HOURS: ${{ inputs.hours }}
+        run: gh workflow run db.yml --ref main -f step="$STEP" -f part="$PART" -f hours="$HOURS" -f chain=yes
