@@ -1,6 +1,6 @@
 # Song database
 
-Built 2026-12-16T11:03:46.952Z from 10602 candidate songs (10602 looked up so far).
+Built 2026-12-16T11:03:56.780Z from 10602 candidate songs (10602 looked up so far).
 
 - Playable: **7914**
 - Review (never in the game): 2688: 796 × only one source has a year, 473 × no year from any source, 422 × not on TIDAL, 419 × played recording may be a later re-recording, 364 × too obscure, 286 × sources disagree, 67 × outside the genre years, 55 × held by hand, 9 × another version of this song is used, 8 × genre unclear, 6 × duplicate
@@ -26,7 +26,7 @@ Built 2026-12-16T11:03:46.952Z from 10602 candidate songs (10602 looked up so fa
 | East Coast | 182 |  |  |  |  | 27 | 96 | 52 | 6 | 1 |
 | Alternative & Conscious hip-hop | 98 |  |  |  |  | 16 | 55 | 17 | 8 | 2 |
 | Blues rock | 62 |  |  | 24 | 25 | 6 | 5 | 1 | 1 |  |
-| Synth-pop & Electropop | 153 |  |  |  | 1 | 68 | 13 | 19 | 25 | 27 |
+| Synth-pop & Electropop | 147 |  |  |  | 1 | 65 | 11 | 19 | 24 | 27 |
 | Soft rock & Ballads | 87 |  |  | 4 | 33 | 19 | 14 | 11 | 5 | 1 |
 | Heavy & Thrash metal | 264 |  |  |  | 23 | 167 | 51 | 17 | 6 |  |
 | Prog & Psychedelic | 88 |  |  | 35 | 33 | 5 | 8 | 3 | 4 |  |
@@ -63,7 +63,7 @@ Built 2026-12-16T11:03:46.952Z from 10602 candidate songs (10602 looked up so fa
 | Magyar | 435 |  |  | 2 | 9 | 38 | 52 | 100 | 155 | 79 |
 | Magyar rock | 171 |  |  | 1 | 2 | 9 | 13 | 52 | 76 | 18 |
 
-Songs in more than one genre: 1723 (e.g. Skeeter Davis – The End of the World: country + pop + classic-country; The Beatles & Tiffany – I Saw Her Standing There: pop + rock + pop-rock; Roy Orbison – Oh, Pretty Woman: classic-rock + rock + pop-rock; The Animals – House Of The Rising Sun: classic-rock + pop + rock + folk-rock + blues-rock + pop-rock; The Beach Boys – I Get Around: classic-rock + rock + pop-rock; The Drifters – Under the Boardwalk: pop + soul + rnb)
+Songs in more than one genre: 1722 (e.g. Skeeter Davis – The End of the World: country + pop + classic-country; The Beatles & Tiffany – I Saw Her Standing There: pop + rock + pop-rock; Roy Orbison – Oh, Pretty Woman: classic-rock + rock + pop-rock; The Animals – House Of The Rising Sun: classic-rock + pop + rock + folk-rock + blues-rock + pop-rock; The Beach Boys – I Get Around: classic-rock + rock + pop-rock; The Drifters – Under the Boardwalk: pop + soul + rnb)
 
 ### Grunge & Alternative: top 15 by popularity in the genre
 
@@ -381,8 +381,8 @@ Songs in more than one genre: 1723 (e.g. Skeeter Davis – The End of the World:
 6. The Weeknd – Blinding Lights (2019, easy)
 7. Madonna – Hung Up (2005, easy)
 8. Foster The People – Pumped Up Kicks (2010, easy)
-9. Cyndi Lauper – Girls Just Want to Have Fun (1983, easy)
-10. Michael Jackson – Smooth Criminal (1987, easy)
+9. Michael Jackson – Smooth Criminal (1987, easy)
+10. Cyndi Lauper – Girls Just Want to Have Fun (1983, easy)
 11. Kylie Minogue – Can't Get You out of My Head (2001, easy)
 12. Depeche Mode – Enjoy the Silence (1990, easy)
 13. Lady Gaga – Just Dance (2008, easy)

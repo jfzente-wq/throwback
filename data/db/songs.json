@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generatedAt": "2026-12-16T11:03:46.761Z",
+ "generatedAt": "2026-12-16T11:03:56.645Z",
  "genres": {
   "alt-rock": {
    "label": "Grunge & Alternative",
@@ -115,10 +115,10 @@
    ],
    "parent": null,
    "children": [
+    "soft-pop",
     "synth-pop",
     "dance-pop",
-    "teen-pop",
-    "soft-pop"
+    "teen-pop"
    ]
   },
   "pop-rock": {
@@ -281,7 +281,7 @@
     1977,
     2026
    ],
-   "songs": 153,
+   "songs": 147,
    "span": [
     1979,
     2026
@@ -14945,13 +14945,13 @@
      "score": 0.341,
      "band": "normal"
     },
-    "teen-pop": {
-     "score": 0.41,
-     "band": "easy"
-    },
     "soft-pop": {
      "score": 0.272,
      "band": "normal"
+    },
+    "teen-pop": {
+     "score": 0.41,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -26868,7 +26868,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.555,
+     "score": 0.556,
      "band": "easy"
     }
    },
@@ -27394,7 +27394,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.478,
+     "score": 0.476,
      "band": "normal"
     }
    },
@@ -28973,8 +28973,8 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.377,
-     "band": "hard"
+     "score": 0.379,
+     "band": "normal"
     }
    },
    "yearSources": {
@@ -30276,7 +30276,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.473,
+     "score": 0.472,
      "band": "normal"
     }
    },
@@ -31165,7 +31165,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.705,
+     "score": 0.707,
      "band": "easy"
     },
     "pop-rock": {
@@ -31551,7 +31551,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.456,
+     "score": 0.457,
      "band": "normal"
     }
    },
@@ -31697,7 +31697,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.124,
+     "score": 0.126,
      "band": "hard"
     }
    },
@@ -32008,7 +32008,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.315,
+     "score": 0.316,
      "band": "hard"
     }
    },
@@ -32285,7 +32285,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.447,
+     "score": 0.446,
      "band": "normal"
     }
    },
@@ -32311,7 +32311,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.184,
+     "score": 0.185,
      "band": "hard"
     }
    },
@@ -32931,7 +32931,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.331,
+     "score": 0.334,
      "band": "hard"
     }
    },
@@ -34335,7 +34335,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.615,
+     "score": 0.614,
      "band": "easy"
     }
    },
@@ -34369,7 +34369,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.824,
+     "score": 0.821,
      "band": "easy"
     },
     "disco": {
@@ -34400,10 +34400,6 @@
     "pop": {
      "score": 0.666,
      "band": "easy"
-    },
-    "synth-pop": {
-     "score": 0.559,
-     "band": "normal"
     },
     "soft-pop": {
      "score": 0.596,
@@ -34729,7 +34725,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.708,
+     "score": 0.706,
      "band": "easy"
     }
    },
@@ -34946,7 +34942,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.561,
+     "score": 0.56,
      "band": "normal"
     }
    },
@@ -35227,7 +35223,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.426,
+     "score": 0.427,
      "band": "normal"
     },
     "dance-pop": {
@@ -35713,7 +35709,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.547,
+     "score": 0.549,
      "band": "normal"
     }
    },
@@ -36009,7 +36005,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.502,
+     "score": 0.506,
      "band": "normal"
     }
    },
@@ -36035,7 +36031,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.273,
+     "score": 0.276,
      "band": "hard"
     }
    },
@@ -36483,7 +36479,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.921,
+     "score": 0.919,
      "band": "easy"
     },
     "pop-rock": {
@@ -36517,7 +36513,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.639,
+     "score": 0.643,
      "band": "easy"
     }
    },
@@ -36543,7 +36539,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.656,
+     "score": 0.657,
      "band": "easy"
     }
    },
@@ -36712,7 +36708,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.288,
+     "score": 0.287,
      "band": "hard"
     }
    },
@@ -36742,7 +36738,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.076,
+     "score": 0.078,
      "band": "hard"
     }
    },
@@ -36780,7 +36776,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.664,
+     "score": 0.668,
      "band": "easy"
     }
    },
@@ -36813,7 +36809,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.672,
+     "score": 0.673,
      "band": "easy"
     },
     "pop-rock": {
@@ -37078,7 +37074,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.557,
+     "score": 0.56,
      "band": "normal"
     },
     "dance-pop": {
@@ -37458,10 +37454,6 @@
     },
     "pop": {
      "score": 0.8,
-     "band": "easy"
-    },
-    "synth-pop": {
-     "score": 0.73,
      "band": "easy"
     },
     "soft-pop": {
@@ -37862,7 +37854,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.654,
+     "score": 0.652,
      "band": "easy"
     }
    },
@@ -37888,7 +37880,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.551,
+     "score": 0.55,
      "band": "normal"
     },
     "dance-pop": {
@@ -38126,7 +38118,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.446,
+     "score": 0.443,
      "band": "normal"
     }
    },
@@ -38259,7 +38251,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.351,
+     "score": 0.352,
      "band": "hard"
     },
     "pop-rock": {
@@ -38719,7 +38711,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.512,
+     "score": 0.514,
      "band": "normal"
     }
    },
@@ -38751,10 +38743,6 @@
     "rock": {
      "score": 0.702,
      "band": "easy"
-    },
-    "synth-pop": {
-     "score": 0.487,
-     "band": "normal"
     },
     "soft-pop": {
      "score": 0.531,
@@ -39157,7 +39145,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.62,
+     "score": 0.621,
      "band": "easy"
     },
     "dance-pop": {
@@ -39948,7 +39936,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.868,
+     "score": 0.863,
      "band": "easy"
     }
    },
@@ -40119,7 +40107,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.322,
+     "score": 0.325,
      "band": "hard"
     }
    },
@@ -40145,7 +40133,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.125,
+     "score": 0.124,
      "band": "hard"
     }
    },
@@ -40201,7 +40189,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.601,
+     "score": 0.605,
      "band": "normal"
     }
    },
@@ -40573,7 +40561,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.452,
+     "score": 0.454,
      "band": "normal"
     }
    },
@@ -40791,7 +40779,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.618,
+     "score": 0.615,
      "band": "easy"
     }
    },
@@ -41043,7 +41031,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.401,
+     "score": 0.399,
      "band": "normal"
     }
    },
@@ -41344,7 +41332,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.466,
+     "score": 0.467,
      "band": "normal"
     }
    },
@@ -42471,7 +42459,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.409,
+     "score": 0.408,
      "band": "normal"
     }
    },
@@ -43665,7 +43653,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.512,
+     "score": 0.513,
      "band": "normal"
     }
    },
@@ -43732,7 +43720,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.434,
+     "score": 0.433,
      "band": "normal"
     }
    },
@@ -44410,7 +44398,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.406,
+     "score": 0.41,
      "band": "normal"
     }
    },
@@ -44487,7 +44475,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.09,
+     "score": 0.092,
      "band": "hard"
     }
    },
@@ -45138,7 +45126,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.824,
+     "score": 0.823,
      "band": "easy"
     },
     "dance-pop": {
@@ -45194,7 +45182,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.704,
+     "score": 0.701,
      "band": "easy"
     }
    },
@@ -45220,7 +45208,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.735,
+     "score": 0.734,
      "band": "easy"
     }
    },
@@ -45595,7 +45583,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.712,
+     "score": 0.71,
      "band": "easy"
     },
     "dance-pop": {
@@ -45722,7 +45710,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.234,
+     "score": 0.237,
      "band": "hard"
     }
    },
@@ -46080,7 +46068,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.725,
+     "score": 0.727,
      "band": "easy"
     },
     "dance-pop": {
@@ -46996,7 +46984,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.491,
+     "score": 0.493,
      "band": "normal"
     },
     "pop-rock": {
@@ -48139,7 +48127,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.135,
+     "score": 0.136,
      "band": "hard"
     }
    },
@@ -50269,7 +50257,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.236,
+     "score": 0.239,
      "band": "hard"
     },
     "dance-pop": {
@@ -50343,7 +50331,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.865,
+     "score": 0.862,
      "band": "easy"
     }
    },
@@ -50369,7 +50357,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.395,
+     "score": 0.399,
      "band": "normal"
     }
    },
@@ -50395,7 +50383,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.296,
+     "score": 0.297,
      "band": "hard"
     }
    },
@@ -52640,7 +52628,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.801,
+     "score": 0.802,
      "band": "easy"
     }
    },
@@ -53470,7 +53458,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.276,
+     "score": 0.278,
      "band": "normal"
     },
     "dance-pop": {
@@ -56622,7 +56610,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.213,
+     "score": 0.215,
      "band": "hard"
     }
    },
@@ -62521,7 +62509,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.344,
+     "score": 0.347,
      "band": "easy"
     }
    },
@@ -65466,7 +65454,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.442,
+     "score": 0.446,
      "band": "easy"
     }
    },
@@ -66610,7 +66598,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.216,
+     "score": 0.218,
      "band": "normal"
     }
    },
@@ -67584,7 +67572,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.242,
+     "score": 0.245,
      "band": "normal"
     }
    },
@@ -74622,10 +74610,6 @@
      "score": 0.406,
      "band": "normal"
     },
-    "synth-pop": {
-     "score": 0.326,
-     "band": "normal"
-    },
     "soft-pop": {
      "score": 0.35,
      "band": "hard"
@@ -74930,7 +74914,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.247,
+     "score": 0.25,
      "band": "normal"
     }
    },
@@ -80139,8 +80123,8 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.32,
-     "band": "normal"
+     "score": 0.321,
+     "band": "easy"
     }
    },
    "yearSources": {
@@ -80371,16 +80355,12 @@
      "score": 0.61,
      "band": "easy"
     },
-    "synth-pop": {
-     "score": 0.487,
+    "soft-pop": {
+     "score": 0.512,
      "band": "easy"
     },
     "teen-pop": {
      "score": 0.679,
-     "band": "easy"
-    },
-    "soft-pop": {
-     "score": 0.512,
      "band": "easy"
     }
    },
@@ -88017,7 +87997,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.158,
+     "score": 0.164,
      "band": "hard"
     }
    },
@@ -90235,7 +90215,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.208,
+     "score": 0.21,
      "band": "hard"
     },
     "teen-pop": {
@@ -90516,7 +90496,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.518,
+     "score": 0.516,
      "band": "normal"
     }
    },
@@ -92346,7 +92326,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.368,
+     "score": 0.37,
      "band": "normal"
     }
    },
@@ -93073,7 +93053,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.524,
+     "score": 0.522,
      "band": "normal"
     }
    },
@@ -97651,7 +97631,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.811,
+     "score": 0.807,
      "band": "easy"
     }
    },
@@ -99879,7 +99859,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.702,
+     "score": 0.7,
      "band": "normal"
     }
    },
@@ -102512,7 +102492,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.156,
+     "score": 0.157,
      "band": "hard"
     }
    },
@@ -104726,7 +104706,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.154,
+     "score": 0.157,
      "band": "hard"
     },
     "teen-pop": {
@@ -106877,7 +106857,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.879,
+     "score": 0.877,
      "band": "easy"
     },
     "dance-pop": {
@@ -118954,7 +118934,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.844,
+     "score": 0.842,
      "band": "easy"
     },
     "dance-pop": {
@@ -120371,7 +120351,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.254,
+     "score": 0.257,
      "band": "hard"
     },
     "teen-pop": {
@@ -123682,7 +123662,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.42,
+     "score": 0.421,
      "band": "normal"
     }
    },
@@ -132944,7 +132924,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.747,
+     "score": 0.745,
      "band": "normal"
     }
    },
@@ -134458,12 +134438,12 @@
      "score": 0.441,
      "band": "normal"
     },
-    "teen-pop": {
-     "score": 0.425,
-     "band": "normal"
-    },
     "soft-pop": {
      "score": 0.366,
+     "band": "normal"
+    },
+    "teen-pop": {
+     "score": 0.425,
      "band": "normal"
     }
    },
@@ -134643,7 +134623,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.891,
+     "score": 0.889,
      "band": "easy"
     },
     "dance-pop": {
@@ -135956,7 +135936,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.206,
+     "score": 0.207,
      "band": "hard"
     }
    },
@@ -138586,7 +138566,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.787,
+     "score": 0.783,
      "band": "easy"
     },
     "dance-pop": {
@@ -139183,7 +139163,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.662,
+     "score": 0.661,
      "band": "normal"
     }
    },
@@ -141579,7 +141559,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.497,
+     "score": 0.495,
      "band": "normal"
     }
    },
@@ -141857,7 +141837,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.826,
+     "score": 0.825,
      "band": "easy"
     },
     "pop-rock": {
@@ -142326,7 +142306,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.646,
+     "score": 0.645,
      "band": "normal"
     },
     "teen-pop": {
@@ -142408,7 +142388,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.663,
+     "score": 0.66,
      "band": "easy"
     },
     "teen-pop": {
@@ -142842,7 +142822,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.753,
+     "score": 0.749,
      "band": "easy"
     },
     "dance-pop": {
@@ -143528,7 +143508,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.418,
+     "score": 0.417,
      "band": "hard"
     }
    },
@@ -146304,7 +146284,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.511,
+     "score": 0.505,
      "band": "normal"
     },
     "dance-pop": {
@@ -146390,7 +146370,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.573,
+     "score": 0.571,
      "band": "normal"
     },
     "dance-pop": {
@@ -146617,7 +146597,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.64,
+     "score": 0.641,
      "band": "normal"
     },
     "dance-pop": {
@@ -150244,7 +150224,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.681,
+     "score": 0.68,
      "band": "easy"
     },
     "teen-pop": {
@@ -150901,7 +150881,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.581,
+     "score": 0.579,
      "band": "normal"
     }
    },
@@ -152341,10 +152321,6 @@
     "rock": {
      "score": 0.493,
      "band": "normal"
-    },
-    "synth-pop": {
-     "score": 0.363,
-     "band": "hard"
     },
     "soft-pop": {
      "score": 0.375,
@@ -154045,7 +154021,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.355,
+     "score": 0.353,
      "band": "hard"
     },
     "teen-pop": {
@@ -154374,7 +154350,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.451,
+     "score": 0.447,
      "band": "hard"
     }
    },
@@ -155191,7 +155167,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.667,
+     "score": 0.664,
      "band": "easy"
     },
     "teen-pop": {
@@ -160313,7 +160289,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.761,
+     "score": 0.758,
      "band": "easy"
     }
    },
@@ -160735,7 +160711,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.643,
+     "score": 0.644,
      "band": "normal"
     }
    },
@@ -162281,7 +162257,7 @@
     },
     "synth-pop": {
      "score": 0.485,
-     "band": "normal"
+     "band": "hard"
     }
    },
    "yearSources": {
@@ -169406,7 +169382,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.612,
+     "score": 0.609,
      "band": "normal"
     }
    },
@@ -171968,7 +171944,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.677,
+     "score": 0.675,
      "band": "easy"
     },
     "dance-pop": {
@@ -178675,7 +178651,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.598,
+     "score": 0.596,
      "band": "easy"
     }
    },
@@ -180420,7 +180396,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.689,
+     "score": 0.685,
      "band": "easy"
     }
    },
@@ -185256,7 +185232,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.534,
+     "score": 0.532,
      "band": "normal"
     }
    },
@@ -185586,7 +185562,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.544,
+     "score": 0.545,
      "band": "normal"
     }
    },
@@ -186477,7 +186453,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.339,
+     "score": 0.34,
      "band": "hard"
     },
     "dance-pop": {
@@ -187176,7 +187152,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.549,
+     "score": 0.547,
      "band": "normal"
     },
     "dance-pop": {
@@ -189445,7 +189421,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.311,
+     "score": 0.312,
      "band": "hard"
     }
    },
@@ -189663,7 +189639,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.516,
+     "score": 0.518,
      "band": "normal"
     }
    },
@@ -190279,7 +190255,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.247,
+     "score": 0.245,
      "band": "hard"
     }
    },
@@ -190744,7 +190720,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.558,
+     "score": 0.557,
      "band": "easy"
     },
     "dance-pop": {
@@ -192678,7 +192654,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.781,
+     "score": 0.78,
      "band": "easy"
     }
    },
@@ -193152,7 +193128,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.421,
+     "score": 0.422,
      "band": "normal"
     }
    },
@@ -193345,7 +193321,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.249,
+     "score": 0.248,
      "band": "hard"
     }
    },
@@ -195704,7 +195680,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.704,
+     "score": 0.706,
      "band": "easy"
     },
     "dance-pop": {
@@ -195830,7 +195806,7 @@
      "band": "hard"
     },
     "synth-pop": {
-     "score": 0.147,
+     "score": 0.15,
      "band": "hard"
     }
    },
@@ -197131,7 +197107,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.366,
+     "score": 0.367,
      "band": "normal"
     }
    },
@@ -197179,7 +197155,7 @@
      "band": "easy"
     },
     "synth-pop": {
-     "score": 0.775,
+     "score": 0.773,
      "band": "easy"
     },
     "dance-pop": {
@@ -201406,7 +201382,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.322,
+     "score": 0.324,
      "band": "hard"
     }
    },
@@ -201454,7 +201430,7 @@
      "band": "normal"
     },
     "synth-pop": {
-     "score": 0.488,
+     "score": 0.491,
      "band": "normal"
     }
    },

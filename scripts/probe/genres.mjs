@@ -87,10 +87,10 @@ export const GENRES = {
   // ---- derived subgenres (2026-12-16): filled in the build from songs the parent already has, see deriveGenres in
   //      scripts/db/run.mjs. A song needs two independent signs. `styles` = Discogs style names.
   ...Object.fromEntries(Object.entries({
-    'synth-pop': G('Synth-pop & Electropop', [1977, 2026], ['synth pop', 'synthpop classics', '80s synth pop', 'electropop', 'electropop hits'], ['synth-pop', 'synthpop', 'electropop'], { parent: 'pop', styles: ['Synth-pop', 'Electropop'] }),
+    'soft-pop': G('Soft rock & Ballads', [1960, 2026], ['soft rock', 'soft rock classics', 'power ballads', 'love ballads', 'yacht rock', 'adult contemporary'], ['soft rock', 'yacht rock', 'power ballad', 'pop ballad'], { parent: 'pop', styles: ['Soft Rock', 'Ballad', 'Yacht Rock'] }),
+    'synth-pop': G('Synth-pop & Electropop', [1977, 2026], ['synth pop', 'synthpop classics', '80s synth pop', 'electropop', 'electropop hits'], ['synth-pop', 'synthpop', 'electropop'], { parent: 'pop', not: ['soft-pop'], styles: ['Synth-pop', 'Electropop'] }),
     'dance-pop': G('Dance-pop', [1980, 2026], ['dance pop', 'dance pop hits', '90s dance pop', '2000s dance pop', '2010s dance pop'], ['dance-pop', 'dance pop'], { parent: 'pop', styles: ['Dance-pop'] }),
     'teen-pop': G('Teen pop & Boy bands', [1960, 2026], ['teen pop', 'boy bands', 'girl groups', '90s boy bands', '2000s teen pop', 'bubblegum pop'], ['teen pop', 'bubblegum pop', 'bubblegum', 'boy band', 'girl group'], { parent: 'pop', byArtist: true, styles: ['Teen Pop', 'Bubblegum'] }),
-    'soft-pop': G('Soft rock & Ballads', [1960, 2026], ['soft rock', 'soft rock classics', 'power ballads', 'love ballads', 'yacht rock', 'adult contemporary'], ['soft rock', 'yacht rock', 'power ballad', 'pop ballad'], { parent: 'pop', styles: ['Soft Rock', 'Ballad', 'Yacht Rock'] }),
 
     'gangsta-rap': G('Gangsta & Hardcore rap', [1984, 2026], ['gangsta rap', 'gangsta rap classics', 'hardcore hip hop', '90s gangsta rap', 'g funk'], ['gangsta rap', 'gangsta', 'hardcore rap', 'hardcore hip hop', 'thug rap', 'g-funk'], { parent: 'hip-hop', styles: ['Gangsta', 'Hardcore Hip-Hop', 'G-Funk', 'Thug Rap'] }),
     'east-coast': G('East Coast', [1984, 2026], ['east coast hip hop', 'new york rap', '90s east coast rap', 'boom bap', 'boom bap classics'], ['east coast hip hop', 'east coast rap', 'east coast', 'boom bap'], { parent: 'hip-hop', byArtist: true, notArtists: ['Kanye West', 'Common', 'Geto Boys', 'Cypress Hill', 'Eminem'], styles: ['Boom Bap'] }),
