@@ -1,12 +1,14 @@
 // Poster War, Swiss: two flat fields of colour and one straight diagonal that the score tilts and slides.
 import './skin.css';
-import { esc, clamp } from '../../core/engine.js';
+import { esc } from '../../core/engine.js';
 import { fit, forget } from './type.js';
 import { INK, setPalette, faceSVG, stripSVG, shortTitle, shortArtist, BACK, sticker } from './art.js';
 import { pickPalette } from '../pw-palettes.js';
+import { pwBandLayout, createBand, createTornPile } from '../pw-band.js';
 import { snd } from './sound.js';
 
-let G = null, U = 1, W = 1180, H = 820, rig, rv, rr = null, tape, pie = null, pos = 0, vel = 0, ang = 3, av = 0, goal = 0, agoal = 3, lastRig = '', lastP = -1, lastTick = 0, palIdx = -1;
+let G = null, U = 1, W = 1180, H = 820, rig, rv, rr = null, tape, bandUI = null, bandGeom = null, pos = 0, vel = 0, ang = 3, av = 0, goal = 0, agoal = 3, lastRig = '', lastTick = 0, palIdx = -1;
+const pile = createTornPile(4);
 const $ = (s, r = G.root) => r.querySelector(s), later = (ms, f) => { const run = G.run; setTimeout(() => { if (run === G.run) f(); }, ms); };
 const still = matchMedia('(prefers-reduced-motion:reduce)');
 function nextPalette() {
@@ -14,7 +16,8 @@ function nextPalette() {
   const st = document.documentElement.style;
   st.setProperty('--red', p.swiss[0]); st.setProperty('--blue', p.swiss[1]); st.setProperty('--yel', p.swissAcc);
   st.setProperty('--fr-dim', p.swissDim[0]); st.setProperty('--fb-dim', p.swissDim[1]);
-  st.backgroundColor = p.swiss[0]; const tm = document.querySelector('meta[name="theme-color"]'); if (tm) tm.content = p.swiss[0];
+  st.setProperty('--table-bg', '#111111');
+  G?.syncBg?.('#111111');
   if (rig) buildScene();
   if (G) { const tp = $('#menu .top .tb'); if (tp) { const ps = tp.querySelectorAll('path'); if (ps.length >= 2) { ps[0].setAttribute('fill', p.swiss[1]); ps[1].setAttribute('fill', p.swiss[0]); } } }
 }
@@ -40,16 +43,6 @@ function menuType(root) {
 
 // ---------- reveal and verdicts ----------
 const jag = (up) => up ? 'polygon(0 0,100% 0,100% 38%,0 62%)' : 'polygon(0 62%,100% 38%,100% 100%,0 100%)';
-function cutCard(card, song, team) { // the wrong card is cut in two along one straight diagonal and falls apart
-  const r = team ? 180 : 0, L = G.L, b = L.bin; card.classList.add('gone');
-  for (const up of [1, 0]) {
-    const e = document.createElement('div'); e.className = 'torn abs'; e.innerHTML = `<div style="clip-path:${jag(up)}">${faceSVG(song)}</div>`; G.play.append(e);
-    const x = card._x - L.cw / 2, y = card._y - L.ch / 2, s = (up ? -1 : 1) * (r ? -1 : 1), tx = b.x - L.cw / 2, ty = b.y - L.ch / 2;
-    if (still.matches) { later(700, () => e.remove()); continue; }
-    e.animate([{ transform: `translate(${x}px,${y}px) rotate(${r}deg)` }, { transform: `translate(${x - s * 14}px,${y + s * 22}px) rotate(${r + s * 6}deg)`, offset: .35 }, { transform: `translate(${tx + s * 4}px,${ty + s * 6}px) rotate(${r + s * 40}deg) scale(.5)` }], { duration: 760, fill: 'forwards', easing: 'cubic-bezier(.3,0,.2,1)' });
-    later(1500, () => e.remove());
-  }
-}
 function closeReveal() {
   if (rv.hidden) return; const y = $('.ry', rv);
   if (!still.matches) { y?.animate([{ transform: 'none' }, { transform: 'translateX(-105%)' }], { duration: 200, easing: 'cubic-bezier(.5,0,.8,.4)', fill: 'forwards' }); rv.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 180, delay: 40, fill: 'forwards' }); }
@@ -58,20 +51,19 @@ function closeReveal() {
 
 export default {
   id: 'pw-swiss', name: 'Poster War: Swiss', verdictMs: 1800,
-  layout(w, h) {
-    W = w; H = h; U = Math.min(w / 1180, h / 820); const st = document.documentElement.style; st.fontSize = 10 * U + 'px'; st.setProperty('--dk', 124 * U + 'px');
-    const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
-    return {
-      cw, ch, tw: 44 * U, spine: cw * .5, gap: cw * .07, rows: [{ y: h - y, ...r }, { y, ...r }], deck: { x: w / 2, y: h / 2, r: 0 },
-      bin: { x: w - 70 * U, y: h / 2, w: 100 * U, h: 124 * U }, bank: { x: 70 * U, y: h / 2, r: 56 * U },
-      trays: [{ x: w - 42 * U, y: h - tray, w: 520 * U, align: 'end' }, { x: 42 * U, y: tray, w: 520 * U, align: 'end' }],
-      loose: [{ x: w / 2, y: h / 2 + 138 * U }, { x: w / 2, y: h / 2 - 138 * U }],
-      bankPos: (i, n) => ({ x: (70 + (n > 1 ? (i / (n - 1) - .5) * Math.min(48, n * 10) : 0)) * U, y: h / 2 }),
-    };
+  layout(w, h, safe) {
+    W = w; H = h;
+    const res = pwBandLayout(w, h, safe, { spine: .5 });
+    U = res.U; bandGeom = res.band;
+    const st = document.documentElement.style;
+    st.fontSize = 10 * U + 'px';
+    st.setProperty('--u', U + 'px');
+    return res.layout;
   },
+  afterLayout(g) { if (bandUI && bandGeom) bandUI.layout(bandGeom); pile.relayout(g); },
   backHTML: () => BACK, faceHTML: s => faceSVG(s) + stripSVG(s), tokenHTML: () => sticker,
-  deckHTML: () => '<div class="pie"></div><div class="hole"><div class="dk"><b class="qm">?</b><svg class="dir" viewBox="0 0 40 34"><path d="M20 34L0 0H40z"/></svg></div></div>',
-  binHTML: () => '<b class="lb u">Bin</b><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M30 20L70 60M70 20L30 60"/></svg><b class="lb">Bin</b>', bankHTML: () => '<b class="lb u">Bank</b><b class="lb">Bank</b>',
+  deckHTML: () => '<i class="under u2"></i><i class="under u1"></i><div class="bk">' + BACK + '</div>',
+  binHTML: () => '<b class="u">Bin</b><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4L16 16M16 4L4 16"/></svg><b>Bin</b>', bankHTML: () => '<b class="u">Bank</b><b>Bank</b>',
   gapHTML: '<i></i>', markHTML: '<div class="strip"><span>Stolen?</span></div>',
   seatHTML: () => `<div class="left"><div data-f="hint"></div><div class="sub" data-f="sub"></div><div class="who"><i></i><b data-f="name"></b><span><b data-f="score"></b>/<b data-f="target"></b></span></div></div>
     <div class="btns"><div class="cnt" data-f="count"></div><button class="b sk" type="button" data-act="skip">Skip</button><button class="b pl" type="button" data-act="play"><span data-f="playLabel"></span></button><button class="b fl main" type="button" data-act="flip">Flip</button>
@@ -93,21 +85,22 @@ export default {
   },
   menuButtonHTML: 'Menu',
   mount(scene, g) {
-    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); nextPalette();
+    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); bandUI = createBand(g); nextPalette();
     rv = document.createElement('div'); rv.id = 'rv'; rv.hidden = true; tape = document.createElement('div'); tape.id = 'tape'; tape.hidden = true; tape.innerHTML = '<div><b>Stolen?</b><b class="u">Stolen?</b></div>'; g.root.append(rv, tape);
+    if (bandGeom) bandUI.layout(bandGeom);
     g.root.addEventListener('input', () => menuType($('#menu')));
     document.fonts?.load('800 40px "Inter Tight"', 'Aő1').then(() => document.fonts.ready).then(() => {
       forget(); menuType($('#menu'));
       for (const s of [...g.teams.flatMap(t => t.cards), ...g.bin]) $('.fc', s.el).innerHTML = faceSVG(s) + stripSVG(s);
     }).catch(() => {});
   },
-  onResize() { buildScene(); menuType($('#menu')); aim(); },
+  onResize() { buildScene(); if (bandUI && bandGeom) bandUI.layout(bandGeom); pile.relayout(G); menuType($('#menu')); aim(); },
   frame({ dt }) {
     const n = Math.max(1, Math.round(dt / .008)), h = dt / n;
     if (!still.matches) for (let i = 0; i < n; i++) { vel += ((goal - pos) * 120 - vel * 16) * h; pos += vel * h; av += ((agoal - ang) * 120 - av * 16) * h; ang += av * h; }
     const s = `translate3d(0,${pos.toFixed(1)}px,0) rotate(${ang.toFixed(2)}deg)`; if (s !== lastRig) { rig.style.transform = lastRig = s; if (rr) rr.style.transform = s; }
-    pie ||= $('#deck .pie'); const a = G.active, win = a?.st === 'window';
-    const p = Math.round((win ? clamp((G.windowLeft || 0) / (G.set.window || 5), 0, 1) : a ? G.progress || 0 : 0) * 300) / 300; if (p !== lastP) { lastP = p; pie?.style.setProperty('--p', p); }
+    bandUI?.frame(G);
+    const win = G.active?.st === 'window';
     if (win && G.arming == null) { const c = Math.ceil(G.windowLeft || 0); if (c !== lastTick && c > 0) { lastTick = c; snd.tick(c <= 2); } }
   },
   async reveal({ card, song, team, wait }) {
@@ -120,7 +113,7 @@ export default {
     snd.year(); await wait(still.matches ? 1400 : 1900);
   },
   on: {
-    refresh(_, g) { if (!G || !g.teams.length) return; aim(); g.root.dataset.st = g.active?.st || 'none'; g.seats.forEach(s => { const h = $('[data-f="hint"]', s); h.dataset.n = h.textContent.length > 24 ? 'l' : ''; }); },
+    refresh(_, g) { if (!G || !g.teams.length) return; aim(); g.root.dataset.st = g.active?.st || 'none'; g.seats.forEach(s => { const h = $('[data-f="hint"]', s); h.dataset.n = h.textContent.length > 24 ? 'l' : ''; }); bandUI?.sync(g); },
     press: () => snd.press(), draw: () => snd.draw(), grab: () => snd.grab(), hover: () => snd.hover(), place: () => snd.place(), token: () => snd.token(), arm: () => snd.arm(),
     window() { lastTick = 0; },
     steal(d) {
@@ -130,14 +123,14 @@ export default {
     skip({ card }) { card.classList.add('binned'); snd.skip(); },
     verdict(v) {
       closeReveal(); snd[v.kind]();
-      if (v.kind === 'wrong') later(420, () => cutCard(v.card, v.song, v.team));
+      if (v.kind === 'wrong') later(420, () => pile.tearIntoBin(G, v.card, v.song, v.team, () => [jag(1), jag(0)], faceSVG, still.matches));
     },
     settled({ winner, card }) {
-      if (winner == null) { card.classList.add('binned', 'gone'); later(540, () => card.classList.remove('gone')); return; }
+      if (winner == null) { card.classList.add('binned'); if (card.dataset.torn === '1') card.hidden = true; return; }
       snd.place();
     },
     win(i) { snd.win(); i.root.dataset.winner = i.winner; if (!still.matches) i.root.animate([{ transform: `translateY(${i.winner === 1 ? '-' : ''}104%)` }, { transform: 'none' }], { duration: 380, easing: 'cubic-bezier(.2,.9,.2,1)' }); },
-    reset(_, g) { pos = vel = av = 0; rv.hidden = true; rr = null; tape.hidden = true; g.play.querySelectorAll('.torn').forEach(e => e.remove()); nextPalette(); },
+    reset(_, g) { pos = vel = av = 0; rv.hidden = true; rr = null; tape.hidden = true; pile.clear(g); nextPalette(); },
     start: () => snd.draw(), menu: () => menuType($('#menu')),
   },
 };

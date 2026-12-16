@@ -41,4 +41,4 @@ export function stripSVG(song) {
 }
 export const BACK = `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><rect width="100" height="140" fill="${PAPER}"/><circle cx="50" cy="70" r="27" fill="none" stroke="${INKC}" stroke-width="2.4"/><rect x=".9" y=".9" width="98.2" height="138.2" fill="none" stroke="${INKC}" stroke-opacity=".25" stroke-width="1.2"/></svg>
   <div class="gl"><svg viewBox="0 0 100 100"><circle class="q" cx="50" cy="50" r="6"/><path class="gp" d="M40 30L72 50L40 70z"/><path class="ga" d="M36 30h9v40h-9zM55 30h9v40h-9z"/></svg></div>`;
-export const sticker = `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47" fill="${PAPER}"/><circle cx="50" cy="50" r="37" class="own"/></svg>`;
+export const sticker = `<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#FFFFFF"/><circle cx="50" cy="50" r="42" class="own"/><path d="M50 8A42 42 0 0 1 92 50H50Z" fill="#111111" fill-opacity=".28"/><rect x="44" y="22" width="12" height="56" fill="#FFFFFF"/><rect x="22" y="44" width="56" height="12" fill="#FFFFFF"/><rect x="46" y="46" width="8" height="8" fill="#111111"/></svg>`;

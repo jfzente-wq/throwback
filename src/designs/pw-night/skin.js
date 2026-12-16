@@ -2,21 +2,24 @@
 import './skin.css';
 import { esc, clamp } from '../../core/engine.js';
 import { setType, oneLine, htmlLines, forget } from './type.js';
-import { FIELD, DARK, SOFT, setPalette, pair, faceSVG, stripSVG, sticker, shortArtist, shortTitle, tear, pts } from './art.js';
+import { FIELD, DARK, SOFT, setPalette, pair, faceSVG, stripSVG, sticker, shortArtist, shortTitle, tear } from './art.js';
 import { pickPalette } from '../pw-palettes.js';
+import { pwBandLayout, createBand, createTornPile } from '../pw-band.js';
 import { snd } from './sound.js';
 
 const CUT = 64; // the one width of the one headline cut
-let G = null, U = 1, W = 1180, H = 820, rig, prg, pos = 0, vel = 0, goal = 0, flood = 0, lastTick = 0, lastRig = '', lastV = -2, rv, tape, palIdx = -1;
+let G = null, U = 1, W = 1180, H = 820, rig, bandUI = null, bandGeom = null, pos = 0, vel = 0, goal = 0, flood = 0, lastTick = 0, lastRig = '', rv, tape, palIdx = -1;
+const pile = createTornPile(4);
 const $ = (s, r = G.root) => r.querySelector(s), later = (ms, f) => { const run = G.run; setTimeout(() => { if (run === G.run) f(); }, ms); };
 const still = matchMedia('(prefers-reduced-motion:reduce)');
-const RING = 122, CIRC = 2 * Math.PI * RING;
 function nextPalette() {
   const { idx, p } = pickPalette(palIdx); palIdx = idx; setPalette(p);
   const st = document.documentElement.style;
   st.setProperty('--red', p.night[0].on); st.setProperty('--blue', p.night[1].on);
   st.setProperty('--off0', p.night[0].off); st.setProperty('--off1', p.night[1].off);
   st.setProperty('--t0', p.nightTok[0]); st.setProperty('--t1', p.nightTok[1]);
+  st.setProperty('--table-bg', '#120B0E');
+  G?.syncBg?.('#120B0E');
   if (rig) buildScene();
   if (G) { const tp = $('#menu .top .tb'); if (tp) { const ps = tp.querySelectorAll('path'); if (ps.length >= 2) { ps[0].setAttribute('fill', p.night[1].on); ps[1].setAttribute('fill', p.night[0].on); } } }
 }
@@ -31,11 +34,10 @@ function field(t) {
 function buildScene() {
   rig.innerHTML = field(1) + field(0);
   rig.parentNode.querySelectorAll('.mid').forEach(e => e.remove());
-  rig.insertAdjacentHTML('afterend', `<div class="mid"><i class="disc"></i><svg class="rg" viewBox="-130 -130 260 260"><circle class="trk" r="${RING}"/><circle class="prg" r="${RING}" transform="rotate(-90)"/></svg></div>`);
-  prg = $('.prg'); lastRig = ''; lastV = -2;
+  lastRig = '';
 }
 // the leader's colour moves into the other half; the first cards of a lead move it most
-const lead = () => { if (!G.teams.length) return 0; const d = G.teams[0].cards.length - G.teams[1].cards.length; return -Math.sign(d) * 58 * (1 - Math.pow(.68, Math.abs(d))) * U; };
+const lead = () => { if (!G.teams.length) return 0; const d = G.teams[0].cards.length - G.teams[1].cards.length; return -Math.sign(d) * 22 * (1 - Math.pow(.68, Math.abs(d))) * U; };
 
 // ---------- type that is set, not flowed ----------
 const setLine = (e, l) => { e.style.fontSize = l.fs.toFixed(1) + 'px'; e.style.fontStretch = l.wd.toFixed(1) + '%'; };
@@ -58,13 +60,7 @@ const BACK = `<svg class="art" viewBox="0 0 100 140" aria-hidden="true"><path d=
   <div class="dsc"><svg class="gl" viewBox="0 0 100 100"><g class="q"><path d="M22 36C22 12 78 10 78 37C78 56 58 54 58 69H40C40 47 58 49 58 37C58 27 41 27 41 36zM40 75h18v18H40z"/></g><path class="gp" d="M30 18L86 50L30 82z"/><path class="ga" d="M22 20h20v60H22zM58 20h20v60H58z"/></svg></div>`;
 const jag = (seed, up) => { const p = tear(seed, 100, 9, 5, -9).map(q => `${q[0]}% ${(50 + q[1]).toFixed(1)}%`); return `polygon(${up ? '0 0,100% 0,' + p.reverse().join(',') : p.join(',') + ',100% 100%,0 100%'})`; };
 function tornCard(card, song, team) {
-  const r = team ? 180 : 0, L = G.L, b = L.bin; card.classList.add('gone');
-  for (const up of [1, 0]) {
-    const e = document.createElement('div'); e.className = 'torn abs'; e.innerHTML = `<div style="clip-path:${jag(song.t, up)}">${faceSVG(song)}</div>`; G.play.append(e);
-    const x = card._x - L.cw / 2, y = card._y - L.ch / 2, s = (up ? -1 : 1) * (r ? -1 : 1), tx = b.x - L.cw / 2, ty = b.y - L.ch / 2;
-    e.animate([{ transform: `translate(${x}px,${y}px) rotate(${r}deg)` }, { transform: `translate(${x - s * 14}px,${y + s * 22}px) rotate(${r + s * 8}deg)`, offset: .3, easing: 'cubic-bezier(.5,0,.8,.6)' }, { transform: `translate(${tx + s * 6}px,${ty + s * 8}px) rotate(${r + s * 60}deg) scale(.55)` }], { duration: still.matches ? 10 : 820, fill: 'forwards', easing: 'cubic-bezier(.2,1,.4,1)' });
-    later(1650, () => e.remove());
-  }
+  pile.tearIntoBin(G, card, song, team, s => [jag(s.t, 1), jag(s.t, 0)], faceSVG, still.matches);
 }
 // after the verdict: the winning team's field floods over the dark, then the table is back
 function closeReveal(w) {
@@ -75,20 +71,17 @@ function closeReveal(w) {
 
 export default {
   id: 'pw-night', name: 'Poster War: Night', verdictMs: 1800,
-  layout(w, h) {
-    W = w; H = h; U = Math.min(w / 1180, h / 820); document.documentElement.style.setProperty('--u', U + 'px');
-    const cw = 123 * U, ch = 172.2 * U, y = ch / 2 + 12 * U, tray = ch + 35 * U, tw = 44 * U, r = { x0: 16 * U, x1: w - 16 * U, h: ch + 24 * U };
-    return {
-      cw, ch, tw, spine: cw * .35, gap: cw * .07, rows: [{ y: h - y, ...r }, { y, ...r }], deck: { x: w / 2, y: h / 2, r: 90 },
-      bin: { x: w - 78 * U, y: h / 2, w: 112 * U, h: 106 * U }, bank: { x: 78 * U, y: h / 2, r: 50 * U },
-      trays: [{ x: w - 42 * U, y: h - tray, w: 520 * U, align: 'end' }, { x: 42 * U, y: tray, w: 520 * U, align: 'end' }],
-      loose: [{ x: w / 2, y: h / 2 + 113 * U }, { x: w / 2, y: h / 2 - 113 * U }],
-      bankPos: (i, n) => ({ x: (78 + (n > 1 ? (i / (n - 1) - .5) * Math.min(58, n * 12) : 0)) * U, y: h / 2 }),
-    };
+  layout(w, h, safe) {
+    W = w; H = h;
+    const res = pwBandLayout(w, h, safe, { spine: .35 });
+    U = res.U; bandGeom = res.band;
+    document.documentElement.style.setProperty('--u', U + 'px');
+    return res.layout;
   },
+  afterLayout(g) { if (bandUI && bandGeom) bandUI.layout(bandGeom); pile.relayout(g); },
   backHTML: () => BACK, faceHTML: s => faceSVG(s) + stripSVG(s), tokenHTML: () => sticker,
-  deckHTML: () => `<i class="under"></i><i class="under"></i><div class="bk">${BACK}</div>`,
-  binHTML: () => '<b>Bin</b><svg viewBox="0 0 100 100"><path d="M24 24L76 76M76 24L24 76"/></svg><b>Bin</b>', bankHTML: () => '<b>Bank</b><b>Bank</b>',
+  deckHTML: () => '<i class="under u2"></i><i class="under u1"></i><div class="bk">' + BACK + '</div>',
+  binHTML: () => '<b class="u">Bin</b><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4L16 16M16 4L4 16"/></svg><b>Bin</b>', bankHTML: () => '<b class="u">Bank</b><b>Bank</b>',
   gapHTML: '<i></i>', markHTML: '<div class="strip"><span>Stolen?</span></div>',
   seatHTML: () => `<div class="left"><div class="head" aria-hidden="true"></div><span class="vh" data-f="hint"></span><div class="sub" data-f="sub"></div></div>
     <div class="who"><b data-f="name"></b><span><b data-f="score"></b>/<b data-f="target"></b></span></div>
@@ -111,21 +104,21 @@ export default {
   },
   menuButtonHTML: 'Menu',
   mount(scene, g) {
-    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); nextPalette();
+    G = g; rig = document.createElement('div'); rig.className = 'rig'; scene.append(rig); bandUI = createBand(g); nextPalette();
     rv = document.createElement('div'); rv.id = 'rv'; rv.hidden = true; tape = document.createElement('div'); tape.id = 'tape'; tape.hidden = true; tape.innerHTML = '<div><b>Stolen</b><b class="u">Stolen</b></div>'; g.root.append(rv, tape);
+    if (bandGeom) bandUI.layout(bandGeom);
     document.fonts?.load('900 40px Anybody', 'Aőű 1').then(() => document.fonts.ready).then(() => {
       forget(); g.root.querySelectorAll('.head,[data-f="name"]').forEach(e => { e.dataset.k = ''; }); heads(); menuType($('#menu'));
       for (const s of [...g.teams.flatMap(t => t.cards), ...g.bin]) $('.fc', s.el).innerHTML = faceSVG(s) + stripSVG(s);
     }).catch(() => {});
   },
-  onResize() { buildScene(); heads(); menuType($('#menu')); goal = lead(); },
+  onResize() { buildScene(); if (bandUI && bandGeom) bandUI.layout(bandGeom); pile.relayout(G); heads(); menuType($('#menu')); goal = lead(); },
   frame({ dt }) {
     const target = flood || goal, n = Math.max(1, Math.round(dt / .008)), h = dt / n; for (let i = 0; i < n; i++) { vel += ((target - pos) * 190 - vel * 13) * h; pos += vel * h; }
-    if (!flood) pos = clamp(pos, -96 * U, 96 * U);
+    if (!flood) pos = clamp(pos, -22 * U, 22 * U);
     const s = `translate3d(0,${pos.toFixed(1)}px,0)`; if (s !== lastRig) rig.style.transform = lastRig = s;
-    // the one bright ring: the clip while it plays, the steal time while the window is open
-    const a = G.active, v = a?.st === 'window' ? clamp((G.windowLeft || 0) / (G.set.window || 5), 0, 1) : a && G.progress > 0 && G.progress < 1 ? G.progress : -1, q = Math.round(v * 400) / 400;
-    if (q !== lastV) { lastV = q; prg.style.opacity = q < 0 ? 0 : 1; if (q >= 0) prg.style.strokeDashoffset = (CIRC * (1 - q)).toFixed(1); }
+    bandUI?.frame(G);
+    const a = G.active;
     if (a?.st === 'window' && G.arming == null) { const c = Math.ceil(G.windowLeft || 0); if (c !== lastTick && c > 0) { lastTick = c; snd.tick(c <= 2); } }
   },
   async reveal({ card, song, team, wait }) {
@@ -137,7 +130,7 @@ export default {
     const y = $('.yy', rv); y.setAttribute('visibility', 'visible'); snd.year(); if (!still.matches) y.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 200 }); await wait(1400);
   },
   on: {
-    refresh(_, g) { if (!G || !g.teams.length) return; heads(); goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; },
+    refresh(_, g) { if (!G || !g.teams.length) return; heads(); goal = lead(); for (const k of g.tokens) k.el.classList.toggle('taped', !!g.steal?.toks.includes(k)); g.root.dataset.st = g.active?.st || 'none'; bandUI?.sync(g); },
     press: () => snd.press(), draw: () => snd.draw(), grab: () => snd.grab(), place: () => snd.place(), token: () => snd.token(), arm: () => snd.arm(),
     window() { lastTick = 0; },
     steal(d) {
@@ -152,11 +145,11 @@ export default {
       if (v.kind === 'wrong') later(1000, () => tornCard(v.card, v.song, v.team)); else vel = (w ? 1 : -1) * 900 * U;
     },
     settled({ winner, card }) {
-      if (winner == null) { card.classList.add('binned', 'gone'); later(540, () => card.classList.remove('gone')); return; }
+      if (winner == null) { card.classList.add('binned'); if (card.dataset.torn === '1') card.hidden = true; return; }
       vel += (winner ? 1 : -1) * 400 * U; snd.place();
     },
     win(i) { snd.win(); flood = i.winner < 0 ? 0 : (i.winner ? 1 : -1) * (H / 2 + 120 * U); i.root.dataset.winner = i.winner; if (!still.matches) i.root.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420 }); },
-    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; tape.hidden = true; g.play.querySelectorAll('.torn').forEach(e => e.remove()); nextPalette(); },
+    reset(_, g) { flood = 0; pos = vel = 0; rv.hidden = true; tape.hidden = true; pile.clear(g); nextPalette(); },
     start: () => snd.draw(), menu: () => menuType($('#menu')),
   },
 };

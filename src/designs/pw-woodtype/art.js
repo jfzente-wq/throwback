@@ -53,3 +53,11 @@ export function inkTile(id, fill) {
   for (let i = 0; i < 40; i++) d += `<circle cx="${(r() * 400).toFixed(0)}" cy="${(r() * 400).toFixed(0)}" r="${(.8 + r() * 1.6).toFixed(1)}" fill="#7A2A10" opacity=".16"/>`;
   return `<pattern id="${id}" width="400" height="400" patternUnits="userSpaceOnUse"><rect width="400" height="400" fill="${fill}"/>${d}</pattern>`;
 }
+/** octagonal chamfered woodblock printer's slug token in team ink with cream border, notched inner rule, and center star ornament */
+export const tokenSVG = `<svg viewBox="0 0 100 100" aria-hidden="true">
+  <polygon points="22,2 78,2 98,22 98,78 78,98 22,98 2,78 2,22" fill="#F6F0E1"/>
+  <polygon points="25,7 75,7 93,25 93,75 75,93 25,93 7,75 7,25" class="own"/>
+  <path d="M24 15H76V24H85V76H76V85H24V76H15V24H24Z" fill="none" stroke="#F6F0E1" stroke-width="2.4"/>
+  <path d="M50 26L58 42L74 50L58 58L50 74L42 58L26 50L42 42Z" fill="#F6F0E1"/>
+  <polygon points="50,43 57,50 50,57 43,50" class="own"/>
+</svg>`;

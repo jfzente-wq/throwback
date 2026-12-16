@@ -1,14 +1,18 @@
 @import url('https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,600..900&display=swap');
+@import '../pw-band.css';
 /* The core writes these two on #table every frame: not inherited, so the page is not restyled. skin.js drives the visuals. */
 @property --progress{syntax:'<number>';inherits:false;initial-value:0}
 @property --window{syntax:'<number>';inherits:false;initial-value:1}
 /* Paper plus two inks. Overprint --mix is what the two make together. Text: paper on red or blue (large bold, 3.5:1 and 6:1), mix on paper (14:1). Every size is in --u: 1px on 1180 x 820. */
-:root{--red:#F2402B;--blue:#1E4FDB;--mix:#32104A;--paper:#FAF6EC;--u:1px}
-body{background:var(--paper);color:var(--paper);font:800 calc(var(--u)*22)/1 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:84%;font-kerning:none}
+:root{--red:#F2402B;--blue:#1E4FDB;--mix:#32104A;--paper:#FAF6EC;--table-bg:#32104A;--u:1px;
+  --ew:40;--et:10s;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 12'%3E%3Cg%3E%3Ccircle cx='10' cy='8.5' r='4.4'/%3E%3Ccircle cx='30' cy='8.5' r='4.4'/%3E%3Ccircle cx='20' cy='3' r='2.1'/%3E%3Ccircle cx='0' cy='3' r='2.1'/%3E%3Ccircle cx='40' cy='3' r='2.1'/%3E%3Cpath d='M0 10.5h40V12H0z'/%3E%3C/g%3E%3C/svg%3E");--band-bg:var(--mix);--band-line:rgba(250,246,236,.52);--band-cell-bg:rgba(250,246,236,.05);--band-bw:calc(var(--u)*2.5);
+  --band-fg:var(--paper);--band-accent:var(--red);--band-accent-1:var(--blue);--band-track:rgba(250,246,236,.2);--band-fill:var(--paper)}
+body{background:var(--table-bg);color:var(--paper);font:800 calc(var(--u)*22)/1 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:84%;font-kerning:none}
 svg{display:block}svg text{font-family:Anybody,Impact,'Arial Narrow',sans-serif;font-weight:900;font-kerning:none}
 button{border:0;border-radius:0;background:none;text-transform:uppercase;font-weight:900;color:var(--mix)}
 .ln{display:block;white-space:nowrap;line-height:.8;font-weight:900}
 .seat[data-team="0"],.tok[data-owner="0"]{--own:var(--red)}.seat[data-team="1"],.tok[data-owner="1"]{--own:var(--blue)}
+.ga{display:none}
 
 /* ---- the fields: flat. blue above, red below, the overprint band where they overlap ---- */
 #scene{background:var(--paper);overflow:hidden}.rig{position:absolute;inset:0}.rig i{position:absolute;left:0;right:0;will-change:transform;transform-origin:0 0}
@@ -17,18 +21,25 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 /* ---- cards: a sheet of paper with a margin, so a poster never melts into its field ---- */
 .art{position:absolute;inset:0;width:100%;height:100%}.bk,.fc{overflow:hidden}.fc{isolation:isolate}
 .vy{display:none;position:absolute;left:0;top:0;height:100%;width:44%}.tight .vy{display:block}
-.gl{fill:var(--paper)}.gl .gp{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
-.card.gone{opacity:0}.card.binned{scale:.55}.card.good{box-shadow:0 0 0 calc(var(--u)*6) var(--paper)}
+.gl{position:absolute;left:15%;top:22%;width:70%;height:56%;fill:var(--paper)}.gl .gp{display:none}.card.play .q,.card.play.paused .ga{display:none}.card.play .ga,.card.play.paused .gp{display:block}
+.card.gone{opacity:0}.card.binned{scale:.46;box-shadow:none}.card.good{box-shadow:0 0 0 calc(var(--u)*6) var(--paper)}
 .torn{width:var(--cw);height:var(--ch);z-index:130;pointer-events:none}.torn div{position:absolute;inset:0}
-/* the deck: a paper disc, the clip is one ink ring around it, a notch points at the team on turn */
-#deck{overflow:visible}#deck .dk{position:absolute;left:50%;top:50%;width:calc(var(--u)*112);height:calc(var(--u)*112);margin:calc(var(--u)*-56) 0 0 calc(var(--u)*-56);overflow:visible}
-#deck .rg{stroke:var(--red)}[data-turn="1"] #deck .rg{stroke:var(--blue)}#deck .pt{fill:var(--red);transform:rotate(90deg)}[data-turn="1"] #deck .pt{fill:var(--blue);transform:rotate(-90deg)}
-#deck>b{position:absolute;left:50%;top:50%;translate:-50% -50%;font-size:calc(var(--u)*30);font-weight:900;color:var(--mix);rotate:-90deg;pointer-events:none}[data-turn="1"] #deck>b{rotate:90deg}
+/* the deck: a real card stack matching 1:1.4 card proportions inside Cell 3 */
+#deck .under{position:absolute;inset:0;background:var(--paper);border:calc(var(--u)*2) solid var(--mix)}
+#deck .under.u1{translate:calc(var(--u)*3.5) calc(var(--u)*-3.5)}
+#deck .under.u2{translate:calc(var(--u)*7) calc(var(--u)*-7);opacity:.72}
+#deck .gl{transform-box:fill-box;transform-origin:center;rotate:-90deg}[data-turn="1"] #deck .gl{rotate:90deg}
+#deck>b{position:absolute;right:calc(var(--u)*-10);top:calc(var(--u)*-10);min-width:calc(var(--u)*38);height:calc(var(--u)*38);padding:0 calc(var(--u)*6);border:calc(var(--u)*2) solid var(--paper);display:grid;place-items:center;background:var(--mix);color:var(--paper);font-size:calc(var(--u)*18);font-weight:900;rotate:-90deg;pointer-events:none}[data-turn="1"] #deck>b{rotate:90deg}
 
 /* ---- bin, bank, tokens, zones, mark ---- */
-#bin,#bank{display:flex;flex-direction:column;align-items:center;justify-content:space-between;background:none;color:var(--paper);box-shadow:inset 0 0 0 calc(var(--u)*2) var(--paper);transition:scale .15s}#bin b,#bank b{font-size:calc(var(--u)*15);font-weight:900;text-transform:uppercase;line-height:1}#bin b:first-child,#bank b:first-child{rotate:180deg}
-#bin{padding:calc(var(--u)*7)}#bin svg{width:calc(var(--u)*40);fill:var(--paper)}#bin.hot{scale:1.12}#bank{border-radius:50%;padding:calc(var(--u)*6)}#bank.hot{scale:1.1}
-.tok{--own:var(--mix)}.tok svg{width:100%;height:100%;overflow:visible}.tok .own{fill:var(--own)}.tok.drag{scale:1.25}
+#bin,#bank{background:rgba(250,246,236,.07);border:var(--band-bw) solid var(--band-line);color:var(--paper);display:flex;flex-direction:row;align-items:center;justify-content:space-between;padding:0 calc(var(--u)*4);transition:scale .15s,background-color .15s}
+#bin b,#bank b{font-size:calc(var(--u)*13);font-weight:900;font-stretch:84%;letter-spacing:.08em;text-transform:uppercase;line-height:1;opacity:.85;writing-mode:vertical-rl}
+#bin b:first-child,#bank b:first-child{rotate:180deg}
+#bin b.u,#bank b.u{rotate:180deg}
+#bin svg{width:calc(var(--u)*24);fill:none;stroke:var(--paper);stroke-width:2.5;stroke-linecap:square;opacity:.34}
+#bin.hot,#bank.hot{scale:1.03;background:var(--paper);color:var(--mix);border-color:var(--paper)}
+#bin.hot svg{stroke:var(--mix);opacity:.85}
+.tok{--own:var(--mix)}.tok svg{width:100%;height:100%;overflow:visible}.tok .own{fill:var(--own)}.tok .mix{fill:var(--mix)}.tok.drag{scale:1.25}
 .zone::after{content:'';position:absolute;inset:0;background:var(--paper);opacity:0;transition:opacity .12s}
 [data-st=loose][data-turn="0"] .zone[data-team="0"]::after,[data-st=loose][data-turn="1"] .zone[data-team="1"]::after{opacity:.14}.zone.hot::after{opacity:.4!important}
 #mark{width:calc(var(--tw)*1.4)}.strip{position:absolute;left:50%;top:50%;width:calc(var(--ch)*1.05);height:calc(var(--tw)*1.15);transform:translate(-50%,-50%) rotate(-96deg);background:var(--paper);display:grid;place-items:center;animation:slap .2s cubic-bezier(.3,0,.3,1)}
@@ -39,10 +50,10 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 
 /* ---- seats: paper text on both inks; the team on turn gets the big line, the other one quiet line ---- */
 .seat{--row:calc(var(--u)*184);color:var(--paper)}[data-turn="0"] .seat[data-team="1"],[data-turn="1"] .seat[data-team="0"]{color:var(--mix)}.calm{display:block;font-size:calc(var(--u)*26);font-weight:800;font-stretch:80%;white-space:nowrap;line-height:1.1}.seat[data-state=idle] .sub,.seat[data-state=rival] .sub,.seat[data-state=stealing] .sub,.seat[data-state=window] .sub{display:none}
-.left{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*52));width:calc(var(--u)*470)}.head{margin-bottom:calc(var(--u)*7)}.sub{min-height:calc(var(--u)*24);font-size:calc(var(--u)*24);font-weight:800;font-stretch:72%;white-space:nowrap;line-height:1.05}.seat[data-state=idle] .sub{display:none}
+.left{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*48));width:calc(var(--u)*470)}.head{margin-bottom:calc(var(--u)*6)}.sub{min-height:calc(var(--u)*24);font-size:calc(var(--u)*24);font-weight:800;font-stretch:72%;white-space:nowrap;line-height:1.05}.seat[data-state=idle] .sub{display:none}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;opacity:0;white-space:nowrap;clip-path:inset(50%)}
-.who{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*9));height:calc(var(--u)*36);display:flex;align-items:center;gap:calc(var(--u)*14);text-transform:uppercase}.who>b{white-space:nowrap;font-weight:900;line-height:1}.who>span{font-size:calc(var(--u)*26);font-weight:900;font-stretch:80%;padding:0}
-.btns{position:absolute;right:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*60));height:calc(var(--u)*92);display:flex;gap:calc(var(--u)*14);align-items:stretch;justify-content:flex-end}
+.who{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*8));height:calc(var(--u)*34);display:flex;align-items:center;gap:calc(var(--u)*14);text-transform:uppercase}.who>b{white-space:nowrap;font-weight:900;line-height:1}.who>span{font-size:calc(var(--u)*26);font-weight:900;font-stretch:80%;padding:0}
+.btns{position:absolute;right:calc(var(--u)*20);bottom:calc(var(--row) + calc(var(--u)*52));height:calc(var(--u)*84);display:flex;gap:calc(var(--u)*14);align-items:stretch;justify-content:flex-end}
 /* buttons: paper with ink text; the one main action is the solid overprint colour, with a paper edge so it stands on either field */
 .b{min-width:48px;min-height:48px;padding:0 calc(var(--u)*20);background:none;color:inherit;box-shadow:inset 0 0 0 calc(var(--u)*2) currentColor;font-size:calc(var(--u)*26);font-stretch:72%;line-height:.95}.b:active{translate:calc(var(--u)*3) calc(var(--u)*3)}
 .btns>*{display:none}
@@ -53,8 +64,8 @@ button{border:0;border-radius:0;background:none;text-transform:uppercase;font-we
 [data-state=arming] .b.st,[data-state=stealing] .b.st{background:none;color:inherit;box-shadow:inset 0 0 0 calc(var(--u)*2) currentColor;font-size:calc(var(--u)*30);min-width:calc(var(--u)*170);width:calc(var(--u)*190)}
 [data-state=listen] .sk,[data-state=placed] .sk,[data-state=listen] .b.pl,[data-state=placed] .b.pl,[data-state=placed] .fl,[data-state=rival] .st,[data-state=arming] .st,[data-state=stealing] .st,[data-state=rival] .ps{display:block}[data-state=listen] .b.pl{width:calc(var(--u)*190)}
 .btns>button:disabled{display:none!important}
-.cnt{align-items:center;justify-content:center;min-width:calc(var(--u)*140);background:none;color:inherit;font-size:calc(var(--u)*104);padding-top:calc(var(--u)*12);font-weight:900;line-height:.8;font-stretch:110%}[data-state=window] .cnt{display:flex}
-#menuBtn{left:calc(50% + calc(var(--u)*92));top:50%;translate:0 -50%;height:48px;padding:0 calc(var(--u)*15);background:none;color:var(--paper);box-shadow:inset 0 0 0 calc(var(--u)*2) var(--paper);font-size:calc(var(--u)*19);font-stretch:80%}#devbar{left:26%;background:var(--paper);padding:4px}#devbar button{background:var(--mix);color:var(--paper);padding:0 10px}
+.cnt{align-items:center;justify-content:center;min-width:calc(var(--u)*120);background:none;color:inherit;font-size:calc(var(--u)*88);padding-top:calc(var(--u)*8);font-weight:900;line-height:.8;font-stretch:110%}[data-state=window] .cnt{display:flex}
+#menuBtn{min-height:48px;padding:0 calc(var(--u)*14);background:var(--paper);border:var(--band-bw) solid var(--paper);color:var(--mix);font-size:calc(var(--u)*18);font-stretch:86%;letter-spacing:.05em;transition:scale .12s}#menuBtn:active{scale:.96}#devbar{left:26%;background:var(--paper);padding:4px}#devbar button{background:var(--mix);color:var(--paper);padding:0 10px}
 
 /* ---- reveal: paper, the year prints in red, then in blue, and locks into register ---- */
 #rv{position:absolute;inset:0;z-index:120;overflow:hidden;background:var(--paper)}.yy{position:absolute;inset:0;width:100%;height:100%}
