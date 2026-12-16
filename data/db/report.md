@@ -1,6 +1,6 @@
 # Song database
 
-Built 2026-12-16T11:03:56.780Z from 10602 candidate songs (10602 looked up so far).
+Built 2026-12-16T11:13:28.761Z from 10602 candidate songs (10602 looked up so far).
 
 - Playable: **7914**
 - Review (never in the game): 2688: 796 × only one source has a year, 473 × no year from any source, 422 × not on TIDAL, 419 × played recording may be a later re-recording, 364 × too obscure, 286 × sources disagree, 67 × outside the genre years, 55 × held by hand, 9 × another version of this song is used, 8 × genre unclear, 6 × duplicate

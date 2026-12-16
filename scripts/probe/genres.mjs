@@ -147,6 +147,9 @@ export const FULL_RUN = {
   latin: 500, reggaeton: 300, 'latin-pop': 250,
   'disco-funk': 400, country: 500, reggae: 300,
   hungarian: 500, 'hu-pop': 300, 'hu-rock': 300,
+  // derived subgenres that need songs of their own
+  'roots-reggae': 300, dancehall: 300, ska: 300, 'neo-soul': 300, 'latin-tropical': 400, 'new-wave': 350,
+  'prog-metal': 250, 'extreme-metal': 300, 'blues-rock': 300, 'folk-rock': 300, 'thrash-metal': 250,
 };
 export const DEFAULT_CANDIDATES = 600;
 

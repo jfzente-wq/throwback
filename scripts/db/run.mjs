@@ -270,7 +270,7 @@ function deriveGenres(playable, discogs) {
       added[gid] = (added[gid] ?? 0) + 1;
     }
     if (playable.filter((s) => s.okGenres.includes(gid)).length < MIN) {
-      for (const s of playable) if (s.genres[gid]?.derived) { delete s.genres[gid]; s.okGenres = s.okGenres.filter((x) => x !== gid); }
+      for (const s of playable) if (s.okGenres.includes(gid)) { delete s.genres[gid]; s.okGenres = s.okGenres.filter((x) => x !== gid); }
       added[gid] = `too few (${added[gid] ?? 0})`;
     }
   }
