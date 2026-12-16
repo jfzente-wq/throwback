@@ -3,17 +3,43 @@
 let ctx = null, sfxBus = null, noiseBuf = null;
 const AC = () => window.AudioContext || window.webkitAudioContext;
 
+let clipPaused = false, asleepAt = 0, seenT = -1, seenAt = 0;
+// A paused stand-in tune is the only thing that puts the context to sleep on purpose.
+const parked = () => clipPaused && kind === 'synth';
+
+/** Makes sure the sound effects can be heard. iOS puts the context in 'interrupted' (other audio, lock screen, app switch), not only 'suspended'. */
 export function unlock() {
-  try { ctx = ctx || new (AC())(); if (ctx.state === 'suspended' && !clipPaused) ctx.resume(); } catch { /* no audio */ }
+  try {
+    if (!ctx || ctx.state === 'closed') {
+      // Without this the iPad's silent mode mutes the effects but not the music.
+      try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch { /* not supported */ }
+      ctx = new (AC())(); sfxBus = null; asleepAt = 0; seenT = -1;
+    }
+    if (ctx.state === 'running') asleepAt = 0;
+    else if (!parked()) { asleepAt = asleepAt || performance.now(); ctx.resume()?.catch?.(() => {}); }
+  } catch { /* no audio */ }
   return ctx;
 }
-let clipPaused = false;
+
+/** On a finger lift or click, the moments when iOS allows sound to start: wake the context, or replace one that no longer wakes up. */
+function wake() {
+  if (!ctx || parked()) return;
+  const now = performance.now(), stuck = ctx.state === 'running' ? ctx.currentTime === seenT && now - seenAt > 400 : asleepAt && now - asleepAt > 1500;
+  if (stuck && !master) { const old = ctx; ctx = null; old.close?.()?.catch?.(() => {}); }
+  else asleepAt = 0;
+  unlock();
+  if (ctx && ctx.currentTime !== seenT) { seenT = ctx.currentTime; seenAt = now; }
+}
+for (const ev of ['pointerup', 'touchend', 'click', 'keydown']) addEventListener(ev, wake, { capture: true, passive: true });
+document.addEventListener('visibilitychange', () => { if (!document.hidden && ctx) unlock(); });
 
 // ---------- sound effects ----------
 export const sfx = {
   on: true,
   _bus() {
     if (!this.on || !unlock()) return null;
+    // Asleep for a while: skip the sound, or everything skipped would play at once on waking up.
+    if (asleepAt && performance.now() - asleepAt > 600) return null;
     if (!sfxBus) { sfxBus = ctx.createGain(); sfxBus.gain.value = .5; sfxBus.connect(ctx.destination); }
     return sfxBus;
   },
