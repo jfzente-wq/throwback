@@ -228,12 +228,24 @@ function tooObscure(s) {
   if (dz == null || td == null || wiki > 1) return false; // not measured is not the same as unknown
   return s.genres.hungarian || s.genres['hu-pop'] || s.genres['hu-rock'] ? dz < 40000 && td < 0.45 : dz < 250000 && td < 0.4 && lb < 5000;
 }
+// Discogs as the second year source, only for a song where exactly one source has a year: the EARLIEST Discogs release
+// of the song must be that same year. It can confirm a year, never set or change one (later Discogs years are reissues).
+// Genres with many versions per song (Christmas): artists re-record their own standards, so an album 2-15 years younger may
+// hold a newer recording (Sinatra's Jingle Bells: 1946 single, the 1957 album plays). Those stay in review.
+function discogsConfirms(s, masters, genreIds) {
+  if (s.year.status === 'verified' || s.year.reason !== 'only one source has a year') return;
+  const year = Object.values(s.year.by)[0], known = (masters ?? []).map((m) => m.year).filter(Boolean);
+  if (!known.length || Math.min(...known) !== year) return;
+  const albums = s.years.filter((y) => y.kind === 'album').map((y) => y.year), gap = Math.min(...albums) - year;
+  if (gap >= 2 && gap <= 15 && genreIds.some((g) => GENRES[g]?.onePerSong)) return;
+  s.year = { status: 'verified', year, by: s.year.by, note: 'one source + first Discogs release' };
+  s.sources.add('discogs');
+}
 // Derived subgenres (GENRES[..].derived): a playable song of the parent genre gets the subgenre when two independent
 // signs agree. One stray user tag is not enough (it put Eminem in West Coast and AC/DC in blues). Signs:
 //   1 a genre tag of the song itself   2 the same tag from both MusicBrainz and Wikidata   3 the style of its Discogs single (data/db/discogs.json)
-//   4 the artist: tagged so as an artist, or at least 3 of their songs are here and 40 % carry a sign 1-3
-function deriveGenres(playable) {
-  const discogs = readJson(join(DB, 'discogs.json'), { songs: {} }).songs;
+//   4 the artist: tagged so as an artist, or at least half of their OTHER songs here (2 or more) carry a sign 1-3
+function deriveGenres(playable, discogs) {
   const own = new Map(playable.map((s) => [s, { song: new Set(Object.keys(s.tags).filter((t) => !/^artist:/i.test(t)).map(normTag)), both: s.tagsBoth,
     artist: new Set(Object.keys(s.tags).filter((t) => /^artist:/i.test(t)).map(normTag)), dc: new Set((discogs[s.key] ?? []).filter((m) => m.kind !== 'album').flatMap((m) => m.styles ?? []).map(normTag)) }]));
   const added = {}, MIN = 60; // a smaller subgenre stays out of the menu until a collect run finds it more songs
@@ -246,7 +258,8 @@ function deriveGenres(playable) {
     for (const [s, n] of hits) { const a = (byArtist[canonArtist(s.artist)] ??= [0, 0]); a[0]++; if (n) a[1]++; }
     for (const [s, n] of hits) {
       const [all, yes] = byArtist[canonArtist(s.artist)];
-      const artist = (all >= 3 && yes / all >= 0.4) || [...own.get(s).artist].some((t) => tags.has(t));
+      const others = yes - (n ? 1 : 0); // without this song, or its own sign would count twice
+      const artist = (all >= 3 && others / (all - 1) >= 0.5) || [...own.get(s).artist].some((t) => tags.has(t));
       if (n + (artist ? 1 : 0) < 2 || s.okGenres.includes(gid) || !genreFits({ ...s, genres: {} , year: s.year }, gid)) continue;
       s.okGenres.push(gid); s.genres[gid] = { genreAgree: null, playlists: 0, derived: true };
       added[gid] = (added[gid] ?? 0) + 1;
@@ -263,6 +276,7 @@ const maxAgree = (s) => Math.max(0, ...Object.values(s.genres).map((g) => g.genr
 function build() {
   const cands = loadCandidates();
   const enriched = loadEnriched();
+  const discogs = readJson(join(DB, 'discogs.json'), { songs: {} }).songs;
   const songs = [];
   const review = [];
   for (const c of cands.values()) {
@@ -288,6 +302,7 @@ function build() {
       s.sources.add(src);
     }
     s.year = yearVerdict(s);
+    discogsConfirms(s, discogs[s.key], Object.keys(c.genres));
     s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount }]));
     s.wrongGenres = wrongGenres(c, s.tags);
     for (const g of s.wrongGenres) delete s.genres[g];
@@ -354,7 +369,7 @@ function build() {
     }
   }
 
-  const derived = deriveGenres(playable);
+  const derived = deriveGenres(playable, discogs);
   console.log('derived subgenres:', JSON.stringify(derived));
 
   // Popularity within each genre: mean percentile of the signals the song has (needs 2+), then band per genre and
