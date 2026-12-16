@@ -263,8 +263,12 @@ function discogsConfirms(s, masters, genreIds) {
 }
 // Hungarian songs (owner, 2026-12-16): the sources are thin, one date is enough. One year source, unless an album is older;
 // without any, the shops' release date when Deezer and TIDAL agree, from 2010 on (older dates there are often reissues).
+// hungarian-years.json: the true first year of songs whose only source gave a reissue; the quote must contain the year.
+const HU_YEARS = new Map(readJson(new URL('./hungarian-years.json', import.meta.url), []).filter((x) => x.evidence.includes(String(x.year))).map((x) => [normKey(x.artist, x.title), x]));
 function hungarianSingle(s, genreIds) {
   if (s.year.status === 'verified' || !genreIds.some((g) => g === 'hungarian' || GENRES[g]?.parent === 'hungarian')) return;
+  const doc = HU_YEARS.get(normKey(s.artist, s.title));
+  if (doc) { s.year = { status: 'verified', year: doc.year, by: s.year.by, note: 'documented year (Hungarian)' }; s.sources.add(doc.url); return; }
   const albums = s.years.filter((y) => y.kind === 'album').map((y) => y.year), first = Math.min(...albums);
   if (s.year.reason === 'only one source has a year') {
     const year = Object.values(s.year.by)[0];
