@@ -27,26 +27,52 @@ export async function loadCategories() {
   for (const id of Object.keys(G).filter(i => !G[G[i].parent]).sort(size)) { out.push(row(id)); for (const c of row(id).children.sort(size)) out.push(row(c)); }
   return out;
 }
-/** Verified songs of one or more categories as {a: artist, t: title, y: year, tid, band, sc, seed}. */
+/** Verified songs of one or more categories as {a: artist, t: title, y: year, tid, band, sc, seed, cats: {category: score}}. */
 export async function loadSongs(catOrCats) {
   blocked = blocked || await get('blocklist.json').catch(() => []);
   const ids = (Array.isArray(catOrCats) ? catOrCats : [catOrCats]).filter(Boolean);
   const byKey = new Map();
-  const add = s => {
+  const add = (s, cat) => {
     const a = s.artist || s.a, t = s.title || s.t, y = s.year || s.y, tid = s.tidalId || s.tid;
     if (!tid || !y || blocked.some(b => b.tid === tid || (b.a === a && b.t === t))) return;
     const k = tid || `${String(a || '').trim().toLowerCase()}|${String(t || '').trim().toLowerCase()}`;
     const prev = byKey.get(k);
-    if (!prev) { byKey.set(k, { a, t, y, tid, st: s.st, band: s.band, sc: s.sc }); return; }
+    if (!prev) { byKey.set(k, { a, t, y, tid, st: s.st, band: s.band, sc: s.sc, cats: { [cat]: s.sc } }); return; }
+    prev.cats[cat] = s.sc;
     if ((BAND_RANK[s.band] ?? 9) < (BAND_RANK[prev.band] ?? 9)) prev.band = s.band;
     if (typeof s.sc === 'number' && (typeof prev.sc !== 'number' || s.sc > prev.sc)) prev.sc = s.sc;
   };
   for (const cat of ids) {
-    if (cat === 'global') { v1 = v1 || await get('songs_v1.json'); for (const s of (Array.isArray(v1) ? v1 : v1.songs)) add(s); }
-    else { db = db || await get('db/game.json'); for (const s of db.songs) if (s.genres?.[cat]) add({ ...s, band: s.genres[cat].band, sc: s.genres[cat].score }); }
+    if (cat === 'global') { v1 = v1 || await get('songs_v1.json'); for (const s of (Array.isArray(v1) ? v1 : v1.songs)) add(s, cat); }
+    else { db = db || await get('db/game.json'); for (const s of db.songs) if (s.genres?.[cat]) add({ ...s, band: s.genres[cat].band, sc: s.genres[cat].score }, cat); }
   }
   return [...byKey.values()].map((s, i) => ({ ...s, seed: i + 1 }));
 }
 export const pick = (songs, { diff, y0, y1 }) => songs.filter(s => BANDS[diff].includes(s.band) && s.y >= Math.min(y0, y1) && s.y <= Math.max(y0, y1));
-/** Shuffled deck with at most 2 songs per year and 3 per artist (from each artist's top 12 in genre pools). */
-export function buildDeck(pool) { return shuffle(capCount(capCount(shuffle(capPoolArtists(pool)), s => s.y, MAX_PER_YEAR), artistKey, MAX_ARTIST_PER_DECK)); } // second shuffle: the filters push rare years/artists to the end, where cards are drawn first
+/**
+ * Shuffled deck with at most 2 songs per year and 3 per artist (from each artist's top 12 in genre pools).
+ * Several categories: they take turns, so each one gets the same number of cards whatever its size. The deck is
+ * drawn from the end, so the turns are laid out from the end too: when a small category runs out, only the last
+ * cards of a long game come from the others alone.
+ */
+export function buildDeck(pool) {
+  const ids = [...new Set(pool.flatMap(s => Object.keys(s.cats || {})))];
+  // second shuffle: the filters push rare years/artists to the end, where cards are drawn first
+  if (ids.length < 2) return shuffle(capCount(capCount(shuffle(capPoolArtists(pool)), s => s.y, MAX_PER_YEAR), artistKey, MAX_ARTIST_PER_DECK));
+  const used = new Set(), years = {}, artists = {};
+  const open = s => !used.has(s.tid) && (years[s.y] || 0) < MAX_PER_YEAR && (artists[artistKey(s)] || 0) < MAX_ARTIST_PER_DECK;
+  let turn = ids.map(id => ({ got: [], left: shuffle(capPoolArtists(pool.filter(s => id in s.cats).map(s => ({ ...s, sc: s.cats[id] })))) }));
+  const all = turn;
+  while (turn.length) {
+    for (const c of shuffle(turn)) {
+      c.left = c.left.filter(open);
+      const s = c.left.pop(); if (!s) continue;
+      used.add(s.tid); years[s.y] = (years[s.y] || 0) + 1; artists[artistKey(s)] = (artists[artistKey(s)] || 0) + 1; c.got.push(s);
+    }
+    turn = turn.filter(c => c.left.length);
+  }
+  for (const c of all) shuffle(c.got); // rare years are picked last: spread them over the category's turns
+  const deck = [];
+  for (let i = 0; all.some(c => c.got[i]); i++) deck.push(...shuffle(all.map(c => c.got[i]).filter(Boolean)));
+  return deck.reverse();
+}
