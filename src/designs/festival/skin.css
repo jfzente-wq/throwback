@@ -134,7 +134,7 @@ b,h1,h2{font-weight:400}
 .mn{position:absolute;top:calc(50% - 4rem);width:23.4rem;height:9rem;--tc:var(--c0);--td:var(--d0)}.n0{left:calc(50% - 58rem);rotate:-2deg}.n1{right:calc(50% - 58rem);rotate:2deg;--tc:var(--c1);--td:var(--d1)}
 .mn input{width:100%;height:100%;border:0;border-radius:0;outline:0;text-align:center;background:linear-gradient(90deg,#0000 0 24%,#1B1A3B1C 24% 27%,#0000 27% 73%,#1B1A3B1C 73% 76%,#0000 76%),var(--tc);border-bottom:.7rem solid var(--td);font:3.1rem/1 var(--disp);color:var(--paper);padding:0 1rem;clip-path:polygon(0 0,50% 6%,100% 0,98% 96%,50% 100%,2% 96%);-webkit-user-select:text;user-select:text}.mn input:focus{color:var(--sun)}
 .board{position:absolute;left:50%;width:63.6rem;margin-left:-31.8rem;top:14.8rem;bottom:10.4rem;background:#14344A;border:.5rem solid var(--ink);border-radius:1.2rem;padding:1.6rem 2.2rem 1.4rem}
-.front{height:100%;display:flex;flex-direction:column;gap:1.2rem}.board:has(.more:not([hidden])) .front{display:none}
+.front{height:100%;display:flex;flex-direction:column;gap:1.2rem}
 .lineup{flex:1;min-height:0;overflow-y:auto;touch-action:pan-y;display:flex;flex-wrap:wrap;justify-content:center;align-content:safe center;gap:.4rem .6rem;scrollbar-width:thin}
 .lineup button{border:0;background:none;min-height:4.9rem;padding:.2rem 1.3rem .5rem;font:3rem/1 var(--disp);color:var(--paper);border-radius:.6rem}.lineup button:nth-child(3n+2){color:#8EE3D2}.lineup button:nth-child(3n){color:#FFA77A}
 .lineup.few button{font-size:4rem;min-height:6rem;padding-inline:1.7rem}.lineup.many{align-content:flex-start;gap:0 .2rem;padding-bottom:2.4rem;-webkit-mask:linear-gradient(#000 calc(100% - 2.6rem),#0000);mask:linear-gradient(#000 calc(100% - 2.6rem),#0000)}.lineup.many button{font-size:2.3rem;min-height:4.7rem;padding-inline:.9rem}.lineup button[data-parent]{font-size:2.2rem!important;min-height:4.9rem!important}.lineup button[aria-pressed=true]{background:var(--sun);color:var(--ink);rotate:-1.5deg}
@@ -146,4 +146,4 @@ b,h1,h2{font-weight:400}
 .opts[data-opts=start] button,.opts[data-opts=diff] button{font-size:1.75rem;padding-inline:.2rem}.opts[data-opts=diff] button{flex:1 1 auto}
 .more{height:100%;overflow-y:auto;display:flex;flex-direction:column;justify-content:safe center;gap:1.6rem}.grid{gap:1.4rem 2.2rem}.lk{grid-column:1/-1}.lk .opts{flex-wrap:wrap}.lk .opts button{flex:1 0 auto;padding:0 1.1rem}.xt{display:flex;gap:.8rem}.more p{margin:0;font-size:1.8rem;text-align:center}.more p:empty{display:none}
 .mg footer{position:absolute;left:50%;bottom:1.6rem;width:63.6rem;margin-left:-31.8rem;display:flex;justify-content:center;gap:1.6rem}.mg footer .sg{min-height:7.4rem}.mg footer .main{flex:1;font-size:5rem}.mg footer .sg:not(.main){min-width:13rem}.sg:disabled{opacity:.5}
-[data-act=more] .b,.mg:has(.more:not([hidden])) [data-act=more] .a{display:none}.mg:has(.more:not([hidden])) [data-act=more] .b{display:inline}
+

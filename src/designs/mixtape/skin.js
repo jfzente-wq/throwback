@@ -201,12 +201,12 @@ export default {
         <label class="name" data-team="1"><input data-input="n1" maxlength="16" aria-label="Name of the team at the top" autocomplete="off" spellcheck="false"></label></header>
       <div class="mid"><div class="sheet"><div class="stick" data-cats></div></div>${dial('diff', 'Difficulty')}${dial('target', 'Cards to win')}</div>
       <div class="reelbox"><div class="yy"><i class="hb">${hub}</i><b data-f="y0"></b></div><div class="strip" data-years></div><div class="yy"><i class="hb">${hub}</i><b data-f="y1"></b></div></div>
-      <footer><p class="lcd"><span data-f="catLabel"></span><b data-f="status"></b></p>${key('more', 'more', '<em>More</em>')}${key('resume', 'resume', '<em>Resume</em>')}${key('deal', 'deal', `<i class="ic">${ICON.play}</i><em data-f="go"></em>`)}</footer>
-      <div class="hatch" data-more hidden>${screw('s1')}${screw('s2')}
+      <footer><p class="lcd"><span data-f="catLabel"></span><b data-f="status"></b></p>${key('more', 'more', '<em>Settings</em>')}${key('resume', 'resume', '<em>Resume</em>')}${key('deal', 'deal', `<i class="ic">${ICON.play}</i><em data-f="go"></em>`)}</footer>
+      <div class="hatch" data-more hidden>
         <div class="sws">${sw('clip', 'Clip length')}${sw('start', 'Clip starts')}${sw('tokens', 'Tokens at the start')}${sw('price', 'A steal costs')}${sw('window', 'Time to steal')}${sw('controls', 'Controls')}${sw('sound', 'Sound effects')}</div>
         <div class="lk"><h2>Look</h2><div data-looks></div></div>
         <div class="lk"><h2>Legacy</h2><div data-legacy></div></div>
-        <div class="hrow"><p><span data-f="account"></span></p>${key('tidal', 'sml', '<em data-f="tidalBtn"></em>')}${key('fullscreen', 'sml', '<em>Full screen</em>')}${key('dev', 'sml', '<em>Developer</em>')}${key('more', 'sml done', '<em>Done</em>')}</div></div></div>`;
+        <div class="hrow"><p><span data-f="account"></span></p>${key('tidal', 'sml', '<em data-f="tidalBtn"></em>')}${key('fullscreen', 'sml', '<em>Full screen</em>')}${key('dev', 'sml', '<em>Developer</em>')}</div></div></div>`;
   },
   menuMount(root) { root.querySelectorAll('.dial').forEach(d => d.querySelector('.knob').addEventListener('click', () => { const b = [...d.querySelectorAll('[data-set]')], i = b.findIndex(x => x.getAttribute('aria-pressed') === 'true'); b[(i + 1) % b.length].click(); })); },
   menuSync(root, m) {

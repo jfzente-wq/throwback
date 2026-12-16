@@ -53,7 +53,9 @@ export function createGame(skin) {
   else if (Array.isArray(saved.cats) && saved.cats.length === 1) { set.cat = saved.cats[0]; set.mix = []; }
   else { set.cat = saved.cat || DEF.cat; set.mix = []; }
   delete set.cats;
-  const activeCats = () => set.mix.length ? set.mix : [set.cat];
+  // the box and the picked genre are played together; before v2 a genre left over from an earlier pick was ignored while the box had any
+  if (set.mix.length && saved.v !== 2) set.cat = null; set.v = 2;
+  const activeCats = () => [...new Set([...set.mix, ...(set.cat ? [set.cat] : [])])];
   sfx.on = set.sound; root.dataset.controls = set.controls;
   let cats = [], songs = [], loading = true, loadErr = '', tidalMod = null, tidalUser = null;
 
@@ -396,6 +398,8 @@ export function createGame(skin) {
   const m = {
     set, get cats() { return cats; }, get inGame() { return g.phase === 'play'; },
     get cat() { return cats.find(c => c.id === set.cat); },
+    /** the main genre whose subgenres are on show, or null for the list of main genres */
+    get open() { return openCat; },
     get catLabel() {
       const ls = activeCats().map(id => cats.find(c => c.id === id)?.label).filter(Boolean);
       return !ls.length ? '…' : ls.length === 1 ? ls[0] : ls.length === 2 ? `${ls[0]} + ${ls[1]}` : `${ls[0]} + ${ls[1]} +${ls.length - 2}`;
@@ -407,13 +411,15 @@ export function createGame(skin) {
     get status() { return loading ? 'Loading songs…' : loadErr || `${m.count} songs`; },
     get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : __DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'; },
     async change(key, val) {
-      set[key] = val; if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val;
+      set[key] = val; if (key === 'cat' && val) openCat = openOf(val); if (key === 'mix' && !val.length && !set.cat) set.cat = DEF.cat;
+      if (key === 'sound') sfx.on = val; if (key === 'controls') root.dataset.controls = val;
       try { localStorage.setItem('tb_designs', JSON.stringify(set)); } catch { /* private mode */ }
-      if (key === 'mix' || (key === 'cat' && !set.mix.length)) await loadCat();
+      if (key === 'mix' || key === 'cat') await loadCat();
       syncMenu(); emit('setting', { key, val });
     },
   };
   g.menu = m;
+  let openCat = null; const openOf = id => cats.find(c => c.id === id)?.parent || (cats.some(c => c.parent === id) ? id : null);
   const catSig = () => [...activeCats()].sort().join(',');
   async function loadCat() {
     loading = true; loadErr = ''; syncMenu(); const sig = catSig();
@@ -423,6 +429,13 @@ export function createGame(skin) {
   // Generic bindings so every skin's menu works the same: see CONTRACT.md
   function buildMenu() {
     menuEl.innerHTML = skin.menuHTML(m);
+    // Settings: the skin's own panel of extra options, shown as a window over the menu
+    const more = menuEl.querySelector('[data-more]');
+    if (more) {
+      const pop = h('<div id="settings" data-settings hidden><div class="set-box" role="dialog" aria-modal="true" aria-label="Settings"><header><h2>Settings</h2><button type="button" class="set-x" data-act="more" aria-label="Close settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header></div></div>');
+      more.removeAttribute('data-more'); more.hidden = false; more.classList.add('set-body'); pop.firstChild.append(more); menuEl.append(pop);
+      pop.addEventListener('click', e => { if (e.target === pop) pop.hidden = true; });
+    }
     menuEl.querySelectorAll('[data-cats]').forEach(e => { if (!e.parentElement?.querySelector('[data-mix]')) e.insertAdjacentElement('afterend', h('<div class="mix-bar" data-mix></div>')); });
     menuEl.querySelectorAll('[data-opts]').forEach(e => { const k = e.dataset.opts; e.setAttribute('role', 'group'); e.innerHTML = OPTS[k].map(([v, l], i) => `<button type="button" data-set="${k}" data-i="${i}">${skin.optHTML?.(k, v, l) ?? esc(l)}</button>`).join(''); });
     menuEl.querySelectorAll('[data-input]').forEach(e => { e.value = set[e.dataset.input]; e.addEventListener('input', () => { set[e.dataset.input] = e.value; m.change(e.dataset.input, e.value); }); });
@@ -433,22 +446,26 @@ export function createGame(skin) {
   }
   function syncMenu() {
     if (!menuEl.firstChild) return;
-    const mixed = new Set(set.mix);
+    const mixed = new Set(set.mix), openNow = openCat;
     menuEl.querySelectorAll('[data-cats]').forEach(e => {
-      const sig = cats.length + ''; if (e.dataset.sig !== sig) { e.dataset.sig = sig; e.innerHTML = cats.map(c => `<button type="button" data-cat="${esc(c.id)}"${c.parent ? ` data-parent="${esc(c.parent)}"` : ''}>${skin.catHTML?.(c) ?? `${esc(c.label)}`}</button>`).join(''); }
+      const sig = cats.length + ''; if (e.dataset.sig !== sig) { e.dataset.sig = sig; e.innerHTML = '<button type="button" class="cat-back" data-act="catback" aria-label="Back to all genres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H4M11 5l-7 7 7 7"/></svg></button>' + cats.map(c => `<button type="button" data-cat="${esc(c.id)}"${c.parent ? ` data-parent="${esc(c.parent)}"` : ''}>${skin.catHTML?.(c) ?? `${esc(c.label)}`}</button>`).join(''); }
       e.querySelectorAll('[data-cat]').forEach(b => {
-        b.setAttribute('aria-pressed', b.dataset.cat === set.cat);
-        const open = !b.dataset.parent || b.dataset.parent === set.cat || m.cat?.parent === b.dataset.parent;
-        b.hidden = mixed.has(b.dataset.cat) || (!open && !e.hasAttribute('data-all'));
+        const id = b.dataset.cat, up = b.dataset.parent;
+        b.setAttribute('aria-pressed', id === set.cat || (!openNow && !!set.cat && m.cat?.parent === id));
+        b.classList.toggle('in-mix', mixed.has(id));
+        b.hidden = openNow ? id !== openNow && up !== openNow : !!up;
       });
+      e.classList.toggle('sub', !!openNow); e.querySelector('.cat-back').hidden = !openNow;
+      if (e.dataset.open !== (openNow || '')) { e.dataset.open = openNow || ''; e.scrollTop = 0; }
       const more = () => e.classList.toggle('more-below', e.scrollHeight - e.clientHeight - e.scrollTop > 4);
       if (!e.dataset.fade) { e.dataset.fade = 1; e.addEventListener('scroll', more, { passive: true }); }
       requestAnimationFrame(more);
     });
     menuEl.querySelectorAll('[data-mix]').forEach(box => {
       box.dataset.active = set.mix.length > 0;
+      const pick = set.cat && !mixed.has(set.cat) ? set.cat : null;
       box.innerHTML = set.mix.length
-        ? set.mix.map(id => { const lb = cats.find(c => c.id === id)?.label || id; return `<span class="mix-chip" data-mix-id="${esc(id)}"><b>${esc(lb)}</b><button type="button" class="mix-x" data-unmix="${esc(id)}" aria-label="Remove ${esc(lb)}">×</button></span>`; }).join('')
+        ? [...set.mix, ...(pick ? [pick] : [])].map(id => { const lb = cats.find(c => c.id === id)?.label || id; return `<span class="mix-chip${id === pick ? ' pick' : ''}" data-mix-id="${esc(id)}"><b>${esc(lb)}</b><button type="button" class="mix-x" data-unmix="${esc(id)}" aria-label="Remove ${esc(lb)}">×</button></span>`; }).join('')
         : '<span class="mix-hint">Drag here to play with multiple genres</span>';
     });
     menuEl.querySelectorAll('[data-set]').forEach(b => b.setAttribute('aria-pressed', OPTS[b.dataset.set][+b.dataset.i][0] === set[b.dataset.set]));
@@ -463,7 +480,8 @@ export function createGame(skin) {
     menuEl.querySelectorAll('[data-act="deal"]').forEach(b => { b.disabled = !m.ready; }); menuEl.querySelectorAll('[data-act="resume"],[data-ingame]').forEach(b => { b.hidden = !m.inGame; });
     menuEl.dataset.ingame = m.inGame; skin.menuSync?.(menuEl, m, g);
   }
-  function openMenu() { scrollTo(0, 0); const a = g.active; if (a?.au === 'playing' && !a.loading) toggleClip(); winEl.hidden = true; menuEl.hidden = false; syncMenu(); emit('menu'); }
+  addEventListener('keydown', e => { const d = menuEl.querySelector('[data-settings]'); if (e.key === 'Escape' && d && !d.hidden) d.hidden = true; });
+  function openMenu() { const d = menuEl.querySelector('[data-settings]'); if (d) d.hidden = true; scrollTo(0, 0); const a = g.active; if (a?.au === 'playing' && !a.loading) toggleClip(); winEl.hidden = true; menuEl.hidden = false; syncMenu(); emit('menu'); }
 
   function showTidalAuth(mode = 'login') {
     root.querySelector('#tidalAuth')?.remove();
@@ -492,7 +510,7 @@ export function createGame(skin) {
   menuEl.addEventListener('pointerdown', e => {
     if (e.button > 0) return;
     const btn = e.target.closest('[data-cats] [data-cat]'); if (!btn) return;
-    const sx = e.clientX, sy = e.clientY, id = e.pointerId, cid = btn.dataset.cat;
+    const sx = e.clientX, sy = e.clientY, id = e.pointerId, cid = btn.dataset.cat, boxed = set.mix.includes(cid);
     let moved = false, ghost = null, scroll = null; const list = btn.closest('[data-cats]'), t0 = performance.now();
     const mv = ev => {
       if (ev.pointerId !== id) return;
@@ -502,6 +520,7 @@ export function createGame(skin) {
         // a list that does not fit scrolls: swipe up, or a quick swipe down once it is scrolled; everything else picks the genre up
         const room = list.scrollHeight - list.clientHeight - list.scrollTop;
         if (Math.abs(dy) > Math.abs(dx) && (dy < 0 ? room > 1 : list.scrollTop > 1 && performance.now() - t0 < 220)) { scroll = list.scrollTop; return; }
+        if (boxed) return;
         moved = true;
         btn.classList.add('cat-dragging');
         ghost = h(`<div id="catGhost">${esc(cats.find(c => c.id === cid)?.label || btn.textContent.trim())}</div>`);
@@ -521,7 +540,7 @@ export function createGame(skin) {
       suppressCatClick = performance.now() + 250; if (scroll != null) return;
       if (ev.type === 'pointerup' && mixTarget(ev.clientX, ev.clientY) && !set.mix.includes(cid)) {
         unlock(); emit('press', { el: btn });
-        m.change('mix', [...set.mix, cid]);
+        set.cat = null; m.change('mix', [...set.mix, cid]); // what was tapped on the way here is not part of the deck
       }
     };
     addEventListener('pointermove', mv); addEventListener('pointerup', up); addEventListener('pointercancel', up);
@@ -552,8 +571,8 @@ export function createGame(skin) {
       }
       return;
     }
-    if (b.dataset.unmix) { emit('press', { el: b }); return m.change('mix', set.mix.filter(c => c !== b.dataset.unmix)); }
-    if (b.dataset.cat) { if (performance.now() < suppressCatClick) return; emit('press', { el: b }); return m.change('cat', b.dataset.cat); }
+    if (b.dataset.unmix) { emit('press', { el: b }); return b.dataset.unmix === set.cat && !set.mix.includes(set.cat) ? m.change('cat', null) : m.change('mix', set.mix.filter(c => c !== b.dataset.unmix)); }
+    if (b.dataset.cat) { if (performance.now() < suppressCatClick) return; emit('press', { el: b }); const id = b.dataset.cat; if (!set.mix.includes(id)) return m.change('cat', id); openCat = openOf(id); return syncMenu(); }
     if (b.dataset.set) { emit('press', { el: b }); return m.change(b.dataset.set, OPTS[b.dataset.set][+b.dataset.i][0]); }
     const t = +(b.closest('.seat')?.dataset.team ?? 0), act = b.dataset.act;
     if (act === 'menu' && performance.now() - lastDragEnd < 350) return;
@@ -563,7 +582,8 @@ export function createGame(skin) {
       menu: openMenu, resume: () => { menuEl.hidden = true; refresh(); }, deal: () => { tryFullscreen(); start(); }, again: () => { tryFullscreen(); start(); }, tomenu: () => { winEl.hidden = true; openMenu(); },
       fullscreen: toggleFullscreen,
       tidal: () => { if (!tidalMod) return; if (tidalUser) { tidalMod.doLogout(); tidalUser = null; source.tidal = null; syncMenu(); } else showTidalAuth('login'); },
-      more: () => { const d = menuEl.querySelector('[data-more]'); if (d) d.hidden = !d.hidden; },
+      more: () => { const d = menuEl.querySelector('[data-settings]'); if (d) d.hidden = !d.hidden; },
+      catback: () => { openCat = null; syncMenu(); },
       dev: () => { if (set.dev) return m.change('dev', false); if (window.prompt('Developer password:') === '69420') m.change('dev', true); },
       peek: () => { peek = !peek; refresh(); },
       obscure: () => { if (!g.active) return; const s = g.active.s, l = JSON.parse(localStorage.getItem('throwback.obscure') || '[]'); if (!l.some(x => x.tid === s.tid)) l.push({ cat: activeCats().join(','), a: s.a, t: s.t, y: s.y, tid: s.tid }); localStorage.setItem('throwback.obscure', JSON.stringify(l)); b.textContent = `${l.length} marked`; },
@@ -618,7 +638,7 @@ export function createGame(skin) {
       } catch (e) { console.warn('TIDAL not available', e); }
       if (!tidalUser && !root.querySelector('#tidalAuth')) showTidalAuth('login');
     }
-    try { cats = await loadCategories(); set.mix = set.mix.filter(id => cats.some(c => c.id === id)); if (!cats.some(c => c.id === set.cat)) set.cat = 'global'; } catch (e) { console.warn(e); } await loadCat();
+    try { cats = await loadCategories(); set.mix = set.mix.filter(id => cats.some(c => c.id === id)); if (!cats.some(c => c.id === set.cat)) set.cat = set.mix.length ? null : 'global'; } catch (e) { console.warn(e); } await loadCat();
   }
   g.ready = boot();
 

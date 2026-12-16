@@ -81,9 +81,9 @@ const menuHTML = () => `
 <div class="mwall"></div>
 <div class="mstage">
   <header class="mhead"><h1 aria-label="Throwback">${[...'THROWBACK'].map((c, i) => `<span class="fl" style="--i:${i}"><i class="t"><u>${c}</u></i><i class="b"><u>${c}</u></i><i class="f"><u>${c}</u></i></span>`).join('')}</h1>
-    <div class="mbtns"><button type="button" class="plate" data-act="resume">Resume</button><button type="button" class="plate" data-act="more"><span class="m0">More</span><span class="m1">Back to genres</span></button></div></header>
+    <div class="mbtns"><button type="button" class="plate" data-act="resume">Resume</button><button type="button" class="plate" data-act="more">Settings</button></div></header>
   <section class="tt"><h2><span>Genre</span><em data-f="catLabel"></em></h2><div class="rows" data-cats></div></section>
-  <section class="more" data-more hidden><h2><span>More</span></h2><div class="mrows">
+  <section class="more" data-more hidden><div class="mrows">
     ${opt('Clip length', 'clip')}${opt('Clip start', 'start')}${opt('Tokens at the start', 'tokens')}${opt('Price of a steal', 'price')}${opt('Steal countdown', 'window')}${opt('Controls', 'controls')}${opt('Sound effects', 'sound')}
     <div class="fld lk"><span class="lb">Look</span><div class="seg" data-looks></div></div>
     <div class="fld lk"><span class="lb">Legacy</span><div class="seg" data-legacy></div></div>
