@@ -13,12 +13,10 @@
 .pwb-lbl{font-size:calc(var(--u)*14);font-weight:900;letter-spacing:.04em;text-transform:uppercase;line-height:1;white-space:nowrap}
 .pwb-lbl.u{rotate:180deg}
 .pwb-mid{width:100%;display:flex;flex-direction:column;align-items:center;gap:calc(var(--u)*6)}
-.pwb-arrow{display:block;width:0;height:0;border-left:calc(var(--u)*8) solid transparent;border-right:calc(var(--u)*8) solid transparent;border-top:calc(var(--u)*9) solid var(--band-accent,var(--red,#F2402B));transition:rotate .25s ease,border-top-color .2s ease}
-[data-turn="1"] .pwb-arrow{rotate:180deg;border-top-color:var(--band-accent-1,var(--blue,#1E4FDB))}
+.pwb-arrow{display:block;width:0;height:0;border-left:calc(var(--u)*8) solid transparent;border-right:calc(var(--u)*8) solid transparent;border-top:calc(var(--u)*9) solid var(--band-fg);transition:rotate .25s ease}
+[data-turn="1"] .pwb-arrow{rotate:180deg}
 .pwb-meter{width:100%;height:calc(var(--u)*10);background:var(--band-track,rgba(250,246,236,.18));overflow:hidden;position:relative}
 .pwb-fill{position:absolute;inset:0;transform-origin:left center;transform:scaleX(0);background:var(--band-fill,var(--paper,#FAF6EC));will-change:transform}
-.pwb[data-mode="window"] .pwb-fill{background:var(--band-win,var(--red,#F2402B))}
-[data-turn="1"] .pwb[data-mode="window"] .pwb-fill{background:var(--band-win-1,var(--blue,#1E4FDB))}
 
 /* Persistent torn card halves in the bin */
 .torn-piece{position:absolute;left:0;top:0;width:var(--cw);height:var(--ch);pointer-events:none;z-index:6;will-change:transform}

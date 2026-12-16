@@ -6,7 +6,7 @@
 /* Every size is in --u: 1px on an 1180 x 820 screen, set in layout(). One headline cut (Anybody, width 64) everywhere. */
 :root{--paper:#E2D7BE;--soft:#D9CEB6;--dim:#A99E88;--dark:#0B0708;--ink:#140C0E;--red:#9E1F2C;--blue:#1B3A8F;--t0:#D2564A;--t1:#6F93E6;--table-bg:#120B0E;--u:1px;
   --ew:240;--et:40s;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 12' preserveAspectRatio='none'%3E%3Cpath d='M0 12V6Q30 -3 60 6T120 6T180 6T240 6V12z'/%3E%3C/svg%3E");--band-bg:#120B0E;--band-line:rgba(242,232,216,.32);--band-cell-bg:rgba(242,232,216,.04);--band-bw:calc(var(--u)*1.5);
-  --band-fg:#F2E8D8;--band-accent:var(--t0);--band-accent-1:var(--t1);--band-track:rgba(242,232,216,.14);--band-fill:#F2E8D8;--band-win:var(--t0);--band-win-1:var(--t1)}
+  --band-fg:#F2E8D8;--band-track:rgba(242,232,216,.14);--band-fill:#F2E8D8;}
 body{background:var(--table-bg);color:var(--paper);font:800 calc(var(--u)*20)/1 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:64%;font-kerning:none}
 svg{display:block}svg text{font-family:Anybody,Impact,'Arial Narrow',sans-serif;font-weight:900;font-kerning:none}
 button{border:0;border-radius:0;background:none;text-transform:uppercase;font-weight:900;letter-spacing:.03em}

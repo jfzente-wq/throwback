@@ -6,7 +6,7 @@
 /* Paper plus two inks. Overprint --mix is what the two make together. Text: paper on red or blue (large bold, 3.5:1 and 6:1), mix on paper (14:1). Every size is in --u: 1px on 1180 x 820. */
 :root{--red:#F2402B;--blue:#1E4FDB;--mix:#32104A;--paper:#FAF6EC;--table-bg:#32104A;--u:1px;
   --ew:40;--et:10s;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 12'%3E%3Cg%3E%3Ccircle cx='10' cy='8.5' r='4.4'/%3E%3Ccircle cx='30' cy='8.5' r='4.4'/%3E%3Ccircle cx='20' cy='3' r='2.1'/%3E%3Ccircle cx='0' cy='3' r='2.1'/%3E%3Ccircle cx='40' cy='3' r='2.1'/%3E%3Cpath d='M0 10.5h40V12H0z'/%3E%3C/g%3E%3C/svg%3E");--band-bg:var(--mix);--band-line:rgba(250,246,236,.52);--band-cell-bg:rgba(250,246,236,.05);--band-bw:calc(var(--u)*2.5);
-  --band-fg:var(--paper);--band-accent:var(--red);--band-accent-1:var(--blue);--band-track:rgba(250,246,236,.2);--band-fill:var(--paper)}
+  --band-fg:var(--paper);--band-track:rgba(250,246,236,.2);--band-fill:var(--paper)}
 body{background:var(--table-bg);color:var(--paper);font:800 calc(var(--u)*22)/1 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:84%;font-kerning:none}
 svg{display:block}svg text{font-family:Anybody,Impact,'Arial Narrow',sans-serif;font-weight:900;font-kerning:none}
 button{border:0;border-radius:0;background:none;text-transform:uppercase;font-weight:900;color:var(--mix)}

@@ -6,7 +6,7 @@
 /* Every size is in --u: 1px on an 1180 x 820 screen, set in layout(). */
 :root{--red:#D2412B;--teal:#0E5560;--paper:#F3EBDA;--ink:#26212B;--acc:#F0B63A;--table-bg:#201C24;--u:1px;
   --ew:300;--et:52s;--edge:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 12' preserveAspectRatio='none'%3E%3Cpath d='M0 12V8L62 2 118 7 190 1 252 10 300 8V12z'/%3E%3C/svg%3E");--band-bg:#201C24;--band-line:rgba(250,245,235,.52);--band-cell-bg:rgba(250,245,235,.06);--band-bw:calc(var(--u)*2.5);
-  --band-fg:#FAF5EB;--band-accent:var(--red);--band-accent-1:var(--teal);--band-win:var(--acc);--band-win-1:var(--acc);
+  --band-fg:#FAF5EB;
   --band-track:rgba(250,245,235,.18);--band-fill:#FAF5EB}
 body{background:var(--table-bg);color:var(--ink);font:800 calc(var(--u)*20)/1 Anybody,Impact,'Arial Narrow',sans-serif;font-stretch:84%;font-kerning:none}
 svg{display:block}svg text{font-family:Anybody,Impact,'Arial Narrow',sans-serif;font-weight:900;font-kerning:none}
