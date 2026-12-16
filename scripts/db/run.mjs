@@ -86,6 +86,9 @@ async function collect() {
 // ------------------------------------------------------------------ enrich
 // a later re-recording listed under the song's own name: "[2018]", "(2024 Rework)"
 const REMADE_RE = /[([][^)\]]*(\b20\d\d\b|rework|re-?record)[^)\]]*[)\]]/i;
+// Songs whose playlists carry a later re-recording: the original recording to use instead {key: {isrc, dur, why}}.
+// Lookups of another recording do not count, so a pinned song is looked up again and stays out of the game until then.
+const PINS = readJson(join(DB, 'recordings.json'), {});
 function loadCandidates(genres = null) {
   const dir = join(DB, 'candidates');
   const byKey = new Map();
@@ -110,6 +113,7 @@ function loadCandidates(genres = null) {
       byKey.set(s.key, { key: s.key, artist: s.artist, title: s.title, isrc: s.isrc, ids: { ...s.ids }, genres: { [c.genre]: s } });
     }
   }
+  for (const [k, pin] of Object.entries(PINS)) { const c = byKey.get(k); if (c) Object.assign(c, { isrc: pin.isrc, ids: {}, pin }); }
   return byKey;
 }
 function loadEnriched() {
@@ -118,7 +122,7 @@ function loadEnriched() {
   if (!existsSync(dir)) return out;
   for (const f of readdirSync(dir).filter((f) => f.endsWith('.jsonl'))) {
     const m = new Map();
-    for (const line of readFileSync(join(dir, f), 'utf8').split('\n')) { if (!line.trim()) continue; try { const r = JSON.parse(line); m.set(r.key, r); } catch { /* a half-written last line after a crash */ } }
+    for (const line of readFileSync(join(dir, f), 'utf8').split('\n')) { if (!line.trim()) continue; try { const r = JSON.parse(line); if (!PINS[r.key] || r.isrc === PINS[r.key].isrc) m.set(r.key, r); } catch { /* a half-written last line after a crash */ } }
     out[f.replace(/\.jsonl$/, '')] = m;
   }
   return out;
@@ -157,7 +161,7 @@ async function enrich() {
   const stopAt = t0 + hours * 3600000;
   for (const c of todo) {
     if (Date.now() > stopAt || n >= limit) break;
-    const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, years: [], tags: {}, metrics: {} };
+    const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, pin: c.pin, years: [], tags: {}, metrics: {} };
     // one genre's settings are enough: lookups do not depend on the genre
     await enrichSong(s, adapters, GENRES[Object.keys(c.genres)[0]], stats);
     appendFileSync(file, JSON.stringify({ key: s.key, worker, sources: usable, at: now(), isrc: s.isrc, ids: s.ids, years: s.years, tags: s.tags, metrics: s.metrics }) + '\n');

@@ -1,7 +1,7 @@
 // TIDAL catalogue (OpenAPI v2, client-credentials token). Runs only in GitHub Actions (secret not on disk).
 // collect: public playlists found by search -> their tracks. enrich: the playable track for a song,
 // matched by ISRC first, else search + ARTIST CHECK (the old builder skipped the artist check -> wrong songs).
-import { normKey, UNWANTED } from '../common.mjs';
+import { normKey, sameName, UNWANTED } from '../common.mjs';
 import { queryPlan, balanced } from '../genres.mjs';
 import { genreMatcher } from './deezer.mjs';
 
@@ -49,7 +49,7 @@ async function tracksById(ctx, ids) {
 }
 const artistOk = (song, t) => {
   const want = normKey(song.artist, 'x').split('|')[0];
-  return t.artists.some((n) => { const h = normKey(n, 'x').split('|')[0]; return h && (h === want || h.includes(want) || want.includes(h)); });
+  return t.artists.some((n) => { const h = normKey(n, 'x').split('|')[0]; return h && (h === want || h.includes(want) || want.includes(h) || sameName(song.artist, n)); });
 };
 const titleOk = (song, t) => normKey('x', song.title).split('|')[1] === normKey('x', t.title).split('|')[1];
 
@@ -101,7 +101,9 @@ export async function enrich(song, ctx) {
     const ids = (s?.data?.relationships?.tracks?.data ?? s?.data?.[0]?.relationships?.tracks?.data ?? []).map((x) => String(x.id)).slice(0, 10);
     cands = [...(await tracksById(ctx, ids)).values()];
   }
-  const ok = cands.filter((t) => artistOk(song, t) && titleOk(song, t) && !UNWANTED.test(t.title + ' ' + t.version));
+  // a pinned song (data/db/recordings.json) only accepts that recording: same code, or the same length
+  const pinOk = (t) => !song.pin || t.isrc === song.pin.isrc || Math.abs(t.dur - song.pin.dur) <= 4;
+  const ok = cands.filter((t) => artistOk(song, t) && titleOk(song, t) && pinOk(t) && !UNWANTED.test(t.title + ' ' + t.version));
   if (!ok.length) return { ids: {}, years: [], tags: [], metrics: { tidalFound: 0 } };
   // prefer: same ISRC, no version tag, highest popularity
   ok.sort((a, b) => ((b.isrc && b.isrc === song.isrc) - (a.isrc && a.isrc === song.isrc)) || (!!a.version - !!b.version) || ((b.popularity ?? 0) - (a.popularity ?? 0)));

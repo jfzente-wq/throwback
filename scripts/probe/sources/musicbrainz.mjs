@@ -18,7 +18,7 @@
 // `alternatives` (extra field, not in the contract) so the runner can see conflicts; metrics.mbMainRecordingYear
 // keeps the main recording's own date. ids.mbidAlt lists other candidate MBIDs for ListenBrainz.
 
-import { normKey, UNWANTED } from '../common.mjs';
+import { normKey, UNWANTED, sameName } from '../common.mjs';
 import { GENRES } from '../genres.mjs';
 
 export const name = 'musicbrainz';
@@ -40,7 +40,7 @@ function artistMatches(song, rec) {
   const want = artistPart(song.artist);
   if (!want) return true;
   for (const c of rec['artist-credit'] || []) {
-    for (const n of [c.name, c.artist?.name]) if (n && artistPart(n) === want) return true;
+    for (const n of [c.name, c.artist?.name]) if (n && (artistPart(n) === want || sameName(song.artist, n))) return true;
   }
   const whole = fullNorm(creditName(rec));
   return whole.includes(want);

@@ -81,6 +81,12 @@ export function normKey(artist, title) {
   return n(firstArtist) + '|' + n(title);
 }
 
+/** Same artist name in either order: Hungarian names are listed as "Máté Péter" and "Péter Máté". */
+export function sameName(a, b) {
+  const k = (s) => normKey(s, 'x').split('|')[0].split(' ').sort().join(' ');
+  return k(a) !== '' && k(a) === k(b);
+}
+
 /** Titles that are not the original studio recording. */
 // Title for the card: drop release/version tags that say nothing about the song, keep real subtitles
 // ("My Own Summer (Shove It)", "Rollin' (Air Raid Vehicle)"). "Alive (Chris Lord-Alge Mix)" -> "Alive".

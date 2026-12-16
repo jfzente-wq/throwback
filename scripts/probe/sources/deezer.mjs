@@ -14,7 +14,7 @@
 import { createHash } from 'node:crypto';
 import { existsSync, unlinkSync } from 'node:fs';
 import { join } from 'node:path';
-import { CACHE_DIR, normKey, UNWANTED } from '../common.mjs';
+import { CACHE_DIR, normKey, UNWANTED, sameName } from '../common.mjs';
 import { GENRES, queryPlan, balanced } from '../genres.mjs';
 
 export const name = 'deezer';
@@ -217,7 +217,7 @@ async function findTrack(song, ctx) {
     const res = await dz(ctx, `/search?q=${encodeURIComponent(q)}&limit=25`);
     // Search results carry no ISRC, so "same recording" = same artist|title key, same length (±3 s), no version tag.
     // (Filtering on t.isrc matched nothing and left the arbitrary ISRC copy: Duality rank 197k vs ~800k.)
-    const hits = (res?.data ?? []).filter((t) => normKey(t.artist?.name, t.title) === key
+    const hits = (res?.data ?? []).filter((t) => (normKey(t.artist?.name, t.title) === key || (sameName(artist, t.artist?.name) && normKey('x', t.title) === normKey('x', title)))
       && !UNWANTED.test(`${t.title} ${t.title_version ?? ''} ${t.album?.title ?? ''}`)
       && (!byIsrc?.duration || Math.abs((t.duration ?? 0) - byIsrc.duration) <= 3));
     if (byIsrc && !hits.some((h) => h.id === byIsrc.id)) hits.push(byIsrc);
