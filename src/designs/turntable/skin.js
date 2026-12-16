@@ -2,6 +2,7 @@
 // A record has no upside down, so the middle of the table reads the same for both teams.
 import './skin.css';
 import { sfx, esc, clamp, wait } from '../../core/engine.js';
+import { winJingle } from '../../core/jingle.js';
 import { sleeve, look } from './art.js';
 import { wood, grain, alu, vinyl, platter, daylight, cv } from './tex.js';
 
@@ -172,7 +173,7 @@ export default {
     skip(_, g) { recOut(g.L.bin.x, g.L.bin.y, g); slap(.3, .3); },
     token() { keyClick(); },
     tokenGrab() { sfx.noise(.02, { freq: 3800, q: 2, vol: .16 }); },
-    win() { [196, 247, 294, 370, 440, 587].forEach((f, i) => ep(f, i * .12, .17, 1.8)); for (let i = 0; i < 10; i++) slap(.25 + i * .09, .13); },
+    win() { winJingle((f, w, d, v) => ep(f, w, .16 * v, d * 1.5), (w, v) => slap(w, .13 * v)); },
   },
 
   winHTML({ winner, note, teams, target }) {

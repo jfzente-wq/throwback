@@ -17,6 +17,8 @@ export const sfx = {
     if (!sfxBus) { sfxBus = ctx.createGain(); sfxBus.gain.value = .5; sfxBus.connect(ctx.destination); }
     return sfxBus;
   },
+  /** Fade out everything that still sounds or is scheduled (the winning tune when the next game starts). */
+  hush() { if (!sfxBus) return; const b = sfxBus, t = ctx.currentTime; sfxBus = null; b.gain.setValueAtTime(b.gain.value, t); b.gain.linearRampToValueAtTime(0, t + .15); setTimeout(() => b.disconnect(), 300); },
   /** One pitched blip. slide = end frequency. when = seconds from now. */
   tone(freq, dur = .12, { type = 'sine', vol = .3, when = 0, slide = 0, attack = .004 } = {}) {
     const bus = this._bus(); if (!bus) return;

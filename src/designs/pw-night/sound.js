@@ -1,5 +1,6 @@
 // Evening sounds: low, soft, wooden. Sine and triangle only, nothing sharp.
 import { sfx } from '../../core/engine.js';
+import { winJingle } from '../../core/jingle.js';
 const thud = (w = 0, v = .3) => sfx.tone(110, .22, { type: 'sine', vol: v, when: w, slide: 60 });
 const note = (n, w = 0, d = .5, v = .07) => sfx.tone(440 * 2 ** ((n - 69) / 12), d, { type: 'triangle', vol: v, when: w });
 export const snd = {
@@ -17,5 +18,5 @@ export const snd = {
   stolen: () => { sfx.noise(.14, { freq: 1500, slide: 500, q: .6, vol: .1 }); note(55, .12, .4); note(62, .26, .7); },
   token: () => sfx.tone(520, .06, { type: 'sine', vol: .08, slide: 360 }),
   skip: () => sfx.noise(.18, { freq: 1800, slide: 500, vol: .08 }),
-  win: () => { [[57, 64, 69], [59, 66, 71], [61, 68, 73], [64, 69, 76]].forEach((c, i) => c.forEach(n => note(n, i * .5, i === 3 ? 1.6 : .7, .06))); thud(0, .3); thud(1.5, .34); },
+  win: () => winJingle((f, w, d, v) => { sfx.tone(f, d * 1.3, { type: 'sine', vol: .14 * v, when: w, attack: .02 }); sfx.tone(f, d, { type: 'triangle', vol: .04 * v, when: w }); }, (w, v) => thud(w, .28 * v)),
 };

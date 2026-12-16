@@ -1,5 +1,6 @@
 // Print-shop percussion, kept low: squeegee, stamp, paper, tape.
 import { sfx } from '../../core/engine.js';
+import { winJingle } from '../../core/jingle.js';
 const thud = (w = 0, v = .3) => { sfx.tone(120, .16, { type: 'sine', vol: v, when: w, slide: 42 }); sfx.noise(.05, { freq: 900, vol: v * .4, when: w, filter: 'lowpass' }); };
 const clap = (w = 0, v = .16) => { for (const d of [0, .014]) sfx.noise(.06, { freq: 1500, q: .8, vol: v, when: w + d }); };
 const rip = (w = 0, d = .3, v = .16) => { for (let i = 0; i < 5; i++) sfx.noise(d / 5, { freq: 2200 + Math.random() * 2600, q: .7, vol: v * (.5 + Math.random() * .5), when: w + i * d / 5 }); };
@@ -15,5 +16,5 @@ export const snd = {
   wrong: () => { rip(.2, .3, .2); sfx.tone(150, .4, { type: 'sawtooth', vol: .05, slide: 55 }); },
   stolen: () => { rip(0, .16, .15); stab([58, 64], .16, .36, .06); },
   token: () => sfx.tone(520, .05, { type: 'triangle', vol: .09, slide: 700 }),
-  win: () => { for (let i = 0; i < 3; i++) { thud(i * .5, .34); clap(i * .5 + .2, .16); } stab([57, 61, 64, 69], 0, .9, .05); },
+  win: () => winJingle((f, w, d, v) => sfx.tone(f, d, { type: 'triangle', vol: .13 * v, when: w }), (w, v) => { thud(w, .34 * v); clap(w + .215, .1 * v); }),
 };

@@ -1,6 +1,7 @@
 // Festival: an open-air festival seen from above, two crowds who live with the game. See ../CONTRACT.md
 import './skin.css';
 import { esc, sfx } from '../../core/engine.js';
+import { winJingle } from '../../core/jingle.js';
 import { Crowd, TEAM } from './crowd.js';
 import { ground, beams, fence, gate, star } from './ground.js';
 
@@ -147,7 +148,7 @@ export default {
     settled(d, g) { E.hl.className = 'off'; g.root.classList.remove('rev'); S.hands(3, .08); },
     win({ winner }, g) {
       E.hl.className = ''; for (const t of [0, 1]) crowd.mood(t, winner < 0 || t === winner ? 'wild' : 'polite', { rnd: .4 }); if (winner >= 0) crowd.confetti(winner, 90);
-      S.brass([392, 392, 523, 659, 587, 784], 0, .14, .1); S.cheer(.35, 2.4); clearInterval(fire); let n = 0; const c = winner < 0 ? null : TEAM[winner];
+      winJingle((f, w, d, v) => { for (const k of [1, 1.005]) sfx.tone(f * k, d, { type: 'sawtooth', vol: .055 * v, when: w, attack: .012 }); }, (w, v) => S.hands(3, .12 * v, w)); S.cheer(.35, 2.4); setTimeout(() => g.phase === 'over' && E.menu.hidden && S.cheer(.35, 2.4), 5200); clearInterval(fire); let n = 0; const c = winner < 0 ? null : TEAM[winner];
       const go = () => { if (g.phase !== 'over' || !E.menu.hidden) return clearInterval(fire); const L = g.L; crowd.shell(L.W / 2 + (n % 2 ? 1 : -1) * (330 + Math.random() * 190) * u, L.H / 2 + (Math.random() - .5) * 130 * u, c ? (n % 3 ? c.m : c.l) : TEAM[n % 2].m); if (n < 14) { sfx.tone(90, .25, { vol: .22, slide: 40 }); sfx.noise(.5, { freq: 3000, q: .4, vol: .07, when: .05 }); } if (n % 7 === 6 && winner >= 0) crowd.confetti(winner, 40); n++; };
       go(); fire = setInterval(go, 620);
     },

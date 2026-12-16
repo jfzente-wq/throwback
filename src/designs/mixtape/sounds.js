@@ -1,5 +1,6 @@
 // Plastic, springs and tape. Everything stays under the level of the clip.
 import { sfx } from '../../core/engine.js';
+import { winJingle } from '../../core/jingle.js';
 const T = (f, d, o) => sfx.tone(f, d, o), N = (d, o) => sfx.noise(d, o);
 const run = (notes, gap, d, o) => notes.forEach((f, i) => T(f, d, { ...o, when: (o.when || 0) + i * gap }));
 export const snd = {
@@ -24,5 +25,5 @@ export const snd = {
   turn() { N(.03, { freq: 340, filter: 'lowpass', vol: .4 }); run([440, 587], .09, .12, { type: 'triangle', vol: .12 }); },
   token() { N(.012, { freq: 3000, q: 4, vol: .25 }); T(640, .07, { type: 'triangle', vol: .16 }); T(860, .07, { type: 'triangle', vol: .12, when: .05 }); },
   start() { run([262, 330, 392, 523], .08, .13, { type: 'triangle', vol: .18 }); },
-  win() { N(.05, { freq: 300, filter: 'lowpass', vol: .7 }); T(300, .5, { type: 'sawtooth', slide: 2600, vol: .05 }); run([523, 659, 784, 1047, 784, 1047, 1319], .12, .26, { type: 'triangle', vol: .24, when: .4 }); run([262, 330, 392], .24, .5, { type: 'square', vol: .05, when: .4 }); run([2093, 2637, 3136], .07, .2, { vol: .07, when: 1.3 }); },
+  win() { N(.05, { freq: 300, filter: 'lowpass', vol: .7 }); T(300, .4, { type: 'sawtooth', slide: 2600, vol: .05 }); winJingle((f, w, d, v) => { T(f, d, { type: 'triangle', vol: .2 * v, when: w + .4 }); if (v === 1) T(f / 2, d, { type: 'square', vol: .03, when: w + .4 }); }, (w, v) => N(.05, { freq: 300, filter: 'lowpass', vol: .5 * v, when: w + .4 })); },
 };

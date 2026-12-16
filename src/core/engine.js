@@ -381,7 +381,7 @@ export function createGame(skin) {
     const info = { winner: t, note, teams: g.teams.map(x => ({ name: x.name, cards: x.cards.length, songs: x.cards })), target: set.target };
     winEl.innerHTML = skin.winHTML(info); winEl.hidden = false; emit('win', { ...info, root: winEl });
   }
-  function reset() { g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; }
+  function reset() { sfx.hush(); g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; }
   /** opts (tests, demos): deal: [cards, cards], tokens: [n, n], songs */
   function start(opts = {}) {
     scrollTo(0, 0); root.querySelector('#tidalAuth')?.remove();
@@ -579,7 +579,7 @@ export function createGame(skin) {
     emit('press', { el: b, act, team: t });
     ({
       play: toggleClip, flip: askFlip, skip: discard, steal: () => armSteal(t), pass: () => { winLeft = 0; }, draw: () => { const a = draw(); if (a) { take(a, t); update(); startClip(); } },
-      menu: openMenu, resume: () => { menuEl.hidden = true; refresh(); }, deal: () => { tryFullscreen(); start(); }, again: () => { tryFullscreen(); start(); }, tomenu: () => { winEl.hidden = true; openMenu(); },
+      menu: openMenu, resume: () => { menuEl.hidden = true; refresh(); }, deal: () => { tryFullscreen(); start(); }, again: () => { tryFullscreen(); start(); }, tomenu: () => { sfx.hush(); winEl.hidden = true; openMenu(); },
       fullscreen: toggleFullscreen,
       tidal: () => { if (!tidalMod) return; if (tidalUser) { tidalMod.doLogout(); tidalUser = null; source.tidal = null; syncMenu(); } else showTidalAuth('login'); },
       more: () => { const d = menuEl.querySelector('[data-settings]'); if (d) d.hidden = !d.hidden; },

@@ -1,6 +1,7 @@
 // Departures: a station in daylight. Timelines are railway lines, cards are enamel station signs, the year arrives on a split-flap board.
 import './skin.css';
 import { esc, sfx } from '../../core/engine.js';
+import { winJingle } from '../../core/jingle.js';
 import { Board, fit } from './board.js';
 
 const up = s => s.toLocaleUpperCase('hu');
@@ -211,7 +212,7 @@ export default {
     start() { S.roll(3, .3); },
     win({ winner, teams }, g) {
       const a = winner < 0 ? 'A DRAW' : up(teams[winner].name), b = winner < 0 ? 'BOTH LINES ARRIVED' : 'WINS THE GAME', n = String(teams[Math.max(0, winner)].cards).padStart(4); over = winner; busy = true;
-      for (const t of [0, 1]) board.set(t, a, b, n, { steps: 8, stagger: 34 }); S.chime([523.3, 659.3, 784, 1046.5], .26, .2); S.roll(9, 1.1); S.horn(2.3, .08); setTimeout(() => { if (over === winner) busy = false; }, 2000);
+      for (const t of [0, 1]) board.set(t, a, b, n, { steps: 8, stagger: 34 }); winJingle((f, w, d, v) => { sfx.tone(f, d * 1.5, { vol: .2 * v, when: w, attack: .008 }); sfx.tone(f * 2, d, { vol: .05 * v, when: w }); }, (w, v) => sfx.noise(.05, { freq: 320, vol: .16 * v, when: w })); S.horn(6.2, .06); setTimeout(() => { if (over === winner) busy = false; }, 2000);
     },
   },
 };
