@@ -442,7 +442,7 @@ export function createGame(skin) {
         b.hidden = mixed.has(b.dataset.cat) || (!open && !e.hasAttribute('data-all'));
       });
       const more = () => e.classList.toggle('more-below', e.scrollHeight - e.clientHeight - e.scrollTop > 4);
-      if (!e.dataset.more) { e.dataset.more = 1; e.addEventListener('scroll', more, { passive: true }); }
+      if (!e.dataset.fade) { e.dataset.fade = 1; e.addEventListener('scroll', more, { passive: true }); }
       requestAnimationFrame(more);
     });
     menuEl.querySelectorAll('[data-mix]').forEach(box => {
