@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // Self-contained Discogs monthly MASTERS dump downloader, streaming XML parser, and song matcher.
-// Downloads newest discogs_YYYYMMDD_masters.xml.gz (CC0) into C:/Users/Zente/throwback-discogs,
+// Downloads newest discogs_YYYYMMDD_masters.xml.gz (CC0) into ~/throwback-discogs (or DISCOGS_DIR),
 // verifies size + SHA-256 checksum, streams and matches against data/db/candidates/*.json,
 // and writes compact JSON to data/db/discogs.json.
 
+import { homedir } from 'node:os';
 import { createHash } from 'node:crypto';
 import {
   createReadStream,
@@ -28,7 +29,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = resolve(__dirname, '../..');
 const CANDIDATES_DIR = join(PROJECT_ROOT, 'data/db/candidates');
 const OUTPUT_PATH = join(PROJECT_ROOT, 'data/db/discogs.json');
-const DOWNLOAD_DIR = process.env.DISCOGS_DIR || 'C:/Users/Zente/throwback-discogs';
+const DOWNLOAD_DIR = process.env.DISCOGS_DIR || join(homedir(), 'throwback-discogs');
 
 const INDEX_BASE = 'https://data.discogs.com/';
 const UA = 'Mozilla/5.0 (compatible; MusicDumpMatcher/1.0)';

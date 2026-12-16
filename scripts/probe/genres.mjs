@@ -128,6 +128,12 @@ export const GENRES = {
     ['magyar pop', 'hungarian pop'], { parent: 'hungarian' }),
   'hu-rock': G('Magyar rock', [1960, 2026], ['magyar rock', 'magyar rock klasszikusok', 'magyar rockzene', 'magyar rock slágerek', 'magyar metal'],
     ['magyar rock', 'hungarian rock', 'magyar metal'], { parent: 'hungarian' }),
+  'hu-rap': G('Magyar rap', [1990, 2026], ['magyar rap', 'magyar hip hop', 'magyar trap', 'magyar rap klasszikusok', 'hungarian rap', 'magyar rap slágerek'],
+    ['magyar rap', 'hungarian hip hop', 'hungarian rap', 'magyar hip hop'], { parent: 'hungarian' }),
+  'alt-pop': G('Alt-pop', [2008, 2026], ['alt pop', 'alternative pop', 'indie pop hits', 'bedroom pop', 'dark pop', 'alt pop hits'],
+    ['alt-pop', 'alternative pop', 'bedroom pop', 'dark pop', 'indie pop', 'art pop', 'electropop'], { parent: 'pop' }),
+  'emo-rap': G('Emo rap', [2012, 2026], ['emo rap', 'sad rap', 'soundcloud rap', 'emo trap', 'melodic rap'],
+    ['emo rap', 'cloud rap', 'soundcloud rap', 'emo trap', 'trap metal', 'lo-fi hip hop'], { parent: 'hip-hop' }),
 };
 
 const HU_SUFFIX = { 60: 'as', 70: 'es', 80: 'as', 90: 'es', 2000: 'es', 2010: 'es', 2020: 'as' };
@@ -149,6 +155,7 @@ export const FULL_RUN = {
   hungarian: 500, 'hu-pop': 300, 'hu-rock': 300,
   // derived subgenres that need songs of their own
   'roots-reggae': 300, dancehall: 300, ska: 300, 'neo-soul': 300, 'latin-tropical': 400, 'new-wave': 350,
+  'hu-rap': 400, 'alt-pop': 400, 'emo-rap': 350,
   'prog-metal': 250, 'extreme-metal': 300, 'blues-rock': 300, 'folk-rock': 300, 'thrash-metal': 250,
 };
 export const DEFAULT_CANDIDATES = 600;
