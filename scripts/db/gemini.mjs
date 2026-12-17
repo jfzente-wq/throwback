@@ -38,15 +38,32 @@ const genreList = (v) => (v === 'later' ? Object.keys(GENRES).filter((g) => GENR
 const NO_TOOLS = 'Do not use tools and do not touch any file, answer from your knowledge only. ';
 
 // ------------------------------------------------------------------ asking
+// Weekly Gemini quota used up: the app never answers, its log says "Individual quota reached ... Resets in 112h54m54s". Until
+// then only answers from the cache count (each question would otherwise wait 15 minutes for nothing).
+const QUOTA = join(CACHE, 'quota-until.txt');
+const APP_LOG = join(process.env.APPDATA ?? '', 'Antigravity', 'logs', 'language_server.log');
+function quotaEmpty(since = null) {
+  if (since) {
+    try {
+      const last = readFileSync(APP_LOG, 'utf8').split('\n').filter((l) => l.includes('Individual quota reached')).at(-1);
+      const at = /E(\d\d)(\d\d) (\d\d):(\d\d):(\d\d)/.exec(last ?? ''), m = /Resets in (?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?/.exec(last ?? '');
+      const when = at && new Date(new Date().getFullYear(), at[1] - 1, +at[2], +at[3], +at[4], +at[5]).getTime();
+      if (m && when >= since - 1000) writeFileSync(QUOTA, new Date(when + ((+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0)) * 1000).toISOString());
+    } catch { /* no log */ }
+  }
+  try { return new Date(readFileSync(QUOTA, 'utf8').trim()) > new Date(); } catch { return false; }
+}
 /** One question, answered with a JSON array. The short transcript cuts long answers, the full one does not. */
 async function ask(prompt, title, { timeout = 900 } = {}) {
   mkdirSync(CACHE, { recursive: true });
   const id = createHash('sha1').update(MODEL + prompt).digest('hex');
   const hit = join(CACHE, id + '.json');
   if (existsSync(hit)) return JSON.parse(readFileSync(hit, 'utf8'));
+  if (quotaEmpty()) return null;
   const file = join(tmpdir(), `throwback-gemini-${id}.txt`);
   writeFileSync(file, prompt);
   for (let i = 1; i <= 3; i++) {
+    const asked = Date.now();
     const out = await new Promise((done) => {
       let o = '';
       const p = spawn('powershell', ['-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', ASK, '-PromptFile', file, '-Model', MODEL, '-TimeoutSec', String(timeout), '-StuckSec', '300', '-Title', title]);
@@ -60,7 +77,7 @@ async function ask(prompt, title, { timeout = 900 } = {}) {
       if (!Array.isArray(v) || !v.length) throw new Error('empty answer');
       writeFileSync(hit, JSON.stringify(v));
       return v;
-    } catch (e) { console.log(`[${title}] try ${i} failed: ${e.message.slice(0, 120)} | ${out.trim().slice(-160)}`); }
+    } catch (e) { console.log(`[${title}] try ${i} failed: ${e.message.slice(0, 120)} | ${out.trim().slice(-160)}`); if (quotaEmpty(asked)) { console.log('Gemini quota used up until', readFileSync(QUOTA, 'utf8')); return null; } }
   }
   return null; // reported by the caller, the rest goes on
 }
