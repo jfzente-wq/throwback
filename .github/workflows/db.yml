@@ -82,4 +82,4 @@ jobs:
           STEP: ${{ inputs.step }}
           PART: ${{ inputs.part }}
           HOURS: ${{ inputs.hours }}
-        run: gh workflow run db.yml --ref main -f step="$STEP" -f part="$PART" -f hours="$HOURS" -f chain=yes
+        run: gh workflow run db.yml --ref "$GITHUB_REF_NAME" -f step="$STEP" -f part="$PART" -f hours="$HOURS" -f chain=yes

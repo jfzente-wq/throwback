@@ -134,6 +134,55 @@ export const GENRES = {
     ['alt-pop', 'alternative pop', 'bedroom pop', 'dark pop', 'indie pop', 'art pop', 'electropop'], { parent: 'pop' }),
   'emo-rap': G('Emo rap', [2012, 2026], ['emo rap', 'sad rap', 'soundcloud rap', 'emo trap', 'melodic rap'],
     ['emo rap', 'cloud rap', 'soundcloud rap', 'emo trap', 'trap metal', 'lo-fi hip hop'], { parent: 'hip-hop' }),
+
+  // ---- jazz, blues, world and more (2026-12-17), ideas by Gemini, see scripts/db/gemini.mjs. `later: true`: these genres
+  //      never push a song out of the genres above (wrongGenres in run.mjs). `suggest: false`: a genre by occasion, not by
+  //      sound: no genre tag can confirm it, so only playlists fill it, never a suggestion.
+  ...Object.fromEntries(Object.entries({
+    'jazz': G('Jazz', [1920, 2026], ['jazz classics', 'essential jazz', 'best jazz songs', 'jazz standards', 'jazz legends', 'famous jazz'],
+      ['jazz', 'contemporary jazz', 'latin jazz', 'soul jazz', 'dixieland', 'jazz pop'], { pre1960: true, decadeWord: 'jazz', decades: true, styles: ['Contemporary Jazz', 'Soul-Jazz', 'Latin Jazz', 'Dixieland'] }),
+    'swing': G('Swing & Big band', [1925, 2026], ['swing classics', 'big band', 'big band swing', 'swing music', '1940s swing', 'lindy hop', 'best swing songs', 'neo swing'],
+      ['swing', 'big band', 'swing music', 'jump blues', 'swing revival', 'neo-swing'], { parent: 'jazz', pre1960: true, styles: ['Swing', 'Big Band', 'Jump Blues', 'Neo Swing'] }),
+    'bebop': G('Bebop & Hard bop', [1940, 1975], ['bebop', 'bebop jazz', 'hard bop', 'hard bop classics', 'essential bebop', 'blue note classics'],
+      ['bebop', 'hard bop', 'post-bop', 'bop'], { parent: 'jazz', pre1960: true, styles: ['Bop', 'Hard Bop', 'Post Bop'] }),
+    'cool-jazz': G('Cool & Modal jazz', [1948, 1980], ['cool jazz', 'cool jazz classics', 'modal jazz', 'west coast jazz', 'piano jazz classics'],
+      ['cool jazz', 'modal jazz', 'west coast jazz', 'third stream'], { parent: 'jazz', pre1960: true, styles: ['Cool Jazz', 'Modal'] }),
+    'jazz-fusion': G('Fusion & Smooth jazz', [1966, 2026], ['jazz fusion', 'jazz funk', 'smooth jazz', 'smooth jazz classics', 'jazz funk classics', 'acid jazz'],
+      ['jazz fusion', 'jazz-funk', 'smooth jazz', 'acid jazz', 'fusion', 'jazz rock'], { parent: 'jazz', styles: ['Fusion', 'Jazz-Funk', 'Smooth Jazz', 'Acid Jazz', 'Jazz-Rock'] }),
+    'vocal-jazz': G('Vocal jazz & Crooners', [1930, 2026], ['vocal jazz', 'vocal jazz classics', 'crooners', 'rat pack', 'great american songbook', 'jazz vocals', 'crooner classics'],
+      ['vocal jazz', 'traditional pop', 'traditional pop music', 'easy listening', 'crooner', 'jazz vocal'], { parent: 'jazz', pre1960: true, styles: ['Vocal', 'Easy Listening'] }),
+    'bossa-nova': G('Bossa nova & Samba', [1956, 2026], ['bossa nova', 'bossa nova classics', 'best bossa nova', 'samba classics', 'mpb classics', 'brazilian jazz'],
+      ['bossa nova', 'samba', 'mpb', 'samba-jazz', 'música popular brasileira'], { parent: 'jazz', pre1960: true, styles: ['Bossa Nova', 'Samba', 'MPB', 'Bossanova'] }),
+    'electro-swing': G('Electro swing', [1994, 2026], ['electro swing', 'electro swing hits', 'best electro swing', 'electroswing', 'swing house'],
+      ['electro swing', 'electroswing', 'electro-swing', 'swing house'], { parent: 'jazz', styles: ['Electro Swing', 'Electro-Swing'] }),
+    'blues': G('Blues', [1920, 2026], ['blues classics', 'best blues songs', 'chicago blues', 'electric blues', 'delta blues', 'blues legends', 'modern blues'],
+      ['blues', 'chicago blues', 'electric blues', 'delta blues', 'soul blues', 'country blues', 'texas blues'], { pre1960: true, decadeWord: 'blues', decades: true, styles: ['Chicago Blues', 'Electric Blues', 'Delta Blues', 'Modern Electric Blues', 'Texas Blues', 'Country Blues'] }),
+    'rock-and-roll': G("50s Rock'n'roll & Doo-wop", [1948, 1964], ['rock and roll classics', '50s rock and roll', 'rockabilly', 'doo wop', '50s hits', 'rock n roll oldies', 'jukebox classics'],
+      ['rock and roll', 'rock & roll', "rock 'n' roll", 'rockabilly', 'doo-wop', 'doo wop'], { parent: 'rock', pre1960: true, styles: ['Rock & Roll', 'Rockabilly', 'Doo Wop'] }),
+    'downtempo': G('Trip-hop & Downtempo', [1988, 2026], ['trip hop', 'trip hop classics', 'downtempo', 'chillout classics', 'cafe del mar', 'chill electronic'],
+      ['trip hop', 'trip-hop', 'downtempo', 'chillout', 'chill-out', 'nu jazz', 'lounge'], { parent: 'electronic', styles: ['Trip Hop', 'Downtempo', 'Future Jazz', 'Lounge'] }),
+    'folk': G('Folk & Singer-songwriter', [1940, 2026], ['folk classics', 'folk songs', 'best folk songs', 'singer songwriter', 'singer songwriter classics', 'indie folk', 'folk revival'],
+      ['folk', 'folk music', 'contemporary folk', 'indie folk', 'singer-songwriter', 'singer/songwriter', 'american folk music'], { pre1960: true, decadeWord: 'folk', styles: ['Folk', 'Singer/Songwriter'] }),
+    'world': G('Around the world', [1930, 2026], ['world music'], ['world', 'world music'], { pre1960: true, suggest: false }),
+    'k-pop': G('K-pop', [1992, 2026], ['kpop', 'k-pop', 'kpop hits', 'kpop classics', 'best kpop', '2nd gen kpop', '3rd gen kpop'],
+      ['k-pop', 'kpop', 'korean pop', 'k-rap'], { parent: 'world', styles: ['K-pop'] }),
+    'french': G('French hits & Chanson', [1930, 2026], ['chanson francaise', 'french chanson', 'french classics', 'variete francaise', 'french pop', 'tubes francais'],
+      ['chanson', 'french pop', 'chanson française', 'nouvelle chanson', 'yé-yé', 'french'], { parent: 'world', pre1960: true, styles: ['Chanson'] }),
+    'italian': G('Italian hits', [1950, 2026], ['italian classics', 'italian hits', 'canzoni italiane', 'musica italiana', 'sanremo', 'italian songs'],
+      ['italian pop', 'canzone', 'italian', "musica d'autore", 'cantautorato', 'musica leggera'], { parent: 'world', pre1960: true, styles: ['Canzone Napoletana'] }),
+    'afrobeats': G('Afrobeats & Amapiano', [2005, 2026], ['afrobeats', 'afrobeats hits', 'best afrobeats', 'amapiano', 'afropop'],
+      ['afrobeats', 'afrobeat', 'afropop', 'amapiano', 'afro-pop', 'afroswing'], { parent: 'world', styles: ['Afrobeat', 'Amapiano', 'African'] }),
+    'eurovision': G('Eurovision', [1956, 2026], ['eurovision', 'eurovision winners', 'best of eurovision', 'eurovision classics', 'eurovision hits', 'eurovision song contest'],
+      ['eurovision', 'eurovision song contest'], { parent: 'world', pre1960: true, suggest: false }),
+    'soundtracks': G('Film & TV songs', [1930, 2026], ['movie soundtracks', 'film songs', 'movie songs', 'tv theme songs', 'james bond', 'movie hits', 'best movie songs'],
+      ['soundtrack', 'film soundtrack', 'film score', 'television music'], { pre1960: true, suggest: false }),
+    'musicals': G('Musicals & Disney', [1930, 2026], ['disney classics', 'disney hits', 'disney songs', 'broadway', 'musicals', 'broadway classics', 'movie musicals'],
+      ['show tune', 'show tunes', 'musical', 'musical theatre', 'disney'], { parent: 'soundtracks', pre1960: true, suggest: false, styles: ['Musical'] }),
+    'hu-alt': G('Magyar alter', [1985, 2026], ['magyar alter', 'magyar alternatív', 'magyar indie', 'alter klasszikusok', 'magyar alter slágerek'],
+      ['magyar alter', 'hungarian indie', 'magyar indie', 'magyar alternativ'], { parent: 'hungarian', suggest: false }),
+    'hu-mulatos': G('Mulatós', [1985, 2026], ['mulatós', 'mulatós slágerek', 'magyar mulatós', 'lagzi slágerek', 'lakodalmas'],
+      ['mulatós', 'mulatos', 'lakodalmas', 'wedding'], { parent: 'hungarian', suggest: false }),
+  }).map(([k, g]) => [k, { ...g, later: true }])),
 };
 
 const HU_SUFFIX = { 60: 'as', 70: 'es', 80: 'as', 90: 'es', 2000: 'es', 2010: 'es', 2020: 'as' };
@@ -157,6 +206,10 @@ export const FULL_RUN = {
   'roots-reggae': 300, dancehall: 300, ska: 300, 'neo-soul': 300, 'latin-tropical': 400, 'new-wave': 350,
   'hu-rap': 400, 'alt-pop': 400, 'emo-rap': 350,
   'prog-metal': 250, 'extreme-metal': 300, 'blues-rock': 300, 'folk-rock': 300, 'thrash-metal': 250,
+  // 2026-12-17
+  jazz: 350, swing: 300, bebop: 250, 'cool-jazz': 250, 'jazz-fusion': 250, 'vocal-jazz': 300, 'bossa-nova': 250, 'electro-swing': 250,
+  blues: 350, 'rock-and-roll': 300, downtempo: 250, folk: 300, 'k-pop': 300, french: 300, italian: 300, afrobeats: 250,
+  eurovision: 300, soundtracks: 350, musicals: 250, 'hu-alt': 300, 'hu-mulatos': 250,
 };
 export const DEFAULT_CANDIDATES = 600;
 

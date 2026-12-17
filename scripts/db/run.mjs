@@ -204,8 +204,9 @@ const normTag = (t) => t.toLowerCase().replace(/^artist:/, '').replace(/&/g, ' a
 const EXTRA_TAGS = { 'dance-classics': ['euro house', 'eurohouse'], 'nu-metal': ['nü metal', 'rap metal'], 'hip-hop': ['pop rap', 'gangsta rap'], 'drum-and-bass': ['drum n bass'],
   'punk': ['punk pop', 'emocore'], 'hard-rock': ['hairmetal', 'pop metal'], 'classic-rock': ['album rock', 'soft rock', 'folk rock', 'rock and roll'], 'rnb': ['r b', 'neo soul', 'urban soul'],
   'rnb-classic': ['r b', 'urban soul'], 'rnb-modern': ['r b', 'neo soul', 'trap soul'], 'soul': ['pop soul', 'funk soul'], 'reggaeton': ['regueton', 'trap latino', 'latin urban'], 'hungarian': ['hungary'], 'hu-pop': ['hungarian', 'magyar', 'hungary'], 'hu-rock': ['hungarian', 'magyar', 'hungary'] };
-const TAGS_OF = Object.fromEntries(Object.entries(GENRES).map(([g, x]) => [g, new Set([...x.tags, ...(EXTRA_TAGS[g] ?? []), ...childrenOf(g).filter((c) => !GENRES[c].derived).flatMap((c) => [...GENRES[c].tags, ...(EXTRA_TAGS[c] ?? [])])].map(normTag))]));
+const TAGS_OF = Object.fromEntries(Object.entries(GENRES).map(([g, x]) => [g, new Set([...x.tags, ...(EXTRA_TAGS[g] ?? []), ...childrenOf(g).filter((c) => !GENRES[c].derived && (GENRES[g].later || !GENRES[c].later)).flatMap((c) => [...GENRES[c].tags, ...(EXTRA_TAGS[c] ?? [])])].map(normTag))]));
 const ALL_TAGS = new Set(Object.entries(TAGS_OF).filter(([g]) => !GENRES[g].derived).flatMap(([, s]) => [...s]));
+const OLD_TAGS = new Set(Object.entries(TAGS_OF).filter(([g]) => !GENRES[g].derived && !GENRES[g].later).flatMap(([, s]) => [...s])); // genres added `later` do not change the verdict on the older ones
 // Magyar pop / rock overlap a lot and their songs are thinly tagged: never rivals of each other
 const related = (a, b) => a === b || GENRES[a].parent === b || GENRES[b].parent === a || (GENRES[a].parent === 'hungarian' && GENRES[b].parent === 'hungarian');
 // share of each source's playlists, with at least 10 playlists assumed (TIDAL had a single nu-metal list: 1 of 1 = 100 %)
@@ -213,16 +214,16 @@ const homeScore = (x) => Object.values(x.bySource ?? {}).reduce((n, b) => n + (b
 const familyOf = (g) => { const p = GENRES[g].parent ?? g; return p === 'metal' ? 'rock' : p; }; // punk + nu-metal is no contradiction
 function wrongGenres(cand, tags) {
   const own = new Set(Object.keys(tags).map(normTag));
-  const known = [...own].some((t) => ALL_TAGS.has(t));
+  const knownAll = [...own].some((t) => ALL_TAGS.has(t)), knownOld = [...own].some((t) => OLD_TAGS.has(t));
   const via = Object.keys(cand.genres).filter((g) => GENRES[g] && cand.genres[g].viaArtist); // the artist's genres: a tag of the song or artist must agree when there are genre tags
   const gs = Object.keys(cand.genres).filter((g) => GENRES[g] && !cand.genres[g].viaArtist);
   const score = Object.fromEntries(gs.map((g) => [g, homeScore(cand.genres[g])]));
-  const spam = gs.length > 0 && gs.every((g) => Object.keys(cand.genres[g].bySource ?? {}).every((k) => k === 'youtube')) && new Set(gs.map(familyOf)).size >= (known ? 3 : 2);
-  const out = via.filter((g) => known && ![...own].some((t) => TAGS_OF[g].has(t)));
+  const spam = gs.length > 0 && gs.every((g) => Object.keys(cand.genres[g].bySource ?? {}).every((k) => k === 'youtube')) && new Set(gs.map(familyOf)).size >= (knownAll ? 3 : 2);
+  const out = via.filter((g) => (GENRES[g].later ? knownAll : knownOld) && ![...own].some((t) => TAGS_OF[g].has(t)));
   for (const g of gs) {
     if ([...own].some((t) => TAGS_OF[g].has(t))) continue;
-    const rival = Math.max(0, ...gs.filter((o) => !related(o, g)).map((o) => score[o]));
-    if (spam || (known && score[g] < 0.5 * rival)) out.push(g);
+    const rival = Math.max(0, ...gs.filter((o) => !related(o, g) && (GENRES[g].later || !GENRES[o].later)).map((o) => score[o]));
+    if (spam || ((GENRES[g].later ? knownAll : knownOld) && score[g] < 0.5 * rival)) out.push(g);
   }
   return out;
 }
@@ -268,7 +269,7 @@ function firstRelease(s, masters) {
 function tooObscure(s) {
   const m = s.metrics, dz = m.deezerRank, td = m.tidalPopularity, lb = m.lbListens ?? 0, wiki = m.wikiLangs ?? 0;
   if (dz == null || td == null || wiki > 1) return false; // not measured is not the same as unknown
-  return s.genres.hungarian || s.genres['hu-pop'] || s.genres['hu-rock'] ? dz < 40000 && td < 0.45 : dz < 250000 && td < 0.4 && lb < 5000;
+  return s.genres.hungarian || s.genres['hu-pop'] || s.genres['hu-rock'] || s.genres['hu-alt'] || s.genres['hu-mulatos'] ? dz < 40000 && td < 0.45 : dz < 250000 && td < 0.4 && lb < 5000;
 }
 // Discogs as the second year source, only for a song where exactly one source has a year: the EARLIEST Discogs release
 // of the song must be that same year. It can confirm a year, never set or change one (later Discogs years are reissues).
@@ -342,6 +343,15 @@ function hideSmall(playable) {
   }
   return hidden;
 }
+// Years Gemini remembers (data/db/gemini-years.json, scripts/db/gemini.mjs). They never set a year. They only keep a song out when
+// it is new (all its genres were added `later`) and the sources' year is 3 or more years off: then the sources probably date
+// a reissue or a later re-recording. A documented first release (first-release.json) settles it.
+const HINTS = readJson(join(DB, 'gemini-years.json'), {});
+function hintDisagrees(s) {
+  const h = HINTS[s.key];
+  if (!h || s.year.status !== 'verified' || s.year.note === 'documented first release' || !Object.keys(s.genres).length || !Object.keys(s.genres).every((g) => GENRES[g].later)) return;
+  if (Math.abs(h - s.year.year) >= 3) s.year = { ...s.year, status: 'unclear', reason: 'year in doubt (Gemini remembers another)' };
+}
 const maxAgree = (s) => Math.max(0, ...Object.values(s.genres).map((g) => g.genreAgree ?? 0));
 
 function build() {
@@ -384,6 +394,7 @@ function build() {
     for (const g of s.wrongGenres) delete s.genres[g];
     hungarianSingle(s, Object.keys(s.genres));
     firstRelease(s, discogs[s.key]);
+    hintDisagrees(s);
     songs.push(s);
   }
 
