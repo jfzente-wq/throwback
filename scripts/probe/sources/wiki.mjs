@@ -44,6 +44,19 @@ async function wdSearchStatement(ctx, prop, value) {
   return (j?.query?.search || []).map((s) => s.title).filter((t) => /^Q\d+$/.test(t));
 }
 
+/** Items with this ISRC or MusicBrainz recording id. One small query instead of two searches per song: the action API allows
+ *  only a few requests per minute and IP (429, 10-15 s wait, seen 2026-12-17) and most songs have no item. */
+async function itemsByCode(ctx, isrc, mbid) {
+  if (!isrc && !mbid) return [];
+  try {
+    const part = (p, v, n) => `{ ?item p:${p}/ps:${p} ${sparqlStr(v)} . BIND(${n} AS ?n) }`;
+    const rows = await sparql(ctx, `SELECT DISTINCT ?item ?n WHERE { ${[isrc && part('P1243', isrc, 1), mbid && part('P4404', mbid, 2)].filter(Boolean).join(' UNION ')} } ORDER BY ?n LIMIT 20`);
+    return rows.map((r) => qOf(r.item.value)).filter((q) => /^Q\d+$/.test(q));
+  } catch {
+    return [...(isrc ? await wdSearchStatement(ctx, 'P1243', isrc) : []), ...(mbid ? await wdSearchStatement(ctx, 'P4404', mbid) : [])];
+  }
+}
+
 async function getEntities(ctx, ids, props = 'labels|claims|sitelinks', langs = 'en|mul') {
   const out = {};
   for (let i = 0; i < ids.length; i += 50) {
@@ -95,9 +108,7 @@ async function verify(ctx, song, ent, trusted) {
 
 async function findItem(ctx, song) {
   // 1. by ISRC / MusicBrainz recording id
-  const trustedHits = [];
-  if (song.isrc) trustedHits.push(...await wdSearchStatement(ctx, 'P1243', song.isrc.toUpperCase()));
-  if (song.ids?.mbid) trustedHits.push(...await wdSearchStatement(ctx, 'P4404', song.ids.mbid));
+  const trustedHits = await itemsByCode(ctx, song.isrc?.toUpperCase(), song.ids?.mbid);
   // A hit by recording id is often a bare "recording" item (no sitelinks, no date); then follow
   // P2550 "recording or performance of" / P361 "part of" to the song item (performer-verified), and keep the
   // bare item only as a last resort.
