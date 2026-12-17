@@ -203,7 +203,9 @@ function genreFits(s, g) {
 const normTag = (t) => t.toLowerCase().replace(/^artist:/, '').replace(/&/g, ' and ').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const EXTRA_TAGS = { 'dance-classics': ['euro house', 'eurohouse'], 'nu-metal': ['nü metal', 'rap metal'], 'hip-hop': ['pop rap', 'gangsta rap'], 'drum-and-bass': ['drum n bass'],
   'punk': ['punk pop', 'emocore'], 'hard-rock': ['hairmetal', 'pop metal'], 'classic-rock': ['album rock', 'soft rock', 'folk rock', 'rock and roll'], 'rnb': ['r b', 'neo soul', 'urban soul'],
-  'rnb-classic': ['r b', 'urban soul'], 'rnb-modern': ['r b', 'neo soul', 'trap soul'], 'soul': ['pop soul', 'funk soul'], 'reggaeton': ['regueton', 'trap latino', 'latin urban'], 'hungarian': ['hungary'], 'hu-pop': ['hungarian', 'magyar', 'hungary'], 'hu-rock': ['hungarian', 'magyar', 'hungary'] };
+  'rnb-classic': ['r b', 'urban soul'], 'rnb-modern': ['r b', 'neo soul', 'trap soul'], 'soul': ['pop soul', 'funk soul'], 'reggaeton': ['regueton', 'trap latino', 'latin urban'], 'hungarian': ['hungary'], 'hu-pop': ['hungarian', 'magyar', 'hungary'], 'hu-rock': ['hungarian', 'magyar', 'hungary'],
+  'hu-retro': ['hungarian', 'magyar', 'hungary'], 'hu-folk': ['hungarian', 'magyar', 'hungary'], 'hu-dance': ['hungarian', 'magyar', 'hungary'], 'hu-musical': ['hungarian', 'magyar', 'hungary'], 'hu-metal': ['hungarian', 'magyar', 'hungary'], 'hu-punk': ['hungarian', 'magyar', 'hungary'],
+  'film-scores': ['soundtrack', 'score', 'orchestral', 'film soundtrack'], 'game-music': ['soundtrack', 'score'] };
 const TAGS_OF = Object.fromEntries(Object.entries(GENRES).map(([g, x]) => [g, new Set([...x.tags, ...(EXTRA_TAGS[g] ?? []), ...childrenOf(g).filter((c) => !GENRES[c].derived && (GENRES[g].later || !GENRES[c].later)).flatMap((c) => [...GENRES[c].tags, ...(EXTRA_TAGS[c] ?? [])])].map(normTag))]));
 const ALL_TAGS = new Set(Object.entries(TAGS_OF).filter(([g]) => !GENRES[g].derived).flatMap(([, s]) => [...s]));
 const OLD_TAGS = new Set(Object.entries(TAGS_OF).filter(([g]) => !GENRES[g].derived && !GENRES[g].later).flatMap(([, s]) => [...s])); // genres added `later` do not change the verdict on the older ones
@@ -269,7 +271,7 @@ function firstRelease(s, masters) {
 function tooObscure(s) {
   const m = s.metrics, dz = m.deezerRank, td = m.tidalPopularity, lb = m.lbListens ?? 0, wiki = m.wikiLangs ?? 0;
   if (dz == null || td == null || wiki > 1) return false; // not measured is not the same as unknown
-  return s.genres.hungarian || s.genres['hu-pop'] || s.genres['hu-rock'] || s.genres['hu-alt'] || s.genres['hu-mulatos'] ? dz < 40000 && td < 0.45 : dz < 250000 && td < 0.4 && lb < 5000;
+  return s.genres.hungarian || s.genres['hu-pop'] || s.genres['hu-rock'] || Object.keys(s.genres).some((g) => GENRES[g]?.later && GENRES[g].parent === 'hungarian') ? dz < 40000 && td < 0.45 : dz < 250000 && td < 0.4 && lb < 5000;
 }
 // Discogs as the second year source, only for a song where exactly one source has a year: the EARLIEST Discogs release
 // of the song must be that same year. It can confirm a year, never set or change one (later Discogs years are reissues).

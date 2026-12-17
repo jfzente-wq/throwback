@@ -70,18 +70,20 @@ export function genreMatcher(genreKey) {
   const g = GENRES[genreKey];
   if (!g) throw new Error(`unknown genre ${genreKey}`);
   const phrases = new Set();
-  for (const q of [...g.queries, ...(g.tags ?? []), g.label]) {
+  if (g.match) for (const m of g.match) phrases.add(normWords(m));
+  else for (const q of [...g.queries, ...(g.tags ?? []), g.label]) {
     const core = normWords(q).split(' ').filter((w) => w && !GENERIC.has(w) && !DECADE.test(w)).join(' ');
     if (core) phrases.add(core);
   }
   const res = [...phrases].map((p) => new RegExp(`(^| )${p.replace(/ /g, ' ?')}( |$)`));
   // a junk word that is the genre itself ("reggae" for Reggae) is not junk
+  const not = (g.notTitle ?? []).map((w) => new RegExp(`(^| )${normWords(w)}( |$)`));
   const own = new Set([...phrases].join(' ').split(' '));
   const junk = (title) => [...String(title).matchAll(new RegExp(JUNK.source, 'gi'))].some((m) => !normWords(m[0]).split(' ').every((w) => own.has(w)));
   const fn = (title) => {
     if (!title || junk(title) || UNWANTED.test(title)) return false;
     const t = normWords(title);
-    return res.some((re) => re.test(t));
+    return res.some((re) => re.test(t)) && !not.some((re) => re.test(t));
   };
   fn.phrases = [...phrases];
   return fn;
