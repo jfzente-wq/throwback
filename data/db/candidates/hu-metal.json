@@ -1,0 +1,3100 @@
+{
+ "genre": "hu-metal",
+ "generatedAt": "2026-12-17T14:07:03.112Z",
+ "ranOn": "GitHub Actions",
+ "merged": 756,
+ "afterOnePerSong": 756,
+ "candidates": 119,
+ "seconds": 6,
+ "sources": {
+  "tidal": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "1 s"
+  },
+  "deezer": {
+   "playlists": 8,
+   "tracks": 664,
+   "time": "1 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "0 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 5,
+   "tracks": 257,
+   "time": "3 s"
+  }
+ },
+ "playlists": {
+  "tidal": [],
+  "deezer": [
+   {
+    "id": "4543255884",
+    "title": "Magyar Metal",
+    "decade": null
+   },
+   {
+    "id": "9498739742",
+    "title": "magyar metal",
+    "decade": null
+   },
+   {
+    "id": "10963493842",
+    "title": "Magyar metál",
+    "decade": null
+   },
+   {
+    "id": "8108372102",
+    "title": "magyar metal (2)",
+    "decade": null
+   },
+   {
+    "id": "15974505603",
+    "title": "Magyar metal",
+    "decade": null
+   },
+   {
+    "id": "14529426463",
+    "title": "Magyar Metál",
+    "decade": null
+   },
+   {
+    "id": "15258687363",
+    "title": "Magyar metal",
+    "decade": null
+   },
+   {
+    "id": "15410183603",
+    "title": "Magyar metal",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLPzRAFQHXeV1jVJxZfsF9iYEpGoR-ucWr",
+    "title": "Magyar metál mix",
+    "decade": null
+   },
+   {
+    "id": "PLpw1d2VUZbqn7gInq88LOfP4dT93cTvah",
+    "title": "Hungarian metal",
+    "decade": null
+   },
+   {
+    "id": "PL-3Rg_hS0pqzzXLB7lEdnRj4QXrFf37JW",
+    "title": "Magyar metál",
+    "decade": null
+   },
+   {
+    "id": "PLpIMKy2V6IM4G6KfkCWCj_pFPAHD5kZ4i",
+    "title": "Magyar Heavy Metal",
+    "decade": null
+   },
+   {
+    "id": "PL3WrPUjeBi1vJS0OMRVVpuNDGPqSpCQ1i",
+    "title": "magyar metal core",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "aws|sorsforgato",
+   "artist": "AWS",
+   "title": "Sorsforgató",
+   "rawTitle": "Sorsforgató",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 36
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 69267,
+    "youtubeViews": 180799
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.65,
+   "playlistCount": 4,
+   "isrc": "HUA631400111"
+  },
+  {
+   "key": "down for whatever|talan",
+   "artist": "Down for Whatever",
+   "title": "Talán",
+   "rawTitle": "Talán",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 45
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32665,
+    "youtubeViews": 750933
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.65,
+   "playlistCount": 4,
+   "isrc": "USHM21929622"
+  },
+  {
+   "key": "mudfield|nema arnyek",
+   "artist": "Mudfield",
+   "title": "Néma Árnyék",
+   "rawTitle": "Néma Árnyék",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 25
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 89674,
+    "youtubeViews": 193419
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.65,
+   "playlistCount": 4,
+   "isrc": "HUA6V2300609"
+  },
+  {
+   "key": "aws|meg lelegzem",
+   "artist": "AWS",
+   "title": "Még lélegzem",
+   "rawTitle": "Még lélegzem",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 8,
+     "bestPos": 38
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10030,
+    "youtubeViews": 329780
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.575,
+   "playlistCount": 4,
+   "isrc": "HUA631900592"
+  },
+  {
+   "key": "down for whatever|zuhanas",
+   "artist": "Down for Whatever",
+   "title": "Zuhanás",
+   "rawTitle": "Zuhanás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 8,
+     "bestPos": 41
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 102
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31697,
+    "youtubeViews": 273410
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.575,
+   "playlistCount": 4,
+   "isrc": "USL4Q2029975"
+  },
+  {
+   "key": "nemzeti hang|nincs kegyelem",
+   "artist": "Nemzeti Hang",
+   "title": "Nincs Kegyelem",
+   "rawTitle": "Nincs Kegyelem",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2474,
+    "youtubeViews": 1188400
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.525,
+   "playlistCount": 3,
+   "isrc": "HUC301700454"
+  },
+  {
+   "key": "road|huzom a kardot",
+   "artist": "Road",
+   "title": "Húzom a kardot",
+   "rawTitle": "Húzom a kardot",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 68813,
+    "youtubeViews": 416677
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.525,
+   "playlistCount": 3,
+   "isrc": "HUA631501197"
+  },
+  {
+   "key": "road|tulzo kamfor illat",
+   "artist": "Road",
+   "title": "Túlzó kámfor illat",
+   "rawTitle": "Túlzó kámfor illat",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 36924,
+    "youtubeViews": 610181
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.525,
+   "playlistCount": 3,
+   "isrc": "HUA631501198"
+  },
+  {
+   "key": "mudfield|l u c i f e r",
+   "artist": "Mudfield",
+   "title": "L.U.C.I.F.E.R.",
+   "rawTitle": "L.U.C.I.F.E.R.",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 63
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 93339,
+    "youtubeViews": 281545
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.525,
+   "playlistCount": 3,
+   "isrc": "HUA6V2300607"
+  },
+  {
+   "key": "ossian|a barat",
+   "artist": "Ossian",
+   "title": "A Barát",
+   "rawTitle": "A Barát",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 95206,
+    "youtubeViews": 583190
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.525,
+   "playlistCount": 3,
+   "isrc": "HUA631500271"
+  },
+  {
+   "key": "new friend request|elottunk szakadek",
+   "artist": "New Friend Request",
+   "title": "Előttünk Szakadék",
+   "rawTitle": "Előttünk Szakadék",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 131
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 35844,
+    "youtubeViews": 128921
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.525,
+   "playlistCount": 3,
+   "isrc": "HUA611900687"
+  },
+  {
+   "key": "escape my shadows|emlekezni rad",
+   "artist": "Escape My Shadows",
+   "title": "Emlékezni Rád",
+   "rawTitle": "Emlékezni Rád",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7930,
+    "youtubeViews": 22508
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.525,
+   "playlistCount": 3,
+   "isrc": "FR10S2365015"
+  },
+  {
+   "key": "depresszio|embernek maradni",
+   "artist": "Depresszió",
+   "title": "Embernek maradni",
+   "rawTitle": "Embernek maradni",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 195927,
+    "youtubeViews": 600351
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631900563"
+  },
+  {
+   "key": "depresszio|nem akarok elszakadni",
+   "artist": "Depresszió",
+   "title": "Nem akarok elszakadni",
+   "rawTitle": "Nem akarok elszakadni",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 136781,
+    "youtubeViews": 1141547
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA630400114"
+  },
+  {
+   "key": "depresszio|ha te is akarod",
+   "artist": "Depresszió",
+   "title": "Ha te is akarod",
+   "rawTitle": "Ha te is akarod",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 143
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 204267,
+    "youtubeViews": 483859
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631700309"
+  },
+  {
+   "key": "depresszio|kettobol egy",
+   "artist": "Depresszió",
+   "title": "Kettőből egy",
+   "rawTitle": "Kettőből egy",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 151
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 106584,
+    "youtubeViews": 155533
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631400262"
+  },
+  {
+   "key": "depresszio|a kes hegye",
+   "artist": "Depresszió",
+   "title": "A kés hegye",
+   "rawTitle": "A kés hegye",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 50
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 221167,
+    "youtubeViews": 541689
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631700317"
+  },
+  {
+   "key": "depresszio|te vagy a szerem",
+   "artist": "Depresszió",
+   "title": "Te vagy a szerem",
+   "rawTitle": "Te vagy a szerem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161497,
+    "youtubeViews": 318001
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631100324"
+  },
+  {
+   "key": "road|ketto bennem az en",
+   "artist": "Road",
+   "title": "Kettő bennem az én",
+   "rawTitle": "Kettő bennem az én",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 102902,
+    "youtubeViews": 277039
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631501195"
+  },
+  {
+   "key": "aws|budapest",
+   "artist": "AWS",
+   "title": "Budapest",
+   "rawTitle": "Budapest",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 34
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 114
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 57357,
+    "youtubeViews": 95829
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631400107"
+  },
+  {
+   "key": "aws|hol voltal",
+   "artist": "AWS",
+   "title": "Hol voltál?",
+   "rawTitle": "Hol voltál?",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 37
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 104
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 145400,
+    "youtubeViews": 649286
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631800253"
+  },
+  {
+   "key": "aws|vigyazz ram",
+   "artist": "AWS",
+   "title": "Vigyázz rám",
+   "rawTitle": "Vigyázz rám",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 39
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 134
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 149055,
+    "youtubeViews": 231593
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631800449"
+  },
+  {
+   "key": "down for whatever|ennyi volt",
+   "artist": "Down for Whatever",
+   "title": "Ennyi Volt",
+   "rawTitle": "Ennyi Volt",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 44
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 48415,
+    "youtubeViews": 120175
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "USCGJ1903661"
+  },
+  {
+   "key": "down for whatever|ide szurjatok",
+   "artist": "Down for Whatever",
+   "title": "Ide Szúrjatok",
+   "rawTitle": "Ide Szúrjatok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 48
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32749,
+    "youtubeViews": 134920
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "USL4Q2029977"
+  },
+  {
+   "key": "down for whatever|muvilag",
+   "artist": "Down for Whatever",
+   "title": "Művilág",
+   "rawTitle": "Művilág",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 84360,
+    "youtubeViews": 157141
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "USHM91833548"
+  },
+  {
+   "key": "down for whatever|hogy lesz tovabb",
+   "artist": "Down for Whatever",
+   "title": "Hogy Lesz Tovább?",
+   "rawTitle": "Hogy Lesz Tovább?",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32579,
+    "youtubeViews": 90069
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "USL4Q1916909"
+  },
+  {
+   "key": "mudfield|almatlan",
+   "artist": "Mudfield",
+   "title": "Álmatlan",
+   "rawTitle": "Álmatlan",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 62
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 68088,
+    "youtubeViews": 270726
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA6V2000314"
+  },
+  {
+   "key": "leander kills|buona sera",
+   "artist": "Leander Kills",
+   "title": "Buona sera",
+   "rawTitle": "Buona sera",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 144926,
+    "youtubeViews": 250880
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA6V2000410"
+  },
+  {
+   "key": "leander kills|szerelmetlen dal",
+   "artist": "Leander Kills",
+   "title": "Szerelmetlen Dal",
+   "rawTitle": "Szerelmetlen Dal",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 44
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 109
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 93071,
+    "youtubeViews": 268193
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA6V1500016"
+  },
+  {
+   "key": "leander kills|szeresd bennem",
+   "artist": "Leander Kills",
+   "title": "Szeresd Bennem",
+   "rawTitle": "Szeresd Bennem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 46
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 126
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 167384,
+    "youtubeViews": 276453
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA6V1500020"
+  },
+  {
+   "key": "ossian|ha te ott leszel velem",
+   "artist": "Ossian",
+   "title": "Ha te ott leszel velem",
+   "rawTitle": "Ha te ott leszel velem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 120
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 195897,
+    "youtubeViews": 192507
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631300023"
+  },
+  {
+   "key": "aws|nem faj",
+   "artist": "AWS",
+   "title": "Nem fáj",
+   "rawTitle": "Nem fáj",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 41571,
+    "youtubeViews": 98987
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631400101"
+  },
+  {
+   "key": "new friend request|felek ha atolelsz",
+   "artist": "New Friend Request",
+   "title": "Félek, Ha Átölelsz",
+   "rawTitle": "Félek, Ha Átölelsz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 83
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30260,
+    "youtubeViews": 196084
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA611900690"
+  },
+  {
+   "key": "nova prospect|egy szo",
+   "artist": "Nova Prospect",
+   "title": "Egy Szó",
+   "rawTitle": "Egy Szó",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 91
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17480,
+    "youtubeViews": 265142
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 3,
+   "isrc": "HUA631500405"
+  },
+  {
+   "key": "leander kills|orokzold",
+   "artist": "Leander Kills",
+   "title": "Örökzöld",
+   "rawTitle": "Örökzöld",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 624981
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.4,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "aws|2359",
+   "artist": "AWS",
+   "title": "2359",
+   "rawTitle": "2359",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 90720
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.4,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "alvin es a mokusok|akinek itt kell most lennie",
+   "artist": "Alvin és a Mókusok",
+   "title": "Akinek itt kell most lennie",
+   "rawTitle": "Akinek itt kell most lennie",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 294796
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.4,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "leander rising|lojetek fel",
+   "artist": "Leander Rising",
+   "title": "Lőjetek fel",
+   "rawTitle": "Lőjetek fel",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 104967
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.4,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "mudfield|fereg",
+   "artist": "Mudfield",
+   "title": "Féreg",
+   "rawTitle": "Féreg",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 8,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 39753
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.375,
+   "playlistCount": 3,
+   "isrc": "HUA6V1800256"
+  },
+  {
+   "key": "aws|fuss",
+   "artist": "AWS",
+   "title": "Fuss!",
+   "rawTitle": "Fuss!",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 8,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 53982
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.375,
+   "playlistCount": 3,
+   "isrc": "HUA631800448"
+  },
+  {
+   "key": "leander kills|valami folyjon",
+   "artist": "Leander Kills",
+   "title": "Valami Folyjon",
+   "rawTitle": "Valami Folyjon",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 8,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18267
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.375,
+   "playlistCount": 3,
+   "isrc": "HUA6V1500023"
+  },
+  {
+   "key": "ossian|vegallomas motel",
+   "artist": "Ossian",
+   "title": "Végállomás motel",
+   "rawTitle": "Végállomás motel",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 148
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 135238,
+    "youtubeViews": 221072
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA630200064"
+  },
+  {
+   "key": "ossian|bilincs vagy ekszer",
+   "artist": "Ossian",
+   "title": "Bilincs vagy ékszer",
+   "rawTitle": "Bilincs vagy ékszer",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 139
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 51321,
+    "youtubeViews": 214945
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA630300024"
+  },
+  {
+   "key": "depresszio|kezdjuk el",
+   "artist": "Depresszió",
+   "title": "Kezdjük el!",
+   "rawTitle": "Kezdjük el!",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18870,
+    "youtubeViews": 411391
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA630800377"
+  },
+  {
+   "key": "road|nem kell mas",
+   "artist": "Road",
+   "title": "Nem kell más",
+   "rawTitle": "Nem kell más",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 163757,
+    "youtubeViews": 476438
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA630400286"
+  },
+  {
+   "key": "road|fojts meg a sotetben",
+   "artist": "Road",
+   "title": "Fojts meg a sötétben",
+   "rawTitle": "Fojts meg a sötétben",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 116509,
+    "youtubeViews": 426003
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631300044"
+  },
+  {
+   "key": "road|az isten allatkertje",
+   "artist": "Road",
+   "title": "Az Isten állatkertje",
+   "rawTitle": "Az Isten állatkertje",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 95
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 65527,
+    "youtubeViews": 319712
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631300053"
+  },
+  {
+   "key": "road|kicsit konnyebb",
+   "artist": "Road",
+   "title": "Kicsit könnyebb",
+   "rawTitle": "Kicsit könnyebb",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 22
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 69153,
+    "youtubeViews": 224351
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631300050"
+  },
+  {
+   "key": "road|megint nyar",
+   "artist": "Road",
+   "title": "Megint nyár",
+   "rawTitle": "Megint nyár",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 66713,
+    "youtubeViews": 568260
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631000391"
+  },
+  {
+   "key": "road|benzin legyen",
+   "artist": "Road",
+   "title": "Benzin legyen",
+   "rawTitle": "Benzin legyen",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 27
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 137538,
+    "youtubeViews": 393745
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631800104"
+  },
+  {
+   "key": "mudfield|oriasok",
+   "artist": "Mudfield",
+   "title": "Óriások",
+   "rawTitle": "Óriások",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 60
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 62751,
+    "youtubeViews": 169288
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA6V2300612"
+  },
+  {
+   "key": "ossian|ejfeli lany",
+   "artist": "Ossian",
+   "title": "Éjféli Lány",
+   "rawTitle": "Éjféli Lány",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 480,
+    "youtubeViews": 71174
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA253765103"
+  },
+  {
+   "key": "pokolgep|itt es most",
+   "artist": "Pokolgép",
+   "title": "Itt és most",
+   "rawTitle": "Itt és most",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 45
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 110
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 138603,
+    "youtubeViews": 2301931
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA630200081"
+  },
+  {
+   "key": "tankcsapda|mennyorszag tourist",
+   "artist": "Tankcsapda",
+   "title": "Mennyország Tourist",
+   "rawTitle": "Mennyország Tourist",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 132
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 292212,
+    "youtubeViews": 44449
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA611300786"
+  },
+  {
+   "key": "tankcsapda|azt mondom allj",
+   "artist": "Tankcsapda",
+   "title": "Azt mondom állj",
+   "rawTitle": "Azt mondom állj",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 175062,
+    "youtubeViews": 1145425
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA611300576"
+  },
+  {
+   "key": "depresszio|csak a zene",
+   "artist": "Depresszió",
+   "title": "Csak a zene",
+   "rawTitle": "Csak a zene",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 29
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 154
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 113979,
+    "youtubeViews": 272744
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631300188"
+  },
+  {
+   "key": "depresszio|teerted",
+   "artist": "Depresszió",
+   "title": "Teérted",
+   "rawTitle": "Teérted",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 31
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 138
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 145464,
+    "youtubeViews": 510280
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631700311"
+  },
+  {
+   "key": "aws|fekete reszem",
+   "artist": "AWS",
+   "title": "Fekete részem",
+   "rawTitle": "Fekete részem",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 34
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 125349,
+    "youtubeViews": 457696
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631800443"
+  },
+  {
+   "key": "aws|x 0",
+   "artist": "AWS",
+   "title": "X/0",
+   "rawTitle": "X/0",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 35
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 69424,
+    "youtubeViews": 256807
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631800444"
+  },
+  {
+   "key": "aws|viszlat nyar",
+   "artist": "AWS",
+   "title": "Viszlát nyár",
+   "rawTitle": "Viszlát nyár",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 45
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 53982,
+    "youtubeViews": 1557437
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631700425"
+  },
+  {
+   "key": "aws|ujrajatszanam",
+   "artist": "AWS",
+   "title": "Újrajátszanám",
+   "rawTitle": "Újrajátszanám",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 48
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 49467,
+    "youtubeViews": 208310
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631600636"
+  },
+  {
+   "key": "aws|hajnali jarat",
+   "artist": "AWS",
+   "title": "Hajnali járat",
+   "rawTitle": "Hajnali járat",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 149
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 89432,
+    "youtubeViews": 338178
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631600638"
+  },
+  {
+   "key": "aws|lelket vennek",
+   "artist": "AWS",
+   "title": "Lelket vennék",
+   "rawTitle": "Lelket vennék",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 153
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 98540,
+    "youtubeViews": 308759
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631600641"
+  },
+  {
+   "key": "aws|te is felsz",
+   "artist": "AWS",
+   "title": "Te is félsz",
+   "rawTitle": "Te is félsz",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 57
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 89
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 58548,
+    "youtubeViews": 162725
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631600645"
+  },
+  {
+   "key": "aws|a jovombe tortel be",
+   "artist": "AWS",
+   "title": "A jövőmbe törtél be",
+   "rawTitle": "A jövőmbe törtél be",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 66
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 156
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 38592,
+    "youtubeViews": 261816
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631400109"
+  },
+  {
+   "key": "hooligans|kaosz",
+   "artist": "Hooligans",
+   "title": "Káosz",
+   "rawTitle": "Káosz",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 81
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 33211,
+    "youtubeViews": 267327
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUAJK2100007"
+  },
+  {
+   "key": "leander rising|viharom tavaszom",
+   "artist": "Leander Rising",
+   "title": "Viharom Tavaszom",
+   "rawTitle": "Viharom Tavaszom",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 87
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 111
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 49005,
+    "youtubeViews": 207834
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUAC61200026"
+  },
+  {
+   "key": "leander kills|en vagyok a veszely",
+   "artist": "Leander Kills",
+   "title": "Én vagyok a veszély",
+   "rawTitle": "Én vagyok a veszély",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 99
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 117
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54392,
+    "youtubeViews": 280017
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000408"
+  },
+  {
+   "key": "leander kills|tulelo",
+   "artist": "Leander Kills",
+   "title": "Túlélő",
+   "rawTitle": "Túlélő",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 102
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 97
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 35219,
+    "youtubeViews": 145240
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA6V1500015"
+  },
+  {
+   "key": "hooligans|kendozetlen igazsag",
+   "artist": "Hooligans",
+   "title": "Kendőzetlen igazság",
+   "rawTitle": "Kendőzetlen igazság",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 104
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 103
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 125419,
+    "youtubeViews": 174881
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUAJK2000112"
+  },
+  {
+   "key": "depresszio|a mi forradalmunk",
+   "artist": "Depresszió",
+   "title": "A mi forradalmunk",
+   "rawTitle": "A mi forradalmunk",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 115
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 160
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 113202,
+    "youtubeViews": 258390
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA630600307"
+  },
+  {
+   "key": "depresszio|en leszek",
+   "artist": "Depresszió",
+   "title": "Én leszek",
+   "rawTitle": "Én leszek",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 130
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 87270,
+    "youtubeViews": 38171
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631900566"
+  },
+  {
+   "key": "phoenix rt|fekete",
+   "artist": "Phoenix Rt.",
+   "title": "Fekete",
+   "rawTitle": "Fekete",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 171
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 9980,
+    "youtubeViews": 252563
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA632000461"
+  },
+  {
+   "key": "depresszio|napos oldal",
+   "artist": "Depresszió",
+   "title": "Napos oldal",
+   "rawTitle": "Napos oldal",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 172
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32815,
+    "youtubeViews": 54743
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631900560"
+  },
+  {
+   "key": "depresszio|en azt uvoltom",
+   "artist": "Depresszió",
+   "title": "Én azt üvöltöm",
+   "rawTitle": "Én azt üvöltöm",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 173
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 157
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 48134,
+    "youtubeViews": 192604
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA630400111"
+  },
+  {
+   "key": "hooligans|szelbe mondott szo",
+   "artist": "Hooligans",
+   "title": "Szélbe mondott szó",
+   "rawTitle": "Szélbe mondott szó",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 176
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 113
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 5519,
+    "youtubeViews": 186866
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUAJK2100005"
+  },
+  {
+   "key": "depresszio|lasd",
+   "artist": "Depresszió",
+   "title": "Lásd! (Amit neked szántak)",
+   "rawTitle": "Lásd! (Amit neked szántak)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 189
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 131
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 90576,
+    "youtubeViews": 326153
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA632100354"
+  },
+  {
+   "key": "depresszio|vedem az igazam",
+   "artist": "Depresszió",
+   "title": "Védem az igazam",
+   "rawTitle": "Védem az igazam",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 198
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 108
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31363,
+    "youtubeViews": 104466
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631400266"
+  },
+  {
+   "key": "depresszio|ugy szeretnek",
+   "artist": "Depresszió",
+   "title": "Úgy szeretnék...",
+   "rawTitle": "Úgy szeretnék...",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 200
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 68085,
+    "youtubeViews": 131375
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA631400259"
+  },
+  {
+   "key": "counter clockwise|akasszatok fol a kiralyokat",
+   "artist": "Counter Clockwise",
+   "title": "Akasszátok Föl a Királyokat (Petőfi Sándor Verse)",
+   "rawTitle": "Akasszátok Föl a Királyokat (Petőfi Sándor Verse)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 22
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8764,
+    "youtubeViews": 491624
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA4M1600215"
+  },
+  {
+   "key": "aws|utveszto",
+   "artist": "AWS",
+   "title": "Útvesztő",
+   "rawTitle": "Útvesztő",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 145
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 4823,
+    "youtubeViews": 144215
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA632200369"
+  },
+  {
+   "key": "aws|ketten kepzeletben",
+   "artist": "AWS",
+   "title": "Ketten képzeletben",
+   "rawTitle": "Ketten képzeletben",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 27
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 159
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22630,
+    "youtubeViews": 50189
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA632300206"
+  },
+  {
+   "key": "aws|odaat",
+   "artist": "AWS",
+   "title": "Odaát",
+   "rawTitle": "Odaát",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 35
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 140
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8148,
+    "youtubeViews": 84584
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA632300010"
+  },
+  {
+   "key": "a kiraly halott|amig elek",
+   "artist": "A Király Halott",
+   "title": "Amíg Élek",
+   "rawTitle": "Amíg Élek",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 41
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 117,
+    "youtubeViews": 29802
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "FRX281733080"
+  },
+  {
+   "key": "petofi|sorsuldozott",
+   "artist": "PETOFI",
+   "title": "Sorsüldözött",
+   "rawTitle": "Sorsüldözött",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15958,
+    "youtubeViews": 41981
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "FR2X41899144"
+  },
+  {
+   "key": "anchorless bodies|harag",
+   "artist": "Anchorless Bodies",
+   "title": "Harag",
+   "rawTitle": "Harag",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 62
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3082,
+    "youtubeViews": 158494
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA611701161"
+  },
+  {
+   "key": "leander rising|8 fobun",
+   "artist": "Leander Rising",
+   "title": "8. FöBün",
+   "rawTitle": "8. FöBün",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 70
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 119
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 37469,
+    "youtubeViews": 245801
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUAC61200025"
+  },
+  {
+   "key": "stubborn|black bats",
+   "artist": "Stubborn",
+   "title": "Black Bats",
+   "rawTitle": "Black Bats",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 88
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25103,
+    "youtubeViews": 93710
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA611800148"
+  },
+  {
+   "key": "ossian|csak a jot",
+   "artist": "Ossian",
+   "title": "Csak a Jót",
+   "rawTitle": "Csak a Jót",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 177353,
+    "youtubeViews": 457172
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.325,
+   "playlistCount": 2,
+   "isrc": "HUA632000007"
+  },
+  {
+   "key": "ossian|amikor meg",
+   "artist": "Ossian",
+   "title": "Amikor még",
+   "rawTitle": "Amikor még",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40436
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA639900008"
+  },
+  {
+   "key": "ossian|rock n roll demon",
+   "artist": "Ossian",
+   "title": "Rock N' Roll Démon",
+   "rawTitle": "Rock N' Roll Démon",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 23029
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA630000013"
+  },
+  {
+   "key": "depresszio|csendben es zajban",
+   "artist": "Depresszió",
+   "title": "Csendben és zajban",
+   "rawTitle": "Csendben és zajban",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26101
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA631900564"
+  },
+  {
+   "key": "depresszio|elmozdithatatlan",
+   "artist": "Depresszió",
+   "title": "Elmozdíthatatlan",
+   "rawTitle": "Elmozdíthatatlan",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 76933
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA631900561"
+  },
+  {
+   "key": "mudfield|adj uram esot",
+   "artist": "Mudfield",
+   "title": "Adj Uram Esőt",
+   "rawTitle": "Adj Uram Esőt",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40138
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1800258"
+  },
+  {
+   "key": "mudfield|egesd el",
+   "artist": "Mudfield",
+   "title": "Égesd el",
+   "rawTitle": "Égesd el",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 91031
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1900295"
+  },
+  {
+   "key": "aws|takard el",
+   "artist": "AWS",
+   "title": "Takard el",
+   "rawTitle": "Takard el",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 64687
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA631100126"
+  },
+  {
+   "key": "down for whatever|nincs helyed",
+   "artist": "Down for Whatever",
+   "title": "Nincs Helyed",
+   "rawTitle": "Nincs Helyed",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 39891
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "USCGJ1803559"
+  },
+  {
+   "key": "down for whatever|visszaut",
+   "artist": "Down for Whatever",
+   "title": "Visszaút",
+   "rawTitle": "Visszaút",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 39303
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "USHM91911653"
+  },
+  {
+   "key": "down for whatever|megfagytal",
+   "artist": "Down for Whatever",
+   "title": "Megfagytál",
+   "rawTitle": "Megfagytál",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31060
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "USCGJ2073157"
+  },
+  {
+   "key": "mudfield|az en hazam",
+   "artist": "Mudfield",
+   "title": "Az én hazám",
+   "rawTitle": "Az én hazám",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 58
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31177
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000312"
+  },
+  {
+   "key": "mudfield|allat vagyok",
+   "artist": "Mudfield",
+   "title": "Állat vagyok",
+   "rawTitle": "Állat vagyok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 166441
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000310"
+  },
+  {
+   "key": "mudfield|sullyedo hajo",
+   "artist": "Mudfield",
+   "title": "Süllyedő Hajó",
+   "rawTitle": "Süllyedő Hajó",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 51460
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1800264"
+  },
+  {
+   "key": "mudfield|a jobbik reszem",
+   "artist": "Mudfield",
+   "title": "A jobbik részem",
+   "rawTitle": "A jobbik részem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 73
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 116697
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000315"
+  },
+  {
+   "key": "leander kills|ronthatatlan",
+   "artist": "Leander Kills",
+   "title": "Ronthatatlan",
+   "rawTitle": "Ronthatatlan",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 28546
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000409"
+  },
+  {
+   "key": "leander kills|elve eltemetsz",
+   "artist": "Leander Kills",
+   "title": "Élve eltemetsz",
+   "rawTitle": "Élve eltemetsz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 19149
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000412"
+  },
+  {
+   "key": "leander kills|feladtam egy levelet",
+   "artist": "Leander Kills",
+   "title": "Feladtam egy levelet",
+   "rawTitle": "Feladtam egy levelet",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54866
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000418"
+  },
+  {
+   "key": "leander kills|fraktalok",
+   "artist": "Leander Kills",
+   "title": "Fraktálok",
+   "rawTitle": "Fraktálok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7912
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1900277"
+  },
+  {
+   "key": "leander kills|majd ugy sirsz ertem",
+   "artist": "Leander Kills",
+   "title": "Majd Úgy Sírsz Értem",
+   "rawTitle": "Majd Úgy Sírsz Értem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 39200
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1900279"
+  },
+  {
+   "key": "leander kills|egy honapja nem lattalak",
+   "artist": "Leander Kills",
+   "title": "Egy Hónapja Nem Láttalak",
+   "rawTitle": "Egy Hónapja Nem Láttalak",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 71594
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1500145"
+  },
+  {
+   "key": "leander kills|nem szol harang",
+   "artist": "Leander Kills",
+   "title": "Nem Szól Harang",
+   "rawTitle": "Nem Szól Harang",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 117218
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1500148"
+  },
+  {
+   "key": "leander kills|madar",
+   "artist": "Leander Kills",
+   "title": "Madár",
+   "rawTitle": "Madár",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 148449
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1500018"
+  },
+  {
+   "key": "leander kills|nyugtalan",
+   "artist": "Leander Kills",
+   "title": "Nyugtalan",
+   "rawTitle": "Nyugtalan",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30142
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000416"
+  },
+  {
+   "key": "leander kills|alarc",
+   "artist": "Leander Kills",
+   "title": "Álarc",
+   "rawTitle": "Álarc",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 83
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 62348
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1500151"
+  },
+  {
+   "key": "leander kills|lopott konyvek",
+   "artist": "Leander Kills",
+   "title": "Lopott Könyvek",
+   "rawTitle": "Lopott Könyvek",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 89297
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V1500153"
+  },
+  {
+   "key": "lord|engem ne varjatok",
+   "artist": "Lord",
+   "title": "Engem ne várjatok!",
+   "rawTitle": "Engem ne várjatok!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 51563
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA631000007"
+  },
+  {
+   "key": "aws|lakatlan ember",
+   "artist": "AWS",
+   "title": "Lakatlan ember",
+   "rawTitle": "Lakatlan ember",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 70697
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA631800445"
+  },
+  {
+   "key": "aws|temetetlen halott",
+   "artist": "AWS",
+   "title": "Temetetlen halott",
+   "rawTitle": "Temetetlen halott",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 93486
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA631600637"
+  },
+  {
+   "key": "mudfield|sziv",
+   "artist": "Mudfield",
+   "title": "Szív",
+   "rawTitle": "Szív",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32021
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "HUA6V2000421"
+  },
+  {
+   "key": "thy catafalque|nema vermek",
+   "artist": "Thy Catafalque",
+   "title": "Néma vermek",
+   "rawTitle": "Néma vermek",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31989
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": "FR33T2264909"
+  }
+ ]
+}

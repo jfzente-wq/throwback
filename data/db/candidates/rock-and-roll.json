@@ -1,0 +1,7863 @@
+{
+ "genre": "rock-and-roll",
+ "generatedAt": "2026-12-17T13:49:23.487Z",
+ "ranOn": "GitHub Actions",
+ "merged": 2475,
+ "afterOnePerSong": 2475,
+ "candidates": 300,
+ "seconds": 107,
+ "sources": {
+  "tidal": {
+   "playlists": 5,
+   "tracks": 167,
+   "time": "15 s"
+  },
+  "deezer": {
+   "playlists": 42,
+   "tracks": 3389,
+   "time": "41 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 500,
+   "time": "52 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "0 s"
+  }
+ },
+ "playlists": {
+  "tidal": [
+   {
+    "id": "4c82671b-27be-4b3f-b9c8-48153daa9cfb",
+    "title": "Rock 'n' Roll Roots - The Beatles Experience",
+    "decade": null
+   },
+   {
+    "id": "75396f73-f225-4ca6-ad33-cb9de33126b2",
+    "title": "Rant & Rave: Rockabilly Revival",
+    "decade": null
+   },
+   {
+    "id": "124da6ac-a406-499c-9199-de9e6d45505c",
+    "title": "Doo-Wop Greats",
+    "decade": null
+   },
+   {
+    "id": "624d11de-af8f-4db1-9f03-fbbba1917940",
+    "title": "Rock & Roll 101",
+    "decade": null
+   },
+   {
+    "id": "93802cc0-c6da-4b55-9a11-52a7b7c95ff3",
+    "title": "Elvis Presley: Rockabilly Essentials",
+    "decade": null
+   }
+  ],
+  "deezer": [
+   {
+    "id": "15903428403",
+    "title": "Rock and Roll Classics",
+    "decade": null
+   },
+   {
+    "id": "8799752682",
+    "title": "The Ultimate Dance Party Hits Of 50's 60's 70's 80's 90's 00's (Disco, Pop, Synth Pop, Pop Rock, Rock & Roll, Tiwst, Funky, New Wave, Electronic, etc.",
+    "decade": null
+   },
+   {
+    "id": "735402575",
+    "title": "50s Rock 'n' Roll",
+    "decade": null
+   },
+   {
+    "id": "4961919228",
+    "title": "doo wop",
+    "decade": null
+   },
+   {
+    "id": "11502298964",
+    "title": "Sweet 50s / 60s Jukebox Hits - Rock & Roll, R&B, S",
+    "decade": null
+   },
+   {
+    "id": "15664938283",
+    "title": "Jukebox Classics",
+    "decade": null
+   },
+   {
+    "id": "16065370683",
+    "title": "Rock and Roll Classics",
+    "decade": null
+   },
+   {
+    "id": "8866543222",
+    "title": "The Ultimate Dance Party Hits Of 50's 60's 70's 80's 90's 00's (Disco, Pop, Synth Pop, Pop Rock, Rock & Roll, Tiwst, Funky, New Wave, Electronic, etc.",
+    "decade": null
+   },
+   {
+    "id": "16106160083",
+    "title": "Rockabilly",
+    "decade": null
+   },
+   {
+    "id": "16043790643",
+    "title": "Doo wop",
+    "decade": null
+   },
+   {
+    "id": "3266667782",
+    "title": "rock n roll oldies",
+    "decade": null
+   },
+   {
+    "id": "5380713342",
+    "title": "50s Rock and Roll",
+    "decade": null
+   },
+   {
+    "id": "16111686823",
+    "title": "Rockabilly",
+    "decade": null
+   },
+   {
+    "id": "16072979283",
+    "title": "doo wop",
+    "decade": null
+   },
+   {
+    "id": "299823601",
+    "title": "ROCK'N'ROLL HITS 50S",
+    "decade": null
+   },
+   {
+    "id": "10980040922",
+    "title": "Rock'n Roll Oldies 🍇",
+    "decade": null
+   },
+   {
+    "id": "13329393543",
+    "title": "Jukebox classics",
+    "decade": null
+   },
+   {
+    "id": "5945337204",
+    "title": "50s rock and roll",
+    "decade": null
+   },
+   {
+    "id": "16073552943",
+    "title": "Rockabilly",
+    "decade": null
+   },
+   {
+    "id": "16104651803",
+    "title": "Doo Wop",
+    "decade": null
+   },
+   {
+    "id": "11321435064",
+    "title": "Rock n roll oldies",
+    "decade": null
+   },
+   {
+    "id": "15360855963",
+    "title": "jukebox classics",
+    "decade": null
+   },
+   {
+    "id": "13233339343",
+    "title": "50s Rock and roll",
+    "decade": null
+   },
+   {
+    "id": "16113291863",
+    "title": "rockabilly",
+    "decade": null
+   },
+   {
+    "id": "16104679223",
+    "title": "Doo Wop",
+    "decade": null
+   },
+   {
+    "id": "8204737062",
+    "title": "Rock This, Billy! (Rockabilly Hits of the 50's)",
+    "decade": null
+   },
+   {
+    "id": "50560066",
+    "title": "rock n roll oldies",
+    "decade": null
+   },
+   {
+    "id": "15316123563",
+    "title": "Jukebox Classics",
+    "decade": null
+   },
+   {
+    "id": "11532150224",
+    "title": "Rockabilly",
+    "decade": null
+   },
+   {
+    "id": "16111664003",
+    "title": "Doo Wop",
+    "decade": null
+   },
+   {
+    "id": "13217476043",
+    "title": "Jukebox hits from the 50’s, 60’s & 70’s (golden ol",
+    "decade": null
+   },
+   {
+    "id": "14280658261",
+    "title": "Rock n Roll Oldies",
+    "decade": null
+   },
+   {
+    "id": "15739822481",
+    "title": "Rockabilly",
+    "decade": null
+   },
+   {
+    "id": "16047582483",
+    "title": "Doo wop",
+    "decade": null
+   },
+   {
+    "id": "2604003304",
+    "title": "Rock'n Roll Oldies",
+    "decade": null
+   },
+   {
+    "id": "16107823583",
+    "title": "Rockabilly",
+    "decade": null
+   },
+   {
+    "id": "5659334302",
+    "title": "doo wop",
+    "decade": null
+   },
+   {
+    "id": "7004351864",
+    "title": "rock n Roll oldies",
+    "decade": null
+   },
+   {
+    "id": "16100080843",
+    "title": "Rockabilly",
+    "decade": null
+   },
+   {
+    "id": "2520598444",
+    "title": "Doo wop",
+    "decade": null
+   },
+   {
+    "id": "14107621621",
+    "title": "Rock'n'Roll Oldies",
+    "decade": null
+   },
+   {
+    "id": "13764982321",
+    "title": "Jukebox Classics",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": []
+ },
+ "songs": [
+  {
+   "key": "chuck berry|johnny b goode",
+   "artist": "Chuck Berry",
+   "title": "Johnny B. Goode",
+   "rawTitle": "Johnny B. Goode",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 20,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7611489624024639,
+    "deezerRank": 609525
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.876,
+   "playlistCount": 22,
+   "isrc": "USMC15719963"
+  },
+  {
+   "key": "little richard|tutti frutti",
+   "artist": "Little Richard",
+   "title": "Tutti Frutti",
+   "rawTitle": "Tutti Frutti",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 15,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.24159640194876214,
+    "deezerRank": 556150,
+    "wikiLangs": 16
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.807,
+   "playlistCount": 17,
+   "isrc": "USC4R1100478"
+  },
+  {
+   "key": "gene vincent|be bop a lula",
+   "artist": "Gene Vincent",
+   "title": "Be-Bop-A-Lula",
+   "rawTitle": "Be-Bop-A-Lula",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 14,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3477000269857503,
+    "deezerRank": 452533,
+    "wikiLangs": 16
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.783,
+   "playlistCount": 16,
+   "isrc": "GBBXS1154012"
+  },
+  {
+   "key": "eddie cochran|summertime blues",
+   "artist": "Eddie Cochran",
+   "title": "Summertime Blues",
+   "rawTitle": "Summertime Blues",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 12,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5599870511571108,
+    "deezerRank": 529758,
+    "wikiLangs": 20
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.736,
+   "playlistCount": 14,
+   "isrc": "USEM38800220"
+  },
+  {
+   "key": "bill haley|rock around the clock",
+   "artist": "Bill Haley",
+   "title": "(We're Gonna) Rock Around The Clock",
+   "rawTitle": "(We're Gonna) Rock Around The Clock",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 19,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.49529538428064324,
+    "deezerRank": 650562,
+    "wikiLangs": 32
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.702,
+   "playlistCount": 20,
+   "isrc": "USMC15486163"
+  },
+  {
+   "key": "elvis presley|jailhouse rock",
+   "artist": "Elvis Presley",
+   "title": "Jailhouse Rock",
+   "rawTitle": "Jailhouse Rock",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 18,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6186700187260684,
+    "deezerRank": 753962,
+    "wikiLangs": 29
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.679,
+   "playlistCount": 19,
+   "isrc": "USRC15705223"
+  },
+  {
+   "key": "jerry lee lewis|great balls of fire",
+   "artist": "Jerry Lee Lewis",
+   "title": "Great Balls Of Fire",
+   "rawTitle": "Great Balls Of Fire",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 18,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.562490558262993,
+    "deezerRank": 650785,
+    "wikiLangs": 18
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.679,
+   "playlistCount": 19,
+   "isrc": "BEDO61503587"
+  },
+  {
+   "key": "buddy holly|that ll be the day",
+   "artist": "Buddy Holly",
+   "title": "That'll Be The Day",
+   "rawTitle": "That'll Be The Day",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.41573599388262955,
+    "deezerRank": 351911
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.614,
+   "playlistCount": 11,
+   "isrc": "USMC15600442"
+  },
+  {
+   "key": "elvis presley|that s all right",
+   "artist": "Elvis Presley",
+   "title": "That's All Right",
+   "rawTitle": "That's All Right",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3531770502909055,
+    "deezerRank": 509548
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.567,
+   "playlistCount": 9,
+   "isrc": "USRC15405810"
+  },
+  {
+   "key": "carl perkins|blue suede shoes",
+   "artist": "Carl Perkins",
+   "title": "Blue Suede Shoes",
+   "rawTitle": "Blue Suede Shoes",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 12,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.43056678419411104,
+    "deezerRank": 292327,
+    "wikiLangs": 23
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.536,
+   "playlistCount": 13,
+   "isrc": "FR4GL1060065"
+  },
+  {
+   "key": "little richard|long tall sally",
+   "artist": "Little Richard",
+   "title": "Long Tall Sally",
+   "rawTitle": "Long Tall Sally",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5578362317520253,
+    "deezerRank": 569090,
+    "wikiLangs": 19
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.488,
+   "playlistCount": 11,
+   "isrc": "ZA42A1507178"
+  },
+  {
+   "key": "eddie cochran|c mon everybody",
+   "artist": "Eddie Cochran",
+   "title": "C’Mon Everybody",
+   "rawTitle": "C’Mon Everybody",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 30
+    },
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5285852328899135,
+    "deezerRank": 553831
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.462,
+   "playlistCount": 12,
+   "isrc": "USEM38800158"
+  },
+  {
+   "key": "chuck berry|roll over beethoven",
+   "artist": "Chuck Berry",
+   "title": "Roll Over Beethoven",
+   "rawTitle": "Roll Over Beethoven",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5683771167375951,
+    "deezerRank": 239578
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.438,
+   "playlistCount": 11,
+   "isrc": "USMC15619964"
+  },
+  {
+   "key": "buddy holly|peggy sue",
+   "artist": "Buddy Holly",
+   "title": "Peggy Sue",
+   "rawTitle": "Peggy Sue",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14642737481204637,
+    "deezerRank": 65035,
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.417,
+   "playlistCount": 8,
+   "isrc": "USMC15703180"
+  },
+  {
+   "key": "fats domino|blueberry hill",
+   "artist": "Fats Domino",
+   "title": "Blueberry Hill",
+   "rawTitle": "Blueberry Hill",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5076390291590615,
+    "deezerRank": 504812
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.414,
+   "playlistCount": 10,
+   "isrc": "USEM38700119"
+  },
+  {
+   "key": "ritchie valens|la bamba",
+   "artist": "Ritchie Valens",
+   "title": "La Bamba",
+   "rawTitle": "La Bamba (Single Version)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6275334132799385,
+    "deezerRank": 528203
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.414,
+   "playlistCount": 10,
+   "isrc": "DK5C50052192"
+  },
+  {
+   "key": "elvis presley|hound dog",
+   "artist": "Elvis Presley",
+   "title": "Hound Dog",
+   "rawTitle": "Hound Dog",
+   "bySource": {
+    "deezer": {
+     "playlists": 17,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 561783
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.405,
+   "playlistCount": 17,
+   "isrc": "USRC15602857"
+  },
+  {
+   "key": "isley brothers|shout",
+   "artist": "The Isley Brothers",
+   "title": "Shout (Pt. 1 & 2)",
+   "rawTitle": "Shout (Pt. 1 & 2)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5110139995300226,
+    "deezerRank": 452775,
+    "wikiLangs": 9
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.369,
+   "playlistCount": 6,
+   "isrc": "GBLGL1264416"
+  },
+  {
+   "key": "chubby checker|twist",
+   "artist": "Chubby Checker",
+   "title": "The Twist",
+   "rawTitle": "The Twist",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 34
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5734619519748472,
+    "deezerRank": 454525
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.367,
+   "playlistCount": 8,
+   "isrc": "USA176040010"
+  },
+  {
+   "key": "bo diddley|bo diddley",
+   "artist": "Bo Diddley",
+   "title": "Bo Diddley",
+   "rawTitle": "Bo Diddley",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.47612160195039954,
+    "deezerRank": 395516
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.367,
+   "playlistCount": 8,
+   "isrc": "USUM70729432"
+  },
+  {
+   "key": "elvis presley|blue suede shoes",
+   "artist": "Elvis Presley",
+   "title": "Blue Suede Shoes",
+   "rawTitle": "Blue Suede Shoes",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6490765569505829,
+    "deezerRank": 560592
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.367,
+   "playlistCount": 8,
+   "isrc": "USRC15602848"
+  },
+  {
+   "key": "marvelettes|please mr postman",
+   "artist": "The Marvelettes",
+   "title": "Please Mr. Postman",
+   "rawTitle": "Please Mr. Postman",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5324737328958801,
+    "deezerRank": 552724
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.343,
+   "playlistCount": 7,
+   "isrc": "USMO16100266"
+  },
+  {
+   "key": "edsels|rama lama ding dong",
+   "artist": "The Edsels",
+   "title": "Rama Lama Ding Dong",
+   "rawTitle": "Rama Lama Ding Dong",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.16870099760357396,
+    "deezerRank": 298246
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.343,
+   "playlistCount": 7,
+   "isrc": "USA370508875"
+  },
+  {
+   "key": "beatles|twist and shout",
+   "artist": "The Beatles",
+   "title": "Twist And Shout",
+   "rawTitle": "Twist And Shout",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7682595132750027,
+    "deezerRank": 788809
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 6,
+   "isrc": "GBAYE0601423"
+  },
+  {
+   "key": "fats domino|ain t that a shame",
+   "artist": "Fats Domino",
+   "title": "Ain't That A Shame?",
+   "rawTitle": "Ain't That A Shame?",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3866028055972016,
+    "deezerRank": 373367
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 6,
+   "isrc": "USEM38700044"
+  },
+  {
+   "key": "marcels|blue moon",
+   "artist": "The Marcels",
+   "title": "Blue Moon",
+   "rawTitle": "Blue Moon",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2477487793318149,
+    "deezerRank": 358408
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 6,
+   "isrc": "USRH10300782"
+  },
+  {
+   "key": "wanda jackson|let s have a party",
+   "artist": "Wanda Jackson",
+   "title": "Let's Have A Party",
+   "rawTitle": "Let's Have A Party",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 450176,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.312,
+   "playlistCount": 11,
+   "isrc": "USCA28800313"
+  },
+  {
+   "key": "coasters|yakety yak",
+   "artist": "The Coasters",
+   "title": "Yakety Yak",
+   "rawTitle": "Yakety Yak",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 343764,
+    "wikiLangs": 12
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.312,
+   "playlistCount": 11,
+   "isrc": "GBJUT0923402"
+  },
+  {
+   "key": "platters|only you",
+   "artist": "The Platters",
+   "title": "Only You (And You Alone)",
+   "rawTitle": "Only You (And You Alone)",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 537618,
+    "wikiLangs": 18
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.312,
+   "playlistCount": 11,
+   "isrc": "USPR38605201"
+  },
+  {
+   "key": "elvis presley|heartbreak hotel",
+   "artist": "Elvis Presley",
+   "title": "Heartbreak Hotel",
+   "rawTitle": "Heartbreak Hotel",
+   "bySource": {
+    "deezer": {
+     "playlists": 13,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 550471
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.31,
+   "playlistCount": 13,
+   "isrc": "USRC15602846"
+  },
+  {
+   "key": "maurice williams|stay",
+   "artist": "Maurice Williams",
+   "title": "Stay",
+   "rawTitle": "Stay",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 31
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5329213540977984,
+    "deezerRank": 548550,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.298,
+   "playlistCount": 3,
+   "isrc": "USAR16000101"
+  },
+  {
+   "key": "everly brothers|bye bye love",
+   "artist": "The Everly Brothers",
+   "title": "Bye Bye Love",
+   "rawTitle": "Bye Bye Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 446589,
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.288,
+   "playlistCount": 10,
+   "isrc": "USWB19903261"
+  },
+  {
+   "key": "chordettes|lollipop",
+   "artist": "The Chordettes",
+   "title": "Lollipop",
+   "rawTitle": "Lollipop",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 15
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 485571,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.288,
+   "playlistCount": 10,
+   "isrc": "GBGQH0805309"
+  },
+  {
+   "key": "jive five|my true story",
+   "artist": "The Jive Five",
+   "title": "My True Story",
+   "rawTitle": "My True Story",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 79
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11174586029035892,
+    "deezerRank": 0,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.274,
+   "playlistCount": 2,
+   "isrc": "USGZ20601107"
+  },
+  {
+   "key": "regents|barbara ann",
+   "artist": "The Regents",
+   "title": "Barbara Ann",
+   "rawTitle": "Barbara Ann",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 53
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.16038633175662087,
+    "deezerRank": 13573,
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.274,
+   "playlistCount": 2,
+   "isrc": "GBGQH0602165"
+  },
+  {
+   "key": "joe turner|shake rattle and roll",
+   "artist": "Joe Turner",
+   "title": "Shake, Rattle and Roll",
+   "rawTitle": "Shake, Rattle and Roll",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 62
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4100948105443316,
+    "deezerRank": 332499,
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.274,
+   "playlistCount": 2,
+   "isrc": "USAT29901885"
+  },
+  {
+   "key": "gene chandler|duke of earl",
+   "artist": "Gene Chandler",
+   "title": "Duke of Earl",
+   "rawTitle": "Duke of Earl",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3300964626639237,
+    "deezerRank": 316197
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 4,
+   "isrc": "USVJ10401101"
+  },
+  {
+   "key": "elvis presley|mystery train",
+   "artist": "Elvis Presley",
+   "title": "Mystery Train",
+   "rawTitle": "Mystery Train",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.24850976128979443,
+    "deezerRank": 303702
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 4,
+   "isrc": "USRC15505812"
+  },
+  {
+   "key": "frankie lymon|why do fools fall in love",
+   "artist": "Frankie Lymon",
+   "title": "Why Do Fools Fall in Love",
+   "rawTitle": "Why Do Fools Fall in Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 339686,
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.264,
+   "playlistCount": 9,
+   "isrc": "GBAYE5600012"
+  },
+  {
+   "key": "little richard|good golly miss molly",
+   "artist": "Little Richard",
+   "title": "Good Golly, Miss Molly",
+   "rawTitle": "Good Golly, Miss Molly",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 508660,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.264,
+   "playlistCount": 9,
+   "isrc": "USC4R0817279"
+  },
+  {
+   "key": "platters|great pretender",
+   "artist": "The Platters",
+   "title": "The Great Pretender",
+   "rawTitle": "The Great Pretender",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 501900
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.262,
+   "playlistCount": 11,
+   "isrc": "USPR39402506"
+  },
+  {
+   "key": "barrett strong|money",
+   "artist": "Barrett Strong",
+   "title": "Money (That's What I Want)",
+   "rawTitle": "Money (That's What I Want)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 107
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3354074429425665,
+    "deezerRank": 383132
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USMO15900265"
+  },
+  {
+   "key": "smokey robinson|you ve really got a hold on me",
+   "artist": "Smokey Robinson",
+   "title": "You've Really Got A Hold On Me",
+   "rawTitle": "You've Really Got A Hold On Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3995839697081932,
+    "deezerRank": 283157
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USMO10200800"
+  },
+  {
+   "key": "carl perkins|matchbox",
+   "artist": "Carl Perkins",
+   "title": "Matchbox",
+   "rawTitle": "Matchbox",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 91
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3183607640361631,
+    "deezerRank": 26590
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "GBAWA0518756"
+  },
+  {
+   "key": "ray charles|i ve got a woman",
+   "artist": "Ray Charles",
+   "title": "I've Got a Woman",
+   "rawTitle": "I've Got a Woman",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 152
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6348518336674607,
+    "deezerRank": 718462
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USAT29902160"
+  },
+  {
+   "key": "ben e king|stand by me",
+   "artist": "Ben E. King",
+   "title": "Stand By Me",
+   "rawTitle": "Stand By Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 31
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.41516703152842616,
+    "deezerRank": 521749
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USAT20000556"
+  },
+  {
+   "key": "beatles|roll over beethoven",
+   "artist": "The Beatles",
+   "title": "Roll Over Beethoven",
+   "rawTitle": "Roll Over Beethoven",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4609602436662156,
+    "deezerRank": 472102
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "GBAYE0601431"
+  },
+  {
+   "key": "stray cats|rock this town",
+   "artist": "Stray Cats",
+   "title": "Rock This Town",
+   "rawTitle": "Rock This Town",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3013354536998466,
+    "deezerRank": 412486
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "GBARK8100047"
+  },
+  {
+   "key": "curtis lee|pretty little angel eyes",
+   "artist": "Curtis Lee",
+   "title": "Pretty Little Angel Eyes",
+   "rawTitle": "Pretty Little Angel Eyes",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.30468052154951686,
+    "deezerRank": 245826
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USA371282599"
+  },
+  {
+   "key": "tokens|tonight i fell in love",
+   "artist": "The Tokens",
+   "title": "Tonight I Fell In Love",
+   "rawTitle": "Tonight I Fell In Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1543073948345339,
+    "deezerRank": 13585
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USA560834664"
+  },
+  {
+   "key": "cleftones|heart and soul",
+   "artist": "THE CLEFTONES",
+   "title": "Heart and Soul",
+   "rawTitle": "Heart and Soul",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1873002731498795,
+    "deezerRank": 74855
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USRH10126366"
+  },
+  {
+   "key": "volumes|i love you",
+   "artist": "The Volumes",
+   "title": "I Love You",
+   "rawTitle": "I Love You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 21379
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USGZ21352584"
+  },
+  {
+   "key": "excellents|coney island baby",
+   "artist": "The Excellents",
+   "title": "Coney Island Baby",
+   "rawTitle": "Coney Island Baby",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 40
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 161
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.18188233929682707,
+    "deezerRank": 161605
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 3,
+   "isrc": "USGZ20606159"
+  },
+  {
+   "key": "chubby checker|let s twist again",
+   "artist": "Chubby Checker",
+   "title": "Let's Twist Again",
+   "rawTitle": "Let's Twist Again",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 651363,
+    "wikiLangs": 19
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.24,
+   "playlistCount": 8,
+   "isrc": "USA176140170"
+  },
+  {
+   "key": "chuck berry|no particular place to go",
+   "artist": "Chuck Berry",
+   "title": "No Particular Place To Go",
+   "rawTitle": "No Particular Place To Go",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 381730,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.24,
+   "playlistCount": 8,
+   "isrc": "USMC16419960"
+  },
+  {
+   "key": "bobby darin|splish splash",
+   "artist": "Bobby Darin",
+   "title": "Splish Splash",
+   "rawTitle": "Splish Splash",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 449268,
+    "wikiLangs": 7
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.24,
+   "playlistCount": 8,
+   "isrc": "USEE10609098"
+  },
+  {
+   "key": "big bopper|chantilly lace",
+   "artist": "The Big Bopper",
+   "title": "Chantilly Lace",
+   "rawTitle": "Chantilly Lace",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 295861,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.24,
+   "playlistCount": 8,
+   "isrc": "USPR39401523"
+  },
+  {
+   "key": "penguins|earth angel",
+   "artist": "The Penguins",
+   "title": "Earth Angel (Will You Be Mine)",
+   "rawTitle": "Earth Angel (Will You Be Mine)",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 337373,
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.24,
+   "playlistCount": 8,
+   "isrc": "GBDAG1104023"
+  },
+  {
+   "key": "five satins|in the still of the night",
+   "artist": "The Five Satins",
+   "title": "In The Still of the Night",
+   "rawTitle": "In The Still of the Night",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 573559,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.24,
+   "playlistCount": 8,
+   "isrc": "USPB81011014"
+  },
+  {
+   "key": "bill haley|see you later alligator",
+   "artist": "Bill Haley & His Comets",
+   "title": "See You Later, Alligator",
+   "rawTitle": "See You Later, Alligator",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 439229
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.238,
+   "playlistCount": 10,
+   "isrc": "USMC15588995"
+  },
+  {
+   "key": "beatles|eight days a week",
+   "artist": "The Beatles",
+   "title": "Eight Days A Week",
+   "rawTitle": "Eight Days A Week",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5534104312187477,
+    "deezerRank": 389229
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "GBAYE0601458"
+  },
+  {
+   "key": "chuck berry|memphis tennessee",
+   "artist": "Chuck Berry",
+   "title": "Memphis, Tennessee",
+   "rawTitle": "Memphis, Tennessee",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 35
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2899493222068889,
+    "deezerRank": 8817
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USMC15845441"
+  },
+  {
+   "key": "duprees|you belong to me",
+   "artist": "The Duprees",
+   "title": "You Belong to Me",
+   "rawTitle": "You Belong to Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08911907384659026,
+    "deezerRank": 1806
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "QM4TW1747043"
+  },
+  {
+   "key": "crests|step by step",
+   "artist": "The Crests",
+   "title": "Step By Step",
+   "rawTitle": "Step By Step",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 147
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14019019136144503,
+    "deezerRank": 8998
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USA560834676"
+  },
+  {
+   "key": "jarmels|a little bit of soap",
+   "artist": "The Jarmels",
+   "title": "A Little Bit Of Soap",
+   "rawTitle": "A Little Bit Of Soap",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 193
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14019706578158608,
+    "deezerRank": 22161
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USLA19200020"
+  },
+  {
+   "key": "classics|till then",
+   "artist": "The Classics",
+   "title": "Till Then",
+   "rawTitle": "Till Then",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 104
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11066326909828701,
+    "deezerRank": 64038
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "GBGQH0602104"
+  },
+  {
+   "key": "velvets|tonight could be the night",
+   "artist": "The Velvets",
+   "title": "Tonight Could Be the Night",
+   "rawTitle": "Tonight Could Be the Night",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 175
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0790717955033868,
+    "deezerRank": 108162
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "GBGQH0602167"
+  },
+  {
+   "key": "blue jays|lover s island",
+   "artist": "The Blue Jays",
+   "title": "Lover's Island",
+   "rawTitle": "Lover's Island",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 30
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 241293
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "QMWN31603047"
+  },
+  {
+   "key": "pentagons|to be loved",
+   "artist": "The Pentagons",
+   "title": "To Be Loved (Forever)",
+   "rawTitle": "To Be Loved (Forever)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 38
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "deezerRank": 25420
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USGZ21663789"
+  },
+  {
+   "key": "ray charles|what d i say pt 1 and 2",
+   "artist": "Ray Charles",
+   "title": "What'd I Say, Pt. 1 & 2",
+   "rawTitle": "What'd I Say, Pt. 1 & 2",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 185
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.46834948060531284,
+    "deezerRank": 386119
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USAT21201084"
+  },
+  {
+   "key": "jackie brenston|rocket 88",
+   "artist": "Jackie Brenston",
+   "title": "Rocket 88",
+   "rawTitle": "Rocket 88",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.34299437513466347,
+    "deezerRank": 54126
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "GBAWA0513016"
+  },
+  {
+   "key": "elvis presley|blue moon of kentucky",
+   "artist": "Elvis Presley",
+   "title": "Blue Moon of Kentucky",
+   "rawTitle": "Blue Moon of Kentucky",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10898891757817893,
+    "deezerRank": 17155
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USRC15403925"
+  },
+  {
+   "key": "elvis presley|baby let s play house",
+   "artist": "Elvis Presley",
+   "title": "Baby, Let's Play House",
+   "rawTitle": "Baby, Let's Play House",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14505798158647334,
+    "deezerRank": 39389
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USRC15508336"
+  },
+  {
+   "key": "elvis presley|teddy bear",
+   "artist": "Elvis Presley",
+   "title": "(Let Me Be Your) Teddy Bear",
+   "rawTitle": "(Let Me Be Your) Teddy Bear",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3095829526591774,
+    "deezerRank": 359846
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 2,
+   "isrc": "USRC15705817"
+  },
+  {
+   "key": "elvis presley|devil in disguise",
+   "artist": "Elvis Presley",
+   "title": "(You're The) Devil In Disguise",
+   "rawTitle": "(You're The) Devil In Disguise",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 600385,
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.217,
+   "playlistCount": 7,
+   "isrc": "USRC16305834"
+  },
+  {
+   "key": "chuck berry|sweet little sixteen",
+   "artist": "Chuck Berry",
+   "title": "Sweet Little Sixteen",
+   "rawTitle": "Sweet Little Sixteen",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 481764,
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.217,
+   "playlistCount": 7,
+   "isrc": "DEA549602790"
+  },
+  {
+   "key": "elvis presley|don t be cruel",
+   "artist": "Elvis Presley",
+   "title": "Don't Be Cruel",
+   "rawTitle": "Don't Be Cruel",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 625355,
+    "wikiLangs": 23
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.217,
+   "playlistCount": 7,
+   "isrc": "FR6V80704907"
+  },
+  {
+   "key": "dion|i wonder why",
+   "artist": "Dion & The Belmonts",
+   "title": "I Wonder Why",
+   "rawTitle": "I Wonder Why",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 408750,
+    "wikiLangs": 3
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.217,
+   "playlistCount": 7,
+   "isrc": "USLA19900002"
+  },
+  {
+   "key": "del shannon|runaway",
+   "artist": "Del Shannon",
+   "title": "Runaway",
+   "rawTitle": "Runaway",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 24
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 525503,
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.217,
+   "playlistCount": 7,
+   "isrc": "GBVUT1002348"
+  },
+  {
+   "key": "chuck berry|maybellene",
+   "artist": "Chuck Berry",
+   "title": "Maybellene",
+   "rawTitle": "Maybellene",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 214429,
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.217,
+   "playlistCount": 7,
+   "isrc": "USMC15519962"
+  },
+  {
+   "key": "bill haley|shake rattle and roll",
+   "artist": "Bill Haley & His Comets",
+   "title": "Shake Rattle & Roll",
+   "rawTitle": "Shake Rattle & Roll (Remastered)",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 455489
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.214,
+   "playlistCount": 9,
+   "isrc": "GBQRF1035480"
+  },
+  {
+   "key": "dion|wanderer",
+   "artist": "Dion",
+   "title": "The Wanderer",
+   "rawTitle": "The Wanderer",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 530952
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.214,
+   "playlistCount": 9,
+   "isrc": "USLA18800001"
+  },
+  {
+   "key": "duane eddy|rebel rouser",
+   "artist": "Duane Eddy",
+   "title": "Rebel Rouser",
+   "rawTitle": "Rebel Rouser",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 15
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 446932,
+    "wikiLangs": 7
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.193,
+   "playlistCount": 6,
+   "isrc": "USRC16406272"
+  },
+  {
+   "key": "silhouettes|get a job",
+   "artist": "The Silhouettes",
+   "title": "Get a Job",
+   "rawTitle": "Get a Job",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 232117,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.193,
+   "playlistCount": 6,
+   "isrc": "QM4TX1872512"
+  },
+  {
+   "key": "platters|smoke gets in your eyes",
+   "artist": "The Platters",
+   "title": "Smoke Gets In Your Eyes",
+   "rawTitle": "Smoke Gets In Your Eyes",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 536455,
+    "wikiLangs": 1
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.193,
+   "playlistCount": 6,
+   "isrc": "USPR39500165"
+  },
+  {
+   "key": "danny|at the hop",
+   "artist": "Danny And The Juniors",
+   "title": "At The Hop",
+   "rawTitle": "At The Hop",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 334435,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.193,
+   "playlistCount": 6,
+   "isrc": "USX7N0844201"
+  },
+  {
+   "key": "chuck berry|you never can tell",
+   "artist": "Chuck Berry",
+   "title": "You Never Can Tell",
+   "rawTitle": "You Never Can Tell",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 682970
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.19,
+   "playlistCount": 8,
+   "isrc": "USMC16419660"
+  },
+  {
+   "key": "elvis presley|all shook up",
+   "artist": "Elvis Presley",
+   "title": "All Shook Up",
+   "rawTitle": "All Shook Up",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 564966
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.19,
+   "playlistCount": 8,
+   "isrc": "USRC15705814"
+  },
+  {
+   "key": "everly brothers|wake up little susie",
+   "artist": "The Everly Brothers",
+   "title": "Wake up Little Susie",
+   "rawTitle": "Wake up Little Susie",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 426214
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.19,
+   "playlistCount": 8,
+   "isrc": "USWB19903263"
+  },
+  {
+   "key": "cliff richard|move it",
+   "artist": "Cliff Richard",
+   "title": "Move It",
+   "rawTitle": "Move It",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 497910,
+    "wikiLangs": 7
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.169,
+   "playlistCount": 5,
+   "isrc": "GBAYE5800046"
+  },
+  {
+   "key": "little richard|lucille",
+   "artist": "Little Richard",
+   "title": "Lucille",
+   "rawTitle": "Lucille",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 15
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 524515,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.169,
+   "playlistCount": 5,
+   "isrc": "USC4R0817287"
+  },
+  {
+   "key": "dion|a teenager in love",
+   "artist": "Dion & The Belmonts",
+   "title": "A Teenager in Love",
+   "rawTitle": "A Teenager in Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 444170,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.169,
+   "playlistCount": 5,
+   "isrc": "USLA19200003"
+  },
+  {
+   "key": "bobby darin|dream lover",
+   "artist": "Bobby Darin",
+   "title": "Dream Lover",
+   "rawTitle": "Dream Lover",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 506706,
+    "wikiLangs": 9
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.169,
+   "playlistCount": 5,
+   "isrc": "USEW10000024"
+  },
+  {
+   "key": "del vikings|come go",
+   "artist": "The Del-Vikings",
+   "title": "Come Go With Me",
+   "rawTitle": "Come Go With Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 218790,
+    "wikiLangs": 8
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.169,
+   "playlistCount": 5,
+   "isrc": "USMC15701811"
+  },
+  {
+   "key": "little anthony|tears on my pillow",
+   "artist": "Little Anthony & The Imperials",
+   "title": "Tears on My Pillow",
+   "rawTitle": "Tears on My Pillow",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230514,
+    "wikiLangs": 16
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.169,
+   "playlistCount": 5,
+   "isrc": "USRH10300813"
+  },
+  {
+   "key": "archies|sugar sugar",
+   "artist": "The Archies",
+   "title": "Sugar, Sugar",
+   "rawTitle": "Sugar, Sugar",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 354772
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "USA560765016"
+  },
+  {
+   "key": "ritchie valens|come on let s go",
+   "artist": "Ritchie Valens",
+   "title": "Come On, Let's Go",
+   "rawTitle": "Come On, Let's Go",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 476720
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "USRH10402011"
+  },
+  {
+   "key": "fats domino|i m walking",
+   "artist": "Fats Domino",
+   "title": "I'm Walking",
+   "rawTitle": "I'm Walking",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 431941
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "QMFMG1336372"
+  },
+  {
+   "key": "champs|tequila",
+   "artist": "The Champs",
+   "title": "Tequila",
+   "rawTitle": "Tequila",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 46911
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "USESK1301084"
+  },
+  {
+   "key": "monotones|book of love",
+   "artist": "The Monotones",
+   "title": "Book of Love",
+   "rawTitle": "Book of Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 270702
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "USRH10110173"
+  },
+  {
+   "key": "roy orbison|oh pretty woman",
+   "artist": "Roy Orbison",
+   "title": "Oh, Pretty Woman",
+   "rawTitle": "Oh, Pretty Woman",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 726083
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "USSM16401425"
+  },
+  {
+   "key": "jackie wilson|reet petite",
+   "artist": "Jackie Wilson",
+   "title": "Reet Petite",
+   "rawTitle": "Reet Petite",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 472620
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "USBWC0110030"
+  },
+  {
+   "key": "chuck berry|rock and roll music",
+   "artist": "Chuck Berry",
+   "title": "Rock And Roll Music",
+   "rawTitle": "Rock And Roll Music",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 407249,
+    "wikiLangs": 20
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "USMC15719650"
+  },
+  {
+   "key": "dale hawkins|susie q",
+   "artist": "Dale Hawkins",
+   "title": "Susie-Q",
+   "rawTitle": "Susie-Q",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 29
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 372579,
+    "wikiLangs": 12
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "USA560787242"
+  },
+  {
+   "key": "cadillacs|speedoo",
+   "artist": "The Cadillacs",
+   "title": "Speedoo",
+   "rawTitle": "Speedoo",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 29
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 91750,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "TCABL1366331"
+  },
+  {
+   "key": "skyliners|since i don t have you",
+   "artist": "The Skyliners",
+   "title": "Since I Don't Have You",
+   "rawTitle": "Since I Don't Have You",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 338328,
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "USBT21610975"
+  },
+  {
+   "key": "randy|denise",
+   "artist": "Randy & The Rainbows",
+   "title": "Denise",
+   "rawTitle": "Denise",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 162542,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "USA560724474"
+  },
+  {
+   "key": "coasters|charlie brown",
+   "artist": "The Coasters",
+   "title": "Charlie Brown",
+   "rawTitle": "Charlie Brown",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 143057,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "USAT20701917"
+  },
+  {
+   "key": "jerry lee lewis|breathless",
+   "artist": "Jerry Lee Lewis",
+   "title": "Breathless",
+   "rawTitle": "Breathless",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 39763,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "DEA310900872"
+  },
+  {
+   "key": "creedence clearwater revival|bad moon rising",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Bad Moon Rising",
+   "rawTitle": "Bad Moon Rising",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 749008
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USFI86900055"
+  },
+  {
+   "key": "jerry lee lewis|whole lotta shakin goin on",
+   "artist": "Jerry Lee Lewis",
+   "title": "Whole Lotta Shakin' Goin' On",
+   "rawTitle": "Whole Lotta Shakin' Goin' On",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 365653
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "FR6V80802890"
+  },
+  {
+   "key": "clovers|love potion no 9",
+   "artist": "The Clovers",
+   "title": "Love Potion No. 9",
+   "rawTitle": "Love Potion No. 9",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 252249
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USEM39100219"
+  },
+  {
+   "key": "frankie valli|sherry",
+   "artist": "Frankie Valli & The Four Seasons",
+   "title": "Sherry",
+   "rawTitle": "Sherry",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 449059
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USRH10175197"
+  },
+  {
+   "key": "contours|do you love me",
+   "artist": "The Contours",
+   "title": "Do You Love Me",
+   "rawTitle": "Do You Love Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 663887
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USMO16200263"
+  },
+  {
+   "key": "dion|runaround sue",
+   "artist": "Dion",
+   "title": "Runaround Sue",
+   "rawTitle": "Runaround Sue",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 568807
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USLA19100004"
+  },
+  {
+   "key": "crew cuts|sh boom",
+   "artist": "The Crew Cuts",
+   "title": "Sh-Boom",
+   "rawTitle": "Sh-Boom",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 307657
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USPR35407347"
+  },
+  {
+   "key": "crickets|that ll be the day",
+   "artist": "The Crickets",
+   "title": "That'll Be the Day",
+   "rawTitle": "That'll Be the Day",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 470770,
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "ZA42A1525292"
+  },
+  {
+   "key": "mystics|hushabye",
+   "artist": "The Mystics",
+   "title": "Hushabye",
+   "rawTitle": "Hushabye",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 124558,
+    "wikiLangs": 2
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USESK0605620"
+  },
+  {
+   "key": "chuck berry|almost grown",
+   "artist": "Chuck Berry",
+   "title": "Almost Grown (from \"American Graffiti\")",
+   "rawTitle": "Almost Grown (from \"American Graffiti\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 53
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 255339,
+    "wikiLangs": 3
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "GBLGL1038604"
+  },
+  {
+   "key": "bobby vee|take good care of my baby",
+   "artist": "Bobby Vee",
+   "title": "Take Good Care Of My Baby",
+   "rawTitle": "Take Good Care Of My Baby",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 363102,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USEM38700047"
+  },
+  {
+   "key": "capris|there s a moon out tonight",
+   "artist": "The Capris",
+   "title": "There's A Moon Out Tonight",
+   "rawTitle": "There's A Moon Out Tonight",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 95945,
+    "wikiLangs": 2
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USX7N1004678"
+  },
+  {
+   "key": "bobby day|rockin robin",
+   "artist": "Bobby Day",
+   "title": "Rockin' Robin",
+   "rawTitle": "Rockin' Robin",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 29
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25913,
+    "wikiLangs": 21
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USRDF5820025"
+  },
+  {
+   "key": "jackie wilson|lonely teardrops",
+   "artist": "Jackie Wilson",
+   "title": "Lonely Teardrops",
+   "rawTitle": "Lonely Teardrops",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 106785,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USBWC0110032"
+  },
+  {
+   "key": "rosie|angel baby",
+   "artist": "Rosie & The Originals",
+   "title": "Angel Baby",
+   "rawTitle": "Angel Baby",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 185076,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USVJ10400265"
+  },
+  {
+   "key": "elvis presley|hard headed woman",
+   "artist": "Elvis Presley",
+   "title": "Hard Headed Woman",
+   "rawTitle": "Hard Headed Woman",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21813,
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "ITHA11201470"
+  },
+  {
+   "key": "everly brothers|bird dog",
+   "artist": "The Everly Brothers",
+   "title": "Bird Dog",
+   "rawTitle": "Bird Dog",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25651,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "DEA310900818"
+  },
+  {
+   "key": "chan romero|hippy hippy shake",
+   "artist": "Chan Romero",
+   "title": "The Hippy Hippy Shake",
+   "rawTitle": "The Hippy Hippy Shake",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18645,
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "DEA310900849"
+  },
+  {
+   "key": "buddy holly|rave on",
+   "artist": "Buddy Holly",
+   "title": "Rave On",
+   "rawTitle": "Rave On",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 202052,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USA371045009"
+  },
+  {
+   "key": "jerry lee lewis|high school confidential",
+   "artist": "Jerry Lee Lewis",
+   "title": "High School Confidential",
+   "rawTitle": "High School Confidential",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 34
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24849,
+    "wikiLangs": 3
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USSE60070118"
+  },
+  {
+   "key": "beach boys|surfin u s a",
+   "artist": "The Beach Boys",
+   "title": "Surfin' U.S.A.",
+   "rawTitle": "Surfin' U.S.A.",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 736560
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USCA20001654"
+  },
+  {
+   "key": "roy orbison|ooby dooby",
+   "artist": "Roy Orbison",
+   "title": "Ooby Dooby",
+   "rawTitle": "Ooby Dooby",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 271513
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USSE60270273"
+  },
+  {
+   "key": "queen|crazy little thing called love",
+   "artist": "Queen",
+   "title": "Crazy Little Thing Called Love",
+   "rawTitle": "Crazy Little Thing Called Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 769459
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "GBUM71029612"
+  },
+  {
+   "key": "thurston harris|little bitty pretty one",
+   "artist": "Thurston Harris",
+   "title": "Little Bitty Pretty One",
+   "rawTitle": "Little Bitty Pretty One",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 493721
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "QM4TX1767965"
+  },
+  {
+   "key": "mamas|california dreamin",
+   "artist": "The Mamas & The Papas",
+   "title": "California Dreamin'",
+   "rawTitle": "California Dreamin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7932
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USMC16532697"
+  },
+  {
+   "key": "creedence clearwater revival|fortunate son",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Fortunate Son",
+   "rawTitle": "Fortunate Son",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 901963
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USFI86900065"
+  },
+  {
+   "key": "electric light orchestra|rock n roll is king",
+   "artist": "Electric Light Orchestra",
+   "title": "Rock 'N' Roll Is King",
+   "rawTitle": "Rock 'N' Roll Is King",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 430243
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USSM18300404"
+  },
+  {
+   "key": "cadillacs|speedo",
+   "artist": "The Cadillacs",
+   "title": "Speedo",
+   "rawTitle": "Speedo",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 385586
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USRH10300789"
+  },
+  {
+   "key": "diamonds|little darlin",
+   "artist": "The Diamonds",
+   "title": "Little Darlin'",
+   "rawTitle": "Little Darlin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 127770
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USPR35709931"
+  },
+  {
+   "key": "chords|sh boom",
+   "artist": "The Chords",
+   "title": "Sh-Boom",
+   "rawTitle": "Sh-Boom",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 593377
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "GB8XC1411435"
+  },
+  {
+   "key": "flamingos|i only have eyes for you",
+   "artist": "The Flamingos",
+   "title": "I Only Have Eyes for You",
+   "rawTitle": "I Only Have Eyes for You",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 640020
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USRH10551968"
+  },
+  {
+   "key": "ronettes|be my baby",
+   "artist": "The Ronettes",
+   "title": "Be My Baby",
+   "rawTitle": "Be My Baby",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 840756
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USQX91100088"
+  },
+  {
+   "key": "drifters|under the boardwalk",
+   "artist": "The Drifters",
+   "title": "Under the Boardwalk",
+   "rawTitle": "Under the Boardwalk",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 569039
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USAT20001017"
+  },
+  {
+   "key": "roy orbison|only the lonely",
+   "artist": "Roy Orbison",
+   "title": "Only the Lonely",
+   "rawTitle": "Only the Lonely",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 310502
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USSM10602989"
+  },
+  {
+   "key": "connie francis|stupid cupid",
+   "artist": "Connie Francis",
+   "title": "Stupid Cupid",
+   "rawTitle": "Stupid Cupid",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 496791
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USPR35812018"
+  },
+  {
+   "key": "crickets|oh boy",
+   "artist": "The Crickets",
+   "title": "Oh Boy!",
+   "rawTitle": "Oh Boy!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 25
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11595,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USMC15703179"
+  },
+  {
+   "key": "rays|silhouettes",
+   "artist": "The Rays",
+   "title": "Silhouettes",
+   "rawTitle": "Silhouettes",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 75769,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USA370530600"
+  },
+  {
+   "key": "fiestas|so fine",
+   "artist": "The Fiestas",
+   "title": "So Fine",
+   "rawTitle": "So Fine",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 139
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3082,
+    "wikiLangs": 2
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "GB67V1104426"
+  },
+  {
+   "key": "ray charles|mess around",
+   "artist": "Ray Charles",
+   "title": "Mess Around",
+   "rawTitle": "Mess Around",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 72
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 491693,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USAT20000332"
+  },
+  {
+   "key": "coasters|down in mexico",
+   "artist": "The Coasters",
+   "title": "Down In Mexico",
+   "rawTitle": "Down In Mexico",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 475689,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USAT20102486"
+  },
+  {
+   "key": "neil sedaka|breaking up is hard to do",
+   "artist": "Neil Sedaka",
+   "title": "Breaking Up Is Hard to Do",
+   "rawTitle": "Breaking Up Is Hard to Do",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 24
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 168241,
+    "wikiLangs": 9
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USRC19901068"
+  },
+  {
+   "key": "ritchie valens|donna",
+   "artist": "Ritchie Valens",
+   "title": "Donna",
+   "rawTitle": "Donna",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 97
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 212210,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USRH10450281"
+  },
+  {
+   "key": "bo diddley|who do you love",
+   "artist": "Bo Diddley",
+   "title": "Who Do You Love",
+   "rawTitle": "Who Do You Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25141,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USMC15546830"
+  },
+  {
+   "key": "freddy cannon|palisades park",
+   "artist": "Freddy Cannon",
+   "title": "Palisades Park",
+   "rawTitle": "Palisades Park",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21623,
+    "wikiLangs": 3
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USSE90830664"
+  },
+  {
+   "key": "freddy cannon|tallahassee lassie",
+   "artist": "Freddy Cannon",
+   "title": "Tallahassee Lassie",
+   "rawTitle": "Tallahassee Lassie",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 172836,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USXTN1058092"
+  },
+  {
+   "key": "elvis presley|viva las vegas",
+   "artist": "Elvis Presley",
+   "title": "Viva Las Vegas",
+   "rawTitle": "Viva Las Vegas",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 35
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 9041,
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USRC16301778"
+  },
+  {
+   "key": "elvis presley|return to sender",
+   "artist": "Elvis Presley",
+   "title": "Return to Sender",
+   "rawTitle": "Return to Sender",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 37
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 510328,
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USRC10200077"
+  },
+  {
+   "key": "vince taylor|brand new cadillac",
+   "artist": "Vince Taylor",
+   "title": "Brand New Cadillac",
+   "rawTitle": "Brand New Cadillac",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 38
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25931,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "DEA310900835"
+  },
+  {
+   "key": "everly brothers|problems",
+   "artist": "The Everly Brothers",
+   "title": "Problems",
+   "rawTitle": "Problems",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22154,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "DEA310900842"
+  },
+  {
+   "key": "chris montez|let s dance",
+   "artist": "Chris Montez",
+   "title": "Let's Dance",
+   "rawTitle": "Let's Dance",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 27
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7772,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "NLG620401490"
+  },
+  {
+   "key": "larry williams|bony moronie",
+   "artist": "Larry Williams",
+   "title": "Bony Moronie",
+   "rawTitle": "Bony Moronie",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 53
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 143637,
+    "wikiLangs": 7
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USSPI5700341"
+  },
+  {
+   "key": "little richard|girl can t help it",
+   "artist": "Little Richard",
+   "title": "The Girl Can't Help It",
+   "rawTitle": "The Girl Can't Help It",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 54
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 221145,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USC4R0817285"
+  },
+  {
+   "key": "bill haley|crazy man crazy",
+   "artist": "Bill Haley & His Comets",
+   "title": "Crazy Man, Crazy",
+   "rawTitle": "Crazy Man, Crazy",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 53
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30992,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USA371045057"
+  },
+  {
+   "key": "roy orbison|go go go",
+   "artist": "Roy Orbison & The Teen Kings",
+   "title": "Go! Go! Go!",
+   "rawTitle": "Go! Go! Go!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 31
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32942,
+    "wikiLangs": 3
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USA371045070"
+  },
+  {
+   "key": "eddie cochran|jeannie jeannie jeannie",
+   "artist": "Eddie Cochran",
+   "title": "Jeannie, Jeannie, Jeannie",
+   "rawTitle": "Jeannie, Jeannie, Jeannie",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 72
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 20896,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USA371045141"
+  },
+  {
+   "key": "johnny cash|get rhythm",
+   "artist": "Johnny Cash",
+   "title": "Get Rhythm",
+   "rawTitle": "Get Rhythm",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21607,
+    "wikiLangs": 6
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USA371045159"
+  },
+  {
+   "key": "chuck berry|promised land",
+   "artist": "Chuck Berry",
+   "title": "Promised Land",
+   "rawTitle": "Promised Land",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 45
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 290041,
+    "wikiLangs": 8
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USMC16419658"
+  },
+  {
+   "key": "drifters|lonely winds",
+   "artist": "The Drifters",
+   "title": "Lonely Winds",
+   "rawTitle": "Lonely Winds",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 83
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27975,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USEW20180245"
+  },
+  {
+   "key": "chuck berry|little queenie",
+   "artist": "Chuck Berry",
+   "title": "Little Queenie",
+   "rawTitle": "Little Queenie",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 42
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 195392,
+    "wikiLangs": 5
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "GBBMH1723831"
+  },
+  {
+   "key": "chuck berry|school days",
+   "artist": "Chuck Berry",
+   "title": "School Days",
+   "rawTitle": "School Days",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 185076,
+    "wikiLangs": 9
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USIR20200087"
+  },
+  {
+   "key": "fats domino|i m walkin",
+   "artist": "Fats Domino",
+   "title": "I'm Walkin'",
+   "rawTitle": "I'm Walkin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 68
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18236,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USCHR1318053"
+  },
+  {
+   "key": "hollies|long cool woman",
+   "artist": "The Hollies",
+   "title": "Long Cool Woman (In a Black Dress)",
+   "rawTitle": "Long Cool Woman (In a Black Dress)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 678634
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "GBGYU9900019"
+  },
+  {
+   "key": "creedence clearwater revival|i put a spell on you",
+   "artist": "Creedence Clearwater Revival",
+   "title": "I Put A Spell On You",
+   "rawTitle": "I Put A Spell On You",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 618262
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USFI86800049"
+  },
+  {
+   "key": "ray charles|hit the road jack",
+   "artist": "Ray Charles",
+   "title": "Hit the Road Jack",
+   "rawTitle": "Hit the Road Jack",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 800913
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "FR6V81229417"
+  },
+  {
+   "key": "beatles|i saw her standing there",
+   "artist": "The Beatles",
+   "title": "I Saw Her Standing There",
+   "rawTitle": "I Saw Her Standing There",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 550326
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "GBAYE0601410"
+  },
+  {
+   "key": "elvis presley|burning love",
+   "artist": "Elvis Presley",
+   "title": "Burning Love",
+   "rawTitle": "Burning Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 722466
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USRC18705934"
+  },
+  {
+   "key": "elvis presley|suspicious minds",
+   "artist": "Elvis Presley",
+   "title": "Suspicious Minds",
+   "rawTitle": "Suspicious Minds",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 347202
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USRC16901355"
+  },
+  {
+   "key": "beatles|a hard day s night",
+   "artist": "The Beatles",
+   "title": "A Hard Day's Night",
+   "rawTitle": "A Hard Day's Night",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 662248
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "GBAYE0601438"
+  },
+  {
+   "key": "rolling stones|satisfaction",
+   "artist": "The Rolling Stones",
+   "title": "(I Can't Get No) Satisfaction",
+   "rawTitle": "(I Can't Get No) Satisfaction",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 788370
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USA176510160"
+  },
+  {
+   "key": "who|my generation",
+   "artist": "The Who",
+   "title": "My Generation",
+   "rawTitle": "My Generation",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 367076
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "GBUM71406026"
+  },
+  {
+   "key": "monkees|i m a believer",
+   "artist": "The Monkees",
+   "title": "I'm a Believer",
+   "rawTitle": "I'm a Believer",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 690072
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USRH10651278"
+  },
+  {
+   "key": "booker t|green onions",
+   "artist": "Booker T. & the M.G.'s",
+   "title": "Green Onions",
+   "rawTitle": "Green Onions",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 677183
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USAT20000736"
+  },
+  {
+   "key": "dire straits|money for nothing",
+   "artist": "Dire Straits",
+   "title": "Money for Nothing",
+   "rawTitle": "Money for Nothing",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 968490
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "GBF088500674"
+  },
+  {
+   "key": "lynyrd skynyrd|free bird",
+   "artist": "Lynyrd Skynyrd",
+   "title": "Free Bird",
+   "rawTitle": "Free Bird",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 823227
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USMC17301722"
+  },
+  {
+   "key": "supremes|you can t hurry love",
+   "artist": "The Supremes",
+   "title": "You Can't Hurry Love",
+   "rawTitle": "You Can't Hurry Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 694196
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USMO16600346"
+  },
+  {
+   "key": "bobby fuller four|i fought the law",
+   "artist": "Bobby Fuller Four",
+   "title": "I Fought the Law",
+   "rawTitle": "I Fought the Law",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 408410
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "FRX086590005"
+  },
+  {
+   "key": "frankie valli|big girls don t cry",
+   "artist": "Frankie Valli & The Four Seasons",
+   "title": "Big Girls Don't Cry",
+   "rawTitle": "Big Girls Don't Cry",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 619649
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USRH10175198"
+  },
+  {
+   "key": "chiffons|one fine day",
+   "artist": "The Chiffons",
+   "title": "One Fine Day",
+   "rawTitle": "One Fine Day",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 303025
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USLA19000001"
+  },
+  {
+   "key": "crystals|then he kissed me",
+   "artist": "The Crystals",
+   "title": "Then He Kissed Me",
+   "rawTitle": "Then He Kissed Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 468448
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USQX91100118"
+  },
+  {
+   "key": "chiffons|he s so fine",
+   "artist": "The Chiffons",
+   "title": "He's So Fine",
+   "rawTitle": "He's So Fine",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 290546
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USLA19200002"
+  },
+  {
+   "key": "temptations|my girl",
+   "artist": "The Temptations",
+   "title": "My Girl",
+   "rawTitle": "My Girl",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 421053
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USMO16490001"
+  },
+  {
+   "key": "sam cooke|wonderful world",
+   "artist": "Sam Cooke",
+   "title": "(What A) Wonderful World",
+   "rawTitle": "(What A) Wonderful World",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 631767
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USA175920030"
+  },
+  {
+   "key": "neil sedaka|calendar girl",
+   "artist": "Neil Sedaka",
+   "title": "Calendar Girl",
+   "rawTitle": "Calendar Girl",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 156346
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USRC19900793"
+  },
+  {
+   "key": "neil sedaka|oh carol",
+   "artist": "Neil Sedaka",
+   "title": "Oh! Carol",
+   "rawTitle": "Oh! Carol",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 270016
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USRC19900798"
+  },
+  {
+   "key": "buddy holly|oh boy",
+   "artist": "Buddy Holly",
+   "title": "Oh Boy!",
+   "rawTitle": "Oh Boy!",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 38811
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USUM70974702"
+  },
+  {
+   "key": "coasters|searchin",
+   "artist": "The Coasters",
+   "title": "Searchin'",
+   "rawTitle": "Searchin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 200796
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USAT20102487"
+  },
+  {
+   "key": "simon|mrs robinson",
+   "artist": "Simon & Garfunkel",
+   "title": "Mrs. Robinson",
+   "rawTitle": "Mrs. Robinson",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 798331
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USSM10026443"
+  },
+  {
+   "key": "elvis presley|let s twist again the twist move it dynamite you keep a knocking long tall sally king creole great balls of fire w",
+   "artist": "Elvis Presley",
+   "title": "Let's Twist Again / The Twist / Move It / Dynamite / You Keep a Knocking / Long Tall Sally / King Creole / Great Balls of Fire / W",
+   "rawTitle": "Let's Twist Again / The Twist / Move It / Dynamite / You Keep a Knocking / Long Tall Sally / King Creole / Great Balls of Fire / W",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 700338
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "QM7281459287"
+  },
+  {
+   "key": "beatles|tell me why",
+   "artist": "The Beatles",
+   "title": "Tell Me Why",
+   "rawTitle": "Tell Me Why",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 33
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 404540,
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "GBAYE0601443"
+  },
+  {
+   "key": "big mama thornton|hound dog",
+   "artist": "Big Mama Thornton",
+   "title": "Hound Dog",
+   "rawTitle": "Hound Dog",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 152
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18098,
+    "wikiLangs": 21
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "USAP38930505"
+  },
+  {
+   "key": "bobby freeman|do you want to dance",
+   "artist": "Bobby Freeman",
+   "title": "Do You Want To Dance",
+   "rawTitle": "Do You Want To Dance",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 16426,
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "DEA310900825"
+  },
+  {
+   "key": "carl perkins|honey don t",
+   "artist": "Carl Perkins",
+   "title": "Honey, Don't!",
+   "rawTitle": "Honey, Don't!",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 59
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40413,
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "USA371045023"
+  },
+  {
+   "key": "larry williams|slow down",
+   "artist": "Larry Williams",
+   "title": "Slow Down",
+   "rawTitle": "Slow Down",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 171
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54508,
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "USA371045135"
+  },
+  {
+   "key": "little richard|rip it up",
+   "artist": "Little Richard",
+   "title": "Rip It Up",
+   "rawTitle": "Rip It Up",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 360604,
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "USC4R0817281"
+  },
+  {
+   "key": "little richard|ready teddy",
+   "artist": "Little Richard",
+   "title": "Ready Teddy",
+   "rawTitle": "Ready Teddy",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 252770,
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "USC4R0817282"
+  },
+  {
+   "key": "shirelles|boys",
+   "artist": "The Shirelles",
+   "title": "Boys",
+   "rawTitle": "Boys",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 54
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 132141,
+    "wikiLangs": 21
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "USACU0500005"
+  },
+  {
+   "key": "elvis presley|love me tender",
+   "artist": "Elvis Presley",
+   "title": "Love Me Tender",
+   "rawTitle": "Love Me Tender",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 75
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 556139,
+    "wikiLangs": 24
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "USRC11500247"
+  },
+  {
+   "key": "johnny cash|folsom prison blues",
+   "artist": "Johnny Cash",
+   "title": "Folsom Prison Blues",
+   "rawTitle": "Folsom Prison Blues",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 43
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8323,
+    "wikiLangs": 18
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.074,
+   "playlistCount": 1,
+   "isrc": "DEF161440111"
+  },
+  {
+   "key": "beatles|all my loving",
+   "artist": "The Beatles",
+   "title": "All My Loving",
+   "rawTitle": "All My Loving",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 629030
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBAYE0601426"
+  },
+  {
+   "key": "creedence clearwater revival|green river",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Green River",
+   "rawTitle": "Green River",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 624796
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USFI86900051"
+  },
+  {
+   "key": "creedence clearwater revival|down on the corner",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Down On The Corner",
+   "rawTitle": "Down On The Corner",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 588941
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USC4R0817613"
+  },
+  {
+   "key": "roy orbison|you got it",
+   "artist": "Roy Orbison",
+   "title": "You Got It",
+   "rawTitle": "You Got It",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 694957
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USLIC0701008"
+  },
+  {
+   "key": "steppenwolf|born to be wild",
+   "artist": "Steppenwolf",
+   "title": "Born To Be Wild",
+   "rawTitle": "Born To Be Wild",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 127987
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USMC16846563"
+  },
+  {
+   "key": "brian setzer orchestra|jump jive an wail",
+   "artist": "The Brian Setzer Orchestra",
+   "title": "Jump Jive An' Wail",
+   "rawTitle": "Jump Jive An' Wail",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 281665
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USIR19801926"
+  },
+  {
+   "key": "rolling stones|paint it black",
+   "artist": "The Rolling Stones",
+   "title": "Paint It, Black",
+   "rawTitle": "Paint It, Black",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 708547
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USA176610020"
+  },
+  {
+   "key": "doors|light my fire",
+   "artist": "The Doors",
+   "title": "Light My Fire",
+   "rawTitle": "Light My Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 710081
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USEE19900203"
+  },
+  {
+   "key": "creedence clearwater revival|lookin out my back door",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Lookin' Out My Back Door",
+   "rawTitle": "Lookin' Out My Back Door",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 438671
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USC4R0817630"
+  },
+  {
+   "key": "wilson pickett|land of 1000 dances",
+   "artist": "Wilson Pickett",
+   "title": "Land of 1000 Dances",
+   "rawTitle": "Land of 1000 Dances",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25026
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT29902208"
+  },
+  {
+   "key": "dire straits|twisting by the pool",
+   "artist": "Dire Straits",
+   "title": "Twisting By The Pool",
+   "rawTitle": "Twisting By The Pool",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 478041
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBF087900668"
+  },
+  {
+   "key": "dolly parton|9 to 5",
+   "artist": "Dolly Parton",
+   "title": "9 to 5",
+   "rawTitle": "9 to 5",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22113
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRN19600101"
+  },
+  {
+   "key": "clash|london calling",
+   "artist": "The Clash",
+   "title": "London Calling",
+   "rawTitle": "London Calling",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 789007
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBBBN7902002"
+  },
+  {
+   "key": "rolling stones|roll over beethoven",
+   "artist": "The Rolling Stones",
+   "title": "Roll Over Beethoven",
+   "rawTitle": "Roll Over Beethoven",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 505227
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USA171720030"
+  },
+  {
+   "key": "pat boone|speedy gonzales",
+   "artist": "Pat Boone",
+   "title": "Speedy Gonzales",
+   "rawTitle": "Speedy Gonzales",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 458879
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "DK5C50047831"
+  },
+  {
+   "key": "johnny|red river rock",
+   "artist": "Johnny & The Hurricanes",
+   "title": "Red River Rock",
+   "rawTitle": "Red River Rock",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 358098
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "UK3XS1410505"
+  },
+  {
+   "key": "elmore james|dust my broom",
+   "artist": "Elmore James",
+   "title": "Dust My Broom",
+   "rawTitle": "Dust My Broom",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 422200
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USPB81010507"
+  },
+  {
+   "key": "joe tex|you little baby face thing",
+   "artist": "Joe Tex",
+   "title": "You Little Baby Face Thing",
+   "rawTitle": "You Little Baby Face Thing",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 48712
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBRXC1217531"
+  },
+  {
+   "key": "jimmy edwards|love bug crawl",
+   "artist": "Jimmy Edwards",
+   "title": "Love Bug Crawl",
+   "rawTitle": "Love Bug Crawl",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 366111
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "FR6V80911334"
+  },
+  {
+   "key": "gene vincent|lotta lovin",
+   "artist": "Gene Vincent",
+   "title": "Lotta Lovin'",
+   "rawTitle": "Lotta Lovin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 280321
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "DEBL61289653"
+  },
+  {
+   "key": "chips|rubber biscuit",
+   "artist": "The Chips",
+   "title": "Rubber Biscuit",
+   "rawTitle": "Rubber Biscuit",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 104231
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRH10300796"
+  },
+  {
+   "key": "coasters|zing went the strings of my heart",
+   "artist": "The Coasters",
+   "title": "Zing went the strings of my heart",
+   "rawTitle": "Zing went the strings of my heart",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 73392
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "FR6V80906624"
+  },
+  {
+   "key": "little peggy march|i will follow him",
+   "artist": "Little Peggy March",
+   "title": "I Will Follow Him (Chariot)",
+   "rawTitle": "I Will Follow Him (Chariot)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 255138
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRC19901070"
+  },
+  {
+   "key": "drifters|there goes my baby",
+   "artist": "The Drifters",
+   "title": "There Goes My Baby",
+   "rawTitle": "There Goes My Baby",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 88872
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USEW20180238"
+  },
+  {
+   "key": "shangri las|leader of the pack",
+   "artist": "The Shangri-Las",
+   "title": "Leader Of The Pack",
+   "rawTitle": "Leader Of The Pack",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 375236
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USPR36402725"
+  },
+  {
+   "key": "fleetwoods|come softly to me",
+   "artist": "The Fleetwoods",
+   "title": "Come Softly To Me",
+   "rawTitle": "Come Softly To Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 355532
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USEM39100178"
+  },
+  {
+   "key": "turbans|when you dance",
+   "artist": "The Turbans",
+   "title": "When You Dance",
+   "rawTitle": "When You Dance",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 51425
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USPB81010030"
+  },
+  {
+   "key": "shirelles|will you love me tomorrow",
+   "artist": "The Shirelles",
+   "title": "Will You Love Me Tomorrow",
+   "rawTitle": "Will You Love Me Tomorrow",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 469699
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USACU0500004"
+  },
+  {
+   "key": "drifters|up on the roof",
+   "artist": "The Drifters",
+   "title": "Up on the Roof",
+   "rawTitle": "Up on the Roof",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 309938
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT20001006"
+  },
+  {
+   "key": "drifters|save the last dance for me",
+   "artist": "The Drifters",
+   "title": "Save the Last Dance for Me",
+   "rawTitle": "Save the Last Dance for Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 292717
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT20102477"
+  },
+  {
+   "key": "dixie cups|chapel of love",
+   "artist": "The Dixie Cups",
+   "title": "Chapel of Love",
+   "rawTitle": "Chapel of Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 142535
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USSE60410823"
+  },
+  {
+   "key": "little eva|locomotion",
+   "artist": "Little Eva",
+   "title": "The Locomotion",
+   "rawTitle": "The Locomotion",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 505832
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBAYE6200144"
+  },
+  {
+   "key": "monkees|daydream believer",
+   "artist": "The Monkees",
+   "title": "Daydream Believer",
+   "rawTitle": "Daydream Believer",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 95
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 592279
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRH10125802"
+  },
+  {
+   "key": "platters|my prayer",
+   "artist": "The Platters",
+   "title": "My Prayer",
+   "rawTitle": "My Prayer",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 403900
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USPR39982230"
+  },
+  {
+   "key": "dusty springfield|i only want to be",
+   "artist": "Dusty Springfield",
+   "title": "I Only Want To Be With You",
+   "rawTitle": "I Only Want To Be With You",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 483507
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBF086300133"
+  },
+  {
+   "key": "surfaris|wipe out",
+   "artist": "The Surfaris",
+   "title": "Wipe Out",
+   "rawTitle": "Wipe Out",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 543607
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USUM71802349"
+  },
+  {
+   "key": "otis redding|these arms of mine",
+   "artist": "Otis Redding",
+   "title": "These Arms of Mine",
+   "rawTitle": "These Arms of Mine",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 149
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 513879
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT26700003"
+  },
+  {
+   "key": "four tops|i can t help myself",
+   "artist": "Four Tops",
+   "title": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+   "rawTitle": "I Can't Help Myself (Sugar Pie, Honey Bunch)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 325334
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USMO16582593"
+  },
+  {
+   "key": "ricky nelson|hello mary lou",
+   "artist": "Ricky Nelson",
+   "title": "Hello Mary Lou (Goodbye Heart)",
+   "rawTitle": "Hello Mary Lou (Goodbye Heart)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 103899
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USEM38700116"
+  },
+  {
+   "key": "frankie avalon|venus",
+   "artist": "Frankie Avalon",
+   "title": "Venus",
+   "rawTitle": "Venus",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 64169
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "US3M50230401"
+  },
+  {
+   "key": "tokens|lion sleeps tonight",
+   "artist": "The Tokens",
+   "title": "The Lion Sleeps Tonight (Wimoweh)",
+   "rawTitle": "The Lion Sleeps Tonight (Wimoweh)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 622073
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRC16100933"
+  },
+  {
+   "key": "buddy holly|not fade away",
+   "artist": "Buddy Holly",
+   "title": "Not Fade Away",
+   "rawTitle": "Not Fade Away",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 81163
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USUM70848706"
+  },
+  {
+   "key": "crystals|da doo ron ron",
+   "artist": "The Crystals",
+   "title": "Da Doo Ron Ron (When He Walked Me Home)",
+   "rawTitle": "Da Doo Ron Ron (When He Walked Me Home)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 411427
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USQX91100116"
+  },
+  {
+   "key": "moonglows|sincerely",
+   "artist": "The Moonglows",
+   "title": "SIncerely",
+   "rawTitle": "SIncerely",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 49428
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT20108591"
+  },
+  {
+   "key": "drifters|fools fall in love",
+   "artist": "The Drifters",
+   "title": "Fools Fall in Love",
+   "rawTitle": "Fools Fall in Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 156669
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT20102476"
+  },
+  {
+   "key": "orioles|crying in the chapel",
+   "artist": "The Orioles",
+   "title": "Crying In The Chapel",
+   "rawTitle": "Crying In The Chapel",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 164112
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRH10110268"
+  },
+  {
+   "key": "harptones|life is but a dream",
+   "artist": "Harptones",
+   "title": "Life Is But a Dream",
+   "rawTitle": "Life Is But a Dream",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161114
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBSWE0702559"
+  },
+  {
+   "key": "paris sisters|i love how you love me",
+   "artist": "The Paris Sisters",
+   "title": "I Love How You Love Me",
+   "rawTitle": "I Love How You Love Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 550705
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USGZ21352518"
+  },
+  {
+   "key": "bobbettes|mr lee",
+   "artist": "The Bobbettes",
+   "title": "Mr. Lee",
+   "rawTitle": "Mr. Lee",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26044
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USXTN1058085"
+  },
+  {
+   "key": "beach boys|barbara ann",
+   "artist": "The Beach Boys",
+   "title": "Barbara Ann",
+   "rawTitle": "Barbara Ann",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 593128
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USCA20100337"
+  },
+  {
+   "key": "wanda jackson|fujiyama mama",
+   "artist": "Wanda Jackson",
+   "title": "Fujiyama Mama",
+   "rawTitle": "Fujiyama Mama",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 88919
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USCN10200119"
+  },
+  {
+   "key": "gene vincent|race",
+   "artist": "Gene Vincent",
+   "title": "Race With The Devil",
+   "rawTitle": "Race With The Devil",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26464
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "DEA310900824"
+  },
+  {
+   "key": "glenn miller|in the mood",
+   "artist": "Glenn Miller",
+   "title": "In The Mood",
+   "rawTitle": "In The Mood",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 640706
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "DEA310900847"
+  },
+  {
+   "key": "little richard|keep a knockin",
+   "artist": "Little Richard",
+   "title": "Keep-a-knockin'",
+   "rawTitle": "Keep-a-knockin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 220967
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "DEA310900848"
+  },
+  {
+   "key": "paul anka|put your head on my shoulder",
+   "artist": "Paul Anka",
+   "title": "Put Your Head on My Shoulder",
+   "rawTitle": "Put Your Head on My Shoulder",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 692850
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRC19900851"
+  },
+  {
+   "key": "paul anka|diana",
+   "artist": "Paul Anka",
+   "title": "Diana",
+   "rawTitle": "Diana",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 212608
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USA371065366"
+  },
+  {
+   "key": "chordettes|mr sandman",
+   "artist": "The Chordettes",
+   "title": "Mr. Sandman",
+   "rawTitle": "Mr. Sandman",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 467088
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USFB20661461"
+  },
+  {
+   "key": "wrens|come back my love",
+   "artist": "Wrens",
+   "title": "Come Back My Love",
+   "rawTitle": "Come Back My Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 151173
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "QMFMG1307404"
+  },
+  {
+   "key": "jimmy charles|a million to one",
+   "artist": "Jimmy Charles",
+   "title": "A Million To One",
+   "rawTitle": "A Million To One",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 59775
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USGZ20600569"
+  },
+  {
+   "key": "phil phillips the twilights|sea of love",
+   "artist": "Phil Phillips|The Twilights",
+   "title": "Sea Of Love",
+   "rawTitle": "Sea Of Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 115256
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBZTD1100334"
+  },
+  {
+   "key": "ink spots|whispering grass",
+   "artist": "The Ink Spots",
+   "title": "Whispering Grass (Don't Tell The Trees)",
+   "rawTitle": "Whispering Grass (Don't Tell The Trees)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 184911
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USBT21626802"
+  },
+  {
+   "key": "animals|house of the rising sun",
+   "artist": "The Animals",
+   "title": "House of the Rising Sun",
+   "rawTitle": "House of the Rising Sun",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 930182
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBAYE6400209"
+  },
+  {
+   "key": "top notes|twist and shout",
+   "artist": "The Top Notes & The Isley Brothers & The Beatles & The Beatles & The Who",
+   "title": "Twist and Shout",
+   "rawTitle": "Twist and Shout",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 23
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "cookies|chains",
+   "artist": "The Cookies & The Beatles",
+   "title": "Chains",
+   "rawTitle": "Chains",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 21
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "mel|rockin around the christmas tree",
+   "artist": "Mel and Kim & Lasse Stefanz & Lasse Stefanz & Wenche Myhre & Arvingarna & Brenda Lee & Kacey Musgraves & Camila Cabello",
+   "title": "Rockin' Around the Christmas Tree",
+   "rawTitle": "Rockin' Around the Christmas Tree",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 19
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "rolling stones|i wanna be your man",
+   "artist": "The Rolling Stones & The Beatles",
+   "title": "I Wanna Be Your Man",
+   "rawTitle": "I Wanna Be Your Man",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 18
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "beatles|i ll cry instead",
+   "artist": "The Beatles",
+   "title": "I'll Cry Instead",
+   "rawTitle": "I'll Cry Instead",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 18
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "beatles|little child",
+   "artist": "The Beatles",
+   "title": "Little Child",
+   "rawTitle": "Little Child",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 17
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "elvis presley|let me be your teddy bear",
+   "artist": "Elvis Presley",
+   "title": "Let Me Be Your Teddy Bear",
+   "rawTitle": "Let Me Be Your Teddy Bear",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "beatles|when i get home",
+   "artist": "The Beatles",
+   "title": "When I Get Home",
+   "rawTitle": "When I Get Home",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "dr feelgood|mr moonlight",
+   "artist": "Dr. Feelgood & The Interns & The Beatles",
+   "title": "Mr. Moonlight",
+   "rawTitle": "Mr. Moonlight",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "carl perkins|everybody s tryin to be my baby",
+   "artist": "Carl Perkins & The Beatles",
+   "title": "Everybody's Tryin' to Be My Baby",
+   "rawTitle": "Everybody's Tryin' to Be My Baby",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 14
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "elvis presley|bossa nova baby",
+   "artist": "Elvis Presley",
+   "title": "Bossa Nova Baby",
+   "rawTitle": "Bossa Nova Baby",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "elvis presley|little sister",
+   "artist": "Elvis Presley",
+   "title": "Little Sister",
+   "rawTitle": "Little Sister",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "smiley lewis|one night",
+   "artist": "Smiley Lewis & Elvis Presley",
+   "title": "One Night",
+   "rawTitle": "One Night",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "elvis presley|don t",
+   "artist": "Elvis Presley",
+   "title": "Don't",
+   "rawTitle": "Don't",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "elvis presley|surrender",
+   "artist": "Elvis Presley",
+   "title": "Surrender",
+   "rawTitle": "Surrender",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 13
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "abba|so long",
+   "artist": "ABBA",
+   "title": "So Long",
+   "rawTitle": "So Long",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 12
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "little richard|hey hey hey hey",
+   "artist": "Little Richard & Little Richard & The Beatles",
+   "title": "Hey-Hey-Hey-Hey!",
+   "rawTitle": "Hey-Hey-Hey-Hey!",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 12
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "chuck berry|come on",
+   "artist": "Chuck Berry & The Rolling Stones",
+   "title": "Come On",
+   "rawTitle": "Come On",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "electric light orchestra|hold on tight",
+   "artist": "Electric Light Orchestra & Larz-Kristerz",
+   "title": "Hold on Tight",
+   "rawTitle": "Hold on Tight",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 10
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "elvis presley|kiss me quick",
+   "artist": "Elvis Presley",
+   "title": "Kiss Me Quick",
+   "rawTitle": "Kiss Me Quick",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "elvis presley|stuck on you",
+   "artist": "Elvis Presley",
+   "title": "Stuck on You",
+   "rawTitle": "Stuck on You",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "beatles|help",
+   "artist": "The Beatles",
+   "title": "Help!",
+   "rawTitle": "Help!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 518063
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "GBAYE0601465"
+  },
+  {
+   "key": "stray cats|sexy 17",
+   "artist": "Stray Cats",
+   "title": "(She's) Sexy + 17",
+   "rawTitle": "(She's) Sexy + 17",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 249650
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USEM39900188"
+  },
+  {
+   "key": "brian setzer orchestra|americano",
+   "artist": "The Brian Setzer Orchestra",
+   "title": "Americano",
+   "rawTitle": "Americano",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 291545
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USIR10000837"
+  },
+  {
+   "key": "wes leigh ray|my best friend",
+   "artist": "Wes Leigh Ray",
+   "title": "My best Friend",
+   "rawTitle": "My best Friend",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1188
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "QZWFL2491691"
+  },
+  {
+   "key": "choirboys|running from the storm",
+   "artist": "The Choirboys",
+   "title": "Running from the Storm",
+   "rawTitle": "Running from the Storm",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30142
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "AUAP08300030"
+  },
+  {
+   "key": "creedence clearwater revival|proud mary",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Proud Mary",
+   "rawTitle": "Proud Mary",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 461599
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USC4R0817594"
+  },
+  {
+   "key": "rock n roll ronald|driving me mad",
+   "artist": "Rock 'n' Roll Ronald",
+   "title": "Driving Me Mad",
+   "rawTitle": "Driving Me Mad",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 68473
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USCGJ2471875"
+  },
+  {
+   "key": "mark giuliano|come to the river",
+   "artist": "Mark Giuliano",
+   "title": "Come to the River",
+   "rawTitle": "Come to the River",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 67177
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "QT66A2617757"
+  },
+  {
+   "key": "beatles|i want to hold your hand",
+   "artist": "The Beatles",
+   "title": "I Want To Hold Your Hand",
+   "rawTitle": "I Want To Hold Your Hand",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 665582
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "GBUM71505904"
+  },
+  {
+   "key": "kingsmen|louie louie",
+   "artist": "The Kingsmen",
+   "title": "Louie Louie",
+   "rawTitle": "Louie Louie",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 546144
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USA370544298"
+  }
+ ]
+}
