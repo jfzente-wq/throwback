@@ -1,0 +1,6738 @@
+{
+ "genre": "hu-folk",
+ "generatedAt": "2026-12-17T14:21:32.781Z",
+ "ranOn": "GitHub Actions",
+ "merged": 1806,
+ "afterOnePerSong": 1806,
+ "candidates": 300,
+ "seconds": 47,
+ "sources": {
+  "tidal": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "2 s"
+  },
+  "deezer": {
+   "playlists": 36,
+   "tracks": 2687,
+   "time": "33 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 3,
+   "time": "2 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 8,
+   "tracks": 139,
+   "time": "11 s"
+  }
+ },
+ "playlists": {
+  "tidal": [],
+  "deezer": [
+   {
+    "id": "4257581862",
+    "title": "Magyar Nepzene",
+    "decade": null
+   },
+   {
+    "id": "1911757782",
+    "title": "Népzene",
+    "decade": null
+   },
+   {
+    "id": "13755541701",
+    "title": "táncház utan",
+    "decade": null
+   },
+   {
+    "id": "5421473742",
+    "title": "Magyar világzene",
+    "decade": null
+   },
+   {
+    "id": "15789953861",
+    "title": "Hungarian Folk Music - Magyar népzene",
+    "decade": null
+   },
+   {
+    "id": "8383397782",
+    "title": "magyar népdalok Gryllus Vilmos",
+    "decade": null
+   },
+   {
+    "id": "6647709744",
+    "title": "magyar népzene",
+    "decade": null
+   },
+   {
+    "id": "15971745283",
+    "title": "Táncház",
+    "decade": null
+   },
+   {
+    "id": "15258705043",
+    "title": "Magyar népdalok (Hungarian Folk Music)",
+    "decade": null
+   },
+   {
+    "id": "6699624904",
+    "title": "Romániai magyar népzene",
+    "decade": null
+   },
+   {
+    "id": "15596047503",
+    "title": "Moldvai táncház",
+    "decade": null
+   },
+   {
+    "id": "14295348781",
+    "title": "Magyar népdalok",
+    "decade": null
+   },
+   {
+    "id": "855315861",
+    "title": "Magyar_népzene",
+    "decade": null
+   },
+   {
+    "id": "14911080463",
+    "title": "Családi táncház feb2026",
+    "decade": null
+   },
+   {
+    "id": "15831851361",
+    "title": "Magyar nepdalok forever",
+    "decade": null
+   },
+   {
+    "id": "3633874822",
+    "title": "magyar népzene",
+    "decade": null
+   },
+   {
+    "id": "997614551",
+    "title": "nepzene_ciganyzene",
+    "decade": null
+   },
+   {
+    "id": "14262275821",
+    "title": "Magyar nepdalok forever",
+    "decade": null
+   },
+   {
+    "id": "16026622563",
+    "title": "Magyar Népzene 🇭🇺",
+    "decade": null
+   },
+   {
+    "id": "1474901585",
+    "title": "Népzene ❤️",
+    "decade": null
+   },
+   {
+    "id": "15797888801",
+    "title": "Magyar népdalok",
+    "decade": null
+   },
+   {
+    "id": "12815563741",
+    "title": "Magyar Népzene 🇭🇺",
+    "decade": null
+   },
+   {
+    "id": "1332022075",
+    "title": "Népzene",
+    "decade": null
+   },
+   {
+    "id": "15970073223",
+    "title": "Tradition hongroise Magyar népdalok",
+    "decade": null
+   },
+   {
+    "id": "5552687662",
+    "title": "népzene",
+    "decade": null
+   },
+   {
+    "id": "4404734682",
+    "title": "Népzene",
+    "decade": null
+   },
+   {
+    "id": "1244501501",
+    "title": "népzene",
+    "decade": null
+   },
+   {
+    "id": "1066018561",
+    "title": "Népzene",
+    "decade": null
+   },
+   {
+    "id": "1602057025",
+    "title": "Nepzene",
+    "decade": null
+   },
+   {
+    "id": "5746765022",
+    "title": "Népzene",
+    "decade": null
+   },
+   {
+    "id": "6842920264",
+    "title": "Nepzene 3",
+    "decade": null
+   },
+   {
+    "id": "11190314104",
+    "title": "Népzene",
+    "decade": null
+   },
+   {
+    "id": "14033217901",
+    "title": "Moldvai népzene",
+    "decade": null
+   },
+   {
+    "id": "2575995704",
+    "title": "Andris Népzene ",
+    "decade": null
+   },
+   {
+    "id": "1713551807",
+    "title": "Népzene II",
+    "decade": null
+   },
+   {
+    "id": "12650914463",
+    "title": "Népzene",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLxabnVY97eqr8yMIEzIhB_y3l9rqDAtjN",
+    "title": "Hungarian Folk Music (Magyar népzene)",
+    "decade": null
+   },
+   {
+    "id": "PLms2o-9MoBoc-UHFyTyX7OefN5tvbsUF4",
+    "title": "Magyar népdalok",
+    "decade": null
+   },
+   {
+    "id": "PL0-K-FecoC7zOvs41QVfH-IEjF35lXj2N",
+    "title": "A Legszebb Magyar népdalok",
+    "decade": null
+   },
+   {
+    "id": "PL9DDF7C88CBC25176",
+    "title": "magyar népzene",
+    "decade": null
+   },
+   {
+    "id": "PLQCvXdIF14Ytu0ZSagsXKtHAiXAIMjyQj",
+    "title": "Magyar népdalok",
+    "decade": null
+   },
+   {
+    "id": "PLFCu6IxpATxI",
+    "title": "Best of Magyar Népzene",
+    "decade": null
+   },
+   {
+    "id": "PLu9rIzt7JXkBFr886AiF_6yGUF9D4VH1K",
+    "title": "hungarian traditional folk music magyar népzene",
+    "decade": null
+   },
+   {
+    "id": "PL7872315D1628D07A",
+    "title": "Magyar népzene - Hungarian folk music",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "fono zenekar|kalotaszegi",
+   "artist": "Fonó Zenekar",
+   "title": "Kalotaszegi",
+   "rawTitle": "Kalotaszegi",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 60101
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.306,
+   "playlistCount": 11,
+   "isrc": "HUB071300242"
+  },
+  {
+   "key": "muzsikas|hidegen fujnak a szelek",
+   "artist": "Muzsikas",
+   "title": "Hidegen fujnak a szelek (Cold Winds Are Blowing)",
+   "rawTitle": "Hidegen fujnak a szelek (Cold Winds Are Blowing)",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 158838
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "HUA251812104"
+  },
+  {
+   "key": "muzsikas|merai lassu csardas es szapora",
+   "artist": "Muzsikas",
+   "title": "Mérai Lassú Csárdás És Szapora",
+   "rawTitle": "Mérai Lassú Csárdás És Szapora",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 70746
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "FR59R1632546"
+  },
+  {
+   "key": "fono zenekar|szeki",
+   "artist": "Fonó Zenekar",
+   "title": "Széki",
+   "rawTitle": "Széki",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 50543
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "HUB071300240"
+  },
+  {
+   "key": "fono zenekar|mezosegi",
+   "artist": "Fonó Zenekar",
+   "title": "Mezőségi",
+   "rawTitle": "Mezőségi",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 62747
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "HUB071300241"
+  },
+  {
+   "key": "fono|kalotaszegi muzsika",
+   "artist": "Fonó",
+   "title": "Kalotaszegi muzsika",
+   "rawTitle": "Kalotaszegi muzsika",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 332487
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "gobe|szaszcsavasi szaggato es suru verbunk csardas es szoko",
+   "artist": "Góbé",
+   "title": "Szászcsávási szaggató és sűrű verbunk, csárdás és szökő",
+   "rawTitle": "Szászcsávási szaggató és sűrű verbunk, csárdás és szökő",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 8,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 49021
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "muzsikas|azt gondoltam eso esik",
+   "artist": "Muzsikas",
+   "title": "Azt gondoltam eso esik (I Thought It Was Raining)",
+   "rawTitle": "Azt gondoltam eso esik (I Thought It Was Raining)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 90896,
+    "youtubeViews": 232254
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.236,
+   "playlistCount": 5,
+   "isrc": "HUA251812103"
+  },
+  {
+   "key": "csik zenekar|az argyelus kismadar",
+   "artist": "Csík zenekar",
+   "title": "Az árgyélus kismadár...",
+   "rawTitle": "Az árgyélus kismadár...",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 20
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10205,
+    "youtubeViews": 129752
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.236,
+   "playlistCount": 5,
+   "isrc": "HUA611300100"
+  },
+  {
+   "key": "muzsikas|legenyes",
+   "artist": "Muzsikas",
+   "title": "Legényes",
+   "rawTitle": "Legényes",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21557
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.222,
+   "playlistCount": 8,
+   "isrc": "NLK530700113"
+  },
+  {
+   "key": "muzsikas|hej dunarol fuj a szel",
+   "artist": "Muzsikas",
+   "title": "Hej, Dunáról Fúj a Szél",
+   "rawTitle": "Hej, Dunáról Fúj a Szél",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 56113
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.222,
+   "playlistCount": 8,
+   "isrc": "NLC198000005"
+  },
+  {
+   "key": "csik zenekar|a faluban szaszcsavasi tanczene",
+   "artist": "Csík zenekar",
+   "title": "A Faluban...szászcsávási Tánczene",
+   "rawTitle": "A Faluban...szászcsávási Tánczene",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 53613
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.222,
+   "playlistCount": 8,
+   "isrc": "HUB071401427"
+  },
+  {
+   "key": "csik zenekar|kalocsai katonadal csardas friss es mars",
+   "artist": "Csík zenekar",
+   "title": "Kalocsai katonadal, csárdás, friss és mars",
+   "rawTitle": "Kalocsai katonadal, csárdás, friss és mars",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 60348
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.222,
+   "playlistCount": 8,
+   "isrc": "HUA611300102"
+  },
+  {
+   "key": "fono zenekar|hajnali",
+   "artist": "Fonó Zenekar",
+   "title": "Hajnali",
+   "rawTitle": "Hajnali",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15949
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.222,
+   "playlistCount": 8,
+   "isrc": "HUB071300243"
+  },
+  {
+   "key": "meta egyuttes|roman forgatos es verbunk",
+   "artist": "Méta együttes",
+   "title": "Román Forgatós és Verbunk (Bonchida)",
+   "rawTitle": "Román Forgatós és Verbunk (Bonchida)",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15402
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.194,
+   "playlistCount": 7,
+   "isrc": "HUD741400365"
+  },
+  {
+   "key": "kis csipas es a valko zenekar|kalotaszegi tanczene",
+   "artist": "„Kis Csipás” és a Valkó zenekar",
+   "title": "Kalotaszegi Tánczene",
+   "rawTitle": "Kalotaszegi Tánczene",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21700
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.194,
+   "playlistCount": 7,
+   "isrc": "HUD741400168"
+  },
+  {
+   "key": "boglya egyuttes|elmegyek elmegyek",
+   "artist": "Boglya együttes",
+   "title": "Elmegyek, Elmegyek… (Mezőmadaras)",
+   "rawTitle": "Elmegyek, Elmegyek… (Mezőmadaras)",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 34460
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.194,
+   "playlistCount": 7,
+   "isrc": "HUD741400344"
+  },
+  {
+   "key": "magyarpalatkai banda|korcsos",
+   "artist": "Magyarpalatkai Banda",
+   "title": "Korcsos",
+   "rawTitle": "Korcsos",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27004
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.194,
+   "playlistCount": 7,
+   "isrc": "HUB071300309"
+  },
+  {
+   "key": "muzsikas|bonchidai lassu magyar",
+   "artist": "Muzsikas",
+   "title": "Bonchidai Lassú Magyar",
+   "rawTitle": "Bonchidai Lassú Magyar",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1418
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.194,
+   "playlistCount": 7,
+   "isrc": "FR59R1632551"
+  },
+  {
+   "key": "csik zenekar|en vagyok az aki nem jo",
+   "artist": "Csík zenekar",
+   "title": "Én Vagyok Az Aki Nem Jó",
+   "rawTitle": "Én Vagyok Az Aki Nem Jó",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 56534
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.194,
+   "playlistCount": 7,
+   "isrc": "HUB071401369"
+  },
+  {
+   "key": "zagyva banda|hejsza",
+   "artist": "Zagyva Banda",
+   "title": "Héjsza",
+   "rawTitle": "Héjsza",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 94
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26742,
+    "youtubeViews": 81385
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "HUAL51700024"
+  },
+  {
+   "key": "parno graszt|ajaj devla so te kero oh god what shall i do",
+   "artist": "Parno Graszt",
+   "title": "Ajaj Devla so te kero/Oh God, What Shall I Do",
+   "rawTitle": "Ajaj Devla so te kero/Oh God, What Shall I Do",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25927,
+    "youtubeViews": 17343
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "HUA450700004"
+  },
+  {
+   "key": "parno graszt|a kocsmaba going to the pub",
+   "artist": "Parno Graszt",
+   "title": "A kocsmába... / Going To The Pub",
+   "rawTitle": "A kocsmába... / Going To The Pub",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2008,
+    "youtubeViews": 2718721
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "HUA450400004"
+  },
+  {
+   "key": "parno graszt|kanak gijom when i was walking",
+   "artist": "Parno Graszt",
+   "title": "Kanak gijom / When I Was Walking",
+   "rawTitle": "Kanak gijom / When I Was Walking",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8668,
+    "youtubeViews": 77759
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "HUA450400007"
+  },
+  {
+   "key": "gobe|szeki magyar lassu es csardas",
+   "artist": "Góbé",
+   "title": "Széki magyar, lassú és csárdás",
+   "rawTitle": "Széki magyar, lassú és csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 179
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 80
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25788,
+    "youtubeViews": 28206
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "QZDA61979853"
+  },
+  {
+   "key": "csik zenekar|zar az egbolt",
+   "artist": "Csík zenekar",
+   "title": "Zár Az Égbolt",
+   "rawTitle": "Zár Az Égbolt",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2527,
+    "youtubeViews": 23925
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "HUB071401434"
+  },
+  {
+   "key": "csik zenekar|de szeretnek",
+   "artist": "Csík zenekar",
+   "title": "De szeretnék",
+   "rawTitle": "De szeretnék",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 35248,
+    "youtubeViews": 12855
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "HUA611300120"
+  },
+  {
+   "key": "csik zenekar|adagio swingissimo",
+   "artist": "Csík zenekar",
+   "title": "Adagio Swingissimo",
+   "rawTitle": "Adagio Swingissimo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15533,
+    "youtubeViews": 3676
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 3,
+   "isrc": "HUB071401436"
+  },
+  {
+   "key": "meta egyuttes|muzsika ordongosfuzesrol",
+   "artist": "Méta együttes",
+   "title": "Muzsika Ördöngösfüzesről",
+   "rawTitle": "Muzsika Ördöngösfüzesről",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 28130
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUD741400320"
+  },
+  {
+   "key": "gajdos egyuttes|bonchidai ritka es suru csardas",
+   "artist": "Gajdos együttes",
+   "title": "Bonchidai Ritka és Sűrű Csárdás",
+   "rawTitle": "Bonchidai Ritka és Sűrű Csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25036
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUD741400339"
+  },
+  {
+   "key": "major zenekar|szokos korcsos es suru csardas",
+   "artist": "Major Zenekar",
+   "title": "Szökős, Korcsos és Sűrű Csárdás (Palatka)",
+   "rawTitle": "Szökős, Korcsos és Sűrű Csárdás (Palatka)",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8817
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUD741400266"
+  },
+  {
+   "key": "hargita allami szekely nepi egyuttes zenekara|orkoi cigany legenyes es csingeralas",
+   "artist": "Hargita Állami Székely Népi Együttes zenekara",
+   "title": "Őrkői Cigány Legényes és Csingerálás",
+   "rawTitle": "Őrkői Cigány Legényes és Csingerálás",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24887
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUD741400277"
+  },
+  {
+   "key": "teka egyuttes|kalotaszegi legenyes",
+   "artist": "Téka Együttes",
+   "title": "Kalotaszegi Legényes",
+   "rawTitle": "Kalotaszegi Legényes",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21873
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUD741400353"
+  },
+  {
+   "key": "uszturu|szaszcavasi szengenyes pontozo verbunk csardas es felolahos",
+   "artist": "Uszturu",
+   "title": "Szaszcavasi Szengenyes, Pontozo, Verbunk, Csardas Es Felolahos",
+   "rawTitle": "Szaszcavasi Szengenyes, Pontozo, Verbunk, Csardas Es Felolahos",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 67277
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "FR59R1439186"
+  },
+  {
+   "key": "csik zenekar|adamosi csardas es friss",
+   "artist": "Csík zenekar",
+   "title": "Ádámosi Csárdás És Friss",
+   "rawTitle": "Ádámosi Csárdás És Friss",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25053
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUB071401367"
+  },
+  {
+   "key": "fono zenekar|ha szivedben sok a banat",
+   "artist": "Fonó Zenekar",
+   "title": "Ha szívedben sok a bánat",
+   "rawTitle": "Ha szívedben sok a bánat",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 34248
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUB071200159"
+  },
+  {
+   "key": "eszterlanc|jegesen",
+   "artist": "Eszterlánc",
+   "title": "Jegesen",
+   "rawTitle": "Jegesen",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 37290
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUB071401279"
+  },
+  {
+   "key": "szaszcsavas band|mahala",
+   "artist": "Szászcsávás Band",
+   "title": "Mahala",
+   "rawTitle": "Mahala",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31740
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUB071601836"
+  },
+  {
+   "key": "okros|cigany csingeralasok",
+   "artist": "Okros",
+   "title": "Cigány csingerálások",
+   "rawTitle": "Cigány csingerálások",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30199
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUB371200194"
+  },
+  {
+   "key": "magyarpalatkai banda|ritka csardas szokos es suru csardas pt 1",
+   "artist": "Magyarpalatkai Banda",
+   "title": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 1",
+   "rawTitle": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 1",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26725
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUB071300308"
+  },
+  {
+   "key": "muzsikas|fuzesi ritka magyar",
+   "artist": "Muzsikas",
+   "title": "Füzesi Ritka Magyar",
+   "rawTitle": "Füzesi Ritka Magyar",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 384
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "FR59R1632561"
+  },
+  {
+   "key": "csik zenekar|most mulik pontosan",
+   "artist": "Csík zenekar",
+   "title": "Most múlik pontosan",
+   "rawTitle": "Most múlik pontosan",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 206850
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "HUA611300106"
+  },
+  {
+   "key": "fokos zenekar|banod biro",
+   "artist": "Fokos Zenekar",
+   "title": "Bánod, Bíró...",
+   "rawTitle": "Bánod, Bíró...",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 45
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54683,
+    "youtubeViews": 123508
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUB071802502"
+  },
+  {
+   "key": "zagyva banda|golya",
+   "artist": "Zagyva Banda",
+   "title": "Gólya",
+   "rawTitle": "Gólya",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 4807,
+    "youtubeViews": 45017
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL52100022"
+  },
+  {
+   "key": "sararany zenekar|nagyralepo csardas apro silladri",
+   "artist": "Sárarany zenekar",
+   "title": "Nagyralépő (Silladri) / Csárdás / Apró Silladri",
+   "rawTitle": "Nagyralépő (Silladri) / Csárdás / Apró Silladri",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 124
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18611,
+    "youtubeViews": 39207
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUA2N2000086"
+  },
+  {
+   "key": "zagyva banda|csardas i",
+   "artist": "Zagyva Banda",
+   "title": "Csárdás I.",
+   "rawTitle": "Csárdás I.",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 89
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2227,
+    "youtubeViews": 57190
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700009"
+  },
+  {
+   "key": "zagyva banda|csardas ii",
+   "artist": "Zagyva Banda",
+   "title": "Csárdás II.",
+   "rawTitle": "Csárdás II.",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 90
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 75
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18269,
+    "youtubeViews": 58222
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700010"
+  },
+  {
+   "key": "zagyva banda|sebes csardas i",
+   "artist": "Zagyva Banda",
+   "title": "Sebes Csárdás I.",
+   "rawTitle": "Sebes Csárdás I.",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 91
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10311,
+    "youtubeViews": 140520
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700011"
+  },
+  {
+   "key": "zagyva banda|sebes csardas ii",
+   "artist": "Zagyva Banda",
+   "title": "Sebes Csárdás II.",
+   "rawTitle": "Sebes Csárdás II.",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 92
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 83
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3077,
+    "youtubeViews": 124902
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700012"
+  },
+  {
+   "key": "zagyva banda|cepper",
+   "artist": "Zagyva Banda",
+   "title": "Cepper",
+   "rawTitle": "Cepper",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 93
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2904,
+    "youtubeViews": 212995
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700013"
+  },
+  {
+   "key": "zagyva banda|felolahos",
+   "artist": "Zagyva Banda",
+   "title": "Féloláhos",
+   "rawTitle": "Féloláhos",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 94
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 85
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 13261,
+    "youtubeViews": 16877
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700014"
+  },
+  {
+   "key": "zagyva banda|verbunk",
+   "artist": "Zagyva Banda",
+   "title": "Verbunk",
+   "rawTitle": "Verbunk",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 95
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17908,
+    "youtubeViews": 27637
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700015"
+  },
+  {
+   "key": "zagyva banda|zsuka",
+   "artist": "Zagyva Banda",
+   "title": "Zsuka",
+   "rawTitle": "Zsuka",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 96
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7815,
+    "youtubeViews": 46849
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700016"
+  },
+  {
+   "key": "zagyva banda|icike picike",
+   "artist": "Zagyva Banda",
+   "title": "Icike - picike",
+   "rawTitle": "Icike - picike",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 98
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 88
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 29148,
+    "youtubeViews": 163226
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700018"
+  },
+  {
+   "key": "zagyva banda|kezes",
+   "artist": "Zagyva Banda",
+   "title": "Kezes",
+   "rawTitle": "Kezes",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 99
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 89
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3089,
+    "youtubeViews": 76311
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700019"
+  },
+  {
+   "key": "zagyva banda|zsidos",
+   "artist": "Zagyva Banda",
+   "title": "Zsidós",
+   "rawTitle": "Zsidós",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 100
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2750,
+    "youtubeViews": 179017
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700020"
+  },
+  {
+   "key": "zagyva banda|valtoztatos",
+   "artist": "Zagyva Banda",
+   "title": "Változtatós",
+   "rawTitle": "Változtatós",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 101
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 91
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1802,
+    "youtubeViews": 59606
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700021"
+  },
+  {
+   "key": "zagyva banda|zsebkendos",
+   "artist": "Zagyva Banda",
+   "title": "Zsebkendős",
+   "rawTitle": "Zsebkendős",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 102
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18842,
+    "youtubeViews": 33141
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700022"
+  },
+  {
+   "key": "zagyva banda|golyas",
+   "artist": "Zagyva Banda",
+   "title": "Gólyás",
+   "rawTitle": "Gólyás",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 103
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 93
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8991,
+    "youtubeViews": 423954
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "HUAL51700023"
+  },
+  {
+   "key": "tokos zenekar|invartita si iute",
+   "artist": "Tokos zenekar",
+   "title": "Invartită si iute (kalotaszegi román muzsika)",
+   "rawTitle": "Invartită si iute (kalotaszegi román muzsika)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 147
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 130
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 37102,
+    "youtubeViews": 79061
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "QZNWZ2073850"
+  },
+  {
+   "key": "tokos zenekar|szatmari hataron innen hataron tul",
+   "artist": "Tokos zenekar",
+   "title": "Szatmári: Határon innen, határon túl",
+   "rawTitle": "Szatmári: Határon innen, határon túl",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 184
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 8,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7358,
+    "youtubeViews": 96013
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 2,
+   "isrc": "QZNWZ2073851"
+  },
+  {
+   "key": "csik zenekar|hetlepes",
+   "artist": "Csík zenekar",
+   "title": "Hétlépés (Erdőszombattelke)",
+   "rawTitle": "Hétlépés (Erdőszombattelke)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 29196
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB071401362"
+  },
+  {
+   "key": "herczku agnes|egy par ciganytanc csardas szokos es suru csardas",
+   "artist": "Herczku Ágnes",
+   "title": "Egy Pár - Cigánytánc, Csárdás, Szökős És Sűrű Csárdás",
+   "rawTitle": "Egy Pár - Cigánytánc, Csárdás, Szökős És Sűrű Csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18589
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB071802443"
+  },
+  {
+   "key": "felvono zenekar|ciganytanc szokos suru csardas negyes",
+   "artist": "FelVonó zenekar",
+   "title": "Cigánytánc, Szökős, Sűrű Csárdás, Négyes (Magyarpalatka)",
+   "rawTitle": "Cigánytánc, Szökős, Sűrű Csárdás, Négyes (Magyarpalatka)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27027
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400119"
+  },
+  {
+   "key": "maruzsenszki andor|kalotaszegi par",
+   "artist": "Maruzsenszki Andor, Kunos Tamás, Barcza Zsolt",
+   "title": "Kalotaszegi Pár (Bánffyhunyad)",
+   "rawTitle": "Kalotaszegi Pár (Bánffyhunyad)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26770
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400258"
+  },
+  {
+   "key": "suttyomba zenekar|bukovinai dallamok",
+   "artist": "Suttyomba zenekar",
+   "title": "Bukovinai Dallamok",
+   "rawTitle": "Bukovinai Dallamok",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25339
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400033"
+  },
+  {
+   "key": "dobroda zenekar|csardas es szapora",
+   "artist": "Dobroda zenekar",
+   "title": "Csárdás és Szapora (Kalotaszeg)",
+   "rawTitle": "Csárdás és Szapora (Kalotaszeg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21605
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400048"
+  },
+  {
+   "key": "fondor zenekar|szilagysagi dallamok",
+   "artist": "Fondor zenekar",
+   "title": "Szilágysági Dallamok",
+   "rawTitle": "Szilágysági Dallamok",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26076
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400156"
+  },
+  {
+   "key": "sofalvy zenekar|felcsiki tancmuzsika",
+   "artist": "Sófalvy zenekar",
+   "title": "Felcsíki Táncmuzsika (Csíkszentdomokos)",
+   "rawTitle": "Felcsíki Táncmuzsika (Csíkszentdomokos)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25091
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400165"
+  },
+  {
+   "key": "kincso zenekar es a csevego enekegyuttes|asszonymulatsag",
+   "artist": "Kincső zenekar és a Csevegő énekegyüttes",
+   "title": "Asszonymulatság (Szimő)",
+   "rawTitle": "Asszonymulatság (Szimő)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21720
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400173"
+  },
+  {
+   "key": "rozsdamaro zenekar|verbunk",
+   "artist": "Rozsdamaró zenekar",
+   "title": "Verbunk (Méra, Kalotaszeg)",
+   "rawTitle": "Verbunk (Méra, Kalotaszeg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26243
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400180"
+  },
+  {
+   "key": "ifju muzsikas|suru es ritka magyar",
+   "artist": "Ifju Muzsikas",
+   "title": "Sűrű és Ritka Magyar (Ördöngösfüzes)",
+   "rawTitle": "Sűrű és Ritka Magyar (Ördöngösfüzes)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26478
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400236"
+  },
+  {
+   "key": "meta|keserves legenyes es szapora nonika miklos kalotaszegi primastol",
+   "artist": "Meta",
+   "title": "Keserves, Legényes és Szapora Nonika Miklós Kalotaszegi Prímástól",
+   "rawTitle": "Keserves, Legényes és Szapora Nonika Miklós Kalotaszegi Prímástól",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26210
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400251"
+  },
+  {
+   "key": "csik zenekar|felcsiki tancmuzsika",
+   "artist": "Csík zenekar",
+   "title": "Felcsíki Táncmuzsika (Csíkszentdomokos)",
+   "rawTitle": "Felcsíki Táncmuzsika (Csíkszentdomokos)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26637
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUD741400296"
+  },
+  {
+   "key": "piko es bandaja|ritka fogasolas",
+   "artist": "Piko Es Bandaja",
+   "title": "Ritka Fogasolas",
+   "rawTitle": "Ritka Fogasolas",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 78
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22154
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR59R1439184"
+  },
+  {
+   "key": "muzsikas|telen nagy a ho",
+   "artist": "Muzsikas",
+   "title": "Télen Nagy a Hó",
+   "rawTitle": "Télen Nagy a Hó",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30297
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "NLK530700122"
+  },
+  {
+   "key": "csik zenekar|szilagysagi csardas es ciganycsardas",
+   "artist": "Csík zenekar",
+   "title": "Szilágysági Csárdás És Cigánycsárdás",
+   "rawTitle": "Szilágysági Csárdás És Cigánycsárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11684
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB071401364"
+  },
+  {
+   "key": "csik zenekar|ket ut van elottem",
+   "artist": "Csík zenekar",
+   "title": "Két Út Van Előttem",
+   "rawTitle": "Két Út Van Előttem",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22386
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB071401366"
+  },
+  {
+   "key": "muzsikas|bujdosodal fordulj kedves lovam bujdosodal fordulj kedves lovam outlaw s song turn",
+   "artist": "Muzsikas",
+   "title": "Bujdosodal – Fordulj kedves lovam (Outlaw's Song – Turn, My Dear Horse): Bujdosodal – Fordulj kedves lovam [Outlaw’s Song – Turn,",
+   "rawTitle": "Bujdosodal – Fordulj kedves lovam (Outlaw's Song – Turn, My Dear Horse): Bujdosodal – Fordulj kedves lovam [Outlaw’s Song – Turn, ",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 39797
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUA251812105"
+  },
+  {
+   "key": "csik zenekar|magyarpeterlaki asztali nota fordulo es ciganycsardas",
+   "artist": "Csík zenekar",
+   "title": "Magyarpéterlaki asztali nóta, forduló és cigánycsárdás",
+   "rawTitle": "Magyarpéterlaki asztali nóta, forduló és cigánycsárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18740
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUA611300109"
+  },
+  {
+   "key": "szerda2|sebes fordulo",
+   "artist": "Szerda2",
+   "title": "Sebes Forduló",
+   "rawTitle": "Sebes Forduló",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 29443
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB071200126"
+  },
+  {
+   "key": "csurgo zenekar|kalotaszegi verbunk es roman legenyes",
+   "artist": "Csurgo Zenekar",
+   "title": "Kalotaszegi Verbunk Es Roman Legenyes",
+   "rawTitle": "Kalotaszegi Verbunk Es Roman Legenyes",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10291
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "GBCKG0800456"
+  },
+  {
+   "key": "muzsikas|pasztortanc",
+   "artist": "Muzsikas",
+   "title": "Pásztortánc",
+   "rawTitle": "Pásztortánc",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22286
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR6V82101707"
+  },
+  {
+   "key": "kalamajka|a szilagysamsoni rakoczi nota es frisse",
+   "artist": "Kalamajka",
+   "title": "A szilágysámsoni rákóczi-nóta és frisse",
+   "rawTitle": "A szilágysámsoni rákóczi-nóta és frisse",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10212
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB371200197"
+  },
+  {
+   "key": "okros zenekar|rabakozi karej dus csardas es friss",
+   "artist": "Ökrös Zenekar",
+   "title": "Rábaközi: Karéj, Dus, Csárdás És Friss",
+   "rawTitle": "Rábaközi: Karéj, Dus, Csárdás És Friss",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22009
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR6V82423312"
+  },
+  {
+   "key": "okros zenekar|bonchidai lassu ritka suru magyar csardas es szapora",
+   "artist": "Ökrös Zenekar",
+   "title": "Bonchidai: Lassú, Ritka, Sűrű Magyar, Csárdás És Szapora",
+   "rawTitle": "Bonchidai: Lassú, Ritka, Sűrű Magyar, Csárdás És Szapora",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3481
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR6V82423319"
+  },
+  {
+   "key": "sebo egyuttes|szeki tancok",
+   "artist": "Sebő Együttes",
+   "title": "Széki Táncok",
+   "rawTitle": "Széki Táncok",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15960
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB371200189"
+  },
+  {
+   "key": "csik zenekar|gyimesi hejsza szivbol bar egy kicsit gatlastalanul",
+   "artist": "Csík zenekar",
+   "title": "Gyimesi héjsza szívből, bár egy kicsit gátlástalanul",
+   "rawTitle": "Gyimesi héjsza szívből, bár egy kicsit gátlástalanul",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 81421
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUA611300103"
+  },
+  {
+   "key": "csik zenekar|ez a vonat ha elindult hadd menjen",
+   "artist": "Csík zenekar",
+   "title": "Ez a vonat, ha elindult, hadd menjen...",
+   "rawTitle": "Ez a vonat, ha elindult, hadd menjen...",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40496
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUA611300104"
+  },
+  {
+   "key": "eszterlanc|kukullo",
+   "artist": "Eszterlánc",
+   "title": "Küküllő",
+   "rawTitle": "Küküllő",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21655
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "HUB071401282"
+  },
+  {
+   "key": "bojtar egyuttes|suru magyar",
+   "artist": "Bojtár együttes",
+   "title": "Sűrű Magyar (Magyarpalatka)",
+   "rawTitle": "Sűrű Magyar (Magyarpalatka)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 29868
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400354"
+  },
+  {
+   "key": "garados zenekar|felcsiki tanczene",
+   "artist": "Garados zenekar",
+   "title": "Felcsíki Tánczene",
+   "rawTitle": "Felcsíki Tánczene",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25278
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400363"
+  },
+  {
+   "key": "berecz andras|este viragzik a jo tok",
+   "artist": "Berecz András",
+   "title": "Este Virágzik a Jó Tök... (Udvarhely)",
+   "rawTitle": "Este Virágzik a Jó Tök... (Udvarhely)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 13826
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400368"
+  },
+  {
+   "key": "szeredas egyuttes|szeki lassu es csardas",
+   "artist": "Szeredás együttes",
+   "title": "Széki Lassú és Csárdás",
+   "rawTitle": "Széki Lassú és Csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7927
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400324"
+  },
+  {
+   "key": "duvo egyuttes|egy par tanc erdoszombattelkerol",
+   "artist": "Dűvő együttes",
+   "title": "Egy Pár Tánc Erdőszombattelkéről",
+   "rawTitle": "Egy Pár Tánc Erdőszombattelkéről",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26518
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400336"
+  },
+  {
+   "key": "koncz gergely|palatkai bota es de a lunga",
+   "artist": "Koncz Gergely, Árendás Péter, Mohácsy Albert",
+   "title": "Palatkai Bota és De-a Lunga",
+   "rawTitle": "Palatkai Bota és De-a Lunga",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 23815
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400337"
+  },
+  {
+   "key": "fondor zenekar|a nagy utcan",
+   "artist": "Fondor zenekar",
+   "title": "A Nagy Utcán... (Szilágyság)",
+   "rawTitle": "A Nagy Utcán... (Szilágyság)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 23026
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400146"
+  },
+  {
+   "key": "rozsdamaro zenekar|merai csardas es szapora",
+   "artist": "Rozsdamaró zenekar",
+   "title": "Mérai Csárdás és Szapora (Kalotaszeg)",
+   "rawTitle": "Mérai Csárdás és Szapora (Kalotaszeg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26677
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400235"
+  },
+  {
+   "key": "szalamas zenekar|korcsos szokos es sebes",
+   "artist": "Szalamás zenekar",
+   "title": "Korcsos, Szökős és Sebes (Magyarpalatka, Mezőség)",
+   "rawTitle": "Korcsos, Szökős és Sebes (Magyarpalatka, Mezőség)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18222
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400174"
+  },
+  {
+   "key": "teka egyuttes|befogom a hat okrom a jaromba",
+   "artist": "Téka Együttes",
+   "title": "Befogom a Hat Ökröm a Járomba (Bonchida, Mezőség)",
+   "rawTitle": "Befogom a Hat Ökröm a Járomba (Bonchida, Mezőség)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 16680
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400195"
+  },
+  {
+   "key": "teglas zenekar|tiszapolgari csardas es friss",
+   "artist": "Téglás zenekar",
+   "title": "Tiszapolgári Csárdás és Friss",
+   "rawTitle": "Tiszapolgári Csárdás és Friss",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26582
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400248"
+  },
+  {
+   "key": "fix stimm zenekar|mezokolpenyi muzsika",
+   "artist": "Fix-Stimm zenekar",
+   "title": "Mezőkölpényi Muzsika",
+   "rawTitle": "Mezőkölpényi Muzsika",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3076
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400255"
+  },
+  {
+   "key": "hegedos egyuttes|kemenytelki dallamok",
+   "artist": "Hegedős Együttes",
+   "title": "Keménytelki Dallamok",
+   "rawTitle": "Keménytelki Dallamok",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22138
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400340"
+  },
+  {
+   "key": "piko es bandaja|kalotaszegi par",
+   "artist": "Piko Es Bandaja",
+   "title": "Kalotaszegi Pár",
+   "rawTitle": "Kalotaszegi Pár",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26909
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400351"
+  },
+  {
+   "key": "piko es bandaja|bogartelki keserves es hajnali",
+   "artist": "Piko Es Bandaja",
+   "title": "Bogártelki Keserves és Hajnali (Kalotaszeg)",
+   "rawTitle": "Bogártelki Keserves és Hajnali (Kalotaszeg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21680
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400292"
+  },
+  {
+   "key": "duvo egyuttes|vasvari es frisse",
+   "artist": "Dűvő együttes",
+   "title": "Vasvári és Frisse (Gömör-Lice)",
+   "rawTitle": "Vasvári és Frisse (Gömör-Lice)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 76
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25260
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400302"
+  },
+  {
+   "key": "muzsikas|dudatanc",
+   "artist": "Muzsikas",
+   "title": "Dudatánc",
+   "rawTitle": "Dudatánc",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 23880
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "NLK530700114"
+  },
+  {
+   "key": "muzsikas|felre gatya pendely",
+   "artist": "Muzsikas",
+   "title": "Félre Gatya, Pendely",
+   "rawTitle": "Félre Gatya, Pendely",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32403
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "NLK530700121"
+  },
+  {
+   "key": "csik zenekar|lakodalmi csardas es szapora gyorgyfalvarol",
+   "artist": "Csík zenekar",
+   "title": "Lakodalmi Csárdás És Szapora Györgyfalváról",
+   "rawTitle": "Lakodalmi Csárdás És Szapora Györgyfalváról",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18464
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401371"
+  },
+  {
+   "key": "balogh sandor|kezes",
+   "artist": "Balogh Sándor",
+   "title": "Kezes (Moldva)",
+   "rawTitle": "Kezes (Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18173
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400271"
+  },
+  {
+   "key": "nikola parov|ha te tudnad",
+   "artist": "Nikola Parov",
+   "title": "Ha Te Tudnád",
+   "rawTitle": "Ha Te Tudnád",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 48384
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUA180608301"
+  },
+  {
+   "key": "marta sebestyen|nem ugy van most mint volt regen",
+   "artist": "Marta Sebestyen",
+   "title": "Nem ugy van most, mint volt regen (It Is Not Like It Used to Be)",
+   "rawTitle": "Nem ugy van most, mint volt regen (It Is Not Like It Used to Be)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40607
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUA253797912"
+  },
+  {
+   "key": "lehocz alexandra|gergelytanc",
+   "artist": "Lehőcz Alexandra",
+   "title": "Gergelytánc (Moldva)",
+   "rawTitle": "Gergelytánc (Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26027
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400239"
+  },
+  {
+   "key": "okros zenekar|ordongosfuzesi katonakisero csardas es zsidotanc",
+   "artist": "Ökrös Zenekar",
+   "title": "Ördöngősfüzesi: Katonakísérő Csárdás És Zsidótánc",
+   "rawTitle": "Ördöngősfüzesi: Katonakísérő Csárdás És Zsidótánc",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 61779
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "FR6V82423314"
+  },
+  {
+   "key": "szerda1|lakodalmi muzsikas ciganytanc csardas es zsidotanc",
+   "artist": "Szerda1",
+   "title": "Lakodalmi Muzsikás: Cigánytánc / Csárdás És Zsidótánc",
+   "rawTitle": "Lakodalmi Muzsikás: Cigánytánc / Csárdás És Zsidótánc",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18766
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071100015"
+  },
+  {
+   "key": "muzsikas|forgacskuti legenyes",
+   "artist": "Muzsikas",
+   "title": "Forgácskúti Legényes",
+   "rawTitle": "Forgácskúti Legényes",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26000
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "FR59R1632548"
+  },
+  {
+   "key": "herczku agnes|a lali nenie",
+   "artist": "Herczku Ágnes",
+   "title": "A \"Láli Nénié\"",
+   "rawTitle": "A \"Láli Nénié\"",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15890
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071100107"
+  },
+  {
+   "key": "eszterlanc|vizimalom",
+   "artist": "Eszterlánc",
+   "title": "Vízimalom",
+   "rawTitle": "Vízimalom",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26196
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401285"
+  },
+  {
+   "key": "romer otto|szeki lassu",
+   "artist": "Romer Ottó",
+   "title": "Széki Lassú (Mezőség)",
+   "rawTitle": "Széki Lassú (Mezőség)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18541
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUD741400278"
+  },
+  {
+   "key": "fokos zenekar|jaj de huncut legeny vagy",
+   "artist": "Fokos Zenekar",
+   "title": "Jaj, De Huncut Legény Vagy!",
+   "rawTitle": "Jaj, De Huncut Legény Vagy!",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 37058
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071802503"
+  },
+  {
+   "key": "csik zenekar|kunverbunk",
+   "artist": "Csík zenekar",
+   "title": "Kunverbunk",
+   "rawTitle": "Kunverbunk",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21551
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401352"
+  },
+  {
+   "key": "csik zenekar|rozsa rozsa labdarozsa levele",
+   "artist": "Csík zenekar",
+   "title": "Rózsa, Rózsa, Labdarózsa Levele",
+   "rawTitle": "Rózsa, Rózsa, Labdarózsa Levele",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7863
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401354"
+  },
+  {
+   "key": "csik zenekar|halottkisero",
+   "artist": "Csík zenekar",
+   "title": "Halottkísérő",
+   "rawTitle": "Halottkísérő",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21003
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401359"
+  },
+  {
+   "key": "herczku agnes|az erdei erzsie",
+   "artist": "Herczku Ágnes",
+   "title": "Az \"Erdei Erzsié\"",
+   "rawTitle": "Az \"Erdei Erzsié\"",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18838
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071100111"
+  },
+  {
+   "key": "buda folk band|kurucz mahala",
+   "artist": "Buda Folk Band",
+   "title": "Kurucz mahala",
+   "rawTitle": "Kurucz mahala",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 29993
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUA231104809"
+  },
+  {
+   "key": "parno graszt|tu zsanesz",
+   "artist": "Parno Graszt",
+   "title": "Tu Zsanesz",
+   "rawTitle": "Tu Zsanesz",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27072
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071300269"
+  },
+  {
+   "key": "csik zenekar|multidezo",
+   "artist": "Csík zenekar",
+   "title": "Múltidéző",
+   "rawTitle": "Múltidéző",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 19884
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401437"
+  },
+  {
+   "key": "fono zenekar|kebelembe",
+   "artist": "Fonó Zenekar",
+   "title": "Kebelembe",
+   "rawTitle": "Kebelembe",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26849
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071200163"
+  },
+  {
+   "key": "fono zenekar|vilag szaja szivnek zabolaja",
+   "artist": "Fonó Zenekar",
+   "title": "Világ Szája, Szívnek Zabolája",
+   "rawTitle": "Világ Szája, Szívnek Zabolája",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18455
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071200165"
+  },
+  {
+   "key": "eszterlanc|melegfoldvari torony",
+   "artist": "Eszterlánc",
+   "title": "Melegföldvári Torony",
+   "rawTitle": "Melegföldvári Torony",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25025
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401287"
+  },
+  {
+   "key": "tukros|magyarbodi csardas es friss",
+   "artist": "Tükrös",
+   "title": "Magyarbődi csárdás és friss",
+   "rawTitle": "Magyarbődi csárdás és friss",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8271
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUA230900505"
+  },
+  {
+   "key": "muzsikas|mezosegi tanc",
+   "artist": "Muzsikas",
+   "title": "Mezosegi tanc (Folkdance)",
+   "rawTitle": "Mezosegi tanc (Folkdance)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 75136
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUA251767604"
+  },
+  {
+   "key": "csik zenekar|boldog szomoru dal",
+   "artist": "Csík zenekar",
+   "title": "Boldog Szomorú Dal",
+   "rawTitle": "Boldog Szomorú Dal",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 20099
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401343"
+  },
+  {
+   "key": "tukros zenekar|magyarpalatkai menyasszonykisero csardas es suru csardas",
+   "artist": "Tükrös Zenekar",
+   "title": "Magyarpalatkai menyasszonykísérő, csárdás és sűrű csárdás",
+   "rawTitle": "Magyarpalatkai menyasszonykísérő, csárdás és sűrű csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32650
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUA230804001"
+  },
+  {
+   "key": "tukros|bonchidai suru csardas lassu es barbunc",
+   "artist": "Tükrös",
+   "title": "Bonchidai sürü csárdás, lassú és barbunc",
+   "rawTitle": "Bonchidai sürü csárdás, lassú és barbunc",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8861
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUA230804006"
+  },
+  {
+   "key": "csik zenekar|szorakoztato muzsika",
+   "artist": "Csík zenekar",
+   "title": "Szórakoztató Muzsika",
+   "rawTitle": "Szórakoztató Muzsika",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2363
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "HUB071401349"
+  },
+  {
+   "key": "kalamajka egyuttes|szeki magyar es suru tempo",
+   "artist": "Kalamajka együttes",
+   "title": "Széki Magyar És Sűrű Tempó",
+   "rawTitle": "Széki Magyar És Sűrű Tempó",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25964
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR10S1650965"
+  },
+  {
+   "key": "tokos zenekar|gyorgyfalvi muzsika",
+   "artist": "Tokos zenekar",
+   "title": "Györgyfalvi Muzsika (Kalotaszeg)",
+   "rawTitle": "Györgyfalvi Muzsika (Kalotaszeg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 634
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400003"
+  },
+  {
+   "key": "piko es bandaja|ordongosfuzesi katonakisero es fogasolas",
+   "artist": "Piko Es Bandaja",
+   "title": "Ördöngösfüzesi Katonakísérő és Fogásolás",
+   "rawTitle": "Ördöngösfüzesi Katonakísérő és Fogásolás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21688
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400322"
+  },
+  {
+   "key": "boglya egyuttes|muzsikaszo hallatszik",
+   "artist": "Boglya együttes",
+   "title": "Muzsikaszó Hallatszik… (Szék)",
+   "rawTitle": "Muzsikaszó Hallatszik… (Szék)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18364
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400326"
+  },
+  {
+   "key": "rozsdamaro zenekar|a szeretom pakular",
+   "artist": "Rozsdamaró zenekar",
+   "title": "A Szeretőm Pakulár (Szászcsávás és Magyarózd)",
+   "rawTitle": "A Szeretőm Pakulár (Szászcsávás és Magyarózd)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 9261
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400108"
+  },
+  {
+   "key": "rozsdamaro zenekar|eleki roman tancok",
+   "artist": "Rozsdamaró zenekar",
+   "title": "Eleki Román Táncok",
+   "rawTitle": "Eleki Román Táncok",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3072
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400144"
+  },
+  {
+   "key": "pal istvan es baratai|keserves invertita es szapora",
+   "artist": "Pál István és barátai",
+   "title": "Keserves, Invertita és Szapora (Kalotaszeg)",
+   "rawTitle": "Keserves, Invertita és Szapora (Kalotaszeg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 23668
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400218"
+  },
+  {
+   "key": "pal istvan szalonna es baratai|szatmari muzsika murzsa gyulatol",
+   "artist": "Pál István „Szalonna” és barátai",
+   "title": "„Szatmári Muzsika Murzsa Gyulától”",
+   "rawTitle": "„Szatmári Muzsika Murzsa Gyulától”",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1621
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400264"
+  },
+  {
+   "key": "rendes zenekar|janysirato",
+   "artist": "Rendes zenekar, Virtus Énekegyüttes",
+   "title": "„Jánysirató” (Felsőtárkány)",
+   "rawTitle": "„Jánysirató” (Felsőtárkány)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1185
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400044"
+  },
+  {
+   "key": "harmadik zenekar|csardas asztali hallgato mulato es szoko",
+   "artist": "Harmadik zenekar",
+   "title": "Csárdás, Asztali Hallgató, Mulató és Szökő (Kis-Küküllő Mente)",
+   "rawTitle": "Csárdás, Asztali Hallgató, Mulató és Szökő (Kis-Küküllő Mente)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1213
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400046"
+  },
+  {
+   "key": "dobroda zenekar|sallai verbunk kanasztanc csardas es friss",
+   "artist": "Dobroda zenekar",
+   "title": "Sallai Verbunk, Kanásztánc, Csárdás és Friss (Vág-Garam Köze, Kürt)",
+   "rawTitle": "Sallai Verbunk, Kanásztánc, Csárdás és Friss (Vág-Garam Köze, Kürt)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22198
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400005"
+  },
+  {
+   "key": "soosok es andrasok|szeki magyar",
+   "artist": "Soósok és Andrások",
+   "title": "Széki Magyar (Mezőség)",
+   "rawTitle": "Széki Magyar (Mezőség)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22473
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400177"
+  },
+  {
+   "key": "burkos zenekar|kalotaszegi verbunk es szapora",
+   "artist": "Bürkös zenekar",
+   "title": "Kalotaszegi Verbunk és Szapora",
+   "rawTitle": "Kalotaszegi Verbunk és Szapora",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 869
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400179"
+  },
+  {
+   "key": "boglya egyuttes|ritka es suru magyar",
+   "artist": "Boglya együttes",
+   "title": "Ritka és Sűrű Magyar (Bonchida)",
+   "rawTitle": "Ritka és Sűrű Magyar (Bonchida)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26194
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400120"
+  },
+  {
+   "key": "galga zenekar|magyaroi verbunk",
+   "artist": "Galga zenekar",
+   "title": "Magyarói Verbunk",
+   "rawTitle": "Magyarói Verbunk",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18606
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400253"
+  },
+  {
+   "key": "danfi zenekar|roman verbunk fecioreste rar es egy magyar legenyes",
+   "artist": "Dánfi zenekar",
+   "title": "Román Verbunk, Fecioreste Rar és Egy Magyar Legényes (Kalotaszeg - Bánffyhunyad)",
+   "rawTitle": "Román Verbunk, Fecioreste Rar és Egy Magyar Legényes (Kalotaszeg - Bánffyhunyad)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26486
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400293"
+  },
+  {
+   "key": "uszturu zenekar|doina invartita es hategana",
+   "artist": "Üsztürü zenekar",
+   "title": "Doina, Ȋnvârtita és Haţegana (Csávás, Küküllő Mente)",
+   "rawTitle": "Doina, Ȋnvârtita és Haţegana (Csávás, Küküllő Mente)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 75
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21665
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400298"
+  },
+  {
+   "key": "makam|hajdan reg",
+   "artist": "Makám",
+   "title": "Hajdan Rég",
+   "rawTitle": "Hajdan Rég",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24720
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200219"
+  },
+  {
+   "key": "lajko felix|szam",
+   "artist": "Lajkó Félix",
+   "title": "Szám",
+   "rawTitle": "Szám",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26723
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200202"
+  },
+  {
+   "key": "muzsikas|ket szal punkosdrozsa",
+   "artist": "Muzsikas",
+   "title": "Két Szál Pünkösdrózsa",
+   "rawTitle": "Két Szál Pünkösdrózsa",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31726
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "NLK530700116"
+  },
+  {
+   "key": "muzsikas|csardas",
+   "artist": "Muzsikas",
+   "title": "Csárdás",
+   "rawTitle": "Csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 29274
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "NLK530700115"
+  },
+  {
+   "key": "muzsikas|medves",
+   "artist": "Muzsikas",
+   "title": "Medvés",
+   "rawTitle": "Medvés",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25085
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "NLK530700120"
+  },
+  {
+   "key": "muzsikas|hat szeki tanc",
+   "artist": "Muzsikas",
+   "title": "Hat Széki Tánc",
+   "rawTitle": "Hat Széki Tánc",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32074
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "NLK530700119"
+  },
+  {
+   "key": "muzsikas|ballada",
+   "artist": "Muzsikas",
+   "title": "Ballada",
+   "rawTitle": "Ballada",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 55175
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "NLK530700118"
+  },
+  {
+   "key": "csik zenekar|hallgato csardas ugros es friss bogyiszlorol",
+   "artist": "Csík zenekar",
+   "title": "Hallgató, Csárdás, Ugrós És Friss Bogyiszlóról",
+   "rawTitle": "Hallgató, Csárdás, Ugrós És Friss Bogyiszlóról",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10252
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401363"
+  },
+  {
+   "key": "csik zenekar|oreges pontozo amugy fiatalosan",
+   "artist": "Csík zenekar",
+   "title": "Öreges Pontozó Amúgy Fiatalosan",
+   "rawTitle": "Öreges Pontozó Amúgy Fiatalosan",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 34357
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401368"
+  },
+  {
+   "key": "csik zenekar|legenyes",
+   "artist": "Csík zenekar",
+   "title": "Legényes",
+   "rawTitle": "Legényes",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25990
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401370"
+  },
+  {
+   "key": "csik zenekar|madarka madarka",
+   "artist": "Csík zenekar",
+   "title": "Madárka, madárka...",
+   "rawTitle": "Madárka, madárka...",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22121
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA611300101"
+  },
+  {
+   "key": "csik zenekar|kiskunsagi olahos csardas es friss",
+   "artist": "Csík zenekar",
+   "title": "Kiskunsági oláhos, csárdás és friss",
+   "rawTitle": "Kiskunsági oláhos, csárdás és friss",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31579
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA611300126"
+  },
+  {
+   "key": "csurgo zenekar|kalotaszegi magyaroke legenyes csardas es szapora",
+   "artist": "Csurgo Zenekar",
+   "title": "Kalotaszegi magyaroke: Legenyes, csardas es szapora",
+   "rawTitle": "Kalotaszegi magyaroke: Legenyes, csardas es szapora",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25975
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "GBCKG0800453"
+  },
+  {
+   "key": "gazsa zenekar|orkoi rend",
+   "artist": "Gázsa zenekar",
+   "title": "Örkői Rend",
+   "rawTitle": "Örkői Rend",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 36695
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200687"
+  },
+  {
+   "key": "gazsa zenekar|romanyos es ciganyos pestiesen",
+   "artist": "Gázsa zenekar",
+   "title": "Rományos És Cigányos \"Pestiesen\"",
+   "rawTitle": "Rományos És Cigányos \"Pestiesen\"",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18849
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200680"
+  },
+  {
+   "key": "gazsa zenekar|benistekek bufaja",
+   "artist": "Gázsa zenekar",
+   "title": "Bénistékek Bufája",
+   "rawTitle": "Bénistékek Bufája",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 58
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17773
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200685"
+  },
+  {
+   "key": "csurgo zenekar|kerek isten faja",
+   "artist": "Csurgo Zenekar",
+   "title": "Kerek Isten Faja",
+   "rawTitle": "Kerek Isten Faja",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27078
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "GBCKG0800457"
+  },
+  {
+   "key": "csurgo zenekar|nem ugy van most mint volt regen",
+   "artist": "Csurgo Zenekar",
+   "title": "Nem úgy van most, mint volt régen",
+   "rawTitle": "Nem úgy van most, mint volt régen",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 69
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24218
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "GBCKG0800460"
+  },
+  {
+   "key": "szerda2|lassu es korcsos",
+   "artist": "Szerda2",
+   "title": "Lassú És Korcsos",
+   "rawTitle": "Lassú És Korcsos",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 72
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18511
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071200127"
+  },
+  {
+   "key": "szerda2|batuka",
+   "artist": "Szerda2",
+   "title": "Batuka",
+   "rawTitle": "Batuka",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25085
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071200129"
+  },
+  {
+   "key": "szerda2|asztali nota csardas es korcsos",
+   "artist": "Szerda2",
+   "title": "Asztali Nóta, Csárdás És Korcsos",
+   "rawTitle": "Asztali Nóta, Csárdás És Korcsos",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26234
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071200132"
+  },
+  {
+   "key": "szerda2|ciganycsardas pt 2",
+   "artist": "Szerda2",
+   "title": "Cigánycsárdás, Pt. 2",
+   "rawTitle": "Cigánycsárdás, Pt. 2",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 78
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26752
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071200133"
+  },
+  {
+   "key": "konyari pavakor ferfikara|katonadalok",
+   "artist": "Konyári Pávakör Férfikara",
+   "title": "Katonadalok",
+   "rawTitle": "Katonadalok",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25010
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400261"
+  },
+  {
+   "key": "tobak ferenc|gergelyem zsido tanc",
+   "artist": "Tobak Ferenc",
+   "title": "Gergelyem / Zsidó Tánc (Moldva)",
+   "rawTitle": "Gergelyem / Zsidó Tánc (Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 96
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26991
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400273"
+  },
+  {
+   "key": "csurrento egyuttes|seremoj",
+   "artist": "Csürrentő együttes",
+   "title": "Seremoj (Moldva)",
+   "rawTitle": "Seremoj (Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2772
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400274"
+  },
+  {
+   "key": "oves egyuttes|sereny magyaros",
+   "artist": "Öves együttes",
+   "title": "Serény Magyaros (Klézse, Moldva)",
+   "rawTitle": "Serény Magyaros (Klézse, Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 9913
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400276"
+  },
+  {
+   "key": "sondorgo|cacak",
+   "artist": "Söndörgő",
+   "title": "Čačak (Sumadija, Szerbia)",
+   "rawTitle": "Čačak (Sumadija, Szerbia)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3074
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400237"
+  },
+  {
+   "key": "teka|porzik a hegyi borozda",
+   "artist": "TEKA",
+   "title": "Porzik a hegyi borozda",
+   "rawTitle": "Porzik a hegyi borozda",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 12932
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200193"
+  },
+  {
+   "key": "egyszolam|egyik ajtorol a masra",
+   "artist": "Egyszólam",
+   "title": "Egyik ajtóról a másra",
+   "rawTitle": "Egyik ajtóról a másra",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18264
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200195"
+  },
+  {
+   "key": "zurgo|szertom e tancba",
+   "artist": "Zurgó",
+   "title": "Szertőm e táncba?",
+   "rawTitle": "Szertőm e táncba?",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21703
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200200"
+  },
+  {
+   "key": "tecsoi banda|vendegbucsu",
+   "artist": "Técsői Banda",
+   "title": "Vendégbúcsú",
+   "rawTitle": "Vendégbúcsú",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 73
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26844
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200229"
+  },
+  {
+   "key": "okros zenekar|ordongosfuzesi ciganykeserves es gyors csardas",
+   "artist": "Ökrös Zenekar",
+   "title": "Ördöngősfüzesi: Cigánykeserves És Gyors Csárdás",
+   "rawTitle": "Ördöngősfüzesi: Cigánykeserves És Gyors Csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22302
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR6V82423315"
+  },
+  {
+   "key": "okros zenekar|gyimesi lassu magyaros sebes magyaros es csardas",
+   "artist": "Ökrös Zenekar",
+   "title": "Gyimesi: Lassú Magyaros, Sebes Magyaros És Csárdás",
+   "rawTitle": "Gyimesi: Lassú Magyaros, Sebes Magyaros És Csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2225
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR6V82423313"
+  },
+  {
+   "key": "zagyva banda|lassu csardas es ferfitancok bonchidarol",
+   "artist": "Zagyva Banda",
+   "title": "Lassú Csárdás És Férfitáncok Bonchidáról",
+   "rawTitle": "Lassú Csárdás És Férfitáncok Bonchidáról",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 109
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24997
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA8E1500006"
+  },
+  {
+   "key": "fodor sandor|egy roman rend",
+   "artist": "Fodor Sándor",
+   "title": "Egy Román Rend",
+   "rawTitle": "Egy Román Rend",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 97
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21091
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071501601"
+  },
+  {
+   "key": "muzsikas|dunantuli ugrosok",
+   "artist": "Muzsikas",
+   "title": "Dunántúli Ugrósok",
+   "rawTitle": "Dunántúli Ugrósok",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11566
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR59R1632564"
+  },
+  {
+   "key": "muzsikas|dunantuli friss csardasok",
+   "artist": "Muzsikas",
+   "title": "Dunántúli Friss Csárdások",
+   "rawTitle": "Dunántúli Friss Csárdások",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 5773
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR59R1632565"
+  },
+  {
+   "key": "muzsikas|a temeto kapu",
+   "artist": "Muzsikas",
+   "title": "A Temető Kapu",
+   "rawTitle": "A Temető Kapu",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26897
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR59R1632566"
+  },
+  {
+   "key": "eszak mezosegi magyar nepzene|ritka verbunk pt 1",
+   "artist": "Észak-mezőségi magyar népzene",
+   "title": "Ritka Verbunk, Pt. 1",
+   "rawTitle": "Ritka Verbunk, Pt. 1",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 100000
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071300755"
+  },
+  {
+   "key": "meta|ugye babam meg tudsz verni zorog az akacfalevel",
+   "artist": "Meta",
+   "title": "Ugye Babám, Meg Tudsz Verni / Zörög Az Akácfalevél",
+   "rawTitle": "Ugye Babám, Meg Tudsz Verni / Zörög Az Akácfalevél",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25958
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200191"
+  },
+  {
+   "key": "ghymes|seregek kozt",
+   "artist": "Ghymes",
+   "title": "Seregek Közt",
+   "rawTitle": "Seregek Közt",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1615
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200196"
+  },
+  {
+   "key": "sebo egyuttes|harmatocska",
+   "artist": "Sebő Együttes",
+   "title": "Harmatocska",
+   "rawTitle": "Harmatocska",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 6633
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200205"
+  },
+  {
+   "key": "csik egyuttes|de szeretnek",
+   "artist": "Csík együttes",
+   "title": "De Szeretnék",
+   "rawTitle": "De Szeretnék",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 19291
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200207"
+  },
+  {
+   "key": "vasmalom|gergelem",
+   "artist": "Vasmalom",
+   "title": "Gergelem",
+   "rawTitle": "Gergelem",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8994
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200215"
+  },
+  {
+   "key": "herczku agnes|lassu ciganytanc es szokos",
+   "artist": "Herczku Ágnes",
+   "title": "Lassú Cigánytánc És Szökős",
+   "rawTitle": "Lassú Cigánytánc És Szökős",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8071
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071802437"
+  },
+  {
+   "key": "szaszcsavas band|gyertek fiuk menjunk a kocsmaba",
+   "artist": "Szászcsávás Band",
+   "title": "\"Gyertek Fiúk, Menjünk A Kocsmába\"",
+   "rawTitle": "\"Gyertek Fiúk, Menjünk A Kocsmába\"",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26812
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601835"
+  },
+  {
+   "key": "teka|ritka es suru magyar",
+   "artist": "TEKA",
+   "title": "Ritka És Sűrű Magyar",
+   "rawTitle": "Ritka És Sűrű Magyar",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 6962
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071501727"
+  },
+  {
+   "key": "holdviola|ha te tudnad",
+   "artist": "Holdviola",
+   "title": "Ha Te Tudnád",
+   "rawTitle": "Ha Te Tudnád",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26025
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA611001007"
+  },
+  {
+   "key": "holdviola|banat utca",
+   "artist": "Holdviola",
+   "title": "Bánat Utca",
+   "rawTitle": "Bánat Utca",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 152988
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA500900303"
+  },
+  {
+   "key": "tinter gabriella|ordongosfuzesi menyasszony kisero",
+   "artist": "Tintér Gabriella",
+   "title": "Ördöngösfüzesi Menyasszony Kísérő",
+   "rawTitle": "Ördöngösfüzesi Menyasszony Kísérő",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15832
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB121000149"
+  },
+  {
+   "key": "teka|mind azt mondja a retek",
+   "artist": "TEKA",
+   "title": "Mind Azt Mondja A Retek...",
+   "rawTitle": "Mind Azt Mondja A Retek...",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21917
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071501730"
+  },
+  {
+   "key": "fokos zenekar|szaszcsavasi ciganymuzsika",
+   "artist": "Fokos Zenekar",
+   "title": "Szászcsávási Cigánymuzsika",
+   "rawTitle": "Szászcsávási Cigánymuzsika",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32698
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071501606"
+  },
+  {
+   "key": "gombai tamas es bandaja|huzzad csipas",
+   "artist": "Gombai Tamás és bandája",
+   "title": "Húzzad Csipás!",
+   "rawTitle": "Húzzad Csipás!",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22762
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200673"
+  },
+  {
+   "key": "zagyva banda|esteledik a faluban",
+   "artist": "Zagyva Banda",
+   "title": "Esteledik A Faluban...",
+   "rawTitle": "Esteledik A Faluban...",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18136
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA8E1500010"
+  },
+  {
+   "key": "csik zenekar|olahos lassu es frisscsardas",
+   "artist": "Csík zenekar",
+   "title": "Oláhos, Lassú És Frisscsárdás",
+   "rawTitle": "Oláhos, Lassú És Frisscsárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21001
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401353"
+  },
+  {
+   "key": "csik zenekar|csardas friss es mars",
+   "artist": "Csík zenekar",
+   "title": "Csárdás, Friss És Mars",
+   "rawTitle": "Csárdás, Friss És Mars",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22259
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401355"
+  },
+  {
+   "key": "csik zenekar|sebes fordulo csardas es verbunk",
+   "artist": "Csík zenekar",
+   "title": "Sebes Forduló, Csárdás És Verbunk",
+   "rawTitle": "Sebes Forduló, Csárdás És Verbunk",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3832
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401357"
+  },
+  {
+   "key": "csik zenekar|banat banat",
+   "artist": "Csík zenekar",
+   "title": "Bánat, bánat",
+   "rawTitle": "Bánat, bánat",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1624
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA611300108"
+  },
+  {
+   "key": "parno graszt|aj devlale de sukar oh how beautiful",
+   "artist": "Parno Graszt",
+   "title": "Aj devlale de sukar / Oh How Beautiful",
+   "rawTitle": "Aj devlale de sukar / Oh How Beautiful",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17792
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA450401002"
+  },
+  {
+   "key": "marton balogh|mezosegi magyar tancok",
+   "artist": "Márton Balogh",
+   "title": "Mezosegi magyar tancok (Hungarian dances from Mezoseg)",
+   "rawTitle": "Mezosegi magyar tancok (Hungarian dances from Mezoseg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 41643
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA251813606"
+  },
+  {
+   "key": "tukros zenekar|tanczene",
+   "artist": "Tükrös Zenekar",
+   "title": "Tánczene",
+   "rawTitle": "Tánczene",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21693
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA230900101"
+  },
+  {
+   "key": "besh o drom|ha megfogom az ordogot",
+   "artist": "Besh o droM",
+   "title": "Ha Megfogom Az Ördögöt",
+   "rawTitle": "Ha Megfogom Az Ördögöt",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 72186
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA481100377"
+  },
+  {
+   "key": "szerelmem nagysajo|kelj fel rozsam mert megvirradt",
+   "artist": "Szerelmem Nagysajó",
+   "title": "Kelj Fel Rózsám, Mert Megvirradt",
+   "rawTitle": "Kelj Fel Rózsám, Mert Megvirradt",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 13377
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071300322"
+  },
+  {
+   "key": "gombai tamas es bandaja|amikor a pasztor elvesztette a juhait",
+   "artist": "Gombai Tamás és bandája",
+   "title": "Amikor A Pásztor Elvesztette A Juhait",
+   "rawTitle": "Amikor A Pásztor Elvesztette A Juhait",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22080
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB371200679"
+  },
+  {
+   "key": "muzsikas|bonchidai roman forgatos",
+   "artist": "Muzsikas",
+   "title": "Bonchidai roman forgatos (Rumanian dance from Bonchida)",
+   "rawTitle": "Bonchidai roman forgatos (Rumanian dance from Bonchida)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21545
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA251803710"
+  },
+  {
+   "key": "szaszcsavas band|cigany csardas es szoko pt 1",
+   "artist": "Szászcsávás Band",
+   "title": "Cigány Csárdás És Szökő, Pt. 1",
+   "rawTitle": "Cigány Csárdás És Szökő, Pt. 1",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26132
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601778"
+  },
+  {
+   "key": "szaszcsavas band|suru verbunk pt 1",
+   "artist": "Szászcsávás Band",
+   "title": "Sűrű Verbunk, Pt. 1",
+   "rawTitle": "Sűrű Verbunk, Pt. 1",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32098
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601797"
+  },
+  {
+   "key": "szaszcsavas band|magyar szoko",
+   "artist": "Szászcsávás Band",
+   "title": "Magyar Szökő",
+   "rawTitle": "Magyar Szökő",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 9082
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601799"
+  },
+  {
+   "key": "szaszcsavas band|suru verbunk pt 2",
+   "artist": "Szászcsávás Band",
+   "title": "Sűrű Verbunk, Pt. 2",
+   "rawTitle": "Sűrű Verbunk, Pt. 2",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17859
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601801"
+  },
+  {
+   "key": "szaszcsavas band|cigany szoko",
+   "artist": "Szászcsávás Band",
+   "title": "Cigány Szökő",
+   "rawTitle": "Cigány Szökő",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24824
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601842"
+  },
+  {
+   "key": "szaszcsavas band|magyar csardas es szoko",
+   "artist": "Szászcsávás Band",
+   "title": "Magyar Csárdás És Szökő",
+   "rawTitle": "Magyar Csárdás És Szökő",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24946
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601819"
+  },
+  {
+   "key": "szaszcsavas band|cigany csardas es szoko pt 2",
+   "artist": "Szászcsávás Band",
+   "title": "Cigány Csárdás És Szökő, Pt. 2",
+   "rawTitle": "Cigány Csárdás És Szökő, Pt. 2",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32184
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071601779"
+  },
+  {
+   "key": "zagyva banda|vajdaszentivanyi tancdallamok toni arpad jateka alapjan",
+   "artist": "Zagyva Banda",
+   "title": "Vajdaszentiványi Táncdallamok Tóni Árpád Játéka Alapján",
+   "rawTitle": "Vajdaszentiványi Táncdallamok Tóni Árpád Játéka Alapján",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 38539
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA8E1500002"
+  },
+  {
+   "key": "zagyva banda|nagyecsedi cigany notak",
+   "artist": "Zagyva Banda",
+   "title": "Nagyecsedi Cigány Nóták",
+   "rawTitle": "Nagyecsedi Cigány Nóták",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54990
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUA8E1500008"
+  },
+  {
+   "key": "eszterlanc|pantlikas kalapom",
+   "artist": "Eszterlánc",
+   "title": "Pántlikás Kalapom",
+   "rawTitle": "Pántlikás Kalapom",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 126
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25662
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401281"
+  },
+  {
+   "key": "eszterlanc|tul a vizen",
+   "artist": "Eszterlánc",
+   "title": "Túl A Vízen",
+   "rawTitle": "Túl A Vízen",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 127
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22125
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401283"
+  },
+  {
+   "key": "eszterlanc|buzai utcak",
+   "artist": "Eszterlánc",
+   "title": "Búzai Utcák",
+   "rawTitle": "Búzai Utcák",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 128
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 100000
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401290"
+  },
+  {
+   "key": "tarnoki beatrix|edesanyam sok szep szava",
+   "artist": "Tárnoki Beatrix",
+   "title": "Édesanyám Sok Szép Szava... (Visa, Mezőség)",
+   "rawTitle": "Édesanyám Sok Szép Szava... (Visa, Mezőség)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 130
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1458
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400287"
+  },
+  {
+   "key": "szerda1|ritka es suru fogasolas",
+   "artist": "Szerda1",
+   "title": "Ritka És Sűrű Fogásolás",
+   "rawTitle": "Ritka És Sűrű Fogásolás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 13161
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071100013"
+  },
+  {
+   "key": "oves egyuttes|olahos kezes bert kezes batranesca",
+   "artist": "Öves együttes",
+   "title": "Oláhos Kezes, Bert Kezes, Batrânesca (Moldva)",
+   "rawTitle": "Oláhos Kezes, Bert Kezes, Batrânesca (Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15381
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400282"
+  },
+  {
+   "key": "csik zenekar|roman nepzene erdelybol",
+   "artist": "Csík zenekar",
+   "title": "Román Népzene Erdélyből",
+   "rawTitle": "Román Népzene Erdélyből",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10406
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071401346"
+  },
+  {
+   "key": "fono zenekar|preludium",
+   "artist": "Fonó Zenekar",
+   "title": "Preludium",
+   "rawTitle": "Preludium",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10090
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUB071200156"
+  },
+  {
+   "key": "goncol zenekar|nagysarmasi dallamok tarogaton",
+   "artist": "Göncöl zenekar",
+   "title": "Nagysármási Dallamok Tárogatón (Kolozs)",
+   "rawTitle": "Nagysármási Dallamok Tárogatón (Kolozs)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 83
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26179
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400286"
+  },
+  {
+   "key": "unger balazs|gernyeszegi korcsos es fordulo",
+   "artist": "Unger Balázs, Balogh Roland, Mihálydeák Barna",
+   "title": "Gernyeszegi Korcsos és Forduló (Putzi Péter Dallamaiból)",
+   "rawTitle": "Gernyeszegi Korcsos és Forduló (Putzi Péter Dallamaiból)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 20966
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400171"
+  },
+  {
+   "key": "szeredas nepzenei egyuttes|kartali lassu es bukos csardas",
+   "artist": "Szeredás népzenei együttes",
+   "title": "Kartali Lassú És Bukós Csárdás (Pest)",
+   "rawTitle": "Kartali Lassú És Bukós Csárdás (Pest)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21352
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "HUD741400281"
+  },
+  {
+   "key": "kolompos egyuttes|templom keritesben",
+   "artist": "Kolompos együttes",
+   "title": "Templom Kerítésben... (Bukovina)",
+   "rawTitle": "Templom Kerítésben... (Bukovina)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21546
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400367"
+  },
+  {
+   "key": "boglya egyuttes|csardas es szoko",
+   "artist": "Boglya együttes",
+   "title": "Csárdás és Szökő (Maros-Küküllő Mente)",
+   "rawTitle": "Csárdás és Szökő (Maros-Küküllő Mente)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15730
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400370"
+  },
+  {
+   "key": "berecz andras|enektanitas szerettelek",
+   "artist": "Berecz András",
+   "title": "Énektanítás: \"Szerettelek...\"",
+   "rawTitle": "Énektanítás: \"Szerettelek...\"",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21144
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR10S1650972"
+  },
+  {
+   "key": "szalonna es baratai|kalotaszegi hajnali",
+   "artist": "Szalonna és barátai",
+   "title": "Kalotaszegi Hajnali",
+   "rawTitle": "Kalotaszegi Hajnali",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11607
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR10S1650975"
+  },
+  {
+   "key": "gobe|fel",
+   "artist": "Gobé",
+   "title": "Fel",
+   "rawTitle": "Fel",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2230
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071401496"
+  },
+  {
+   "key": "boldogi asszonykorus|a boldogi torony de messzire ellatszik",
+   "artist": "Boldogi asszonykórus",
+   "title": "A Boldogi Torony De Messzire Ellátszik…",
+   "rawTitle": "A Boldogi Torony De Messzire Ellátszik…",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24981
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400329"
+  },
+  {
+   "key": "tundok zenekar|marossarpataki sebesfordulo",
+   "artist": "Tündök zenekar",
+   "title": "Marossárpataki Sebesforduló",
+   "rawTitle": "Marossárpataki Sebesforduló",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3201
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400113"
+  },
+  {
+   "key": "bivaly zenekar|azt gondoltam mig a vilag",
+   "artist": "Bivaly zenekar",
+   "title": "Azt Gondoltam, Míg a Világ... (Magyarszovát)",
+   "rawTitle": "Azt Gondoltam, Míg a Világ... (Magyarszovát)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26026
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400150"
+  },
+  {
+   "key": "valko zenekar|kalotaszegi hajnali es szapora",
+   "artist": "Valkó zenekar",
+   "title": "Kalotaszegi Hajnali és Szapora",
+   "rawTitle": "Kalotaszegi Hajnali és Szapora",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21372
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400155"
+  },
+  {
+   "key": "szalamas zenekar|pontozo es gyors csardas",
+   "artist": "Szalamás zenekar",
+   "title": "Pontozó és Gyors Csárdás (Lőrincréve)",
+   "rawTitle": "Pontozó és Gyors Csárdás (Lőrincréve)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25851
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400231"
+  },
+  {
+   "key": "eszterlanc zenekar|uzent nekem janos diak",
+   "artist": "Eszterlánc zenekar",
+   "title": "„Üzent Nékem János Diák...” (Szék)",
+   "rawTitle": "„Üzent Nékem János Diák...” (Szék)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25914
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400256"
+  },
+  {
+   "key": "csevergo enekegyuttes|bukovinai menyasszony bucsuztato",
+   "artist": "Csevergő Énekegyüttes",
+   "title": "Bukovinai Menyasszony-Búcsúztató",
+   "rawTitle": "Bukovinai Menyasszony-Búcsúztató",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10836
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400036"
+  },
+  {
+   "key": "dobroda zenekar|magyarnemegyei sassu es sebes csardas",
+   "artist": "Dobroda zenekar",
+   "title": "Magyarnemegyei Sassú és Sebes Csárdás (Nagy-Szamos Melléke)",
+   "rawTitle": "Magyarnemegyei Sassú és Sebes Csárdás (Nagy-Szamos Melléke)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 257
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400030"
+  },
+  {
+   "key": "tisza banda|ritka es suru fogasolas",
+   "artist": "Tisza banda",
+   "title": "Ritka és Sűrű Fogásolás (Ördöngösfüzes)",
+   "rawTitle": "Ritka és Sűrű Fogásolás (Ördöngösfüzes)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 403
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400001"
+  },
+  {
+   "key": "mives zenekar|verbunk csardas es friss",
+   "artist": "Míves zenekar",
+   "title": "Verbunk, Csárdás és Friss (Gömör)",
+   "rawTitle": "Verbunk, Csárdás és Friss (Gömör)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18130
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400131"
+  },
+  {
+   "key": "bara zenekar|hallgato es olahos",
+   "artist": "Bara zenekar",
+   "title": "Hallgató és Oláhos (Szatmár)",
+   "rawTitle": "Hallgató és Oláhos (Szatmár)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2867
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400137"
+  },
+  {
+   "key": "kovacs nori es a matokabinde zenekar|makofalvi menyasszony bucsuztato",
+   "artist": "Kovács Nóri és a Matokabinde zenekar",
+   "title": "Mákófalvi Menyasszony-Búcsúztató (Kalotaszeg)",
+   "rawTitle": "Mákófalvi Menyasszony-Búcsúztató (Kalotaszeg)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21657
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400138"
+  },
+  {
+   "key": "miskolczy mariska es az eszterlanc|hegyek aljan",
+   "artist": "Miskolczy Mariska és az Eszterlánc",
+   "title": "„Hegyek Alján...” (Búza)",
+   "rawTitle": "„Hegyek Alján...” (Búza)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26229
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400246"
+  },
+  {
+   "key": "bekecs egyuttes|szol a kakas szol mar",
+   "artist": "Bekecs Együttes",
+   "title": "Szól a Kakas, Szól Már… (Szatmári Hajnali)",
+   "rawTitle": "Szól a Kakas, Szól Már… (Szatmári Hajnali)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 12062
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400348"
+  },
+  {
+   "key": "duvo egyuttes|szekelyverbunk lassu es ropogtatos",
+   "artist": "Dűvő együttes",
+   "title": "Székelyverbunk, Lassú és Ropogtatós (Szilágyság)",
+   "rawTitle": "Székelyverbunk, Lassú és Ropogtatós (Szilágyság)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 69
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 50293
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400349"
+  },
+  {
+   "key": "teglas zenekar|invartita es tiganeste iute kolozsi muzsika",
+   "artist": "Téglás zenekar",
+   "title": "Învârtita és Tigăneşte Iute - Kolozsi Muzsika (Kolozs)",
+   "rawTitle": "Învârtita és Tigăneşte Iute - Kolozsi Muzsika (Kolozs)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3085
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400291"
+  },
+  {
+   "key": "mahala rai banda|mahalageasca",
+   "artist": "Mahala Rai Banda",
+   "title": "Mahalageasca",
+   "rawTitle": "Mahalageasca",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 298604
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BE6F50403000"
+  },
+  {
+   "key": "tarkany muvek|ugy szeretlek",
+   "artist": "Tárkány Művek",
+   "title": "Úgy Szeretlek",
+   "rawTitle": "Úgy Szeretlek",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10164
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB281203793"
+  },
+  {
+   "key": "tarkany muvek|csiririp",
+   "artist": "Tárkány Művek",
+   "title": "Csiririp",
+   "rawTitle": "Csiririp",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17960
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB281203794"
+  },
+  {
+   "key": "tarkany muvek|nyisd ki babam",
+   "artist": "Tárkány Művek",
+   "title": "Nyisd Ki Babám",
+   "rawTitle": "Nyisd Ki Babám",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 6917
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB281203796"
+  },
+  {
+   "key": "muzsikas|mikor mentem hazafele",
+   "artist": "Muzsikas",
+   "title": "Mikor mentem hazafele (On tha Way Home)",
+   "rawTitle": "Mikor mentem hazafele (On tha Way Home)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8849
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUA251767610"
+  },
+  {
+   "key": "muzsikas|repulj madar repulj",
+   "artist": "Muzsikas",
+   "title": "Repulj madar, repulj (Fly Bird, Fly)",
+   "rawTitle": "Repulj madar, repulj (Fly Bird, Fly)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54206
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUA251812106"
+  },
+  {
+   "key": "csik zenekar|osszerazas es negyes",
+   "artist": "Csík zenekar",
+   "title": "Összerázás És Négyes",
+   "rawTitle": "Összerázás És Négyes",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18058
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071401345"
+  },
+  {
+   "key": "csik zenekar|a kor falara",
+   "artist": "Csík zenekar",
+   "title": "A Kor Falára",
+   "rawTitle": "A Kor Falára",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7481
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071401372"
+  },
+  {
+   "key": "csik zenekar|altato",
+   "artist": "Csík zenekar",
+   "title": "Altató",
+   "rawTitle": "Altató",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10189
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071401373"
+  },
+  {
+   "key": "csik zenekar|vas megyei nepdal regi lakodalmi csardas szombathelyrol",
+   "artist": "Csík zenekar",
+   "title": "Vas megyei népdal, régi lakodalmi csárdás Szombathelyről",
+   "rawTitle": "Vas megyei népdal, régi lakodalmi csárdás Szombathelyről",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8991
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUA611300105"
+  },
+  {
+   "key": "csik zenekar|kiskunhalasi hallgato csardas es friss",
+   "artist": "Csík zenekar",
+   "title": "Kiskunhalasi hallgató csárdás és friss",
+   "rawTitle": "Kiskunhalasi hallgató csárdás és friss",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25508
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUA611300111"
+  },
+  {
+   "key": "csik zenekar|szorakoztato pasztordal mulatozaskor",
+   "artist": "Csík zenekar",
+   "title": "Szórakoztató pásztordal mulatozáskor",
+   "rawTitle": "Szórakoztató pásztordal mulatozáskor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26073
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUA611300110"
+  },
+  {
+   "key": "gazsa zenekar|erika notai",
+   "artist": "Gázsa zenekar",
+   "title": "Erika Nótái",
+   "rawTitle": "Erika Nótái",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22384
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB371200684"
+  },
+  {
+   "key": "csurgo zenekar|ordongosfuzesi tancdallamok",
+   "artist": "Csurgo Zenekar",
+   "title": "Ordongosfuzesi Tancdallamok",
+   "rawTitle": "Ordongosfuzesi Tancdallamok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22332
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBCKG0800461"
+  },
+  {
+   "key": "kovacs nora|szeki dalok",
+   "artist": "Kovács Nóra",
+   "title": "Széki Dalok",
+   "rawTitle": "Széki Dalok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21785
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400257"
+  },
+  {
+   "key": "kis gergely marton|nyirsegi olahosok",
+   "artist": "Kis Gergely Márton",
+   "title": "Nyírségi Oláhosok",
+   "rawTitle": "Nyírségi Oláhosok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22176
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400260"
+  },
+  {
+   "key": "nemeth denes|hallgato csardas es friss",
+   "artist": "Németh Dénes",
+   "title": "Hallgató, Csárdás És Friss (Alsókálosa)",
+   "rawTitle": "Hallgató, Csárdás És Friss (Alsókálosa)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 69
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3082
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400262"
+  },
+  {
+   "key": "navratil andrea|szerelem szerelem",
+   "artist": "Navratil Andrea",
+   "title": "„szerelem, Szerelem...\" (Somogy)",
+   "rawTitle": "„szerelem, Szerelem...\" (Somogy)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21118
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400267"
+  },
+  {
+   "key": "balla tibor|tisza partjan",
+   "artist": "Balla Tibor",
+   "title": "„tisza Partján...\" (Alföldi Népdalok)",
+   "rawTitle": "„tisza Partján...\" (Alföldi Népdalok)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 72
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11438
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400268"
+  },
+  {
+   "key": "kerekes egyuttes|a babae",
+   "artist": "Kerekes együttes",
+   "title": "„a Bábáé\" (Gyimesközéplok)",
+   "rawTitle": "„a Bábáé\" (Gyimesközéplok)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 73
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11578
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400270"
+  },
+  {
+   "key": "fabri geza|oves kobzon",
+   "artist": "Fábri Géza",
+   "title": "Öves Kobzon (Moldva)",
+   "rawTitle": "Öves Kobzon (Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21561
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400272"
+  },
+  {
+   "key": "turkos|szatmari csendes csardas es friss",
+   "artist": "Türkös",
+   "title": "Szatmari Csendes, Csardas Es Friss",
+   "rawTitle": "Szatmari Csendes, Csardas Es Friss",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 67276
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1439185"
+  },
+  {
+   "key": "csurrento egyuttes|szeretem patak mellett lakni",
+   "artist": "Csürrentő együttes",
+   "title": "„szeretem Patak Mellett Lakni...\" (Serény Magyaros És Kettős, Moldva)",
+   "rawTitle": "„szeretem Patak Mellett Lakni...\" (Serény Magyaros És Kettős, Moldva)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21280
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400238"
+  },
+  {
+   "key": "flaman hezso citeraduo|a juhaszok igy elnek",
+   "artist": "Flaman - Hézső citeraduó",
+   "title": "A Juhászok Így Élnek... (Vajdaság)",
+   "rawTitle": "A Juhászok Így Élnek... (Vajdaság)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25610
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400245"
+  },
+  {
+   "key": "szeles andras|a nyiregyhazi huszaroke",
+   "artist": "Széles András",
+   "title": "A Nyíregyházi Huszároké (Szatmár)",
+   "rawTitle": "A Nyíregyházi Huszároké (Szatmár)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25931
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUD741400247"
+  },
+  {
+   "key": "magyarpalatkai banda|ritka csardas szokos es suru csardas pt 4",
+   "artist": "Magyarpalatkai Banda",
+   "title": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 4",
+   "rawTitle": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 4",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25581
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071300314"
+  },
+  {
+   "key": "magyarpalatkai banda|keserves lassu ciganytanc ritka csardas szokos es suru csardas",
+   "artist": "Magyarpalatkai Banda",
+   "title": "Keserves,lassú Cigánytánc,ritka Csárdás,szökős És Sűrű Csárdás",
+   "rawTitle": "Keserves,lassú Cigánytánc,ritka Csárdás,szökős És Sűrű Csárdás",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24680
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071300310"
+  },
+  {
+   "key": "magyarpalatkai banda|ritka csardas szokos es suru csardas pt 2",
+   "artist": "Magyarpalatkai Banda",
+   "title": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 2",
+   "rawTitle": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 2",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18545
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071300311"
+  },
+  {
+   "key": "magyarpalatkai banda|ritka csardas szokos es suru csardas pt 3",
+   "artist": "Magyarpalatkai Banda",
+   "title": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 3",
+   "rawTitle": "Ritka Csárdás,szökős És Sűrű Csárdás, Pt. 3",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21190
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071300312"
+  },
+  {
+   "key": "magyarpalatkai banda|doina de a lungu romaneste n bota es batuta",
+   "artist": "Magyarpalatkai Banda",
+   "title": "Doina, De-A Lungu, Romaneste-N Bota És Batuta",
+   "rawTitle": "Doina, De-A Lungu, Romaneste-N Bota És Batuta",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26390
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "HUB071300313"
+  },
+  {
+   "key": "gryllus vilmos|ket szal punkosdrozsa",
+   "artist": "Gryllus Vilmos",
+   "title": "Két Szál Pünkösdrózsa",
+   "rawTitle": "Két Szál Pünkösdrózsa",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 52965
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR2X41432578"
+  },
+  {
+   "key": "gryllus vilmos|este van mar",
+   "artist": "Gryllus Vilmos",
+   "title": "Este Van Már",
+   "rawTitle": "Este Van Már",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 47844
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR2X41432587"
+  },
+  {
+   "key": "gryllus vilmos|itt ul egy kis kosarba",
+   "artist": "Gryllus Vilmos",
+   "title": "Itt Ül Egy Kis Kosárba",
+   "rawTitle": "Itt Ül Egy Kis Kosárba",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 53878
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR2X41432581"
+  },
+  {
+   "key": "muzsikas|elindultam a hazambol",
+   "artist": "Muzsikas",
+   "title": "Elindultam A Hazámból",
+   "rawTitle": "Elindultam A Hazámból",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24650
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632545"
+  },
+  {
+   "key": "muzsikas|pasztornotak hosszufurulyan",
+   "artist": "Muzsikas",
+   "title": "Pásztornóták Hosszúfurulyán",
+   "rawTitle": "Pásztornóták Hosszúfurulyán",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18548
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632547"
+  },
+  {
+   "key": "muzsikas|pejparipam rezpatkoja",
+   "artist": "Muzsikas",
+   "title": "Pejparipám Rézpatkója",
+   "rawTitle": "Pejparipám Rézpatkója",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7159
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632549"
+  },
+  {
+   "key": "muzsikas|28 duo",
+   "artist": "Muzsikas",
+   "title": "28. Duó",
+   "rawTitle": "28. Duó",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25828
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632550"
+  },
+  {
+   "key": "marta sebestyen|porondos viz martjan",
+   "artist": "Marta Sebestyen",
+   "title": "Porondos Víz Martján",
+   "rawTitle": "Porondos Víz Martján",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2225
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632552"
+  },
+  {
+   "key": "muzsikas|kanasztancok ket hegedun",
+   "artist": "Muzsikas",
+   "title": "Kanásztáncok Két Hegedűn",
+   "rawTitle": "Kanásztáncok Két Hegedűn",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25866
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632553"
+  },
+  {
+   "key": "muzsikas|jocul barbatesc",
+   "artist": "Muzsikas",
+   "title": "Jocul Bãrbãtesc",
+   "rawTitle": "Jocul Bãrbãtesc",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25860
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632554"
+  },
+  {
+   "key": "muzsikas|32 duo",
+   "artist": "Muzsikas",
+   "title": "32. Duó",
+   "rawTitle": "32. Duó",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1462
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR59R1632555"
+  }
+ ]
+}

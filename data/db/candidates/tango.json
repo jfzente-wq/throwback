@@ -1,0 +1,6691 @@
+{
+ "genre": "tango",
+ "generatedAt": "2026-12-17T14:18:03.351Z",
+ "ranOn": "GitHub Actions",
+ "merged": 2076,
+ "afterOnePerSong": 2076,
+ "candidates": 300,
+ "seconds": 161,
+ "sources": {
+  "tidal": {
+   "playlists": 1,
+   "tracks": 10,
+   "time": "3 s"
+  },
+  "deezer": {
+   "playlists": 36,
+   "tracks": 2526,
+   "time": "27 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 438,
+   "time": "128 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 7,
+   "tracks": 49,
+   "time": "3 s"
+  }
+ },
+ "playlists": {
+  "tidal": [
+   {
+    "id": "c36b2b81-797c-43d8-abf7-34be62054dd5",
+    "title": "Tango Rock",
+    "decade": null
+   }
+  ],
+  "deezer": [
+   {
+    "id": "1996479766",
+    "title": "Fundamentales del Tango",
+    "decade": null
+   },
+   {
+    "id": "11903670801",
+    "title": "Tango Classics",
+    "decade": null
+   },
+   {
+    "id": "16083077023",
+    "title": "Tango Argentino",
+    "decade": null
+   },
+   {
+    "id": "12294313411",
+    "title": "BEST TANGO",
+    "decade": null
+   },
+   {
+    "id": "10513467162",
+    "title": "Electro Tango",
+    "decade": null
+   },
+   {
+    "id": "11866524821",
+    "title": "Nuevo tango",
+    "decade": null
+   },
+   {
+    "id": "13708824521",
+    "title": "TANGO",
+    "decade": null
+   },
+   {
+    "id": "13644607661",
+    "title": "Tango Classics",
+    "decade": null
+   },
+   {
+    "id": "15524315001",
+    "title": "Best Tango Music",
+    "decade": null
+   },
+   {
+    "id": "15959219463",
+    "title": "ELECTROTANGO",
+    "decade": null
+   },
+   {
+    "id": "4154205502",
+    "title": "Nuevo tango",
+    "decade": null
+   },
+   {
+    "id": "8000129082",
+    "title": "TANGO",
+    "decade": null
+   },
+   {
+    "id": "15589100763",
+    "title": "Tango Classics: Golden Age Harder Rhythmic",
+    "decade": null
+   },
+   {
+    "id": "166408621",
+    "title": "Nuevo tango",
+    "decade": null
+   },
+   {
+    "id": "14866325123",
+    "title": "Tango",
+    "decade": null
+   },
+   {
+    "id": "15589100863",
+    "title": "Tango Classics: Golden Age Softer Rhythmic",
+    "decade": null
+   },
+   {
+    "id": "13225953403",
+    "title": "Nuevo Tango",
+    "decade": null
+   },
+   {
+    "id": "15993376323",
+    "title": "tango",
+    "decade": null
+   },
+   {
+    "id": "15589100323",
+    "title": "Tango Classics: Milongas",
+    "decade": null
+   },
+   {
+    "id": "3626171646",
+    "title": "Nuevo Tango",
+    "decade": null
+   },
+   {
+    "id": "15360640103",
+    "title": "TANGO",
+    "decade": null
+   },
+   {
+    "id": "15589100583",
+    "title": "Tango Classics: Golden Age Lyrical",
+    "decade": null
+   },
+   {
+    "id": "15896379703",
+    "title": "ELECTROTANGO",
+    "decade": null
+   },
+   {
+    "id": "12534099",
+    "title": "nuEvO TanGo",
+    "decade": null
+   },
+   {
+    "id": "10133630162",
+    "title": "tango",
+    "decade": null
+   },
+   {
+    "id": "15589100503",
+    "title": "Tango Classics: Golden Age Dramatic",
+    "decade": null
+   },
+   {
+    "id": "15011149883",
+    "title": "Best Tango Music",
+    "decade": null
+   },
+   {
+    "id": "440542735",
+    "title": "ELECTRO TANGO",
+    "decade": null
+   },
+   {
+    "id": "1335997785",
+    "title": "Nuevo tango",
+    "decade": null
+   },
+   {
+    "id": "14839221843",
+    "title": "Tango",
+    "decade": null
+   },
+   {
+    "id": "15589100723",
+    "title": "Tango Classics: Golden Age Smooth",
+    "decade": null
+   },
+   {
+    "id": "12687102981",
+    "title": "tango argentino",
+    "decade": null
+   },
+   {
+    "id": "14873878623",
+    "title": "Electrotango",
+    "decade": null
+   },
+   {
+    "id": "3315805902",
+    "title": "Nuevo Tango",
+    "decade": null
+   },
+   {
+    "id": "12275010071",
+    "title": "tango",
+    "decade": null
+   },
+   {
+    "id": "15589100463",
+    "title": "Tango Classics: Transition Era",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLZEf1PDRHntedC3sIpVEzJATGtPH6lNMN",
+    "title": "Tango classics",
+    "decade": null
+   },
+   {
+    "id": "PLkwOlPjvGkbjLX1k_fhwiRGTLIxlOAu-C",
+    "title": "➤TANGO MUSIC by Ballroom Hits",
+    "decade": null
+   },
+   {
+    "id": "PL9d4T43DjoG0FxHqnQbyf8aUItyUnbMhO",
+    "title": "► TANGO MUSIC. Dancesport &amp; Ballroom dance music",
+    "decade": null
+   },
+   {
+    "id": "PLm4Z55aos9efiQZr5GH278Z5cjA_plswX",
+    "title": "Argentine Tango Music",
+    "decade": null
+   },
+   {
+    "id": "PLgaFNC_I_Zkl-2WaPZPv92CvoCGJPHp-5",
+    "title": "Julio Iglesias - Tango (Album Completo, Disco 1996, CD Completo)",
+    "decade": null
+   },
+   {
+    "id": "PLzOpaUeIuA6lkKrtOe-ChE-WLZMp9f44e",
+    "title": "Tango Tutorial",
+    "decade": null
+   },
+   {
+    "id": "PLPbMT4wSxX88IyHhJVORk6kfssK4-UREY",
+    "title": "Las Mejores Canciones de Tango y Milongas (Actualizada 2027)",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "bajofondo|el anden",
+   "artist": "Bajofondo",
+   "title": "El Anden",
+   "rawTitle": "El Anden",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 1,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.40627291364053253,
+    "deezerRank": 236604
+   },
+   "sourceCount": 2,
+   "genreAgree": 1.111,
+   "playlistCount": 5,
+   "isrc": "USUM70742556"
+  },
+  {
+   "key": "bajofondo|el mareo",
+   "artist": "Bajofondo",
+   "title": "El Mareo",
+   "rawTitle": "El Mareo",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 1,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 63
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.48330842652699124,
+    "deezerRank": 395017,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 1.078,
+   "playlistCount": 2,
+   "isrc": "USUM70742555"
+  },
+  {
+   "key": "andres calamaro|cafetin de buenos aires",
+   "artist": "Andrés Calamaro",
+   "title": "Cafetín de Buenos Aires",
+   "rawTitle": "Cafetín de Buenos Aires",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 1,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3940078743720977,
+    "deezerRank": 26129
+   },
+   "sourceCount": 2,
+   "genreAgree": 1.028,
+   "playlistCount": 2,
+   "isrc": "ES5010053010"
+  },
+  {
+   "key": "bajofondo|pa bailar",
+   "artist": "Bajofondo",
+   "title": "Pa' Bailar (Siempre Quiero Mas)",
+   "rawTitle": "Pa' Bailar (Siempre Quiero Mas)",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 284732,
+    "youtubeViews": 10111858
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.393,
+   "playlistCount": 10,
+   "isrc": "USUM70738967"
+  },
+  {
+   "key": "julieta venegas y bajo fondo|pa bailar",
+   "artist": "Julieta Venegas y Bajo fondo",
+   "title": "Pa' Bailar",
+   "rawTitle": "Pa' Bailar",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 4219651
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "roberto vally|tango nuevo",
+   "artist": "Roberto Vally",
+   "title": "Tango Nuevo",
+   "rawTitle": "Tango Nuevo",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 1843343
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "zamar|argentinian tango",
+   "artist": "Zamar",
+   "title": "Argentinian Tango",
+   "rawTitle": "Argentinian Tango",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 6046340
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "joe rotondy|la cumparsita",
+   "artist": "Joe Rotondy",
+   "title": "La Cumparsita",
+   "rawTitle": "La Cumparsita",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 3459361
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "experience tango orchestra|la cumparsita",
+   "artist": "Experience Tango Orchestra, The Latin Party Allstars",
+   "title": "La Cumparsita",
+   "rawTitle": "La Cumparsita",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 1441012
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "gotan project|mi confesion",
+   "artist": "Gotan Project",
+   "title": "Mi Confesión",
+   "rawTitle": "Mi Confesión",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 456430,
+    "youtubeViews": 113175
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.282,
+   "playlistCount": 6,
+   "isrc": "FR99S0500022"
+  },
+  {
+   "key": "astor piazzolla|libertango",
+   "artist": "Astor Piazzolla",
+   "title": "Libertango",
+   "rawTitle": "Libertango",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 535181,
+    "wikiLangs": 17,
+    "youtubeViews": 2031006
+   },
+   "decadeHints": {
+    "1970": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.276,
+   "playlistCount": 4,
+   "isrc": "USA371479958"
+  },
+  {
+   "key": "gotan project|diferente",
+   "artist": "Gotan Project",
+   "title": "Diferente",
+   "rawTitle": "Diferente",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 515033,
+    "youtubeViews": 2524994
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.254,
+   "playlistCount": 5,
+   "isrc": "FR99S0500015"
+  },
+  {
+   "key": "carlos libedinsky|otra luna",
+   "artist": "Carlos Libedinsky",
+   "title": "Otra Luna",
+   "rawTitle": "Otra Luna",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 269345
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "ARGNN0300003"
+  },
+  {
+   "key": "gotan project|la gloria",
+   "artist": "Gotan Project",
+   "title": "La Gloria",
+   "rawTitle": "La Gloria",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 358336,
+    "youtubeViews": 8801519
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.226,
+   "playlistCount": 4,
+   "isrc": "FR99S1000033"
+  },
+  {
+   "key": "julio iglesias|a media luz",
+   "artist": "Julio Iglesias",
+   "title": "A Media Luz",
+   "rawTitle": "A Media Luz",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 23
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 426590,
+    "wikiLangs": 9,
+    "youtubeViews": 1062331
+   },
+   "decadeHints": {
+    "1920": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.221,
+   "playlistCount": 2,
+   "isrc": "NLB639602030"
+  },
+  {
+   "key": "otros aires|essa",
+   "artist": "Otros Aires",
+   "title": "Essa",
+   "rawTitle": "Essa",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 150910,
+    "youtubeViews": 375072
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.198,
+   "playlistCount": 3,
+   "isrc": "TCABH1283783"
+  },
+  {
+   "key": "roberto goyeneche|uno",
+   "artist": "Roberto Goyeneche",
+   "title": "Uno",
+   "rawTitle": "Uno",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 227525,
+    "youtubeViews": 5438102
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 2,
+   "isrc": "ARF036800196"
+  },
+  {
+   "key": "julio iglesias|la cumparsita",
+   "artist": "Julio Iglesias",
+   "title": "La Cumparsita",
+   "rawTitle": "La Cumparsita",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 99
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 471757,
+    "youtubeViews": 1390343
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 2,
+   "isrc": "NLB639602010"
+  },
+  {
+   "key": "gotan project|arrabal",
+   "artist": "Gotan Project",
+   "title": "Arrabal",
+   "rawTitle": "Arrabal",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1620,
+    "youtubeViews": 33751
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 2,
+   "isrc": "FR99S0500026"
+  },
+  {
+   "key": "julio iglesias|volver",
+   "artist": "Julio Iglesias",
+   "title": "Volver",
+   "rawTitle": "Volver",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 301461,
+    "youtubeViews": 1915386
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 2,
+   "isrc": "NLB639602040"
+  },
+  {
+   "key": "julio iglesias|el choclo",
+   "artist": "Julio Iglesias",
+   "title": "El Choclo",
+   "rawTitle": "El Choclo",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 7,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 80778,
+    "youtubeViews": 3096733
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 2,
+   "isrc": "NLB639602070"
+  },
+  {
+   "key": "cirque du soleil|querer",
+   "artist": "Cirque Du Soleil",
+   "title": "Querer",
+   "rawTitle": "Querer",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 211461
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "CAC609450040"
+  },
+  {
+   "key": "craig einhorn|milonguea del ayer",
+   "artist": "Craig Einhorn",
+   "title": "Milonguea del Ayer",
+   "rawTitle": "Milonguea del Ayer",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 298845
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "USHM20561216"
+  },
+  {
+   "key": "francisco canaro|invierno",
+   "artist": "Francisco Canaro",
+   "title": "Invierno",
+   "rawTitle": "Invierno",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 214052
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "ARA821511209"
+  },
+  {
+   "key": "electrocutango|felino",
+   "artist": "Electrocutango",
+   "title": "Felino",
+   "rawTitle": "Felino",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 176394
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "NOIND0401020"
+  },
+  {
+   "key": "otros aires|sin rumbo",
+   "artist": "Otros Aires",
+   "title": "Sin Rumbo",
+   "rawTitle": "Sin Rumbo",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 217973
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "TCABH1277858"
+  },
+  {
+   "key": "carlos gardel|por una cabeza",
+   "artist": "Carlos Gardel",
+   "title": "Por una Cabeza",
+   "rawTitle": "Por una Cabeza",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 526634,
+    "wikiLangs": 22
+   },
+   "decadeHints": {
+    "1930": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.161,
+   "playlistCount": 4,
+   "isrc": "QM7281417057"
+  },
+  {
+   "key": "osvaldo pugliese|esta noche de luna",
+   "artist": "Osvaldo Pugliese",
+   "title": "Esta Noche de Luna",
+   "rawTitle": "Esta Noche de Luna",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 154893
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "QM4TW1594913"
+  },
+  {
+   "key": "alfredo de angelis|pobre flor",
+   "artist": "Alfredo De Angelis",
+   "title": "Pobre Flor",
+   "rawTitle": "Pobre Flor",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 227666
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "ARF049400049"
+  },
+  {
+   "key": "gotan project|vuelvo al sur",
+   "artist": "Gotan Project",
+   "title": "Vuelvo al sur",
+   "rawTitle": "Vuelvo al sur",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 394464
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR99S9900003"
+  },
+  {
+   "key": "gotan project|santa maria",
+   "artist": "Gotan Project",
+   "title": "Santa María (del Buen Ayre)",
+   "rawTitle": "Santa María (del Buen Ayre)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 392268
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR99S9900014"
+  },
+  {
+   "key": "gotan project|epoca",
+   "artist": "Gotan Project",
+   "title": "Época",
+   "rawTitle": "Época",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 583562
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR99S0000010"
+  },
+  {
+   "key": "otros aires|los vino",
+   "artist": "Otros Aires",
+   "title": "Los Vino´",
+   "rawTitle": "Los Vino´",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 188085
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "TCABH1283263"
+  },
+  {
+   "key": "otros aires|otra noche en la viruta",
+   "artist": "Otros Aires",
+   "title": "Otra Noche En La Viruta",
+   "rawTitle": "Otra Noche En La Viruta",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 164304
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "TCABH1285873"
+  },
+  {
+   "key": "otros aires|milonga sentimental",
+   "artist": "Otros Aires",
+   "title": "Milonga Sentimental",
+   "rawTitle": "Milonga Sentimental",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 245865
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "TCAEL1980247"
+  },
+  {
+   "key": "gotan project|paris texas",
+   "artist": "Gotan Project",
+   "title": "Paris, Texas",
+   "rawTitle": "Paris, Texas",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 282126
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR99S0500027"
+  },
+  {
+   "key": "gotan project|una musica brutal",
+   "artist": "Gotan Project",
+   "title": "Una Música Brutal",
+   "rawTitle": "Una Música Brutal",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 437616
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR99S0000007"
+  },
+  {
+   "key": "andres linetzky|sentimientos",
+   "artist": "Andres Linetzky",
+   "title": "Sentimientos",
+   "rawTitle": "Sentimientos",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 228377
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "ARF720900075"
+  },
+  {
+   "key": "osvaldo pugliese|don agustin bardi",
+   "artist": "Osvaldo Pugliese",
+   "title": "Don Agustín Bardi",
+   "rawTitle": "Don Agustín Bardi",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 216573
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "QMDA61310913"
+  },
+  {
+   "key": "orquesta tipica osmar maderna|merceditas",
+   "artist": "Orquesta Típica \"Osmar Maderna\"",
+   "title": "Merceditas",
+   "rawTitle": "Merceditas",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 218389
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "ARF035800123"
+  },
+  {
+   "key": "carlos di sarli|el amanecer",
+   "artist": "Carlos Di Sarli",
+   "title": "El Amanecer",
+   "rawTitle": "El Amanecer",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 156146
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "DEZZ42149813"
+  },
+  {
+   "key": "anibal troilo|tinta roja",
+   "artist": "Aníbal Troilo",
+   "title": "Tinta Roja",
+   "rawTitle": "Tinta Roja",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 113171
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "ART340900634"
+  },
+  {
+   "key": "tango jointz|tango que misterio",
+   "artist": "Tango Jointz",
+   "title": "Tango, Que Misterio (feat. Ricardo Ricardito Reveira)",
+   "rawTitle": "Tango, Que Misterio (feat. Ricardo Ricardito Reveira)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 210103
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USUS10600124"
+  },
+  {
+   "key": "sineterra|ariele e calibano",
+   "artist": "Sineterra",
+   "title": "Ariele e Calibano",
+   "rawTitle": "Ariele e Calibano",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 288065
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "QM4TX1534506"
+  },
+  {
+   "key": "yasmin levy|una noche mas",
+   "artist": "Yasmin Levy",
+   "title": "Una Noche Mas",
+   "rawTitle": "Una Noche Mas",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 476595
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "IL4070700004"
+  },
+  {
+   "key": "otros aires|perro viejo",
+   "artist": "Otros Aires",
+   "title": "Perro Viejo",
+   "rawTitle": "Perro Viejo",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 206694
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "TCAEF1916729"
+  },
+  {
+   "key": "hindi zahra|beautiful tango",
+   "artist": "Hindi Zahra",
+   "title": "Beautiful Tango",
+   "rawTitle": "Beautiful Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 565448
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "FR9W10907796"
+  },
+  {
+   "key": "tango jointz|tango d amor",
+   "artist": "Tango Jointz",
+   "title": "Tango D'amor (feat. Bellma Cespedes)",
+   "rawTitle": "Tango D'amor (feat. Bellma Cespedes)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 177518
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USUS10600117"
+  },
+  {
+   "key": "tango argentino|la cumparsita",
+   "artist": "Tango Argentino",
+   "title": "La Cumparsita",
+   "rawTitle": "La Cumparsita",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 272207
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USAT20110116"
+  },
+  {
+   "key": "tango tripping project|adios nonino",
+   "artist": "Tango Tripping Project",
+   "title": "Adios Nonino",
+   "rawTitle": "Adios Nonino",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 64915
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "ARF410400017"
+  },
+  {
+   "key": "campo|naranjo en flor",
+   "artist": "Campo",
+   "title": "Naranjo En Flor",
+   "rawTitle": "Naranjo En Flor",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 92528
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USUL10200686"
+  },
+  {
+   "key": "hector varela|fueron tres anos",
+   "artist": "Hector Varela",
+   "title": "Fueron Tres Años",
+   "rawTitle": "Fueron Tres Años",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 144469
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USV351387574"
+  },
+  {
+   "key": "carlos di sarli|la cumparsita",
+   "artist": "Carlos Di Sarli",
+   "title": "La Cumparsita",
+   "rawTitle": "La Cumparsita",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 152153
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FRZ335747090"
+  },
+  {
+   "key": "edgardo donato|el adios",
+   "artist": "Edgardo Donato",
+   "title": "El Adiós",
+   "rawTitle": "El Adiós",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 158661
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARA821000681"
+  },
+  {
+   "key": "orquesta tipica francisco canaro|milonga sentimental",
+   "artist": "Orquesta tipica Francisco Canaro (Singer:Ernesto Fama)",
+   "title": "Milonga sentimental",
+   "rawTitle": "Milonga sentimental",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 199706
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DEN720400601"
+  },
+  {
+   "key": "angel d agostino|tres esquinas",
+   "artist": "Angel D'agostino",
+   "title": "Tres Esquinas",
+   "rawTitle": "Tres Esquinas",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 178115
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DEBL61231257"
+  },
+  {
+   "key": "anibal troilo|guapeando",
+   "artist": "Aníbal Troilo",
+   "title": "Guapeando",
+   "rawTitle": "Guapeando",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40311
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ART340901178"
+  },
+  {
+   "key": "carlos di sarli|a la gran muneca",
+   "artist": "Carlos Di Sarli",
+   "title": "A La Gran Muñeca",
+   "rawTitle": "A La Gran Muñeca",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 287123
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARXP71620794"
+  },
+  {
+   "key": "carlos di sarli|organito de la tarde",
+   "artist": "Carlos Di Sarli",
+   "title": "Organito de la Tarde",
+   "rawTitle": "Organito de la Tarde",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 169575
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DEZZ42149806"
+  },
+  {
+   "key": "carlos di sarli|don juan",
+   "artist": "Carlos Di Sarli",
+   "title": "Don Juan",
+   "rawTitle": "Don Juan",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 116408
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FRZ335747100"
+  },
+  {
+   "key": "osvaldo pugliese|cascabelito",
+   "artist": "Osvaldo Pugliese",
+   "title": "Cascabelito",
+   "rawTitle": "Cascabelito",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 153255
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARF049501195"
+  },
+  {
+   "key": "florindo sassone y su orquesta|pescadores de perlas",
+   "artist": "Florindo Sassone y su orquesta",
+   "title": "Pescadores de perlas",
+   "rawTitle": "Pescadores de perlas",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 273914
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARF050401064"
+  },
+  {
+   "key": "miguel calo|jamas retornaras",
+   "artist": "Miguel Calo",
+   "title": "Jamás Retornarás",
+   "rawTitle": "Jamás Retornarás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 186217
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ART340901381"
+  },
+  {
+   "key": "miguel calo|tristezas de la calle corrientes",
+   "artist": "Miguel Calo",
+   "title": "Tristezas de la Calle Corrientes",
+   "rawTitle": "Tristezas de la Calle Corrientes",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 133375
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USA371232852"
+  },
+  {
+   "key": "miguel calo|que te importa que te llore",
+   "artist": "Miguel Calo",
+   "title": "Que Te Importa Que Te Llore",
+   "rawTitle": "Que Te Importa Que Te Llore",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 59556
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DELM41502462"
+  },
+  {
+   "key": "carlos di sarli|shusheta",
+   "artist": "Carlos Di Sarli",
+   "title": "Shusheta",
+   "rawTitle": "Shusheta",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 58
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 103204
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARA821410810"
+  },
+  {
+   "key": "ricardo tanturi|la vida es corta",
+   "artist": "Ricardo Tanturi",
+   "title": "La Vida Es Corta",
+   "rawTitle": "La Vida Es Corta",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 49933
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ART340900953"
+  },
+  {
+   "key": "alfredo de angelis|entre tu amor y mi amor",
+   "artist": "Alfredo De Angelis",
+   "title": "Entre Tu Amor y Mi Amor",
+   "rawTitle": "Entre Tu Amor y Mi Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 173642
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "QM6P41415069"
+  },
+  {
+   "key": "alfredo de angelis|mi dolor",
+   "artist": "Alfredo De Angelis",
+   "title": "Mi Dolor",
+   "rawTitle": "Mi Dolor",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 113930
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "QM6P41415076"
+  },
+  {
+   "key": "alfredo de angelis|la ultima copa",
+   "artist": "Alfredo De Angelis",
+   "title": "La Última Copa",
+   "rawTitle": "La Última Copa",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 123281
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USV351377735"
+  },
+  {
+   "key": "hector varela|y te parece todavia",
+   "artist": "Hector Varela",
+   "title": "Y Te Parece Todavía (with Jorge Falcón)",
+   "rawTitle": "Y Te Parece Todavía (with Jorge Falcón)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 110880
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARF109901912"
+  },
+  {
+   "key": "francisco canaro|milonga criolla",
+   "artist": "Francisco Canaro",
+   "title": "Milonga Criolla",
+   "rawTitle": "Milonga Criolla",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 236737
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARA821670220"
+  },
+  {
+   "key": "osvaldo pugliese|remembranzas",
+   "artist": "Osvaldo Pugliese",
+   "title": "Remembranzas",
+   "rawTitle": "Remembranzas",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 201577
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARF049501196"
+  },
+  {
+   "key": "sexteto cristal|viento norte",
+   "artist": "Sexteto Cristal",
+   "title": "Viento Norte",
+   "rawTitle": "Viento Norte",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 217649
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "TCAEM1901266"
+  },
+  {
+   "key": "carlos di sarli|tu el cielo y tu",
+   "artist": "Carlos Di Sarli",
+   "title": "Tú... El Cielo Y Tú",
+   "rawTitle": "Tú... El Cielo Y Tú",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 120000
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ART340902785"
+  },
+  {
+   "key": "quartango|androgyne",
+   "artist": "Quartango",
+   "title": "Androgyne",
+   "rawTitle": "Androgyne",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 240812
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "CAJ229713600"
+  },
+  {
+   "key": "carlos di sarli|nada",
+   "artist": "Carlos Di Sarli",
+   "title": "Nada",
+   "rawTitle": "Nada",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 143948
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ART340902753"
+  },
+  {
+   "key": "carlos di sarli|bahia blanca",
+   "artist": "Carlos Di Sarli",
+   "title": "Bahía Blanca",
+   "rawTitle": "Bahía Blanca",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 247630
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DEUE12098977"
+  },
+  {
+   "key": "bajofondo|borges y paraguay",
+   "artist": "Bajofondo",
+   "title": "Borges Y Paraguay",
+   "rawTitle": "Borges Y Paraguay",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 185038
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USUM70742560"
+  },
+  {
+   "key": "orquesta tipica victor|coqueta",
+   "artist": "Orquesta Típica Victor",
+   "title": "Coqueta",
+   "rawTitle": "Coqueta",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 71
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 150603
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DEN721507210"
+  },
+  {
+   "key": "carlos libedinsky|vi luz y subi",
+   "artist": "Carlos Libedinsky",
+   "title": "Vi Luz y Subí",
+   "rawTitle": "Vi Luz y Subí",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 197392
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARGNN0300001"
+  },
+  {
+   "key": "electro dub tango|malevo",
+   "artist": "Electro Dub Tango",
+   "title": "Malevo",
+   "rawTitle": "Malevo",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 145145
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USDZA0600022"
+  },
+  {
+   "key": "soha|mil pasos",
+   "artist": "Soha",
+   "title": "Mil pasos (feat. Antoine Essertier)",
+   "rawTitle": "Mil pasos (feat. Antoine Essertier)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 607256
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FRZ110701478"
+  },
+  {
+   "key": "tanghetto|enjoy the silence",
+   "artist": "Tanghetto",
+   "title": "Enjoy the Silence",
+   "rawTitle": "Enjoy the Silence",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 123674
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "TCABC1178746"
+  },
+  {
+   "key": "tanghetto|englishman in new york",
+   "artist": "Tanghetto",
+   "title": "Englishman in New York",
+   "rawTitle": "Englishman in New York",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 155347
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "TCABC1193077"
+  },
+  {
+   "key": "tanghetto|bahia blanca",
+   "artist": "Tanghetto",
+   "title": "Bahia Blanca",
+   "rawTitle": "Bahia Blanca",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161322
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USTCF1021665"
+  },
+  {
+   "key": "forever tango|a evaristo carriego",
+   "artist": "Forever Tango",
+   "title": "A Evaristo Carriego",
+   "rawTitle": "A Evaristo Carriego",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 143478
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "QM6DC1865097"
+  },
+  {
+   "key": "grace jones|libertango",
+   "artist": "Grace Jones",
+   "title": "Libertango",
+   "rawTitle": "Libertango",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7785
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FRR640790097"
+  },
+  {
+   "key": "juan d arienzo|dime mi amor",
+   "artist": "Juan D'Arienzo",
+   "title": "Dime mi amor",
+   "rawTitle": "Dime mi amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 94
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 166804
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "GBLLT1504975"
+  },
+  {
+   "key": "carlos di sarli y su orquesta tipica|bahia blanca",
+   "artist": "Carlos Di Sarli y su Orquesta Tipica",
+   "title": "Bahía Blanca",
+   "rawTitle": "Bahía Blanca",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 66749
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARF039300109"
+  },
+  {
+   "key": "itzhak perlman|scent of a woman tango",
+   "artist": "Itzhak Perlman",
+   "title": "Scent of a Woman: Tango (Por Una Cabeza)",
+   "rawTitle": "Scent of a Woman: Tango (Por Una Cabeza)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 394293
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USSM19604982"
+  },
+  {
+   "key": "carlos di sarli|el ingeniero",
+   "artist": "Carlos Di Sarli",
+   "title": "El Ingeniero",
+   "rawTitle": "El Ingeniero",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 105496
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DEN721204600"
+  },
+  {
+   "key": "miguel calo|al compas del corazon",
+   "artist": "Miguel Calo",
+   "title": "Al Compás del Corazón",
+   "rawTitle": "Al Compás del Corazón",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 151362
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USA371232879"
+  },
+  {
+   "key": "lucio demare|una emocion",
+   "artist": "Lucio Demare",
+   "title": "Una Emoción",
+   "rawTitle": "Una Emoción",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 77551
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ART340903053"
+  },
+  {
+   "key": "conjunto berretin|tango to evora",
+   "artist": "Conjunto Berretin",
+   "title": "Tango to Evora",
+   "rawTitle": "Tango to Evora",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 249458
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USHM80553626"
+  },
+  {
+   "key": "quintango|por una cabeza",
+   "artist": "Quintango",
+   "title": "Por Una Cabeza",
+   "rawTitle": "Por Una Cabeza",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 483410
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USA370362868"
+  },
+  {
+   "key": "gotan project|desilusion",
+   "artist": "Gotan Project",
+   "title": "Desilusión",
+   "rawTitle": "Desilusión",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 112326
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR99S1000003"
+  },
+  {
+   "key": "gotan project|notas",
+   "artist": "Gotan Project",
+   "title": "Notas",
+   "rawTitle": "Notas",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 318774
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR99S0500019"
+  },
+  {
+   "key": "gotan project|peligro",
+   "artist": "Gotan Project",
+   "title": "Peligro",
+   "rawTitle": "Peligro",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 309635
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR99S1000004"
+  },
+  {
+   "key": "otros aires|percanta",
+   "artist": "Otros Aires",
+   "title": "Percanta",
+   "rawTitle": "Percanta",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 100591
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "TCAEL1980241"
+  },
+  {
+   "key": "electrocutango|cambalache",
+   "artist": "Electrocutango",
+   "title": "Cambalache",
+   "rawTitle": "Cambalache",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 48135
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "NOIND1101050"
+  },
+  {
+   "key": "orquesta del plata|montserrat",
+   "artist": "Orquesta Del Plata",
+   "title": "Montserrat",
+   "rawTitle": "Montserrat",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 101528
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USUL10200165"
+  },
+  {
+   "key": "electro dub tango|la bohemia",
+   "artist": "Electro Dub Tango",
+   "title": "La Bohemia",
+   "rawTitle": "La Bohemia",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 184129
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USDZA0600001"
+  },
+  {
+   "key": "conjunto berretin|milonga del 900",
+   "artist": "Conjunto Berretin",
+   "title": "Milonga del 900",
+   "rawTitle": "Milonga del 900",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 100648
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USHM80553624"
+  },
+  {
+   "key": "federico aubele|postales",
+   "artist": "Federico Aubele",
+   "title": "Postales",
+   "rawTitle": "Postales",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 329294
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USESL0407202"
+  },
+  {
+   "key": "francisco canaro|silueta portena",
+   "artist": "Francisco Canaro",
+   "title": "Silueta Porteña",
+   "rawTitle": "Silueta Porteña",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 175389
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ESA031316109"
+  },
+  {
+   "key": "gotan project|criminal",
+   "artist": "Gotan Project",
+   "title": "Criminal",
+   "rawTitle": "Criminal",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 289626
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR99S0500024"
+  },
+  {
+   "key": "quinteto pirincho|orillera",
+   "artist": "Quinteto Pirincho",
+   "title": "Orillera",
+   "rawTitle": "Orillera",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32284
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF046000001"
+  },
+  {
+   "key": "solo tango orquesta|no hay tierra como la mia",
+   "artist": "Solo Tango Orquesta",
+   "title": "No Hay Tierra Como La Mia",
+   "rawTitle": "No Hay Tierra Como La Mia",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 184879
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCABW1482493"
+  },
+  {
+   "key": "osvaldo pugliese|desde el alma",
+   "artist": "Osvaldo Pugliese",
+   "title": "Desde El Alma",
+   "rawTitle": "Desde El Alma",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 221691
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF049600015"
+  },
+  {
+   "key": "fulvio salamanca|bomboncito",
+   "artist": "Fulvio Salamanca",
+   "title": "Bomboncito",
+   "rawTitle": "Bomboncito",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 43969
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBELT1227309"
+  },
+  {
+   "key": "nina miranda|gloria",
+   "artist": "Nina Miranda",
+   "title": "Gloria",
+   "rawTitle": "Gloria",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 178933
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QM6MZ1414854"
+  },
+  {
+   "key": "osvaldo fresedo|vida mia",
+   "artist": "Osvaldo Fresedo",
+   "title": "Vida Mía",
+   "rawTitle": "Vida Mía",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 111570
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USCHR1371128"
+  },
+  {
+   "key": "romantica milonguera|todo es amor",
+   "artist": "Romántica Milonguera",
+   "title": "Todo Es Amor",
+   "rawTitle": "Todo Es Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 146722
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART721710120"
+  },
+  {
+   "key": "pedro laurenz|que nunca me falte",
+   "artist": "Pedro Laurenz",
+   "title": "Que Nunca Me Falte",
+   "rawTitle": "Que Nunca Me Falte",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 183582
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340903002"
+  },
+  {
+   "key": "solo tango orquesta|poema",
+   "artist": "Solo Tango Orquesta",
+   "title": "Poema",
+   "rawTitle": "Poema",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 196580
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCACI1514703"
+  },
+  {
+   "key": "alfredo de angelis|sonar y nada mas",
+   "artist": "Alfredo De Angelis",
+   "title": "Soñar Y Nada Más",
+   "rawTitle": "Soñar Y Nada Más",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 202362
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340900545"
+  },
+  {
+   "key": "francisco canaro|poema",
+   "artist": "Francisco Canaro",
+   "title": "Poema",
+   "rawTitle": "Poema",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 179844
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ESA031316107"
+  },
+  {
+   "key": "alfredo de angelis|zorro gris",
+   "artist": "Alfredo De Angelis",
+   "title": "Zorro Gris",
+   "rawTitle": "Zorro Gris",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 185060
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340903255"
+  },
+  {
+   "key": "rodolfo biagi|lagrimas y sonrisas",
+   "artist": "Rodolfo Biagi",
+   "title": "Lagrimas Y Sonrisas",
+   "rawTitle": "Lagrimas Y Sonrisas",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 69192
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USLZJ1455000"
+  },
+  {
+   "key": "edgardo donato|mi serenata",
+   "artist": "Edgardo Donato",
+   "title": "Mi Serenata",
+   "rawTitle": "Mi Serenata",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27003
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEBL61231995"
+  },
+  {
+   "key": "osvaldo pugliese|gallo ciego",
+   "artist": "Osvaldo Pugliese",
+   "title": "Gallo Ciego",
+   "rawTitle": "Gallo Ciego",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 197304
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QM4TW1567740"
+  },
+  {
+   "key": "ricardo tanturi y enrique campos|una emocion",
+   "artist": "Ricardo Tanturi y Enrique Campos",
+   "title": "Una emocion",
+   "rawTitle": "Una emocion",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 104045
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARG991008603"
+  },
+  {
+   "key": "sexteto cristal|contando las estrellas",
+   "artist": "Sexteto Cristal",
+   "title": "Contando las Estrellas",
+   "rawTitle": "Contando las Estrellas",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 226584
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCAEM1904677"
+  },
+  {
+   "key": "gente de tango|esta noche de luna",
+   "artist": "Gente De Tango",
+   "title": "Esta Noche de Luna",
+   "rawTitle": "Esta Noche de Luna",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21204
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARA821300964"
+  },
+  {
+   "key": "carlos di sarli|patotero sentimental",
+   "artist": "Carlos Di Sarli",
+   "title": "Patotero Sentimental",
+   "rawTitle": "Patotero Sentimental",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 148939
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ES31E2606103"
+  },
+  {
+   "key": "juan d arienzo|enamorado",
+   "artist": "Juan D'Arienzo",
+   "title": "Enamorado",
+   "rawTitle": "Enamorado",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 103439
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARC620700038"
+  },
+  {
+   "key": "osvaldo pugliese|el adios",
+   "artist": "Osvaldo Pugliese",
+   "title": "El Adiós",
+   "rawTitle": "El Adiós",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 83245
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF096500097"
+  },
+  {
+   "key": "fulvio salamanca y su orquesta|todo es amor",
+   "artist": "Fulvio Salamanca Y Su Orquesta",
+   "title": "Todo Es Amor",
+   "rawTitle": "Todo Es Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 189246
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QM7281585876"
+  },
+  {
+   "key": "solo tango orquesta|el puntazo",
+   "artist": "Solo Tango Orquesta",
+   "title": "El Puntazo",
+   "rawTitle": "El Puntazo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 181344
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCABW1482492"
+  },
+  {
+   "key": "solo tango orquesta|el huracan",
+   "artist": "Solo Tango Orquesta",
+   "title": "El Huracan (En Vivo)",
+   "rawTitle": "El Huracan (En Vivo)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 191248
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCABW1482495"
+  },
+  {
+   "key": "anibal troilo y su orquesta tipica|che bandoneon",
+   "artist": "Aníbal Troilo Y Su Orquesta Típica",
+   "title": "Che Bandoneón",
+   "rawTitle": "Che Bandoneón",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 53060
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF039500017"
+  },
+  {
+   "key": "miguel calo|azabache",
+   "artist": "Miguel Calo",
+   "title": "Azabache",
+   "rawTitle": "Azabache",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 47750
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DELM41502441"
+  },
+  {
+   "key": "fulvio salamanca y su orquesta|vuelve amor",
+   "artist": "Fulvio Salamanca Y Su Orquesta",
+   "title": "Vuelve Amor",
+   "rawTitle": "Vuelve Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 58949
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QM7281585877"
+  },
+  {
+   "key": "juan d arienzo y su orquesta tipica|y suma y sigue",
+   "artist": "Juan D'arienzo Y Su Orquesta Tipica",
+   "title": "Y Suma Y Sigue",
+   "rawTitle": "Y Suma Y Sigue",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 50500
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF035200041"
+  },
+  {
+   "key": "solo tango orquesta|invierno",
+   "artist": "Solo Tango Orquesta",
+   "title": "Invierno",
+   "rawTitle": "Invierno",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 205729
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCACI1514710"
+  },
+  {
+   "key": "carlos di sarli|cascabelito",
+   "artist": "Carlos Di Sarli",
+   "title": "Cascabelito",
+   "rawTitle": "Cascabelito",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18211
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "RUB491423166"
+  },
+  {
+   "key": "carlos di sarli|pena mulata",
+   "artist": "Carlos Di Sarli",
+   "title": "Pena Mulata",
+   "rawTitle": "Pena Mulata",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 68447
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARA821410777"
+  },
+  {
+   "key": "orquesta di sarli|una fija",
+   "artist": "Orquesta: Di Sarli",
+   "title": "Una Fija",
+   "rawTitle": "Una Fija",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21907
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA371451304"
+  },
+  {
+   "key": "orquesta di sarli|el abrojo",
+   "artist": "Orquesta: Di Sarli",
+   "title": "El Abrojo",
+   "rawTitle": "El Abrojo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3112
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA371451302"
+  },
+  {
+   "key": "orquesta di sarli|indio manso",
+   "artist": "Orquesta: Di Sarli",
+   "title": "Indio Manso",
+   "rawTitle": "Indio Manso",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32490
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA371451305"
+  },
+  {
+   "key": "anibal troilo|cordon de oro",
+   "artist": "Aníbal Troilo",
+   "title": "Cordon de Oro",
+   "rawTitle": "Cordon de Oro",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 33298
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ334114020"
+  },
+  {
+   "key": "alberto castillo|mozo guapo",
+   "artist": "Alberto Castillo, Ricardo Tanturi",
+   "title": "Mozo Guapo",
+   "rawTitle": "Mozo Guapo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 106914
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARC620800088"
+  },
+  {
+   "key": "alberto castillo|mi morocha",
+   "artist": "Alberto Castillo, Ricardo Tanturi",
+   "title": "Mi Morocha",
+   "rawTitle": "Mi Morocha",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 63397
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARC620800087"
+  },
+  {
+   "key": "ricardo tanturi|oigo tu voz",
+   "artist": "Ricardo Tanturi",
+   "title": "Oigo Tu Voz",
+   "rawTitle": "Oigo Tu Voz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 16003
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEN721507177"
+  },
+  {
+   "key": "osvaldo pugliese|la tupungatina",
+   "artist": "Osvaldo Pugliese",
+   "title": "La Tupungatina",
+   "rawTitle": "La Tupungatina",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 168993
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEN721204260"
+  },
+  {
+   "key": "osvaldo pugliese|la cachila",
+   "artist": "Osvaldo Pugliese",
+   "title": "La Cachila",
+   "rawTitle": "La Cachila",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 74113
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEN721204262"
+  },
+  {
+   "key": "miguel calo|la vi llegar",
+   "artist": "Miguel Calo",
+   "title": "La Vi Llegar",
+   "rawTitle": "La Vi Llegar",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 107151
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARA821611314"
+  },
+  {
+   "key": "alfredo de angelis|pavadita",
+   "artist": "Alfredo De Angelis",
+   "title": "Pavadita",
+   "rawTitle": "Pavadita",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 107689
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF049400407"
+  },
+  {
+   "key": "hector varela|una lagrimita",
+   "artist": "Hector Varela",
+   "title": "Una Lagrimita",
+   "rawTitle": "Una Lagrimita",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 123848
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARXP71609491"
+  },
+  {
+   "key": "hector varela|vos y yo corazon",
+   "artist": "Hector Varela",
+   "title": "Vos y Yo, Corazón",
+   "rawTitle": "Vos y Yo, Corazón",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 100054
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARXP71609499"
+  },
+  {
+   "key": "alfredo de angelis|angelica",
+   "artist": "Alfredo De Angelis",
+   "title": "Angélica",
+   "rawTitle": "Angélica",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 147373
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QMDA71487854"
+  },
+  {
+   "key": "juan d arienzo y su orquesta tipica|la espuela",
+   "artist": "Juan D'arienzo Y Su Orquesta Tipica",
+   "title": "La Espuela",
+   "rawTitle": "La Espuela",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 100676
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF034600041"
+  },
+  {
+   "key": "angel d agostino|cafe dominguez",
+   "artist": "Angel D'agostino",
+   "title": "Café Domínguez",
+   "rawTitle": "Café Domínguez",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 180596
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ335547010"
+  },
+  {
+   "key": "sexteto milonguero|cafe dominguez",
+   "artist": "Sexteto Milonguero",
+   "title": "Café Domínguez",
+   "rawTitle": "Café Domínguez",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161867
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARCBX1400027"
+  },
+  {
+   "key": "color tango|a evaristo carriego",
+   "artist": "Color Tango",
+   "title": "A Evaristo Carriego",
+   "rawTitle": "A Evaristo Carriego",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 229988
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF860700337"
+  },
+  {
+   "key": "enrique rodriguez|la colegiala",
+   "artist": "Enrique Rodriguez with Roberto Flores",
+   "title": "La colegiala",
+   "rawTitle": "La colegiala",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 79
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 82543
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBLLT1604843"
+  },
+  {
+   "key": "anibal troilo|torrente",
+   "artist": "Aníbal Troilo",
+   "title": "Torrente",
+   "rawTitle": "Torrente",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 58614
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GRHR10972005"
+  },
+  {
+   "key": "jorge maciel|un tango para el recuerdo",
+   "artist": "Jorge Maciel",
+   "title": "Un tango para el recuerdo",
+   "rawTitle": "Un tango para el recuerdo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 97540
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CA5KR1800556"
+  },
+  {
+   "key": "alfredo gobbi|si sos brujo",
+   "artist": "Alfredo Gobbi",
+   "title": "Si Sos Brujo",
+   "rawTitle": "Si Sos Brujo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54606
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340901022"
+  },
+  {
+   "key": "roberto goyeneche|el ultimo cafe",
+   "artist": "Roberto Goyeneche",
+   "title": "El Último Café",
+   "rawTitle": "El Último Café",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 186827
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF039702413"
+  },
+  {
+   "key": "anibal troilo|en esta tarde gris",
+   "artist": "Aníbal Troilo",
+   "title": "En Esta Tarde Gris",
+   "rawTitle": "En Esta Tarde Gris",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 139
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 234247
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF039000067"
+  },
+  {
+   "key": "anibal troilo y su orquesta tipica|garua",
+   "artist": "Aníbal Troilo Y Su Orquesta Típica",
+   "title": "Garúa",
+   "rawTitle": "Garúa",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 134
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18121
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF039600469"
+  },
+  {
+   "key": "orquesta tipica misteriosa buenos aires|quien sos",
+   "artist": "Orquesta Típica Misteriosa Buenos Aires",
+   "title": "Quien sos",
+   "rawTitle": "Quien sos",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 131952
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBSMU1639419"
+  },
+  {
+   "key": "orquesta tipica misteriosa buenos aires|tu corazon",
+   "artist": "Orquesta Típica Misteriosa Buenos Aires",
+   "title": "Tu corazón",
+   "rawTitle": "Tu corazón",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 91
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 91684
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBSMU1639413"
+  },
+  {
+   "key": "gotan project|celos",
+   "artist": "Gotan Project",
+   "title": "Celos",
+   "rawTitle": "Celos",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 291698
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR99S0500020"
+  },
+  {
+   "key": "hugo diaz|milonga triste",
+   "artist": "Hugo Diaz",
+   "title": "Milonga Triste",
+   "rawTitle": "Milonga Triste",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 175517
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "MXD941809422"
+  },
+  {
+   "key": "carlos libedinsky|plano secuencia",
+   "artist": "Carlos Libedinsky",
+   "title": "Plano Secuencia",
+   "rawTitle": "Plano Secuencia",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 118791
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARGNN0300002"
+  },
+  {
+   "key": "alfredo de angelis|fumando espero",
+   "artist": "Alfredo De Angelis",
+   "title": "Fumando Espero",
+   "rawTitle": "Fumando Espero",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 213144
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340900183"
+  },
+  {
+   "key": "jeff steinberg|assasin s tango",
+   "artist": "Jeff Steinberg",
+   "title": "Assasin's Tango",
+   "rawTitle": "Assasin's Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 196637
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USB4U1000595"
+  },
+  {
+   "key": "osvaldo pugliese|a evaristo carriego",
+   "artist": "Osvaldo Pugliese",
+   "title": "A Evaristo Carriego",
+   "rawTitle": "A Evaristo Carriego",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 222388
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEXO71958198"
+  },
+  {
+   "key": "rodolfo biagi|el 13",
+   "artist": "Rodolfo Biagi",
+   "title": "El 13",
+   "rawTitle": "El 13",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32180
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEBL61230236"
+  },
+  {
+   "key": "orquesta romantica milonguera|sin sabor",
+   "artist": "Orquesta Romantica Milonguera",
+   "title": "Sin sabor",
+   "rawTitle": "Sin sabor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 176391
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QZ22B1890168"
+  },
+  {
+   "key": "carlos di sarli|el ingebiero",
+   "artist": "Carlos Di Sarli",
+   "title": "El Ingebiero",
+   "rawTitle": "El Ingebiero",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 92043
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ335747180"
+  },
+  {
+   "key": "carlos di sarli y su orquesta tipica|cuidado con los 50",
+   "artist": "Carlos Di Sarli y su Orquesta Tipica",
+   "title": "Cuidado Con Los 50",
+   "rawTitle": "Cuidado Con Los 50",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24919
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF039300103"
+  },
+  {
+   "key": "tango negro trio|la retirada",
+   "artist": "Tango Negro Trio",
+   "title": "La Retirada",
+   "rawTitle": "La Retirada",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 183674
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART581600015"
+  },
+  {
+   "key": "otros aires|like a tango",
+   "artist": "Otros Aires",
+   "title": "Like a Tango",
+   "rawTitle": "Like a Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 35562
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCACN1695411"
+  },
+  {
+   "key": "rupa|neruda",
+   "artist": "Rupa & The April Fishes",
+   "title": "neruda",
+   "rawTitle": "neruda",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 224105
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USGFC0901512"
+  },
+  {
+   "key": "postmodern jukebox|mad world",
+   "artist": "Postmodern Jukebox",
+   "title": "Mad World",
+   "rawTitle": "Mad World",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 319897
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBDMT1500385"
+  },
+  {
+   "key": "josef salvat|diamonds",
+   "artist": "Josef Salvat",
+   "title": "Diamonds",
+   "rawTitle": "Diamonds",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 683520
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBARL1401157"
+  },
+  {
+   "key": "luz casal|un ano de amor",
+   "artist": "Luz Casal",
+   "title": "Un Año De Amor",
+   "rawTitle": "Un Año De Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 567724
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ESD011100144"
+  },
+  {
+   "key": "bebe|siempre me quedara",
+   "artist": "Bebe",
+   "title": "Siempre me quedará",
+   "rawTitle": "Siempre me quedará",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 594439
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ES5030400004"
+  },
+  {
+   "key": "yann tiersen|comptine d un autre ete l apres midi",
+   "artist": "Yann Tiersen",
+   "title": "Comptine d'un autre été, l'après-midi",
+   "rawTitle": "Comptine d'un autre été, l'après-midi",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 912686
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR91U0100002"
+  },
+  {
+   "key": "habanot nechama|so far",
+   "artist": "Habanot Nechama",
+   "title": "So Far (להיות)",
+   "rawTitle": "So Far (להיות)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 349280
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "IL1020701772"
+  },
+  {
+   "key": "postmodern jukebox|cry me a river",
+   "artist": "Postmodern Jukebox",
+   "title": "Cry Me A River",
+   "rawTitle": "Cry Me A River",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 354421
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBDMT1600078"
+  },
+  {
+   "key": "tetes raides|des silcences",
+   "artist": "Têtes Raides",
+   "title": "Des silcences",
+   "rawTitle": "Des silcences",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 224704
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR22Y1300031"
+  },
+  {
+   "key": "benabar et associes|adolescente",
+   "artist": "Bénabar et associés",
+   "title": "Adolescente",
+   "rawTitle": "Adolescente",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 268819
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ179700090"
+  },
+  {
+   "key": "otros aires|bailando sin paraiso",
+   "artist": "Otros Aires",
+   "title": "Bailando Sin Paraiso",
+   "rawTitle": "Bailando Sin Paraiso",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 128850
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCAEF1929358"
+  },
+  {
+   "key": "gotan project|rayuela",
+   "artist": "Gotan Project",
+   "title": "Rayuela",
+   "rawTitle": "Rayuela",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 326210
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR99S1000002"
+  },
+  {
+   "key": "otros aires|la yumba",
+   "artist": "Otros Aires",
+   "title": "La Yumba",
+   "rawTitle": "La Yumba",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 214368
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCABH1283269"
+  },
+  {
+   "key": "sia|chandelier",
+   "artist": "Sia",
+   "title": "Chandelier",
+   "rawTitle": "Chandelier",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 937345
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USRC11400498"
+  },
+  {
+   "key": "ed sheeran|shape of you",
+   "artist": "Ed Sheeran",
+   "title": "Shape of You",
+   "rawTitle": "Shape of You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 968208
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBAHS1600463"
+  },
+  {
+   "key": "hozier|take me to church",
+   "artist": "Hozier",
+   "title": "Take Me To Church",
+   "rawTitle": "Take Me To Church",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 962821
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "IEACJ1300031"
+  },
+  {
+   "key": "alain bashung|madame reve",
+   "artist": "Alain Bashung",
+   "title": "Madame rêve",
+   "rawTitle": "Madame rêve",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 628819
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ019101330"
+  },
+  {
+   "key": "lhasa|el desierto",
+   "artist": "Lhasa",
+   "title": "El Desierto",
+   "rawTitle": "El Desierto",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 571783
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CAA509701003"
+  },
+  {
+   "key": "lhasa|el payande",
+   "artist": "Lhasa",
+   "title": "El Payande",
+   "rawTitle": "El Payande",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 456030
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CAA509701005"
+  },
+  {
+   "key": "rupa|maintenant",
+   "artist": "Rupa & The April Fishes",
+   "title": "Maintenant",
+   "rawTitle": "Maintenant",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 254972
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USGFC0800702"
+  },
+  {
+   "key": "miguel calo|yo soy el tango",
+   "artist": "Miguel Calo",
+   "title": "Yo Soy el Tango",
+   "rawTitle": "Yo Soy el Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 47054
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA371232890"
+  },
+  {
+   "key": "bajofondo|pulmon",
+   "artist": "Bajofondo",
+   "title": "Pulmón",
+   "rawTitle": "Pulmón",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 56258
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USUM70742553"
+  },
+  {
+   "key": "alfredo gobbi|racing club",
+   "artist": "Alfredo Gobbi",
+   "title": "Racing club",
+   "rawTitle": "Racing club",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 82596
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEN721103271"
+  },
+  {
+   "key": "francisco lomuto|nostalgias",
+   "artist": "Francisco Lomuto",
+   "title": "Nostalgias",
+   "rawTitle": "Nostalgias",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15824
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEBL61232336"
+  },
+  {
+   "key": "orquesta tipica misteriosa buenos aires|chique",
+   "artist": "Orquesta Típica Misteriosa Buenos Aires",
+   "title": "Chiqué",
+   "rawTitle": "Chiqué",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 79
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40799
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GX4R52375507"
+  },
+  {
+   "key": "juan d arienzo|paciencia",
+   "artist": "Juan D'Arienzo",
+   "title": "Paciencia",
+   "rawTitle": "Paciencia",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 80
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 109494
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEBL61230879"
+  },
+  {
+   "key": "daniel tarrab|encuentro",
+   "artist": "Daniel Tarrab",
+   "title": "Encuentro",
+   "rawTitle": "Encuentro",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 50563
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBAJC1900004"
+  },
+  {
+   "key": "sexteto cristal|no te apures carablanca",
+   "artist": "Sexteto Cristal",
+   "title": "No te apures Carablanca",
+   "rawTitle": "No te apures Carablanca",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 146728
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEZC62036415"
+  },
+  {
+   "key": "alfredo gobbi|orlando goni",
+   "artist": "Alfredo Gobbi",
+   "title": "Orlando Goñi",
+   "rawTitle": "Orlando Goñi",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 65016
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARA821301877"
+  },
+  {
+   "key": "orquesta romantica milonguera|besame mucho",
+   "artist": "Orquesta Romantica Milonguera",
+   "title": "Besame mucho",
+   "rawTitle": "Besame mucho",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 183517
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QZ22B1923320"
+  },
+  {
+   "key": "solo tango orquesta|todo es amor",
+   "artist": "Solo Tango Orquesta",
+   "title": "Todo Es Amor",
+   "rawTitle": "Todo Es Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 125
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 80363
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCAHE2392608"
+  },
+  {
+   "key": "orquesta typica osvaldo fresedo con ricardo ruiz|buscandote",
+   "artist": "Orquesta Typica Osvaldo Fresedo con Ricardo Ruiz",
+   "title": "Buscandote",
+   "rawTitle": "Buscandote",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 122261
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEN721002459"
+  },
+  {
+   "key": "miguel calo|que falta que me haces",
+   "artist": "Miguel Calo",
+   "title": "Que Falta Que Me Haces",
+   "rawTitle": "Que Falta Que Me Haces",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 190227
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA371232853"
+  },
+  {
+   "key": "carlos di sarli|el choclo",
+   "artist": "Carlos Di Sarli",
+   "title": "El Choclo",
+   "rawTitle": "El Choclo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25320
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEKB71685349"
+  },
+  {
+   "key": "carlos di sarli|el once",
+   "artist": "Carlos Di Sarli",
+   "title": "El Once",
+   "rawTitle": "El Once",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 110399
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEKB71685351"
+  },
+  {
+   "key": "carlos di sarli|viviani",
+   "artist": "Carlos Di Sarli",
+   "title": "Viviani",
+   "rawTitle": "Viviani",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161875
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DEKB71685367"
+  },
+  {
+   "key": "hector varela y su orquesta|fueron tres anos",
+   "artist": "Héctor Varela y su orquesta",
+   "title": "Fueron Tres Años",
+   "rawTitle": "Fueron Tres Años",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1838
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340901364"
+  },
+  {
+   "key": "anibal troilo y su orquesta|malena",
+   "artist": "Aníbal Troilo Y Su Orquesta",
+   "title": "Malena",
+   "rawTitle": "Malena",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 120671
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340900369"
+  },
+  {
+   "key": "ricardo tanturi|arrangaraz",
+   "artist": "Ricardo Tanturi",
+   "title": "Arrangaraz",
+   "rawTitle": "Arrangaraz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10302
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340900930"
+  },
+  {
+   "key": "juan d arienzo|el flete",
+   "artist": "Juan d'Arienzo & His Orchestra",
+   "title": "El Flete",
+   "rawTitle": "El Flete",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 139227
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GRHR11007907"
+  },
+  {
+   "key": "francisco canaro|gricel",
+   "artist": "Francisco Canaro",
+   "title": "Gricel",
+   "rawTitle": "Gricel",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 107634
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARA821501803"
+  },
+  {
+   "key": "rodolfo biagi|la maleva",
+   "artist": "Rodolfo Biagi",
+   "title": "La Maleva",
+   "rawTitle": "La Maleva",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30927
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARA821100499"
+  },
+  {
+   "key": "angel d agostino|shusheta",
+   "artist": "Angel D'agostino",
+   "title": "Shusheta",
+   "rawTitle": "Shusheta",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 50200
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ335547070"
+  },
+  {
+   "key": "anibal troilo|cachirulo",
+   "artist": "Aníbal Troilo",
+   "title": "Cachirulo",
+   "rawTitle": "Cachirulo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 88693
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARA821616678"
+  },
+  {
+   "key": "miguel calo|sans souci",
+   "artist": "Miguel Calo",
+   "title": "Sans Souci",
+   "rawTitle": "Sans Souci",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 37014
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA371232851"
+  },
+  {
+   "key": "anibal troilo|milongueando en el 40",
+   "artist": "Aníbal Troilo",
+   "title": "Milongueando En El '40",
+   "rawTitle": "Milongueando En El '40",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21210
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ART340901177"
+  },
+  {
+   "key": "osvaldo fresedo|tigre viejo",
+   "artist": "Osvaldo Fresedo",
+   "title": "Tigre Viejo",
+   "rawTitle": "Tigre Viejo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 154
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 153834
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARC620700298"
+  },
+  {
+   "key": "carlos di sarli y su orquesta tipica|tormenta",
+   "artist": "Carlos Di Sarli y su Orquesta Tipica",
+   "title": "Tormenta",
+   "rawTitle": "Tormenta",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 118787
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF035400005"
+  },
+  {
+   "key": "anibal troilo|toda mi vida",
+   "artist": "Aníbal Troilo",
+   "title": "Toda Mi Vida",
+   "rawTitle": "Toda Mi Vida",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31161
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF039900496"
+  },
+  {
+   "key": "miguel calo|saludos",
+   "artist": "Miguel Calo",
+   "title": "Saludos",
+   "rawTitle": "Saludos",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 113467
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA371232876"
+  },
+  {
+   "key": "nicola benedetti|gardel por una cabeza",
+   "artist": "Nicola Benedetti",
+   "title": "Gardel: Por una cabeza (Arr. Lenehan)",
+   "rawTitle": "Gardel: Por una cabeza (Arr. Lenehan)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 305591
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBF071201960"
+  },
+  {
+   "key": "juan carlos caceres|tango negro",
+   "artist": "Juan Carlos Caceres",
+   "title": "Tango Negro",
+   "rawTitle": "Tango Negro",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 158455
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRXY29800172"
+  },
+  {
+   "key": "athens symphony orchestra|tango",
+   "artist": "Athens Symphony Orchestra",
+   "title": "Tango",
+   "rawTitle": "Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17561
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA561147692"
+  },
+  {
+   "key": "jean michel blais|budapest",
+   "artist": "Jean-Michel Blais",
+   "title": "Budapest",
+   "rawTitle": "Budapest",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161410
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CAAA11611906"
+  },
+  {
+   "key": "alison balsom|piazzolla libertango",
+   "artist": "Alison Balsom",
+   "title": "Piazzolla: Libertango (Orch. Milone)",
+   "rawTitle": "Piazzolla: Libertango (Orch. Milone)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 73117
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBAYC0601240"
+  },
+  {
+   "key": "cecile daroux|oblivion pour flute alto bandoneon guitare et contrebasse",
+   "artist": "Cecile Daroux",
+   "title": "Oblivion pour flûte alto, bandonéon, guitare et contrebasse",
+   "rawTitle": "Oblivion pour flûte alto, bandonéon, guitare et contrebasse",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ149832170"
+  },
+  {
+   "key": "edith piaf|la foule",
+   "artist": "Edith Piaf",
+   "title": "La foule",
+   "rawTitle": "La foule",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 797473
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ115700070"
+  },
+  {
+   "key": "salvatore adamo|tombe la neige",
+   "artist": "Salvatore Adamo",
+   "title": "Tombe La Neige",
+   "rawTitle": "Tombe La Neige",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 111255
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BEI016306008"
+  },
+  {
+   "key": "salvatore adamo|la nuit",
+   "artist": "Salvatore Adamo",
+   "title": "La nuit",
+   "rawTitle": "La nuit",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 76745
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BEI016406004"
+  },
+  {
+   "key": "enrico macias|adieu mon pays",
+   "artist": "Enrico Macias",
+   "title": "Adieu mon pays",
+   "rawTitle": "Adieu mon pays",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 434465
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ116203920"
+  },
+  {
+   "key": "charles aznavour|la boheme",
+   "artist": "Charles Aznavour",
+   "title": "La bohème",
+   "rawTitle": "La bohème",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 557842
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ116500180"
+  },
+  {
+   "key": "zamfir|lonely shepherd",
+   "artist": "Zamfir",
+   "title": "The Lonely Shepherd",
+   "rawTitle": "The Lonely Shepherd",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1618
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USRHD0500712"
+  },
+  {
+   "key": "dalida|paroles paroles",
+   "artist": "Dalida",
+   "title": "Paroles… paroles…",
+   "rawTitle": "Paroles… paroles…",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 574334
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ017301510"
+  },
+  {
+   "key": "gidon kremer|oblivion",
+   "artist": "Gidon Kremer",
+   "title": "Oblivion",
+   "rawTitle": "Oblivion",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 227282
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USNO19640703"
+  },
+  {
+   "key": "sophie milman|ochi chernye",
+   "artist": "Sophie Milman",
+   "title": "Ochi Chernye (Dark Eyes)",
+   "rawTitle": "Ochi Chernye (Dark Eyes)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 239818
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CAL350400076"
+  },
+  {
+   "key": "munich piano trio|libertango",
+   "artist": "Munich Piano Trio",
+   "title": "Libertango (Arr. I. Nakayama for piano trio)",
+   "rawTitle": "Libertango (Arr. I. Nakayama for piano trio)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 406157
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "DET900811005"
+  },
+  {
+   "key": "enrico macias|el porompompero",
+   "artist": "Enrico Macias",
+   "title": "El porompompero",
+   "rawTitle": "El porompompero",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 197285
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ116303980"
+  },
+  {
+   "key": "claude francois|comme d habitude",
+   "artist": "Claude François",
+   "title": "Comme d'habitude",
+   "rawTitle": "Comme d'habitude",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 795031
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ036700560"
+  },
+  {
+   "key": "jacques brel|ne me quitte pas",
+   "artist": "Jacques Brel",
+   "title": "Ne me quitte pas",
+   "rawTitle": "Ne me quitte pas",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 300883
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ017200700"
+  },
+  {
+   "key": "jacques brel|vesoul",
+   "artist": "Jacques Brel",
+   "title": "Vesoul",
+   "rawTitle": "Vesoul",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 771729
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ016800070"
+  },
+  {
+   "key": "gilbert becaud|je reviens te chercher",
+   "artist": "Gilbert Bécaud",
+   "title": "Je reviens te chercher",
+   "rawTitle": "Je reviens te chercher",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 746656
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ111101409"
+  },
+  {
+   "key": "sidney bechet|petite fleur",
+   "artist": "Sidney Bechet",
+   "title": "Petite Fleur",
+   "rawTitle": "Petite Fleur",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 255290
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ195200011"
+  },
+  {
+   "key": "enrico macias|l amour c est pour rien",
+   "artist": "Enrico Macias",
+   "title": "L'Amour c'est pour rien",
+   "rawTitle": "L'Amour c'est pour rien",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 249058
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ116307216"
+  },
+  {
+   "key": "alper tuzcu|recuerdo de jacarandas",
+   "artist": "Alper Tuzcu",
+   "title": "Recuerdo de Jacarandas",
+   "rawTitle": "Recuerdo de Jacarandas",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 71629
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USL4R2360409"
+  },
+  {
+   "key": "alper tuzcu|milagro",
+   "artist": "Alper Tuzcu",
+   "title": "Milagro",
+   "rawTitle": "Milagro",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 91207
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USCGH2125526"
+  },
+  {
+   "key": "joaquin phoenix|if you go away",
+   "artist": "Joaquin Phoenix",
+   "title": "If You Go Away",
+   "rawTitle": "If You Go Away",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 287083
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USUM72408752"
+  },
+  {
+   "key": "yves montand|sous le ciel de paris",
+   "artist": "Yves Montand",
+   "title": "Sous le ciel de Paris",
+   "rawTitle": "Sous le ciel de Paris",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 19718
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ086400370"
+  },
+  {
+   "key": "antonio carlos jobim|girl from ipanema",
+   "artist": "Antonio Carlos Jobim",
+   "title": "The Girl From Ipanema",
+   "rawTitle": "The Girl From Ipanema",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 332858
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USRH10800977"
+  },
+  {
+   "key": "katia guerreiro|9 amores",
+   "artist": "Katia Guerreiro",
+   "title": "9 Amores",
+   "rawTitle": "9 Amores",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 199315
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "PTKG11400067"
+  },
+  {
+   "key": "dalida|le temps des fleurs",
+   "artist": "Dalida",
+   "title": "Le temps des fleurs",
+   "rawTitle": "Le temps des fleurs",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 783957
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ016800470"
+  },
+  {
+   "key": "edith piaf|la valse de l amour",
+   "artist": "Edith Piaf",
+   "title": "La Valse de l'amour",
+   "rawTitle": "La Valse de l'amour",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 152876
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ115100390"
+  },
+  {
+   "key": "saint preux|concerto pour une voix",
+   "artist": "Saint-Preux",
+   "title": "Concerto pour une voix",
+   "rawTitle": "Concerto pour une voix",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 540810
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CAE069500160"
+  },
+  {
+   "key": "cafe accordion orchestra|indifference",
+   "artist": "Cafe Accordion Orchestra",
+   "title": "Indifference",
+   "rawTitle": "Indifference",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 228789
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USHM20709641"
+  },
+  {
+   "key": "lounge lizards|toi jamais",
+   "artist": "Lounge Lizards",
+   "title": "Toi Jamais",
+   "rawTitle": "Toi Jamais",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 161670
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "GBBJ14002273"
+  },
+  {
+   "key": "daniel colin|ombrages",
+   "artist": "Daniel Colin",
+   "title": "Ombrages",
+   "rawTitle": "Ombrages",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7858
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR0D80200020"
+  },
+  {
+   "key": "edith piaf|padam padam",
+   "artist": "Edith Piaf",
+   "title": "Padam padam",
+   "rawTitle": "Padam padam",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 343307
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ115100410"
+  },
+  {
+   "key": "enrico macias|solenzara",
+   "artist": "Enrico Macias",
+   "title": "Solenzara",
+   "rawTitle": "Solenzara",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 146150
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ116604030"
+  },
+  {
+   "key": "daniel colin|les yeux noirs",
+   "artist": "Daniel Colin",
+   "title": "Les yeux noirs",
+   "rawTitle": "Les yeux noirs",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8903
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR0D80200010"
+  },
+  {
+   "key": "jean gabin|maintenant je sais",
+   "artist": "Jean Gabin",
+   "title": "Maintenant je sais",
+   "rawTitle": "Maintenant je sais",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 542941
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR6V80850666"
+  },
+  {
+   "key": "juliette greco|sous le ciel de paris",
+   "artist": "Juliette Gréco",
+   "title": "Sous le ciel de Paris",
+   "rawTitle": "Sous le ciel de Paris",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 462193
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ035901050"
+  },
+  {
+   "key": "cesaria evora|besame mucho",
+   "artist": "Cesária Évora",
+   "title": "Besame Mucho",
+   "rawTitle": "Besame Mucho",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24850
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USATZ9700298"
+  },
+  {
+   "key": "pauline croze|la chanson d orphee",
+   "artist": "Pauline Croze",
+   "title": "La chanson d'Orphée (Manha Do Carnaval)",
+   "rawTitle": "La chanson d'Orphée (Manha Do Carnaval)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 405265
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR9W11602525"
+  },
+  {
+   "key": "keren ann|jardin d hiver",
+   "artist": "Keren Ann",
+   "title": "Jardin d'hiver",
+   "rawTitle": "Jardin d'hiver",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 515423
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ119900470"
+  },
+  {
+   "key": "tchan tchou vidal|les deux guitares",
+   "artist": "Tchan-tchou Vidal",
+   "title": "Les deux guitares",
+   "rawTitle": "Les deux guitares",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 50
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 346214
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR6V86200011"
+  },
+  {
+   "key": "henri salvador|petite fleur",
+   "artist": "Henri Salvador",
+   "title": "Petite fleur",
+   "rawTitle": "Petite fleur",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 164347
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRZ015900950"
+  },
+  {
+   "key": "cirque du soleil|tango",
+   "artist": "Cirque Du Soleil",
+   "title": "Tango",
+   "rawTitle": "Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 96544
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CAC609310040"
+  },
+  {
+   "key": "otros aires|otra esquina",
+   "artist": "Otros Aires",
+   "title": "Otra Esquina",
+   "rawTitle": "Otra Esquina",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 51804
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCABH1283273"
+  },
+  {
+   "key": "d j chill|santa maria",
+   "artist": "D.J. Chill",
+   "title": "Santa Maria (Del Buen Ayre)",
+   "rawTitle": "Santa Maria (Del Buen Ayre)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 88624
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "CAM460701362"
+  },
+  {
+   "key": "claudio constantini|piazzojazz",
+   "artist": "Claudio Constantini",
+   "title": "Piazzojazz",
+   "rawTitle": "Piazzojazz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31319
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ESA011511110"
+  },
+  {
+   "key": "las rositas|por una cabeza",
+   "artist": "Las Rositas",
+   "title": "Por una Cabeza",
+   "rawTitle": "Por una Cabeza",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 33555
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "AR34J1800008"
+  },
+  {
+   "key": "otros aires|allerdings otros aires",
+   "artist": "Otros Aires",
+   "title": "Allerdings Otros Aires",
+   "rawTitle": "Allerdings Otros Aires",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 96784
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCABH1283252"
+  },
+  {
+   "key": "narcotango|otra luna",
+   "artist": "Narcotango",
+   "title": "Otra Luna",
+   "rawTitle": "Otra Luna",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 151683
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARD191900101"
+  },
+  {
+   "key": "tango project|sentimientos",
+   "artist": "Tango Project",
+   "title": "Sentimientos",
+   "rawTitle": "Sentimientos",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 174217
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USZZR0710941"
+  },
+  {
+   "key": "bajofondo|infiltrado",
+   "artist": "Bajofondo",
+   "title": "Infiltrado",
+   "rawTitle": "Infiltrado",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 196094
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USUM70742557"
+  },
+  {
+   "key": "bellonmaceiras|tango pour claude",
+   "artist": "BellónMaceiras",
+   "title": "Tango Pour Claude",
+   "rawTitle": "Tango Pour Claude",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2486
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ES6081034604"
+  },
+  {
+   "key": "amerimambo|hernando s hideaway",
+   "artist": "Amerimambo (feat. Harry Schorzo, Nock Ariondo, Joe Rotondi, Danilo Lozano, Ken Rosser, Ramon Stagnaro, Russell Bond)",
+   "title": "Hernando's Hideaway",
+   "rawTitle": "Hernando's Hideaway",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 88195
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "US3L60406208"
+  },
+  {
+   "key": "electro dub tango|por siempre y para siempre",
+   "artist": "Electro Dub Tango",
+   "title": "Por Siempre Y Para Siempre",
+   "rawTitle": "Por Siempre Y Para Siempre",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25715
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USDZA0600006"
+  },
+  {
+   "key": "amelita baltar|viaje sin luna",
+   "artist": "Amelita Baltar",
+   "title": "Viaje Sin Luna",
+   "rawTitle": "Viaje Sin Luna",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22602
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARK481700021"
+  },
+  {
+   "key": "d mol|detonados",
+   "artist": "D-mol",
+   "title": "Detonados",
+   "rawTitle": "Detonados",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26824
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QZNWQ2147046"
+  },
+  {
+   "key": "mondotango|rojo profundo",
+   "artist": "MondoTango",
+   "title": "Rojo Profundo",
+   "rawTitle": "Rojo Profundo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32334
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF410800693"
+  },
+  {
+   "key": "tanghetto|sweet dreams",
+   "artist": "Tanghetto",
+   "title": "Sweet Dreams",
+   "rawTitle": "Sweet Dreams",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 162718
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "TCABC1178747"
+  },
+  {
+   "key": "electrocutango|vanguardia vieja",
+   "artist": "Electrocutango",
+   "title": "Vanguardia Vieja",
+   "rawTitle": "Vanguardia Vieja",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 37797
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "NOIND1101010"
+  },
+  {
+   "key": "otros aires|tangwerk",
+   "artist": "Otros Aires",
+   "title": "Tangwerk",
+   "rawTitle": "Tangwerk",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7001
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARG721000020"
+  },
+  {
+   "key": "electrocutango|agua mansa",
+   "artist": "Electrocutango",
+   "title": "Agua Mansa",
+   "rawTitle": "Agua Mansa",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 96685
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "NOIND1101040"
+  },
+  {
+   "key": "gotan project|de hombre a hombre",
+   "artist": "Gotan Project",
+   "title": "De Hombre a Hombre",
+   "rawTitle": "De Hombre a Hombre",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 122184
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR99S1100016"
+  },
+  {
+   "key": "tango jointz|vuelvo al sur",
+   "artist": "Tango Jointz",
+   "title": "Vuelvo Al Sur (feat. Ricardo Ricardito Reveira)",
+   "rawTitle": "Vuelvo Al Sur (feat. Ricardo Ricardito Reveira)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 215838
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USUS10600121"
+  },
+  {
+   "key": "electro dub tango|mundo bizarro",
+   "artist": "Electro Dub Tango",
+   "title": "Mundo Bizarro",
+   "rawTitle": "Mundo Bizarro",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 208449
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USDZA0600008"
+  },
+  {
+   "key": "bajofondo|codigo de barra",
+   "artist": "Bajofondo",
+   "title": "Codigo de barra",
+   "rawTitle": "Codigo de barra",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 162181
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USQX91202189"
+  },
+  {
+   "key": "warner chappell productions|nuevo tango",
+   "artist": "Warner/Chappell Productions",
+   "title": "Nuevo Tango",
+   "rawTitle": "Nuevo Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 9556
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "US3DF1543697"
+  },
+  {
+   "key": "madeleine peyroux|tango till they re sore",
+   "artist": "Madeleine Peyroux",
+   "title": "Tango Till They’re Sore",
+   "rawTitle": "Tango Till They’re Sore",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 335786
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRUM71601143"
+  },
+  {
+   "key": "leo portela|bandolero",
+   "artist": "Leo Portela",
+   "title": "Bandolero",
+   "rawTitle": "Bandolero",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 36578
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF410700003"
+  },
+  {
+   "key": "graham dalby|golden earrings",
+   "artist": "Graham Dalby & The Grahamophones",
+   "title": "Golden Earrings",
+   "rawTitle": "Golden Earrings",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2477
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "NLEM80819666"
+  },
+  {
+   "key": "g spliff|viejo abasto",
+   "artist": "G-Spliff",
+   "title": "Viejo Abasto",
+   "rawTitle": "Viejo Abasto",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 72522
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "ARF410400015"
+  }
+ ]
+}

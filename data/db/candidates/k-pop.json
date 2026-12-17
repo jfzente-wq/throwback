@@ -1,0 +1,9265 @@
+{
+ "genre": "k-pop",
+ "generatedAt": "2026-12-17T13:55:42.006Z",
+ "ranOn": "GitHub Actions",
+ "merged": 3341,
+ "afterOnePerSong": 3341,
+ "candidates": 300,
+ "seconds": 110,
+ "sources": {
+  "tidal": {
+   "playlists": 28,
+   "tracks": 1549,
+   "time": "64 s"
+  },
+  "deezer": {
+   "playlists": 42,
+   "tracks": 5092,
+   "time": "32 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "0 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 10,
+   "tracks": 1428,
+   "time": "13 s"
+  }
+ },
+ "playlists": {
+  "tidal": [
+   {
+    "id": "17fa2b96-029d-4212-a83e-cd3773569042",
+    "title": "K-Pop Classics",
+    "decade": null
+   },
+   {
+    "id": "0458bd08-c3e0-40a7-9dd5-4880be988ec5",
+    "title": "K-Pop: Best of 2026",
+    "decade": null
+   },
+   {
+    "id": "21dfd77f-39ec-4473-80c9-f848870a070b",
+    "title": "K-Pop Girl Groups 101",
+    "decade": null
+   },
+   {
+    "id": "0e5473f6-e85b-484f-bedc-4c66a65fe994",
+    "title": "Legendary Women of K-Pop",
+    "decade": null
+   },
+   {
+    "id": "6ac7ed14-ccb0-4aee-b6bc-e97294d317e6",
+    "title": "K-Pop: Headphone Classics",
+    "decade": null
+   },
+   {
+    "id": "24997cee-2462-4380-8672-e6b6f14d2def",
+    "title": "Classic K-Pop Love Songs",
+    "decade": null
+   },
+   {
+    "id": "0b6c036a-f407-4ebc-9171-b5021fc50c37",
+    "title": "K-Pop Videos: Best of 2023",
+    "decade": null
+   },
+   {
+    "id": "72b8bc8e-058b-4a8e-977d-539203022aa6",
+    "title": "K-Pop Boy Bands 101",
+    "decade": null
+   },
+   {
+    "id": "7903bc79-7b56-489c-bdee-01ef3ecb548d",
+    "title": "K-Pop: Best of 2025",
+    "decade": null
+   },
+   {
+    "id": "19bacd54-373d-4884-8f37-ce856df5a2e4",
+    "title": "K-Pop: Best of 2024",
+    "decade": null
+   },
+   {
+    "id": "4ad6ac98-62b6-41e0-95e5-6084d2ae0e68",
+    "title": "K-Pop Classic Collabs",
+    "decade": null
+   },
+   {
+    "id": "0d4d685d-bdbb-48a9-a2a7-fb1dc7ca86d2",
+    "title": "K-Pop: Best of 2020",
+    "decade": null
+   },
+   {
+    "id": "326e15e7-cab6-4600-9687-affd6d6ba5a9",
+    "title": "Sexy K-Pop Concepts",
+    "decade": null
+   },
+   {
+    "id": "7f55d313-07f8-4ef3-bfee-5927f87a1b49",
+    "title": "Certified K-Pop: Best New Tracks",
+    "decade": null
+   },
+   {
+    "id": "4b5f89e1-3512-4dcf-b6ff-3fbfc94cd699",
+    "title": "2010s K-Pop Hits",
+    "decade": null
+   },
+   {
+    "id": "835a1af9-577f-402f-8d5d-1e6ea3cca7ed",
+    "title": "Girl Groups: K-Pop Queens ",
+    "decade": null
+   },
+   {
+    "id": "4ddcd00c-745c-4fe3-9144-55ae7aab621e",
+    "title": "K-Pop Legends",
+    "decade": null
+   },
+   {
+    "id": "9496ff9a-949c-4cd5-a8b3-bc352fa3b6af",
+    "title": "K-Pop: Dolby Atmos",
+    "decade": null
+   },
+   {
+    "id": "90b8add2-4a2f-4c70-8930-e00576906e7e",
+    "title": "2000s K-Pop Hits",
+    "decade": null
+   },
+   {
+    "id": "60f22f56-1fc1-4c06-a429-fb5b03bdae9c",
+    "title": "K-Pop 101 (With Commentary)",
+    "decade": null
+   },
+   {
+    "id": "e2714658-54b5-4680-98e5-d086d496777b",
+    "title": "K-Pop Crossover 101",
+    "decade": null
+   },
+   {
+    "id": "9522e52e-b0c5-48ee-a961-32fa00e6a4f0",
+    "title": "1990s K-Pop Hits",
+    "decade": null
+   },
+   {
+    "id": "ef02ddf5-f1c3-46cb-8110-8cdc797fce82",
+    "title": "K-Pop Hits",
+    "decade": null
+   },
+   {
+    "id": "a32129d1-6d4e-4411-9ddd-7589ca6e9ae7",
+    "title": "Summer K-Pop",
+    "decade": null
+   },
+   {
+    "id": "97a5657a-a007-4316-917b-5370993f18bd",
+    "title": "Indie x K-Pop",
+    "decade": null
+   },
+   {
+    "id": "fe82e548-03cb-4cfb-8cc2-ca270bf2f6b3",
+    "title": "K-Pop x K-Drama OSTs",
+    "decade": null
+   },
+   {
+    "id": "81ef9a45-a1fe-4996-ace7-b076f628c85c",
+    "title": "K-Pop Christmas",
+    "decade": null
+   },
+   {
+    "id": "984115f8-7995-4135-a1c9-e077febc939a",
+    "title": "2017 K-Pop Hits",
+    "decade": null
+   }
+  ],
+  "deezer": [
+   {
+    "id": "4096400722",
+    "title": "Top K-Pop",
+    "decade": null
+   },
+   {
+    "id": "10738561582",
+    "title": "K-Pop 2nd Generation",
+    "decade": null
+   },
+   {
+    "id": "11012274682",
+    "title": "K-Pop 3rd Generation",
+    "decade": null
+   },
+   {
+    "id": "873660353",
+    "title": "K-Pop Essentials",
+    "decade": null
+   },
+   {
+    "id": "9001299402",
+    "title": "2000s K-Pop Hits",
+    "decade": null
+   },
+   {
+    "id": "8425646222",
+    "title": "Best of K-Pop 2020",
+    "decade": null
+   },
+   {
+    "id": "10901555602",
+    "title": "2nd gen kpop",
+    "decade": null
+   },
+   {
+    "id": "13833071841",
+    "title": "3rd gen kpop bangers (w occasional 4th nd 2nd gen)",
+    "decade": null
+   },
+   {
+    "id": "7482846624",
+    "title": "k-pop party !",
+    "decade": null
+   },
+   {
+    "id": "10738188942",
+    "title": "K-Pop 1st Generation",
+    "decade": null
+   },
+   {
+    "id": "9666658102",
+    "title": "Best of K-Pop 2021",
+    "decade": null
+   },
+   {
+    "id": "11109506284",
+    "title": "2nd gen Kpop",
+    "decade": null
+   },
+   {
+    "id": "11093889122",
+    "title": "3rd gen kpop",
+    "decade": null
+   },
+   {
+    "id": "5522571142",
+    "title": "K-Pop Hits 2026",
+    "decade": null
+   },
+   {
+    "id": "14243848561",
+    "title": "kpop CLASSICS",
+    "decade": null
+   },
+   {
+    "id": "13820939721",
+    "title": "best kpop",
+    "decade": null
+   },
+   {
+    "id": "16109606203",
+    "title": "2nd gen kpop",
+    "decade": null
+   },
+   {
+    "id": "14330889821",
+    "title": "3rd Gen kpop",
+    "decade": null
+   },
+   {
+    "id": "7483261404",
+    "title": "Women of K-Pop",
+    "decade": null
+   },
+   {
+    "id": "15752158961",
+    "title": "Kpop classics",
+    "decade": null
+   },
+   {
+    "id": "15078234343",
+    "title": "Best kpop",
+    "decade": null
+   },
+   {
+    "id": "15816336121",
+    "title": "2nd gen kpop",
+    "decade": null
+   },
+   {
+    "id": "14389955021",
+    "title": "3rd Gen Kpop (Boy groups)",
+    "decade": null
+   },
+   {
+    "id": "5547518302",
+    "title": "Japanese K-Pop",
+    "decade": null
+   },
+   {
+    "id": "15734823981",
+    "title": "Kpop Classics",
+    "decade": null
+   },
+   {
+    "id": "14857292243",
+    "title": "Best Kpop",
+    "decade": null
+   },
+   {
+    "id": "15712073081",
+    "title": "2nd gen kpop",
+    "decade": null
+   },
+   {
+    "id": "12244134951",
+    "title": "New K-Pop",
+    "decade": null
+   },
+   {
+    "id": "15724258721",
+    "title": "Best kpop",
+    "decade": null
+   },
+   {
+    "id": "15827126361",
+    "title": "2nd gen kpop",
+    "decade": null
+   },
+   {
+    "id": "15895783263",
+    "title": "3rd Gen KPop Groups",
+    "decade": null
+   },
+   {
+    "id": "9001527742",
+    "title": "2010s K-Pop Hits",
+    "decade": null
+   },
+   {
+    "id": "15437691501",
+    "title": "Best kpop",
+    "decade": null
+   },
+   {
+    "id": "15855638101",
+    "title": "2nd Gen Kpop",
+    "decade": null
+   },
+   {
+    "id": "14421584541",
+    "title": "3rd gen kpop",
+    "decade": null
+   },
+   {
+    "id": "16112926443",
+    "title": "Kpop Classics",
+    "decade": null
+   },
+   {
+    "id": "15100320303",
+    "title": "best KPOP",
+    "decade": null
+   },
+   {
+    "id": "15956299663",
+    "title": "2nd Gen Kpop",
+    "decade": null
+   },
+   {
+    "id": "14762210103",
+    "title": "3rd gen kpop girlgroups",
+    "decade": null
+   },
+   {
+    "id": "11012482922",
+    "title": "K-Pop 4th Generation",
+    "decade": null
+   },
+   {
+    "id": "16097915283",
+    "title": "Kpop classics",
+    "decade": null
+   },
+   {
+    "id": "15253021583",
+    "title": "Best KPOP",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLOHoVaTp8R7ccrQM3EpCTVDdwHhXrJhXS",
+    "title": "KPOP Playlist - K-POP Songs 2026 - KPop 2026",
+    "decade": null
+   },
+   {
+    "id": "PL7tRRp_ybTGUjH7Ltd_rMblgVnNBgp8x0",
+    "title": "KPOP HITS (ALL TIME) 2010-2026",
+    "decade": null
+   },
+   {
+    "id": "PLbxr0tBuEEpF1PFiDIwUkdDR5dsfx1ZUr",
+    "title": "KPOP Best Songs 2013-2021",
+    "decade": null
+   },
+   {
+    "id": "PLB1PuqtbwVQnYd1AOnvVARNmJGgV5K4_-",
+    "title": "【 𝗞-𝗣𝗢𝗣 】最新 ヒット曲 人気 MV プレイリスト 🎧˖⋆｜ KPOP Playlist 2026 BEST ｜話題の新曲・人気曲まとめ ｜kpop メドレー",
+    "decade": null
+   },
+   {
+    "id": "PL6xWsUSPh7d7m6S_NQrArkUQknoj5HM6E",
+    "title": "Top K-pop playlist 2020-2026",
+    "decade": null
+   },
+   {
+    "id": "PLOHoVaTp8R7dfrJW5pumS0iD_dhlXKv17",
+    "title": "KPOP 2026 - K-POP Songs 2026 - KPop Playlist",
+    "decade": null
+   },
+   {
+    "id": "PLWbQrIDoyXigjnoBrLdUOzfnbTtA9ABJc",
+    "title": "Kpop playlist 2018 ~2021",
+    "decade": null
+   },
+   {
+    "id": "PL5H_06dC2pac2gQVf_DRjgS39bptDv2H2",
+    "title": "KPOP PLAYLIST 2018/2026 🤍!",
+    "decade": null
+   },
+   {
+    "id": "PLRxR0TW96hpqx5O8hubged6vEqZ_tJ4jo",
+    "title": "KPOP HITS (ALL TIME) 2010-2026",
+    "decade": null
+   },
+   {
+    "id": "PLLZvvfX5AfV4",
+    "title": "kpop 2015-2016-2017-2018-2019",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "le sserafim|antifragile",
+   "artist": "LE SSERAFIM",
+   "title": "ANTIFRAGILE",
+   "rawTitle": "ANTIFRAGILE",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 7,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5972835887524374,
+    "deezerRank": 674997,
+    "youtubeViews": 289792756
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.926,
+   "playlistCount": 16,
+   "isrc": "USA2P2230329"
+  },
+  {
+   "key": "itzy|wannabe",
+   "artist": "ITZY",
+   "title": "WANNABE",
+   "rawTitle": "WANNABE",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 6,
+     "nPl": 10,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 603044,
+    "youtubeViews": 594549993
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.79,
+   "playlistCount": 14,
+   "isrc": "US5TA2000006"
+  },
+  {
+   "key": "bts|dynamite",
+   "artist": "BTS",
+   "title": "Dynamite",
+   "rawTitle": "Dynamite",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7057173500848568,
+    "deezerRank": 830345,
+    "youtubeViews": 2180512501
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.786,
+   "playlistCount": 16,
+   "isrc": "QM7282022872"
+  },
+  {
+   "key": "ive|love dive",
+   "artist": "IVE",
+   "title": "LOVE DIVE",
+   "rawTitle": "LOVE DIVE",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 6,
+     "nPl": 10,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5796336357596247,
+    "deezerRank": 582849,
+    "youtubeViews": 345046516
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.731,
+   "playlistCount": 11,
+   "isrc": "KRA382204375"
+  },
+  {
+   "key": "twice|fancy",
+   "artist": "TWICE",
+   "title": "FANCY",
+   "rawTitle": "FANCY",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 74
+    },
+    "deezer": {
+     "playlists": 12,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5660026947352144,
+    "deezerRank": 597094,
+    "youtubeViews": 709749147
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.721,
+   "playlistCount": 17,
+   "isrc": "US5TA1900042"
+  },
+  {
+   "key": "i dle|nxde",
+   "artist": "(G)I-DLE",
+   "title": "Nxde",
+   "rawTitle": "Nxde",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 6,
+     "nPl": 10,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 656095,
+    "youtubeViews": 419262489
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.719,
+   "playlistCount": 11,
+   "isrc": "KRA392200038"
+  },
+  {
+   "key": "twice|alcohol free",
+   "artist": "TWICE",
+   "title": "Alcohol-Free",
+   "rawTitle": "Alcohol-Free",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 83
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 6,
+     "nPl": 10,
+     "bestPos": 75
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.42840689804246157,
+    "deezerRank": 451861,
+    "youtubeViews": 334128074
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.707,
+   "playlistCount": 10,
+   "isrc": "US5TA2100022"
+  },
+  {
+   "key": "blackpink|how you like that",
+   "artist": "BLACKPINK",
+   "title": "How You Like That",
+   "rawTitle": "How You Like That",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7215771595653601,
+    "deezerRank": 699459,
+    "youtubeViews": 317071364
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.686,
+   "playlistCount": 15,
+   "isrc": "KRA402000111"
+  },
+  {
+   "key": "enhypen|given taken",
+   "artist": "ENHYPEN",
+   "title": "Given-Taken",
+   "rawTitle": "Given-Taken",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 95
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 6,
+     "nPl": 10,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4992698053468442,
+    "deezerRank": 592202,
+    "youtubeViews": 97456876
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.683,
+   "playlistCount": 9,
+   "isrc": "USA2P2041798"
+  },
+  {
+   "key": "enhypen|bite me",
+   "artist": "ENHYPEN",
+   "title": "Bite Me",
+   "rawTitle": "Bite Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5755169166524727,
+    "deezerRank": 720616,
+    "youtubeViews": 220307337
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.679,
+   "playlistCount": 12,
+   "isrc": "USA2P2319853"
+  },
+  {
+   "key": "2ne1|i am the best",
+   "artist": "2NE1",
+   "title": "I Am The Best",
+   "rawTitle": "I Am The Best",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 18,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 184
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5918196907222713,
+    "deezerRank": 619626,
+    "youtubeViews": 19686587
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.671,
+   "playlistCount": 23,
+   "isrc": "USUM71417913"
+  },
+  {
+   "key": "bts|on",
+   "artist": "BTS",
+   "title": "ON",
+   "rawTitle": "ON",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 690439,
+    "youtubeViews": 696593999
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.667,
+   "playlistCount": 12,
+   "isrc": "QM4TX2001949"
+  },
+  {
+   "key": "le sserafim|hot",
+   "artist": "LE SSERAFIM",
+   "title": "HOT",
+   "rawTitle": "HOT",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5668172811118862,
+    "deezerRank": 616807,
+    "youtubeViews": 85211454
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.662,
+   "playlistCount": 13,
+   "isrc": "USA2P2506404"
+  },
+  {
+   "key": "newjeans|ditto",
+   "artist": "NewJeans",
+   "title": "Ditto",
+   "rawTitle": "Ditto",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 33
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 168
+    },
+    "youtube": {
+     "playlists": 6,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2508823707294646,
+    "deezerRank": 665336,
+    "youtubeViews": 242287111
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.66,
+   "playlistCount": 8,
+   "isrc": "USA2P2254487"
+  },
+  {
+   "key": "stayc|asap",
+   "artist": "STAYC",
+   "title": "ASAP",
+   "rawTitle": "ASAP",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 45
+    },
+    "youtube": {
+     "playlists": 6,
+     "nPl": 10,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3931955223999759,
+    "deezerRank": 424996,
+    "youtubeViews": 119465778
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.66,
+   "playlistCount": 8,
+   "isrc": "KRA382102364"
+  },
+  {
+   "key": "red velvet|red flavor",
+   "artist": "Red Velvet",
+   "title": "빨간 맛 Red Flavor",
+   "rawTitle": "빨간 맛 Red Flavor",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 13,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4937317715982317,
+    "deezerRank": 460694,
+    "youtubeViews": 74590393
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.652,
+   "playlistCount": 19,
+   "isrc": "KRA301700278"
+  },
+  {
+   "key": "exo|love shot",
+   "artist": "EXO",
+   "title": "Love Shot",
+   "rawTitle": "Love Shot",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5286812132294891,
+    "deezerRank": 596251,
+    "youtubeViews": 683392708
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.65,
+   "playlistCount": 14,
+   "isrc": "KRA301800573"
+  },
+  {
+   "key": "red velvet|bad boy",
+   "artist": "Red Velvet",
+   "title": "Bad Boy",
+   "rawTitle": "Bad Boy",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 104
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5051609744961143,
+    "deezerRank": 484452,
+    "youtubeViews": 454396564
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.65,
+   "playlistCount": 14,
+   "isrc": "KRA301800049"
+  },
+  {
+   "key": "twice|what is love",
+   "artist": "TWICE",
+   "title": "What is Love?",
+   "rawTitle": "What is Love?",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 13,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.53947232072447,
+    "deezerRank": 647317,
+    "youtubeViews": 963864929
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.645,
+   "playlistCount": 17,
+   "isrc": "US5TA1800038"
+  },
+  {
+   "key": "stray kids|maniac",
+   "artist": "Stray Kids",
+   "title": "MANIAC",
+   "rawTitle": "MANIAC",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 756744,
+    "youtubeViews": 363850973
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.643,
+   "playlistCount": 11,
+   "isrc": "US5TA2200027"
+  },
+  {
+   "key": "bts|fake love",
+   "artist": "BTS",
+   "title": "FAKE LOVE",
+   "rawTitle": "FAKE LOVE",
+   "bySource": {
+    "deezer": {
+     "playlists": 14,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 731949,
+    "youtubeViews": 1422319156
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.633,
+   "playlistCount": 17,
+   "isrc": "QM4TX1817912"
+  },
+  {
+   "key": "bts|swim",
+   "artist": "BTS",
+   "title": "SWIM",
+   "rawTitle": "SWIM",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6136975422031662,
+    "deezerRank": 931547,
+    "youtubeViews": 182029852
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.626,
+   "playlistCount": 12,
+   "isrc": "USA2P2600449"
+  },
+  {
+   "key": "aespa|next level",
+   "artist": "aespa",
+   "title": "Next Level",
+   "rawTitle": "Next Level",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5573932781695956,
+    "deezerRank": 546944,
+    "youtubeViews": 328614411
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.626,
+   "playlistCount": 13,
+   "isrc": "KRA302100169"
+  },
+  {
+   "key": "twice|feels",
+   "artist": "TWICE",
+   "title": "The Feels",
+   "rawTitle": "The Feels",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.553621145281061,
+    "deezerRank": 626033,
+    "youtubeViews": 539238566
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.626,
+   "playlistCount": 13,
+   "isrc": "US5TA2100080"
+  },
+  {
+   "key": "enhypen|drunk dazed",
+   "artist": "ENHYPEN",
+   "title": "Drunk-Dazed",
+   "rawTitle": "Drunk-Dazed",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 685460,
+    "youtubeViews": 173982756
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.619,
+   "playlistCount": 10,
+   "isrc": "USA2P2108330"
+  },
+  {
+   "key": "aespa|black mamba",
+   "artist": "aespa",
+   "title": "Black Mamba",
+   "rawTitle": "Black Mamba",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 35
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 547892,
+    "youtubeViews": 294335713
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.619,
+   "playlistCount": 10,
+   "isrc": "KRA302000590"
+  },
+  {
+   "key": "le sserafim|unforgiven",
+   "artist": "LE SSERAFIM",
+   "title": "UNFORGIVEN (feat. Nile Rodgers)",
+   "rawTitle": "UNFORGIVEN (feat. Nile Rodgers)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 547366,
+    "youtubeViews": 159564420
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.619,
+   "playlistCount": 10,
+   "isrc": "USA2P2310663"
+  },
+  {
+   "key": "hearts2hearts|rude",
+   "artist": "Hearts2Hearts",
+   "title": "RUDE!",
+   "rawTitle": "RUDE!",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6092491727191826,
+    "deezerRank": 725093,
+    "youtubeViews": 175591878
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.614,
+   "playlistCount": 11,
+   "isrc": "KRA302600032"
+  },
+  {
+   "key": "stray kids|god s menu",
+   "artist": "Stray Kids",
+   "title": "God’s Menu",
+   "rawTitle": "God’s Menu",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 703437,
+    "youtubeViews": 96448661
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.614,
+   "playlistCount": 13,
+   "isrc": "US5TA2000104"
+  },
+  {
+   "key": "twice|tt",
+   "artist": "TWICE",
+   "title": "TT",
+   "rawTitle": "TT",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4854637176822879,
+    "deezerRank": 505417,
+    "youtubeViews": 723115408
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.61,
+   "playlistCount": 15,
+   "isrc": "US5TA1600082"
+  },
+  {
+   "key": "newjeans|omg",
+   "artist": "NewJeans",
+   "title": "OMG",
+   "rawTitle": "OMG",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5635975641816839,
+    "deezerRank": 628939,
+    "youtubeViews": 442612467
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.607,
+   "playlistCount": 9,
+   "isrc": "USA2P2251723"
+  },
+  {
+   "key": "twice|feel special",
+   "artist": "TWICE",
+   "title": "Feel Special",
+   "rawTitle": "Feel Special",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5038287573291713,
+    "deezerRank": 525892,
+    "youtubeViews": 560335038
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.602,
+   "playlistCount": 12,
+   "isrc": "US5TA1900074"
+  },
+  {
+   "key": "newjeans|super shy",
+   "artist": "NewJeans",
+   "title": "Super Shy",
+   "rawTitle": "Super Shy",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 709933,
+    "youtubeViews": 307724221
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.595,
+   "playlistCount": 9,
+   "isrc": "USA2P2330068"
+  },
+  {
+   "key": "bts|dna",
+   "artist": "BTS",
+   "title": "DNA",
+   "rawTitle": "DNA",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5282598421475956,
+    "deezerRank": 618604,
+    "youtubeViews": 1678276763
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.586,
+   "playlistCount": 14,
+   "isrc": "KRA381702187"
+  },
+  {
+   "key": "blackpink|lovesick girls",
+   "artist": "BLACKPINK",
+   "title": "Lovesick Girls",
+   "rawTitle": "Lovesick Girls",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 90
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6323412876940474,
+    "deezerRank": 639193,
+    "youtubeViews": 294281765
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.579,
+   "playlistCount": 11,
+   "isrc": "KRA402000136"
+  },
+  {
+   "key": "illit|not cute anymore",
+   "artist": "ILLIT",
+   "title": "NOT CUTE ANYMORE",
+   "rawTitle": "NOT CUTE ANYMORE",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6261123514110992,
+    "deezerRank": 726284,
+    "youtubeViews": 95648381
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.579,
+   "playlistCount": 10,
+   "isrc": "USA2P2551249"
+  },
+  {
+   "key": "aespa|drama",
+   "artist": "aespa",
+   "title": "Drama",
+   "rawTitle": "Drama",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 70
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.17477720076583458,
+    "deezerRank": 698125,
+    "youtubeViews": 322334570
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.579,
+   "playlistCount": 11,
+   "isrc": "KRA302300350"
+  },
+  {
+   "key": "twice|dance the night away",
+   "artist": "TWICE",
+   "title": "Dance The Night Away",
+   "rawTitle": "Dance The Night  Away",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 109
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.45139244266070944,
+    "deezerRank": 468145,
+    "youtubeViews": 407697110
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.579,
+   "playlistCount": 11,
+   "isrc": "US5TA1800053"
+  },
+  {
+   "key": "jennie|like jennie",
+   "artist": "JENNIE",
+   "title": "like JENNIE",
+   "rawTitle": "like JENNIE",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 78
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7427695354877879,
+    "deezerRank": 832011,
+    "youtubeViews": 312581476
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.574,
+   "playlistCount": 13,
+   "isrc": "USQX92500261"
+  },
+  {
+   "key": "nayeon|pop",
+   "artist": "NAYEON",
+   "title": "POP!",
+   "rawTitle": "POP!",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 526002,
+    "youtubeViews": 264155997
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.571,
+   "playlistCount": 8,
+   "isrc": "US5TA2200041"
+  },
+  {
+   "key": "ive|after like",
+   "artist": "IVE",
+   "title": "After LIKE",
+   "rawTitle": "After LIKE",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 590337,
+    "youtubeViews": 377430756
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.571,
+   "playlistCount": 8,
+   "isrc": "QMBZ92254957"
+  },
+  {
+   "key": "enhypen|fever",
+   "artist": "ENHYPEN",
+   "title": "FEVER",
+   "rawTitle": "FEVER",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 644913,
+    "youtubeViews": 141740240
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.571,
+   "playlistCount": 8,
+   "isrc": "USA2P2108331"
+  },
+  {
+   "key": "itzy|in the morning",
+   "artist": "ITZY",
+   "title": "In the morning",
+   "rawTitle": "In the morning",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 25
+    },
+    "youtube": {
+     "playlists": 5,
+     "nPl": 10,
+     "bestPos": 80
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 473411,
+    "youtubeViews": 266769400
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.571,
+   "playlistCount": 8,
+   "isrc": "US5TA2100004"
+  },
+  {
+   "key": "exo|growl",
+   "artist": "EXO",
+   "title": "으르렁 Growl",
+   "rawTitle": "으르렁 Growl",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 15,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 97
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.42588686231334244,
+    "deezerRank": 485483,
+    "youtubeViews": 58772578
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.564,
+   "playlistCount": 19,
+   "isrc": "KRA301300166"
+  },
+  {
+   "key": "aespa|rich man",
+   "artist": "aespa",
+   "title": "Rich Man",
+   "rawTitle": "Rich Man",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4955430557018479,
+    "deezerRank": 632866,
+    "youtubeViews": 69292274
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.562,
+   "playlistCount": 12,
+   "isrc": "KRA302500361"
+  },
+  {
+   "key": "bts|butter",
+   "artist": "BTS",
+   "title": "Butter",
+   "rawTitle": "Butter",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 84
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 109
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6338956451543087,
+    "deezerRank": 785889,
+    "youtubeViews": 1127327953
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.555,
+   "playlistCount": 10,
+   "isrc": "QM6MZ2156864"
+  },
+  {
+   "key": "illit|magnetic",
+   "artist": "ILLIT",
+   "title": "Magnetic",
+   "rawTitle": "Magnetic",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6485635432140092,
+    "deezerRank": 736074,
+    "youtubeViews": 384261435
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.543,
+   "playlistCount": 9,
+   "isrc": "USA2P2413259"
+  },
+  {
+   "key": "newjeans|hype boy",
+   "artist": "NewJeans",
+   "title": "Hype Boy",
+   "rawTitle": "Hype Boy",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 568695,
+    "youtubeViews": 410927123
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.543,
+   "playlistCount": 10,
+   "isrc": "USA2P2230222"
+  },
+  {
+   "key": "girls generation|gee",
+   "artist": "Girls' Generation",
+   "title": "Gee",
+   "rawTitle": "Gee",
+   "bySource": {
+    "tidal": {
+     "playlists": 5,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 15,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4650880171132118,
+    "deezerRank": 533631
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.536,
+   "playlistCount": 20,
+   "isrc": "KRA340918957"
+  },
+  {
+   "key": "bts|permission to dance",
+   "artist": "BTS",
+   "title": "Permission to Dance",
+   "rawTitle": "Permission to Dance",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 619797,
+    "youtubeViews": 738451659
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.519,
+   "playlistCount": 9,
+   "isrc": "QMFME2102684"
+  },
+  {
+   "key": "red velvet|psycho",
+   "artist": "Red Velvet",
+   "title": "Psycho",
+   "rawTitle": "Psycho",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 542923,
+    "youtubeViews": 442522920
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.519,
+   "playlistCount": 9,
+   "isrc": "KRA301900597"
+  },
+  {
+   "key": "twice|yes or yes",
+   "artist": "TWICE",
+   "title": "YES or YES",
+   "rawTitle": "YES or YES",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 485099,
+    "youtubeViews": 447854693
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.514,
+   "playlistCount": 12,
+   "isrc": "US5TA1800109"
+  },
+  {
+   "key": "bts|black swan",
+   "artist": "BTS",
+   "title": "Black Swan",
+   "rawTitle": "Black Swan",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 103
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.507067112475848,
+    "deezerRank": 685657,
+    "youtubeViews": 624113666
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.507,
+   "playlistCount": 8,
+   "isrc": "QM4TW2013921"
+  },
+  {
+   "key": "aespa|spicy",
+   "artist": "aespa",
+   "title": "Spicy",
+   "rawTitle": "Spicy",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 56
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5075201832736438,
+    "deezerRank": 506435,
+    "youtubeViews": 194175419
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.507,
+   "playlistCount": 8,
+   "isrc": "KRA302300145"
+  },
+  {
+   "key": "le sserafim|iconic by mistake",
+   "artist": "LE SSERAFIM",
+   "title": "ICONIC BY MISTAKE",
+   "rawTitle": "ICONIC BY MISTAKE",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6000520246952221,
+    "deezerRank": 847828,
+    "youtubeViews": 227144091
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.502,
+   "playlistCount": 10,
+   "isrc": "USA2P2633014"
+  },
+  {
+   "key": "twice|i can t stop me",
+   "artist": "TWICE",
+   "title": "I CAN'T STOP ME",
+   "rawTitle": "I CAN'T STOP ME",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 50
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5460784502084588,
+    "deezerRank": 591126,
+    "youtubeViews": 167443682
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.502,
+   "playlistCount": 11,
+   "isrc": "US5TA2000134"
+  },
+  {
+   "key": "blackpink|pink venom",
+   "artist": "BLACKPINK",
+   "title": "Pink Venom",
+   "rawTitle": "Pink Venom",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.636382544276368,
+    "deezerRank": 728662,
+    "youtubeViews": 186626924
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.502,
+   "playlistCount": 11,
+   "isrc": "KRA402200017"
+  },
+  {
+   "key": "bts|2 0",
+   "artist": "BTS",
+   "title": "2.0",
+   "rawTitle": "2.0",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 102
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4745057002222635,
+    "deezerRank": 804848,
+    "youtubeViews": 237543818
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.495,
+   "playlistCount": 7,
+   "isrc": "USA2P2600447"
+  },
+  {
+   "key": "seventeen|hot",
+   "artist": "SEVENTEEN",
+   "title": "HOT",
+   "rawTitle": "HOT",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 495601,
+    "youtubeViews": 215833725
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.495,
+   "playlistCount": 8,
+   "isrc": "USA2P2146867"
+  },
+  {
+   "key": "bts|hooligan",
+   "artist": "BTS",
+   "title": "Hooligan",
+   "rawTitle": "Hooligan",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 835687,
+    "youtubeViews": 114143878
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.495,
+   "playlistCount": 8,
+   "isrc": "USA2P2600444"
+  },
+  {
+   "key": "newjeans|attention",
+   "artist": "NewJeans",
+   "title": "Attention",
+   "rawTitle": "Attention",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 25
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 619124,
+    "youtubeViews": 324883831
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.495,
+   "playlistCount": 8,
+   "isrc": "USA2P2230221"
+  },
+  {
+   "key": "exo|call me baby",
+   "artist": "EXO",
+   "title": "CALL ME BABY",
+   "rawTitle": "CALL ME BABY",
+   "bySource": {
+    "deezer": {
+     "playlists": 12,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 469114,
+    "youtubeViews": 351105990
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.486,
+   "playlistCount": 14,
+   "isrc": "KRA301500111"
+  },
+  {
+   "key": "le sserafim|celebration",
+   "artist": "LE SSERAFIM",
+   "title": "CELEBRATION",
+   "rawTitle": "CELEBRATION",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 42
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.49532216247510463,
+    "deezerRank": 656721,
+    "youtubeViews": 20769024
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.483,
+   "playlistCount": 7,
+   "isrc": "USA2P2622167"
+  },
+  {
+   "key": "cortis|redred",
+   "artist": "CORTIS",
+   "title": "REDRED",
+   "rawTitle": "REDRED",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.47505812872705616,
+    "deezerRank": 844099,
+    "youtubeViews": 98124630
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.479,
+   "playlistCount": 10,
+   "isrc": "USA2P2607175"
+  },
+  {
+   "key": "jisoo|eyes closed",
+   "artist": "JISOO",
+   "title": "EYES CLOSED",
+   "rawTitle": "EYES CLOSED",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4470420367310378,
+    "deezerRank": 616347,
+    "youtubeViews": 115624191
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.479,
+   "playlistCount": 9,
+   "isrc": "USWB12503603"
+  },
+  {
+   "key": "rose|apt",
+   "artist": "ROSÉ",
+   "title": "APT.",
+   "rawTitle": "APT.",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.8796650553434723,
+    "deezerRank": 961145,
+    "youtubeViews": 2807643676
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.479,
+   "playlistCount": 9,
+   "isrc": "USAT22409172"
+  },
+  {
+   "key": "stray kids|chk chk boom",
+   "artist": "Stray Kids",
+   "title": "Chk Chk Boom",
+   "rawTitle": "Chk Chk Boom",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6780297050574132,
+    "deezerRank": 824954,
+    "youtubeViews": 222879638
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.479,
+   "playlistCount": 10,
+   "isrc": "US5TA2400140"
+  },
+  {
+   "key": "katseye|gabriela",
+   "artist": "KATSEYE",
+   "title": "Gabriela",
+   "rawTitle": "Gabriela",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7579849316243544,
+    "deezerRank": 955863,
+    "youtubeViews": 103239280
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.474,
+   "playlistCount": 12,
+   "isrc": "USUM72503465"
+  },
+  {
+   "key": "katseye|gameboy",
+   "artist": "KATSEYE",
+   "title": "Gameboy",
+   "rawTitle": "Gameboy",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 27
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 769425,
+    "youtubeViews": 240372841
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.471,
+   "playlistCount": 7,
+   "isrc": "USUM72503467"
+  },
+  {
+   "key": "ive|i am",
+   "artist": "IVE",
+   "title": "I AM",
+   "rawTitle": "I AM",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 619247,
+    "youtubeViews": 416316925
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.471,
+   "playlistCount": 7,
+   "isrc": "QM4TX2337764"
+  },
+  {
+   "key": "i dle|tomboy",
+   "artist": "(G)I-DLE",
+   "title": "TOMBOY",
+   "rawTitle": "TOMBOY",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 595137,
+    "youtubeViews": 408360673
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.471,
+   "playlistCount": 7,
+   "isrc": "KRA392100080"
+  },
+  {
+   "key": "super junior|sorry sorry",
+   "artist": "SUPER JUNIOR",
+   "title": "쏘리 쏘리 Sorry, Sorry",
+   "rawTitle": "쏘리 쏘리 Sorry, Sorry",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 102
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.44297941846391475,
+    "deezerRank": 435332,
+    "youtubeViews": 34397760
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.469,
+   "playlistCount": 15,
+   "isrc": "KRA300803166"
+  },
+  {
+   "key": "blackpink|ice cream",
+   "artist": "BLACKPINK",
+   "title": "Ice Cream",
+   "rawTitle": "Ice Cream",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5849150881397261,
+    "deezerRank": 660293,
+    "youtubeViews": 149353720
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.467,
+   "playlistCount": 9,
+   "isrc": "KRA402000131"
+  },
+  {
+   "key": "blackpink|shut down",
+   "artist": "BLACKPINK",
+   "title": "Shut Down",
+   "rawTitle": "Shut Down",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 730223,
+    "youtubeViews": 276727760
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.467,
+   "playlistCount": 10,
+   "isrc": "KRA402200020"
+  },
+  {
+   "key": "twice|cheer up",
+   "artist": "TWICE",
+   "title": "CHEER UP",
+   "rawTitle": "CHEER UP",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 39
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 58
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4755131320084527,
+    "deezerRank": 512279,
+    "youtubeViews": 609369270
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.462,
+   "playlistCount": 12,
+   "isrc": "US5TA1600021"
+  },
+  {
+   "key": "aespa|supernova",
+   "artist": "aespa",
+   "title": "Supernova",
+   "rawTitle": "Supernova",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 29
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 104
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5996956319506089,
+    "deezerRank": 637332,
+    "youtubeViews": 262061036
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.462,
+   "playlistCount": 11,
+   "isrc": "KRA302400090"
+  },
+  {
+   "key": "blackpink|kill this love",
+   "artist": "BLACKPINK",
+   "title": "Kill This Love",
+   "rawTitle": "Kill This Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 750703,
+    "youtubeViews": 121979750
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.462,
+   "playlistCount": 13,
+   "isrc": "KRA401900005"
+  },
+  {
+   "key": "le sserafim|boompala",
+   "artist": "LE SSERAFIM",
+   "title": "BOOMPALA",
+   "rawTitle": "BOOMPALA",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 74
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5372078554556534,
+    "deezerRank": 698873,
+    "youtubeViews": 94726571
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.455,
+   "playlistCount": 8,
+   "isrc": "USA2P2622176"
+  },
+  {
+   "key": "lisa|money",
+   "artist": "LISA",
+   "title": "MONEY",
+   "rawTitle": "MONEY",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 79
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6648483179037226,
+    "deezerRank": 714376,
+    "youtubeViews": 282987913
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.455,
+   "playlistCount": 9,
+   "isrc": "KRA402100099"
+  },
+  {
+   "key": "stray kids|lalalala",
+   "artist": "Stray Kids",
+   "title": "LALALALA",
+   "rawTitle": "LALALALA",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 71
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1940178897746927,
+    "deezerRank": 773537,
+    "youtubeViews": 104430546
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.455,
+   "playlistCount": 9,
+   "isrc": "US5TA2300151"
+  },
+  {
+   "key": "twice|more and more",
+   "artist": "TWICE",
+   "title": "MORE & MORE",
+   "rawTitle": "MORE & MORE",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 88
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4733351361196413,
+    "deezerRank": 437764,
+    "youtubeViews": 379950396
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.455,
+   "playlistCount": 9,
+   "isrc": "US5TA2000050"
+  },
+  {
+   "key": "bts|not today",
+   "artist": "BTS",
+   "title": "Not Today",
+   "rawTitle": "Not Today",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.49577777040693655,
+    "deezerRank": 659253,
+    "youtubeViews": 633968217
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.455,
+   "playlistCount": 9,
+   "isrc": "KRA381700254"
+  },
+  {
+   "key": "exo|ko ko bop",
+   "artist": "EXO",
+   "title": "Ko Ko Bop",
+   "rawTitle": "Ko Ko Bop",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 64
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4534657057562186,
+    "deezerRank": 436416,
+    "youtubeViews": 375662072
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.45,
+   "playlistCount": 11,
+   "isrc": "KRA301700304"
+  },
+  {
+   "key": "stayc|run2u",
+   "artist": "STAYC",
+   "title": "RUN2U",
+   "rawTitle": "RUN2U",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 25
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 395178,
+    "youtubeViews": 75159837
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.448,
+   "playlistCount": 6,
+   "isrc": "KRA382203169"
+  },
+  {
+   "key": "stray kids|case 143",
+   "artist": "Stray Kids",
+   "title": "CASE 143",
+   "rawTitle": "CASE 143",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 40
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 685068,
+    "youtubeViews": 256167780
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.448,
+   "playlistCount": 6,
+   "isrc": "US5TA2200101"
+  },
+  {
+   "key": "exid|up and down",
+   "artist": "EXID",
+   "title": "Up & Down",
+   "rawTitle": "Up & Down",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4702744901353533,
+    "deezerRank": 412866,
+    "youtubeViews": 43568926
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.445,
+   "playlistCount": 14,
+   "isrc": "KRA031209577"
+  },
+  {
+   "key": "stray kids|thunderous",
+   "artist": "Stray Kids",
+   "title": "Thunderous",
+   "rawTitle": "Thunderous",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 20
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 108
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 678906,
+    "youtubeViews": 89061730
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.443,
+   "playlistCount": 9,
+   "isrc": "US5TA2100068"
+  },
+  {
+   "key": "katseye|gnarly",
+   "artist": "KATSEYE",
+   "title": "Gnarly",
+   "rawTitle": "Gnarly",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 85
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6995631425249,
+    "deezerRank": 820566,
+    "youtubeViews": 255350806
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.438,
+   "playlistCount": 10,
+   "isrc": "USUM72503410"
+  },
+  {
+   "key": "le sserafim|crazy",
+   "artist": "LE SSERAFIM",
+   "title": "CRAZY",
+   "rawTitle": "CRAZY",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 102
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6597986653835317,
+    "deezerRank": 673004,
+    "youtubeViews": 245499660
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.438,
+   "playlistCount": 11,
+   "isrc": "USA2P2449061"
+  },
+  {
+   "key": "boynextdoor|hollywood action",
+   "artist": "BOYNEXTDOOR",
+   "title": "Hollywood Action",
+   "rawTitle": "Hollywood Action",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 63
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4179799735182727,
+    "deezerRank": 572359,
+    "youtubeViews": 37394788
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.431,
+   "playlistCount": 7,
+   "isrc": "USA2P2548368"
+  },
+  {
+   "key": "twice|talk that talk",
+   "artist": "TWICE",
+   "title": "Talk that Talk",
+   "rawTitle": "Talk that Talk",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 509061,
+    "youtubeViews": 223367470
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.424,
+   "playlistCount": 5,
+   "isrc": "US5TA2200073"
+  },
+  {
+   "key": "seventeen|very nice",
+   "artist": "SEVENTEEN",
+   "title": "VERY NICE",
+   "rawTitle": "VERY NICE",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4627500810050678,
+    "deezerRank": 475767,
+    "youtubeViews": 86551755
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.421,
+   "playlistCount": 13,
+   "isrc": "KRA381601262"
+  },
+  {
+   "key": "blackpink|jump",
+   "artist": "BLACKPINK",
+   "title": "JUMP",
+   "rawTitle": "JUMP",
+   "bySource": {
+    "tidal": {
+     "playlists": 5,
+     "nPl": 28,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 99
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7812931874747872,
+    "deezerRank": 892730,
+    "youtubeViews": 280647191
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.421,
+   "playlistCount": 12,
+   "isrc": "KRA402400094"
+  },
+  {
+   "key": "girls generation|i got a boy",
+   "artist": "Girls' Generation",
+   "title": "I GOT A BOY",
+   "rawTitle": "I GOT A BOY",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 111
+    },
+    "deezer": {
+     "playlists": 12,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 121
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3747051850096262,
+    "deezerRank": 404914,
+    "youtubeViews": 27146376
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.421,
+   "playlistCount": 14,
+   "isrc": "KRA301200552"
+  },
+  {
+   "key": "blackpink|typa girl",
+   "artist": "BLACKPINK",
+   "title": "Typa Girl",
+   "rawTitle": "Typa Girl",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 595051,
+    "youtubeViews": 145623051
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.419,
+   "playlistCount": 8,
+   "isrc": "KRA402200021"
+  },
+  {
+   "key": "wonder girls|nobody",
+   "artist": "Wonder Girls",
+   "title": "Nobody",
+   "rawTitle": "Nobody",
+   "bySource": {
+    "tidal": {
+     "playlists": 5,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3263291127058695,
+    "deezerRank": 343552
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.417,
+   "playlistCount": 15,
+   "isrc": "KRA330800019"
+  },
+  {
+   "key": "nmixx|blue valentine",
+   "artist": "NMIXX",
+   "title": "Blue Valentine",
+   "rawTitle": "Blue Valentine",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 33
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5006256465698297,
+    "deezerRank": 580600,
+    "youtubeViews": 60677861
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.414,
+   "playlistCount": 9,
+   "isrc": "US5TA2500202"
+  },
+  {
+   "key": "shinee|view",
+   "artist": "SHINee",
+   "title": "View",
+   "rawTitle": "View",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 51
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4150580884568644,
+    "deezerRank": 391268,
+    "youtubeViews": 69476418
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.414,
+   "playlistCount": 10,
+   "isrc": "KRA301500251"
+  },
+  {
+   "key": "twice|this is for",
+   "artist": "TWICE",
+   "title": "THIS IS FOR",
+   "rawTitle": "THIS IS FOR",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 37
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5423251890038775,
+    "deezerRank": 626567,
+    "youtubeViews": 157741652
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.414,
+   "playlistCount": 9,
+   "isrc": "US5TA2500103"
+  },
+  {
+   "key": "bts|blood sweat and tears",
+   "artist": "BTS",
+   "title": "Blood Sweat & Tears",
+   "rawTitle": "Blood Sweat & Tears",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 191
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5041458804794406,
+    "deezerRank": 648535,
+    "youtubeViews": 105245606
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.41,
+   "playlistCount": 13,
+   "isrc": "KRA381700240"
+  },
+  {
+   "key": "wonder girls|tell me",
+   "artist": "Wonder Girls",
+   "title": "Tell Me",
+   "rawTitle": "Tell Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.43564420246260294,
+    "deezerRank": 574194,
+    "youtubeViews": 72273230
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.41,
+   "playlistCount": 13,
+   "isrc": "US5TA1000025"
+  },
+  {
+   "key": "katseye|touch",
+   "artist": "KATSEYE",
+   "title": "Touch",
+   "rawTitle": "Touch",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6881866509854534,
+    "deezerRank": 805287,
+    "youtubeViews": 320449130
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.407,
+   "playlistCount": 7,
+   "isrc": "USUM72407248"
+  },
+  {
+   "key": "babymonster|batter up",
+   "artist": "BABYMONSTER",
+   "title": "BATTER UP",
+   "rawTitle": "BATTER UP",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 60
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 34
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5609954271845838,
+    "deezerRank": 553388,
+    "youtubeViews": 66434328
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.407,
+   "playlistCount": 7,
+   "isrc": "KRA402300048"
+  },
+  {
+   "key": "enhypen|sweet venom",
+   "artist": "ENHYPEN",
+   "title": "Sweet Venom",
+   "rawTitle": "Sweet Venom",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 64
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1478802559403442,
+    "deezerRank": 579150,
+    "youtubeViews": 99339229
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.407,
+   "playlistCount": 7,
+   "isrc": "USA2P2343662"
+  },
+  {
+   "key": "jennie|you and me",
+   "artist": "JENNIE",
+   "title": "You & Me",
+   "rawTitle": "You & Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 81
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.22632212027574797,
+    "deezerRank": 585940,
+    "youtubeViews": 144289532
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.407,
+   "playlistCount": 7,
+   "isrc": "KRA402300041"
+  },
+  {
+   "key": "newjeans|supernatural",
+   "artist": "NewJeans",
+   "title": "Supernatural",
+   "rawTitle": "Supernatural",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 42
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4960723462972445,
+    "deezerRank": 625313,
+    "youtubeViews": 184517758
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.407,
+   "playlistCount": 7,
+   "isrc": "USA2P2417518"
+  },
+  {
+   "key": "girls generation|forever 1",
+   "artist": "Girls' Generation",
+   "title": "FOREVER 1",
+   "rawTitle": "FOREVER 1",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 63
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 85
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3659331047853313,
+    "deezerRank": 362490,
+    "youtubeViews": 84988461
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.407,
+   "playlistCount": 7,
+   "isrc": "KRA302200135"
+  },
+  {
+   "key": "stray kids|miroh",
+   "artist": "Stray Kids",
+   "title": "MIROH",
+   "rawTitle": "MIROH",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5511876957626476,
+    "deezerRank": 669321,
+    "youtubeViews": 205838061
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.402,
+   "playlistCount": 10,
+   "isrc": "US5TA1900035"
+  },
+  {
+   "key": "pentagon|shine",
+   "artist": "PENTAGON",
+   "title": "Shine",
+   "rawTitle": "Shine",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 58
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.332462309128499,
+    "deezerRank": 444257,
+    "youtubeViews": 56228677
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.402,
+   "playlistCount": 10,
+   "isrc": "KRA391800013"
+  },
+  {
+   "key": "exo|lotto",
+   "artist": "EXO",
+   "title": "Lotto",
+   "rawTitle": "Lotto",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 79
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 41
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.431843213947128,
+    "deezerRank": 460894,
+    "youtubeViews": 213825252
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.402,
+   "playlistCount": 10,
+   "isrc": "KRA301600281"
+  },
+  {
+   "key": "bts|idol",
+   "artist": "BTS",
+   "title": "IDOL",
+   "rawTitle": "IDOL",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 52
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5588137476134648,
+    "deezerRank": 715513,
+    "youtubeViews": 1424233849
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.402,
+   "playlistCount": 10,
+   "isrc": "QM6MZ1886144"
+  },
+  {
+   "key": "twice|likey",
+   "artist": "TWICE",
+   "title": "Likey",
+   "rawTitle": "Likey",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.463417264783274,
+    "deezerRank": 434038,
+    "youtubeViews": 668802707
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.402,
+   "playlistCount": 10,
+   "isrc": "US5TA1700096"
+  },
+  {
+   "key": "blackpink|m v",
+   "artist": "BLACKPINK",
+   "title": "뛰어(JUMP)’ M/V",
+   "rawTitle": "뛰어(JUMP)’ M/V",
+   "bySource": {
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 2424824737
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.4,
+   "playlistCount": 4,
+   "isrc": null
+  },
+  {
+   "key": "enhypen|let me in",
+   "artist": "ENHYPEN",
+   "title": "Let Me In (20 CUBE)",
+   "rawTitle": "Let Me In (20 CUBE)",
+   "bySource": {
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 58148285
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.4,
+   "playlistCount": 4,
+   "isrc": null
+  },
+  {
+   "key": "exo|monster",
+   "artist": "EXO",
+   "title": "Monster",
+   "rawTitle": "Monster",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 75
+    },
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 76
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5187532000409443,
+    "deezerRank": 559580,
+    "youtubeViews": 482498965
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.398,
+   "playlistCount": 13,
+   "isrc": "KRA301600167"
+  },
+  {
+   "key": "newjeans|how sweet",
+   "artist": "NewJeans",
+   "title": "How Sweet",
+   "rawTitle": "How Sweet",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 119
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5153131110635027,
+    "deezerRank": 591638,
+    "youtubeViews": 201332545
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.395,
+   "playlistCount": 6,
+   "isrc": "USA2P2414843"
+  },
+  {
+   "key": "aespa|savage",
+   "artist": "aespa",
+   "title": "Savage",
+   "rawTitle": "Savage",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 506932,
+    "youtubeViews": 284942657
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.395,
+   "playlistCount": 7,
+   "isrc": "KRA302100326"
+  },
+  {
+   "key": "rose|on the ground",
+   "artist": "ROSÉ",
+   "title": "On The Ground",
+   "rawTitle": "On The Ground",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 604305,
+    "youtubeViews": 42189397
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.395,
+   "playlistCount": 7,
+   "isrc": "KRA402100040"
+  },
+  {
+   "key": "rose|gone",
+   "artist": "ROSÉ",
+   "title": "Gone",
+   "rawTitle": "Gone",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 552177,
+    "youtubeViews": 39681591
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.395,
+   "playlistCount": 7,
+   "isrc": "KRA402100041"
+  },
+  {
+   "key": "stray kids|s class",
+   "artist": "Stray Kids",
+   "title": "S-Class",
+   "rawTitle": "S-Class",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 701488,
+    "youtubeViews": 79667630
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.395,
+   "playlistCount": 7,
+   "isrc": "US5TA2300034"
+  },
+  {
+   "key": "ive|eleven",
+   "artist": "IVE",
+   "title": "ELEVEN",
+   "rawTitle": "ELEVEN",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 116
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 536500,
+    "youtubeViews": 269647424
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.395,
+   "playlistCount": 7,
+   "isrc": "KRA382163861"
+  },
+  {
+   "key": "aespa|lemonade",
+   "artist": "aespa",
+   "title": "LEMONADE",
+   "rawTitle": "LEMONADE",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5892203818499919,
+    "deezerRank": 754835,
+    "youtubeViews": 111143711
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.39,
+   "playlistCount": 9,
+   "isrc": "KRA302600098"
+  },
+  {
+   "key": "bigbang|fantastic baby",
+   "artist": "BIGBANG",
+   "title": "FANTASTIC BABY",
+   "rawTitle": "FANTASTIC BABY",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 43
+    },
+    "deezer": {
+     "playlists": 13,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4838691132503946,
+    "deezerRank": 591286
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.381,
+   "playlistCount": 15,
+   "isrc": "KRA341200780"
+  },
+  {
+   "key": "bts|save me",
+   "artist": "BTS",
+   "title": "Save Me",
+   "rawTitle": "Save Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.48456909030016604,
+    "deezerRank": 644735,
+    "youtubeViews": 836145078
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.379,
+   "playlistCount": 9,
+   "isrc": "KRA381600801"
+  },
+  {
+   "key": "ive|bang bang",
+   "artist": "IVE",
+   "title": "BANG BANG",
+   "rawTitle": "BANG BANG",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5778662911245945,
+    "deezerRank": 705035,
+    "youtubeViews": 78282111
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.379,
+   "playlistCount": 8,
+   "isrc": "US6R22573267"
+  },
+  {
+   "key": "fifty fifty|cupid",
+   "artist": "FIFTY FIFTY",
+   "title": "Cupid",
+   "rawTitle": "Cupid",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4593629465994047,
+    "deezerRank": 598852,
+    "youtubeViews": 21785368
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.379,
+   "playlistCount": 8,
+   "isrc": "KSA012239180"
+  },
+  {
+   "key": "f|electric shock",
+   "artist": "f(x)",
+   "title": "Electric Shock",
+   "rawTitle": "Electric Shock",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 71
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 150
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3540474897518979,
+    "deezerRank": 386243,
+    "youtubeViews": 26042630
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.374,
+   "playlistCount": 12,
+   "isrc": "KRA301200346"
+  },
+  {
+   "key": "seventeen|world",
+   "artist": "SEVENTEEN",
+   "title": "_WORLD",
+   "rawTitle": "_WORLD",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 404639,
+    "youtubeViews": 107220417
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "USA2P2212522"
+  },
+  {
+   "key": "bts|life goes on",
+   "artist": "BTS",
+   "title": "Life Goes On",
+   "rawTitle": "Life Goes On",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 600660,
+    "youtubeViews": 614853740
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "QMBZ92051791"
+  },
+  {
+   "key": "itzy|not shy",
+   "artist": "ITZY",
+   "title": "Not Shy",
+   "rawTitle": "Not Shy",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 482860,
+    "youtubeViews": 217877989
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "US5TA2000074"
+  },
+  {
+   "key": "weeekly|after school",
+   "artist": "Weeekly",
+   "title": "After School",
+   "rawTitle": "After School",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 452016,
+    "youtubeViews": 89216433
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "KRA382101559"
+  },
+  {
+   "key": "aespa|girls",
+   "artist": "aespa",
+   "title": "Girls",
+   "rawTitle": "Girls",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 475556,
+    "youtubeViews": 167778282
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "KRA302200097"
+  },
+  {
+   "key": "itzy|loco",
+   "artist": "ITZY",
+   "title": "LOCO",
+   "rawTitle": "LOCO",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 530208,
+    "youtubeViews": 275858703
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "US5TA2100051"
+  },
+  {
+   "key": "enhypen|bloody paradise",
+   "artist": "ENHYPEN",
+   "title": "Bloody Paradise",
+   "rawTitle": "Bloody Paradise",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 36
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 821522,
+    "youtubeViews": 81705568
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "USA2P2637926"
+  },
+  {
+   "key": "blackpink|ddu du ddu du",
+   "artist": "BLACKPINK",
+   "title": "DDU-DU DDU-DU",
+   "rawTitle": "DDU-DU DDU-DU",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 40
+    },
+    "deezer": {
+     "playlists": 14,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7064280967604037,
+    "deezerRank": 716356
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.369,
+   "playlistCount": 15,
+   "isrc": "KRA401800096"
+  },
+  {
+   "key": "exo|tempo",
+   "artist": "EXO",
+   "title": "Tempo",
+   "rawTitle": "Tempo",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 103
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 418030,
+    "youtubeViews": 256122305
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.367,
+   "playlistCount": 9,
+   "isrc": "KRA301800481"
+  },
+  {
+   "key": "nmixx|o o",
+   "artist": "NMIXX",
+   "title": "O.O",
+   "rawTitle": "O.O",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 60
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 79
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.42440273579623056,
+    "deezerRank": 13741,
+    "youtubeViews": 122158672
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.36,
+   "playlistCount": 5,
+   "isrc": "US5TA2100138"
+  },
+  {
+   "key": "tvxq|mirotic",
+   "artist": "TVXQ!",
+   "title": "주문-MIROTIC",
+   "rawTitle": "주문-MIROTIC",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 38
+    },
+    "deezer": {
+     "playlists": 12,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.36600206863682316,
+    "deezerRank": 447555
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.357,
+   "playlistCount": 14,
+   "isrc": "KRA300803143"
+  },
+  {
+   "key": "got7|if you do",
+   "artist": "GOT7",
+   "title": "If You Do",
+   "rawTitle": "If You Do",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 83
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2014413940529293,
+    "deezerRank": 468470,
+    "youtubeViews": 260677545
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.355,
+   "playlistCount": 8,
+   "isrc": "US5TA1500082"
+  },
+  {
+   "key": "twice|heart shaker",
+   "artist": "TWICE",
+   "title": "Heart Shaker",
+   "rawTitle": "Heart Shaker",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 98
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 27
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3731498674897432,
+    "deezerRank": 401102,
+    "youtubeViews": 497917436
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.355,
+   "playlistCount": 8,
+   "isrc": "US5TA1700125"
+  },
+  {
+   "key": "exo|power",
+   "artist": "EXO",
+   "title": "Power",
+   "rawTitle": "Power",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 105
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.27651711461564776,
+    "deezerRank": 311374,
+    "youtubeViews": 105141800
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.355,
+   "playlistCount": 8,
+   "isrc": "KRA301700488"
+  },
+  {
+   "key": "stray kids|do it",
+   "artist": "Stray Kids",
+   "title": "Do It",
+   "rawTitle": "Do It",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5840631007539162,
+    "deezerRank": 786977,
+    "youtubeViews": 36870969
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.35,
+   "playlistCount": 10,
+   "isrc": "US5TA2500371"
+  },
+  {
+   "key": "red velvet|peek a boo",
+   "artist": "Red Velvet",
+   "title": "피카부 Peek-A-Boo",
+   "rawTitle": "피카부 Peek-A-Boo",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 107
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.433208313349707,
+    "deezerRank": 463858,
+    "youtubeViews": 74672323
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.35,
+   "playlistCount": 11,
+   "isrc": "KRA301700600"
+  },
+  {
+   "key": "shinee|don t call me",
+   "artist": "SHINee",
+   "title": "Don't Call Me",
+   "rawTitle": "Don't Call Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 400400,
+    "youtubeViews": 31894785
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.348,
+   "playlistCount": 5,
+   "isrc": "KRA302100030"
+  },
+  {
+   "key": "kai|rover",
+   "artist": "KAI",
+   "title": "Rover",
+   "rawTitle": "Rover",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 27
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 536060,
+    "youtubeViews": 108588665
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.348,
+   "playlistCount": 5,
+   "isrc": "KRA302300058"
+  },
+  {
+   "key": "newjeans|eta",
+   "artist": "NewJeans",
+   "title": "ETA",
+   "rawTitle": "ETA",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 620219,
+    "youtubeViews": 217888706
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.348,
+   "playlistCount": 5,
+   "isrc": "USA2P2330071"
+  },
+  {
+   "key": "b i|btbt",
+   "artist": "B.I",
+   "title": "BTBT",
+   "rawTitle": "BTBT",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 39
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10297,
+    "youtubeViews": 137045455
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.348,
+   "playlistCount": 5,
+   "isrc": "GBKPL2296992"
+  },
+  {
+   "key": "taemin|advice",
+   "artist": "TAEMIN",
+   "title": "Advice",
+   "rawTitle": "Advice",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 515070,
+    "youtubeViews": 24373835
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.348,
+   "playlistCount": 5,
+   "isrc": "KRA302100170"
+  },
+  {
+   "key": "red velvet|queendom",
+   "artist": "Red Velvet",
+   "title": "Queendom",
+   "rawTitle": "Queendom",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 113
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 384788,
+    "youtubeViews": 135236788
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.348,
+   "playlistCount": 5,
+   "isrc": "KRA302100268"
+  },
+  {
+   "key": "enhypen|blessed cursed",
+   "artist": "ENHYPEN",
+   "title": "Blessed-Cursed",
+   "rawTitle": "Blessed-Cursed",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 25
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 75
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 507265,
+    "youtubeViews": 71702530
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.348,
+   "playlistCount": 5,
+   "isrc": "USA2P2146747"
+  },
+  {
+   "key": "brown eyed girls|abracadabra",
+   "artist": "Brown Eyed Girls",
+   "title": "Abracadabra",
+   "rawTitle": "Abracadabra",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4243136879383244,
+    "deezerRank": 472084
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.345,
+   "playlistCount": 13,
+   "isrc": "KRA381207048"
+  },
+  {
+   "key": "kiiikiii|404",
+   "artist": "KiiiKiii",
+   "title": "404 (New Era)",
+   "rawTitle": "404 (New Era)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.556630429089266,
+    "deezerRank": 678020,
+    "youtubeViews": 32719626
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.343,
+   "playlistCount": 7,
+   "isrc": "QM4TW2606899"
+  },
+  {
+   "key": "coldplay|my universe",
+   "artist": "Coldplay",
+   "title": "My Universe",
+   "rawTitle": "My Universe",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 70
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 162
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7685105640098188,
+    "deezerRank": 834999,
+    "youtubeViews": 354638764
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.343,
+   "playlistCount": 7,
+   "isrc": "GBAYE2100779"
+  },
+  {
+   "key": "i dle|queencard",
+   "artist": "(G)I-DLE",
+   "title": "Queencard",
+   "rawTitle": "Queencard",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 670805,
+    "youtubeViews": 236561793
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.343,
+   "playlistCount": 8,
+   "isrc": "KRA392300001"
+  },
+  {
+   "key": "twice|signal",
+   "artist": "TWICE",
+   "title": "SIGNAL",
+   "rawTitle": "SIGNAL",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 436825,
+    "youtubeViews": 41189414
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.343,
+   "playlistCount": 8,
+   "isrc": "US5TA1700042"
+  },
+  {
+   "key": "le sserafim|fearless",
+   "artist": "LE SSERAFIM",
+   "title": "FEARLESS",
+   "rawTitle": "FEARLESS",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 95
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 614648,
+    "youtubeViews": 194128281
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.343,
+   "playlistCount": 8,
+   "isrc": "USA2P2219222"
+  },
+  {
+   "key": "wanna one|energetic",
+   "artist": "WANNA ONE",
+   "title": "Energetic",
+   "rawTitle": "Energetic",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3494416106221152,
+    "deezerRank": 379586,
+    "youtubeViews": 46448694
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.338,
+   "playlistCount": 10,
+   "isrc": "KRA491700108"
+  },
+  {
+   "key": "le sserafim|spaghetti",
+   "artist": "LE SSERAFIM",
+   "title": "SPAGHETTI",
+   "rawTitle": "SPAGHETTI",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 28,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 138
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.591375469099352,
+    "deezerRank": 700335,
+    "youtubeViews": 154802213
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.338,
+   "playlistCount": 9,
+   "isrc": "USA2P2552922"
+  },
+  {
+   "key": "taemin|move",
+   "artist": "TAEMIN",
+   "title": "MOVE",
+   "rawTitle": "MOVE",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 132
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4934213798574857,
+    "deezerRank": 505350,
+    "youtubeViews": 82786761
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.338,
+   "playlistCount": 10,
+   "isrc": "KRA301700529"
+  },
+  {
+   "key": "twice|like ooh ahh",
+   "artist": "TWICE",
+   "title": "Like Ooh-Ahh",
+   "rawTitle": "Like Ooh-Ahh",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 460129,
+    "youtubeViews": 540542702
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.338,
+   "playlistCount": 11,
+   "isrc": "US5TA1500093"
+  },
+  {
+   "key": "ikon|love scenario",
+   "artist": "iKON",
+   "title": "LOVE SCENARIO",
+   "rawTitle": "LOVE SCENARIO",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 76
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 544786,
+    "youtubeViews": 141560560
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.338,
+   "playlistCount": 11,
+   "isrc": "KRA401800015"
+  },
+  {
+   "key": "riize|do your dance",
+   "artist": "RIIZE",
+   "title": "Do your dance",
+   "rawTitle": "Do your dance",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 35
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.22440136593344326,
+    "youtubeViews": 19735378
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.336,
+   "playlistCount": 4,
+   "isrc": "KRA302600215"
+  },
+  {
+   "key": "i dle|crow",
+   "artist": "i-dle",
+   "title": "Crow",
+   "rawTitle": "Crow",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.34314883616512015,
+    "youtubeViews": 14519035
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.336,
+   "playlistCount": 4,
+   "isrc": "KRA392600005"
+  },
+  {
+   "key": "stray kids|this and that",
+   "artist": "Stray Kids",
+   "title": "This & That",
+   "rawTitle": "This & That",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 40
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5379514739611501,
+    "deezerRank": 824172,
+    "youtubeViews": 141536874
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.331,
+   "playlistCount": 7,
+   "isrc": "US5TA2600137"
+  },
+  {
+   "key": "lisa|sawadika",
+   "artist": "LISA",
+   "title": "SaWaDiKa",
+   "rawTitle": "SaWaDiKa",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 42
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 31
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6061119801375431,
+    "deezerRank": 849119,
+    "youtubeViews": 272786292
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.331,
+   "playlistCount": 7,
+   "isrc": "USRC12601645"
+  },
+  {
+   "key": "blackpink|forever young",
+   "artist": "BLACKPINK",
+   "title": "Forever Young",
+   "rawTitle": "Forever Young",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 98
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.568005964360103,
+    "deezerRank": 588754,
+    "youtubeViews": 152866158
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.331,
+   "playlistCount": 7,
+   "isrc": "KRA401800097"
+  },
+  {
+   "key": "girl s day|something",
+   "artist": "Girl's Day",
+   "title": "Something",
+   "rawTitle": "Something",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 101
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3356520353188167,
+    "deezerRank": 376826,
+    "youtubeViews": 10247508
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.326,
+   "playlistCount": 10,
+   "isrc": "KRA381205905"
+  },
+  {
+   "key": "girls generation|mr mr",
+   "artist": "Girls' Generation",
+   "title": "Mr.Mr.",
+   "rawTitle": "Mr.Mr.",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 73
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 96
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.36747637786514437,
+    "deezerRank": 388408,
+    "youtubeViews": 23659732
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.326,
+   "playlistCount": 10,
+   "isrc": "KRA301300351"
+  },
+  {
+   "key": "shinee|sherlock",
+   "artist": "SHINee",
+   "title": "Sherlock·셜록 (Clue + Note)",
+   "rawTitle": "Sherlock·셜록 (Clue + Note)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 110
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 193
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4011580079161018,
+    "deezerRank": 448682,
+    "youtubeViews": 49937775
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.326,
+   "playlistCount": 10,
+   "isrc": "KRA301200194"
+  },
+  {
+   "key": "sunmi|gashina",
+   "artist": "SUNMI",
+   "title": "Gashina",
+   "rawTitle": "Gashina",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 30
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3909563005808561,
+    "deezerRank": 440814,
+    "youtubeViews": 67902247
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.326,
+   "playlistCount": 10,
+   "isrc": "KRA381702010"
+  },
+  {
+   "key": "itzy|cheshire",
+   "artist": "ITZY",
+   "title": "Cheshire",
+   "rawTitle": "Cheshire",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 36
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 440262,
+    "youtubeViews": 172621587
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "US5TA2200143"
+  },
+  {
+   "key": "twice|scientist",
+   "artist": "TWICE",
+   "title": "SCIENTIST",
+   "rawTitle": "SCIENTIST",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 113
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 371123,
+    "youtubeViews": 50443909
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "US5TA2100098"
+  },
+  {
+   "key": "bts|yet to come",
+   "artist": "BTS",
+   "title": "Yet To Come",
+   "rawTitle": "Yet To Come",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 197
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 94
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 528343,
+    "youtubeViews": 233401171
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "USA2P2226300"
+  },
+  {
+   "key": "j hope|mona lisa",
+   "artist": "j-hope",
+   "title": "MONA LISA",
+   "rawTitle": "MONA LISA",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 73
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 638832,
+    "youtubeViews": 105461197
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "USA2P2505689"
+  },
+  {
+   "key": "taeyeon|invu",
+   "artist": "TAEYEON",
+   "title": "INVU",
+   "rawTitle": "INVU",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 103
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 107
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 453941,
+    "youtubeViews": 135254920
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "KRA302200026"
+  },
+  {
+   "key": "enhypen|tamed dashed",
+   "artist": "ENHYPEN",
+   "title": "Tamed-Dashed",
+   "rawTitle": "Tamed-Dashed",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 167
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 506486,
+    "youtubeViews": 60401140
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "USA2P2135692"
+  },
+  {
+   "key": "le sserafim|perfect night",
+   "artist": "LE SSERAFIM",
+   "title": "Perfect Night",
+   "rawTitle": "Perfect Night",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 622084,
+    "youtubeViews": 218943970
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "USA2P2349660"
+  },
+  {
+   "key": "cortis|tnt",
+   "artist": "CORTIS",
+   "title": "TNT",
+   "rawTitle": "TNT",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 74
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 696802,
+    "youtubeViews": 18854194
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "USA2P2607177"
+  },
+  {
+   "key": "katseye|hootie frutti",
+   "artist": "KATSEYE",
+   "title": "Hootie Frutti",
+   "rawTitle": "Hootie Frutti",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 109
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 840583,
+    "youtubeViews": 176542490
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "USUM72602758"
+  },
+  {
+   "key": "twice|set me free",
+   "artist": "TWICE",
+   "title": "SET ME FREE",
+   "rawTitle": "SET ME FREE",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 479503,
+    "youtubeViews": 129677943
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "US5TA2300005"
+  },
+  {
+   "key": "kep1er|wa da da",
+   "artist": "Kep1er",
+   "title": "WA DA DA",
+   "rawTitle": "WA DA DA",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 57
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 379658,
+    "youtubeViews": 188683253
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "KRA492101456"
+  },
+  {
+   "key": "kai|mmmh",
+   "artist": "KAI",
+   "title": "음 Mmmh",
+   "rawTitle": "음 Mmmh",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 483875,
+    "youtubeViews": 56989919
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.324,
+   "playlistCount": 4,
+   "isrc": "KRA302000602"
+  },
+  {
+   "key": "twice|strategy",
+   "artist": "TWICE",
+   "title": "Strategy (feat. Megan Thee Stallion)",
+   "rawTitle": "Strategy (feat. Megan Thee Stallion)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 86
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 675655,
+    "youtubeViews": 185782298
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 7,
+   "isrc": "US5TA2400297"
+  },
+  {
+   "key": "seventeen|left and right",
+   "artist": "SEVENTEEN",
+   "title": "Left & Right",
+   "rawTitle": "Left & Right",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 459706,
+    "youtubeViews": 137077442
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 7,
+   "isrc": "KRA872000004"
+  },
+  {
+   "key": "lisa|lalisa",
+   "artist": "LISA",
+   "title": "LALISA",
+   "rawTitle": "LALISA",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 133
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 608868,
+    "youtubeViews": 128664890
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 7,
+   "isrc": "KRA402100098"
+  },
+  {
+   "key": "seventeen|rock",
+   "artist": "SEVENTEEN",
+   "title": "Rock with you",
+   "rawTitle": "Rock with you",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 129
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 470269,
+    "youtubeViews": 67700686
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 7,
+   "isrc": "USA2P2135688"
+  },
+  {
+   "key": "mamamoo|hip",
+   "artist": "MAMAMOO",
+   "title": "HIP",
+   "rawTitle": "HIP",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 557290,
+    "youtubeViews": 124092352
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.314,
+   "playlistCount": 10,
+   "isrc": "KRA381904798"
+  },
+  {
+   "key": "momoland|bboom bboom",
+   "artist": "Momoland",
+   "title": "BBoom BBoom",
+   "rawTitle": "BBoom BBoom",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 488358,
+    "youtubeViews": 95397331
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.314,
+   "playlistCount": 10,
+   "isrc": "KRA381702972"
+  },
+  {
+   "key": "jennie|solo",
+   "artist": "JENNIE",
+   "title": "SOLO",
+   "rawTitle": "SOLO",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 95
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 613028,
+    "youtubeViews": 65333878
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.314,
+   "playlistCount": 10,
+   "isrc": "KRA401800139"
+  },
+  {
+   "key": "t ara|roly poly",
+   "artist": "T-ARA",
+   "title": "Roly-Poly",
+   "rawTitle": "Roly-Poly",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 45
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.33643640002262526,
+    "deezerRank": 368734
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.31,
+   "playlistCount": 12,
+   "isrc": "KRA341561064"
+  },
+  {
+   "key": "hyuna|bubble pop",
+   "artist": "HyunA",
+   "title": "Bubble Pop!",
+   "rawTitle": "Bubble Pop!",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 46
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3784592713073349,
+    "deezerRank": 352128
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.31,
+   "playlistCount": 12,
+   "isrc": "KRA391100342"
+  },
+  {
+   "key": "blackpink|boombayah",
+   "artist": "BLACKPINK",
+   "title": "BOOMBAYAH",
+   "rawTitle": "BOOMBAYAH",
+   "bySource": {
+    "deezer": {
+     "playlists": 13,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 763119
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.31,
+   "playlistCount": 13,
+   "isrc": "JPB601702278"
+  },
+  {
+   "key": "zico|spot",
+   "artist": "ZICO",
+   "title": "SPOT!",
+   "rawTitle": "SPOT!",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 39
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 65
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 127
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5668847756187545,
+    "deezerRank": 607796,
+    "youtubeViews": 162566905
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.307,
+   "playlistCount": 6,
+   "isrc": "USA2P2421932"
+  },
+  {
+   "key": "seventeen|hit",
+   "artist": "SEVENTEEN",
+   "title": "HIT",
+   "rawTitle": "HIT",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 101
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 78
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3817796111187645,
+    "deezerRank": 416497,
+    "youtubeViews": 98182001
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.307,
+   "playlistCount": 6,
+   "isrc": "KRA491900542"
+  },
+  {
+   "key": "ateez|crazy form",
+   "artist": "ATEEZ",
+   "title": "Crazy Form",
+   "rawTitle": "Crazy Form",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 58
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14546567695412907,
+    "deezerRank": 581571,
+    "youtubeViews": 28766381
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.307,
+   "playlistCount": 6,
+   "isrc": "KRD442300022"
+  },
+  {
+   "key": "enhypen|knife",
+   "artist": "ENHYPEN",
+   "title": "Knife",
+   "rawTitle": "Knife",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 197
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.45807635719198425,
+    "deezerRank": 666514,
+    "youtubeViews": 53797007
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.302,
+   "playlistCount": 8,
+   "isrc": "USA2P2570146"
+  },
+  {
+   "key": "illit|it s me",
+   "artist": "ILLIT",
+   "title": "It's Me",
+   "rawTitle": "It's Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6250840549789898,
+    "deezerRank": 827650,
+    "youtubeViews": 116691351
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.302,
+   "playlistCount": 8,
+   "isrc": "USA2P2617168"
+  },
+  {
+   "key": "red velvet|dumb dumb",
+   "artist": "Red Velvet",
+   "title": "Dumb Dumb",
+   "rawTitle": "Dumb Dumb",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4618421873437363,
+    "deezerRank": 457213,
+    "youtubeViews": 30025065
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.302,
+   "playlistCount": 9,
+   "isrc": "KRA301500438"
+  },
+  {
+   "key": "seventeen|clap",
+   "artist": "SEVENTEEN",
+   "title": "CLAP",
+   "rawTitle": "CLAP",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3806300608692875,
+    "deezerRank": 397978,
+    "youtubeViews": 34310049
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.302,
+   "playlistCount": 9,
+   "isrc": "KRA381702569"
+  },
+  {
+   "key": "illit|it",
+   "artist": "ILLIT (아일릿)",
+   "title": "It",
+   "rawTitle": "It",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 247374358
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "zico|duet",
+   "artist": "ZICO (지코), Lilas (YOASOBI’s ikura)",
+   "title": "DUET",
+   "rawTitle": "DUET",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 18857972
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "hearts2hearts|style",
+   "artist": "Hearts2Hearts 하츠투하츠",
+   "title": "STYLE",
+   "rawTitle": "STYLE",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 84856109
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "illit|sunday morning",
+   "artist": "ILLIT (아일릿)",
+   "title": "Sunday Morning",
+   "rawTitle": "Sunday Morning",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 22263630
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "nmixx|love me like this",
+   "artist": "NMIXX",
+   "title": "Love Me Like This",
+   "rawTitle": "Love Me Like This",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 50
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 106710231
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "stayc|teddy bear",
+   "artist": "STAYC",
+   "title": "Teddy Bear",
+   "rawTitle": "Teddy Bear",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 93952512
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "stayc|beautiful monster",
+   "artist": "STAYC",
+   "title": "BEAUTIFUL MONSTER",
+   "rawTitle": "BEAUTIFUL MONSTER",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 89
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 49157362
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "j hope|more",
+   "artist": "j-hope",
+   "title": "MORE",
+   "rawTitle": "MORE",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 93
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 93631806
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "taeyeon|weekend",
+   "artist": "TAEYEON",
+   "title": "Weekend",
+   "rawTitle": "Weekend",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 144
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 145713099
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "everglow|first",
+   "artist": "EVERGLOW",
+   "title": "FIRST",
+   "rawTitle": "FIRST",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 78
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 22651911
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "txt|0x1 lovesong",
+   "artist": "TXT (투모로우바이투게더)",
+   "title": "0X1=LOVESONG (I Know I Love You) feat. Seori",
+   "rawTitle": "0X1=LOVESONG (I Know I Love You) feat. Seori",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 133731799
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "txt|loser lo er",
+   "artist": "TXT (투모로우바이투게더)",
+   "title": "LO$ER=LO♡ER",
+   "rawTitle": "LO$ER=LO♡ER",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 102
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 122135984
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "txt|sugar rush ride",
+   "artist": "TXT (투모로우바이투게더)",
+   "title": "Sugar Rush Ride",
+   "rawTitle": "Sugar Rush Ride",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 163006729
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.3,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "i dle|mono",
+   "artist": "i-dle",
+   "title": "Mono (feat. skaiwater)",
+   "rawTitle": "Mono (feat. skaiwater)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 54
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4260252960141064,
+    "deezerRank": 551395,
+    "youtubeViews": 32617189
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.295,
+   "playlistCount": 5,
+   "isrc": "KRA392500041"
+  },
+  {
+   "key": "jung kook|3d",
+   "artist": "Jung Kook",
+   "title": "3D (feat. Jack Harlow)",
+   "rawTitle": "3D (feat. Jack Harlow)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 88
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.40802534924543726,
+    "deezerRank": 556687,
+    "youtubeViews": 114540045
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.295,
+   "playlistCount": 5,
+   "isrc": "USA2P2346470"
+  },
+  {
+   "key": "aespa|dirty work",
+   "artist": "aespa",
+   "title": "Dirty Work (feat. Flo Milli)",
+   "rawTitle": "Dirty Work (feat. Flo Milli)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 585769,
+    "youtubeViews": 102472945
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "KRA302500189"
+  },
+  {
+   "key": "everglow|bon bon chocolat",
+   "artist": "EVERGLOW",
+   "title": "Bon Bon Chocolat",
+   "rawTitle": "Bon Bon Chocolat",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26738,
+    "youtubeViews": 31240364
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "KRMIM1904516"
+  },
+  {
+   "key": "got7|never ever",
+   "artist": "Got7",
+   "title": "Never Ever",
+   "rawTitle": "Never Ever",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 46
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 378870,
+    "youtubeViews": 208839763
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "QMEZE1713425"
+  },
+  {
+   "key": "hwasa|maria",
+   "artist": "HWASA",
+   "title": "Maria",
+   "rawTitle": "Maria",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 190
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 606003,
+    "youtubeViews": 167923008
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "KRA382002246"
+  },
+  {
+   "key": "stray kids|back door",
+   "artist": "Stray Kids",
+   "title": "Back Door",
+   "rawTitle": "Back Door",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 686284,
+    "youtubeViews": 417001854
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "US5TA2000097"
+  },
+  {
+   "key": "blackpink|pretty savage",
+   "artist": "BLACKPINK",
+   "title": "Pretty Savage",
+   "rawTitle": "Pretty Savage",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 646651,
+    "youtubeViews": 355637778
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "KRA402000133"
+  },
+  {
+   "key": "lisa|rockstar",
+   "artist": "LISA",
+   "title": "Rockstar",
+   "rawTitle": "Rockstar",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 97
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 703381,
+    "youtubeViews": 424114991
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "USRC12401857"
+  },
+  {
+   "key": "le sserafim|smart",
+   "artist": "LE SSERAFIM",
+   "title": "Smart",
+   "rawTitle": "Smart",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 113
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 612299,
+    "youtubeViews": 208412766
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "USA2P2402103"
+  },
+  {
+   "key": "ateez|bouncy",
+   "artist": "ATEEZ",
+   "title": "BOUNCY (K-HOT CHILLI PEPPERS)",
+   "rawTitle": "BOUNCY (K-HOT CHILLI PEPPERS)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 661532,
+    "youtubeViews": 45307648
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "KRD442300010"
+  },
+  {
+   "key": "aoa|like a cat",
+   "artist": "AOA",
+   "title": "Like a Cat",
+   "rawTitle": "Like a Cat",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 109
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 334272,
+    "youtubeViews": 31031837
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.29,
+   "playlistCount": 9,
+   "isrc": "KRA491402421"
+  },
+  {
+   "key": "iu|bbibbi",
+   "artist": "IU",
+   "title": "BBIBBI",
+   "rawTitle": "BBIBBI",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 162
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 343881,
+    "youtubeViews": 80492047
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.29,
+   "playlistCount": 9,
+   "isrc": "KRA381801523"
+  },
+  {
+   "key": "4minute|crazy",
+   "artist": "4Minute",
+   "title": "Crazy",
+   "rawTitle": "Crazy",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 111
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 406626,
+    "youtubeViews": 8613254
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.29,
+   "playlistCount": 9,
+   "isrc": "KRA391400041"
+  },
+  {
+   "key": "kara|mr",
+   "artist": "KARA",
+   "title": "Mr.",
+   "rawTitle": "Mr.",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 36
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.34711171322693535,
+    "deezerRank": 320692
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.286,
+   "playlistCount": 11,
+   "isrc": "KRA490900039"
+  },
+  {
+   "key": "girls generation|boys",
+   "artist": "Girls' Generation",
+   "title": "The Boys",
+   "rawTitle": "The Boys",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4096635155283347,
+    "deezerRank": 495778
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.286,
+   "playlistCount": 11,
+   "isrc": "KRA300811634"
+  },
+  {
+   "key": "aoa|miniskirt",
+   "artist": "AOA",
+   "title": "Miniskirt",
+   "rawTitle": "Miniskirt",
+   "bySource": {
+    "deezer": {
+     "playlists": 12,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 652903
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 12,
+   "isrc": "KRA491400072"
+  },
+  {
+   "key": "tuide|sun kiss",
+   "artist": "TUIDE",
+   "title": "SUN KISS",
+   "rawTitle": "SUN KISS",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 38
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 43
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.456015114672114,
+    "deezerRank": 770973,
+    "youtubeViews": 55013006
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "USA2P2647840"
+  },
+  {
+   "key": "tomorrow|sugar rush ride",
+   "artist": "TOMORROW X TOGETHER",
+   "title": "Sugar Rush Ride",
+   "rawTitle": "Sugar Rush Ride",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 83
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2885939143982992,
+    "deezerRank": 549760,
+    "youtubeViews": 59734251
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "USA2P2243432"
+  },
+  {
+   "key": "jennie|mantra",
+   "artist": "JENNIE",
+   "title": "Mantra",
+   "rawTitle": "Mantra",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 62
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6853008953520251,
+    "deezerRank": 689270,
+    "youtubeViews": 263751760
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "USQX92405226"
+  },
+  {
+   "key": "le sserafim|easy",
+   "artist": "LE SSERAFIM",
+   "title": "EASY",
+   "rawTitle": "EASY",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 104
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5341491103938618,
+    "deezerRank": 582678,
+    "youtubeViews": 123944159
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "USA2P2402101"
+  },
+  {
+   "key": "nct 127|regular",
+   "artist": "NCT 127",
+   "title": "Regular",
+   "rawTitle": "Regular",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 117
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.26050203916130255,
+    "deezerRank": 317858,
+    "youtubeViews": 8203590
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "KRA301800519"
+  },
+  {
+   "key": "hearts2hearts|focus",
+   "artist": "Hearts2Hearts",
+   "title": "FOCUS",
+   "rawTitle": "FOCUS",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 66
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 73
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.44922782105703657,
+    "deezerRank": 525242,
+    "youtubeViews": 64959451
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "KRA302500475"
+  },
+  {
+   "key": "jung kook|standing next to you",
+   "artist": "Jung Kook",
+   "title": "Standing Next to You",
+   "rawTitle": "Standing Next to You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 73
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11914675702106155,
+    "deezerRank": 740801,
+    "youtubeViews": 151369537
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "USA2P2348391"
+  },
+  {
+   "key": "ive|rebel heart",
+   "artist": "IVE",
+   "title": "REBEL HEART",
+   "rawTitle": "REBEL HEART",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 33
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5091300829054157,
+    "deezerRank": 572166,
+    "youtubeViews": 78066686
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "QMFMF2434277"
+  },
+  {
+   "key": "illit|cherish",
+   "artist": "ILLIT",
+   "title": "Cherish (My Love)",
+   "rawTitle": "Cherish (My Love)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 79
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4893922267542153,
+    "deezerRank": 672038,
+    "youtubeViews": 83991972
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "USA2P2458809"
+  },
+  {
+   "key": "nct dream|hot sauce",
+   "artist": "NCT DREAM",
+   "title": "맛 Hot Sauce",
+   "rawTitle": "맛 Hot Sauce",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 33
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 159
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.30873900153662676,
+    "deezerRank": 353627,
+    "youtubeViews": 41506168
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "KRA302100144"
+  },
+  {
+   "key": "seventeen|darl ing",
+   "artist": "SEVENTEEN",
+   "title": "Darl+ing",
+   "rawTitle": "Darl+ing",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 68
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 101
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1694014777533383,
+    "deezerRank": 260179,
+    "youtubeViews": 40720103
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.283,
+   "playlistCount": 5,
+   "isrc": "USA2P2212798"
+  },
+  {
+   "key": "bts|i need u",
+   "artist": "BTS",
+   "title": "I Need U",
+   "rawTitle": "I Need U",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 36
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 138
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.41296184730364777,
+    "deezerRank": 665550,
+    "youtubeViews": 208960218
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.279,
+   "playlistCount": 8,
+   "isrc": "KRA381210515"
+  },
+  {
+   "key": "brave girls|rollin",
+   "artist": "Brave Girls",
+   "title": "Rollin'",
+   "rawTitle": "Rollin'",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 164
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.34246783425205585,
+    "deezerRank": 374043,
+    "youtubeViews": 9840635
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.279,
+   "playlistCount": 7,
+   "isrc": "KRB921940113"
+  },
+  {
+   "key": "superm|jopping",
+   "artist": "SuperM",
+   "title": "Jopping",
+   "rawTitle": "Jopping",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 43
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4330291566227782,
+    "deezerRank": 432474,
+    "youtubeViews": 19452198
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.279,
+   "playlistCount": 8,
+   "isrc": "KRA301900388"
+  },
+  {
+   "key": "seventeen|don t wanna cry",
+   "artist": "SEVENTEEN",
+   "title": "Don't Wanna Cry",
+   "rawTitle": "Don't Wanna Cry",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 38
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3801400453346158,
+    "deezerRank": 442520,
+    "youtubeViews": 54376139
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.279,
+   "playlistCount": 8,
+   "isrc": "KRA381701127"
+  },
+  {
+   "key": "miss a|bad girl good girl",
+   "artist": "miss A",
+   "title": "Bad Girl Good Girl",
+   "rawTitle": "Bad Girl Good Girl",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 56
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3960215274049108,
+    "deezerRank": 443808
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.274,
+   "playlistCount": 11,
+   "isrc": "US5TA1000029"
+  },
+  {
+   "key": "j hope|killin it girl",
+   "artist": "j-hope",
+   "title": "Killin' It Girl (feat. GloRilla)",
+   "rawTitle": "Killin' It Girl (feat. GloRilla)",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5049215189789756,
+    "deezerRank": 694619
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.274,
+   "playlistCount": 10,
+   "isrc": "USA2P2523089"
+  },
+  {
+   "key": "shinee|lucifer",
+   "artist": "SHINee",
+   "title": "Lucifer",
+   "rawTitle": "Lucifer",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 44
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.419902036603136,
+    "deezerRank": 437793
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.274,
+   "playlistCount": 11,
+   "isrc": "KRA340927051"
+  },
+  {
+   "key": "shinee|replay",
+   "artist": "SHINee",
+   "title": "누난 너무 예뻐 Replay",
+   "rawTitle": "누난 너무 예뻐 Replay",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 41
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.15842172849704714,
+    "deezerRank": 490744
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.274,
+   "playlistCount": 11,
+   "isrc": "KRA300803086"
+  },
+  {
+   "key": "akmu|love lee",
+   "artist": "AKMU (악동뮤지션)",
+   "title": "Love Lee",
+   "rawTitle": "Love Lee",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 30
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.376078687930471,
+    "youtubeViews": 153914412
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 4,
+   "isrc": "KRA402300033"
+  },
+  {
+   "key": "iu|eight",
+   "artist": "IU",
+   "title": "eight(Prod.&Feat. SUGA of BTS)",
+   "rawTitle": "eight(Prod.&Feat. SUGA of BTS)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 191
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 478918,
+    "youtubeViews": 154255479
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "KRA382001418"
+  },
+  {
+   "key": "iz one|panorama",
+   "artist": "IZ*ONE",
+   "title": "Panorama",
+   "rawTitle": "Panorama",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 30
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 182
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 408365,
+    "youtubeViews": 125163768
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "KRA492001345"
+  },
+  {
+   "key": "got the beat|step back",
+   "artist": "GOT the beat",
+   "title": "Step Back",
+   "rawTitle": "Step Back",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 58
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 114
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 403888,
+    "youtubeViews": 98097173
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "KRA302200001"
+  },
+  {
+   "key": "tomorrow|good boy gone bad",
+   "artist": "TOMORROW X TOGETHER",
+   "title": "Good Boy Gone Bad",
+   "rawTitle": "Good Boy Gone Bad",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 473283,
+    "youtubeViews": 39271836
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "USA2P2146796"
+  },
+  {
+   "key": "blackpink|hard to love",
+   "artist": "BLACKPINK",
+   "title": "Hard to Love",
+   "rawTitle": "Hard to Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 46
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 91
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 554249,
+    "youtubeViews": 51232939
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "KRA402200024"
+  },
+  {
+   "key": "illit|jellyous",
+   "artist": "ILLIT",
+   "title": "jellyous",
+   "rawTitle": "jellyous",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 29
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 714641,
+    "youtubeViews": 111252547
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "USA2P2525116"
+  },
+  {
+   "key": "bts|no more dream",
+   "artist": "BTS",
+   "title": "No More Dream",
+   "rawTitle": "No More Dream",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 76
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2221,
+    "youtubeViews": 356510576
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "KRA341308133"
+  },
+  {
+   "key": "illit|tick tack",
+   "artist": "ILLIT",
+   "title": "Tick-Tack",
+   "rawTitle": "Tick-Tack",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 39
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 713744,
+    "youtubeViews": 106153917
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "USA2P2458812"
+  },
+  {
+   "key": "stray kids|ceremony",
+   "artist": "Stray Kids",
+   "title": "CEREMONY",
+   "rawTitle": "CEREMONY",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 22
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 726614,
+    "youtubeViews": 32726682
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 8,
+   "isrc": "US5TA2500179"
+  },
+  {
+   "key": "sistar|i like that",
+   "artist": "Sistar",
+   "title": "I Like That",
+   "rawTitle": "I Like That",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 78
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 316016,
+    "youtubeViews": 15992584
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 8,
+   "isrc": "KRA381601151"
+  },
+  {
+   "key": "apink|nonono",
+   "artist": "Apink",
+   "title": "NoNoNo",
+   "rawTitle": "NoNoNo",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 307661,
+    "youtubeViews": 30097863
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 8,
+   "isrc": "KRA491300709"
+  },
+  {
+   "key": "exo|overdose",
+   "artist": "EXO",
+   "title": "중독 Overdose",
+   "rawTitle": "중독 Overdose",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 406994,
+    "youtubeViews": 41195244
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 8,
+   "isrc": "KRA301300505"
+  },
+  {
+   "key": "bts|burning up",
+   "artist": "BTS",
+   "title": "Burning Up (Fire)",
+   "rawTitle": "Burning Up (Fire)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5151742247928878,
+    "deezerRank": 667644
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.262,
+   "playlistCount": 10,
+   "isrc": "KRA381600800"
+  },
+  {
+   "key": "girls generation|into the new world",
+   "artist": "Girls' Generation",
+   "title": "다시 만난 세계 Into The New World",
+   "rawTitle": "다시 만난 세계 Into The New World",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 50
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.38846706036955103,
+    "deezerRank": 435047
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.262,
+   "playlistCount": 10,
+   "isrc": "KRA300802941"
+  },
+  {
+   "key": "nu est|face",
+   "artist": "NU'EST",
+   "title": "FACE",
+   "rawTitle": "FACE",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 366075
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.262,
+   "playlistCount": 11,
+   "isrc": "KRA381208395"
+  },
+  {
+   "key": "hyuna|i m not cool",
+   "artist": "HyunA",
+   "title": "I'm Not Cool",
+   "rawTitle": "I'm Not Cool",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 31
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 173
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.374142607881334,
+    "deezerRank": 399833,
+    "youtubeViews": 3623764
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.26,
+   "playlistCount": 4,
+   "isrc": "KRA382100316"
+  },
+  {
+   "key": "tomorrow|loser lo er",
+   "artist": "TOMORROW X TOGETHER",
+   "title": "LO$ER=LO♡ER",
+   "rawTitle": "LO$ER=LO♡ER",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 33
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 140
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.468613214106053,
+    "deezerRank": 563074,
+    "youtubeViews": 53767463
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.26,
+   "playlistCount": 4,
+   "isrc": "USA2P2119859"
+  },
+  {
+   "key": "ive|blackhole",
+   "artist": "IVE",
+   "title": "BLACKHOLE",
+   "rawTitle": "BLACKHOLE",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 99
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4100039129423237,
+    "deezerRank": 544245,
+    "youtubeViews": 32549820
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.26,
+   "playlistCount": 4,
+   "isrc": "US6R22573262"
+  },
+  {
+   "key": "exo|cream soda",
+   "artist": "EXO",
+   "title": "Cream Soda",
+   "rawTitle": "Cream Soda",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 66
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.24832931085779555,
+    "deezerRank": 394539,
+    "youtubeViews": 14821008
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.26,
+   "playlistCount": 4,
+   "isrc": "KRA302300245"
+  },
+  {
+   "key": "jeon somi|dumb dumb",
+   "artist": "JEON SOMI",
+   "title": "DUMB DUMB",
+   "rawTitle": "DUMB DUMB",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 142
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3994031064412615,
+    "deezerRank": 395973,
+    "youtubeViews": 18595709
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.26,
+   "playlistCount": 4,
+   "isrc": "KSA002100482"
+  },
+  {
+   "key": "taeyeon|fine",
+   "artist": "TAEYEON",
+   "title": "Fine",
+   "rawTitle": "Fine",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 37
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 133
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3620726661044362,
+    "deezerRank": 229354,
+    "youtubeViews": 103714303
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.26,
+   "playlistCount": 4,
+   "isrc": "KRA301700154"
+  },
+  {
+   "key": "wonder girls|why so lonely",
+   "artist": "Wonder Girls",
+   "title": "Why So Lonely",
+   "rawTitle": "Why So Lonely",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 84
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 56
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 193
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3202435933189602,
+    "deezerRank": 346938,
+    "youtubeViews": 36383754
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.255,
+   "playlistCount": 7,
+   "isrc": "US5TA1600034"
+  },
+  {
+   "key": "clc|hobgoblin",
+   "artist": "CLC",
+   "title": "Hobgoblin",
+   "rawTitle": "Hobgoblin",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 68
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 45
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3050660883275347,
+    "deezerRank": 342410,
+    "youtubeViews": 6753188
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.255,
+   "playlistCount": 7,
+   "isrc": "KRA391700002"
+  },
+  {
+   "key": "red velvet|rookie",
+   "artist": "Red Velvet",
+   "title": "Rookie",
+   "rawTitle": "Rookie",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 99
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2664040218212723,
+    "deezerRank": 305880,
+    "youtubeViews": 24290697
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.255,
+   "playlistCount": 7,
+   "isrc": "KRA301700050"
+  },
+  {
+   "key": "boa|no 1",
+   "artist": "BoA",
+   "title": "NO.1",
+   "rawTitle": "NO.1",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3676762522288919,
+    "deezerRank": 269633
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "KRA300800431"
+  },
+  {
+   "key": "lee hyori|10 minutes",
+   "artist": "Lee Hyori",
+   "title": "10 Minutes",
+   "rawTitle": "10 Minutes",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.42162082194442074,
+    "deezerRank": 521384
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "KRA381703707"
+  },
+  {
+   "key": "bts|spring day",
+   "artist": "BTS",
+   "title": "Spring Day",
+   "rawTitle": "Spring Day",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 28,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5134880461471779,
+    "deezerRank": 483663
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "KRA381700253"
+  },
+  {
+   "key": "orange caramel|catallena",
+   "artist": "Orange Caramel",
+   "title": "Catallena",
+   "rawTitle": "Catallena",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 28,
+     "bestPos": 80
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3845243499248742,
+    "deezerRank": 411012
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 10,
+   "isrc": "KRA381206523"
+  },
+  {
+   "key": "j hope|sweet dreams",
+   "artist": "j-hope",
+   "title": "Sweet Dreams (feat. Miguel)",
+   "rawTitle": "Sweet Dreams (feat. Miguel)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 40
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 637929,
+    "youtubeViews": 57761108
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "USA2P2500740"
+  },
+  {
+   "key": "leehi|only",
+   "artist": "LEEHI",
+   "title": "ONLY",
+   "rawTitle": "ONLY",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 136
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 561071,
+    "youtubeViews": 159686046
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRC712100039"
+  },
+  {
+   "key": "oh my girl|dun dun dance",
+   "artist": "OH MY GIRL",
+   "title": "Dun Dun Dance",
+   "rawTitle": "Dun Dun Dance",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 65
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 160
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25089,
+    "youtubeViews": 17881744
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRB462100515"
+  },
+  {
+   "key": "stray kids|jjam",
+   "artist": "Stray Kids",
+   "title": "JJAM",
+   "rawTitle": "JJAM",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 33
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 76
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 650771,
+    "youtubeViews": 96166459
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "US5TA2400141"
+  },
+  {
+   "key": "jeon somi|fast forward",
+   "artist": "JEON SOMI",
+   "title": "Fast Forward",
+   "rawTitle": "Fast Forward",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 31
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 458887,
+    "youtubeViews": 88834349
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KSA002301968"
+  },
+  {
+   "key": "red velvet|feel my rhythm",
+   "artist": "Red Velvet",
+   "title": "Feel My Rhythm",
+   "rawTitle": "Feel My Rhythm",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 102
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 409840,
+    "youtubeViews": 130659579
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRA302200057"
+  },
+  {
+   "key": "exo|don t fight the feeling",
+   "artist": "EXO",
+   "title": "Don't fight the feeling",
+   "rawTitle": "Don't fight the feeling",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 22
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 148
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 296417,
+    "youtubeViews": 11724725
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRA302100186"
+  },
+  {
+   "key": "nct dream|hello future",
+   "artist": "NCT DREAM",
+   "title": "Hello Future",
+   "rawTitle": "Hello Future",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 152
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 312831,
+    "youtubeViews": 37717712
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRA302100215"
+  },
+  {
+   "key": "seventeen|ready to love",
+   "artist": "SEVENTEEN",
+   "title": "Ready to love",
+   "rawTitle": "Ready to love",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 147
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 398064,
+    "youtubeViews": 32447190
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "USA2P2108462"
+  },
+  {
+   "key": "i dle|hwaa",
+   "artist": "(G)I-DLE",
+   "title": "HWAA",
+   "rawTitle": "HWAA",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 34
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 174
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 470172,
+    "youtubeViews": 52600454
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRA392000074"
+  },
+  {
+   "key": "twice|moonlight sunrise",
+   "artist": "TWICE",
+   "title": "MOONLIGHT SUNRISE",
+   "rawTitle": "MOONLIGHT SUNRISE",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 447294,
+    "youtubeViews": 26008163
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "US5TA2200206"
+  },
+  {
+   "key": "twice|cry for me",
+   "artist": "TWICE",
+   "title": "CRY FOR ME",
+   "rawTitle": "CRY FOR ME",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 180
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 536183,
+    "youtubeViews": 66381513
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "US5TA2000173"
+  },
+  {
+   "key": "jessi|zoom",
+   "artist": "Jessi",
+   "title": "ZOOM",
+   "rawTitle": "ZOOM",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 97
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 473473,
+    "youtubeViews": 10381928
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRA382204517"
+  },
+  {
+   "key": "tomorrow|0x1 lovesong",
+   "artist": "TOMORROW X TOGETHER",
+   "title": "0X1=LOVESONG (I Know I Love You) feat. Seori",
+   "rawTitle": "0X1=LOVESONG (I Know I Love You) feat. Seori",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 68
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 146
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 554781,
+    "youtubeViews": 63330024
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "USA2P2108442"
+  },
+  {
+   "key": "zerobaseone|in bloom",
+   "artist": "ZEROBASEONE",
+   "title": "In Bloom",
+   "rawTitle": "In Bloom",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 385859,
+    "youtubeViews": 18718618
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "JPU902400112"
+  },
+  {
+   "key": "taeyeon|why",
+   "artist": "TAEYEON",
+   "title": "Why",
+   "rawTitle": "Why",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 70
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 83
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 227029,
+    "youtubeViews": 83863698
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRA301600199"
+  },
+  {
+   "key": "k da|more",
+   "artist": "K/DA",
+   "title": "MORE",
+   "rawTitle": "MORE",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 80
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 188
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 624597,
+    "youtubeViews": 967903
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "QZH6S1900273"
+  },
+  {
+   "key": "viviz|bop bop",
+   "artist": "VIVIZ",
+   "title": "BOP BOP!",
+   "rawTitle": "BOP BOP!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 59
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 111
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26698,
+    "youtubeViews": 5315105
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "KRA382203042"
+  },
+  {
+   "key": "cortis|fashion",
+   "artist": "CORTIS",
+   "title": "FaSHioN",
+   "rawTitle": "FaSHioN",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 39
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 156
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5433506294914483,
+    "deezerRank": 743012,
+    "youtubeViews": 124029541
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.243,
+   "playlistCount": 6,
+   "isrc": "USA2P2536189"
+  },
+  {
+   "key": "cortis|go",
+   "artist": "CORTIS",
+   "title": "GO!",
+   "rawTitle": "GO!",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 28,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 187
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5633212075715791,
+    "deezerRank": 742367,
+    "youtubeViews": 81771487
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.243,
+   "playlistCount": 6,
+   "isrc": "USA2P2536188"
+  },
+  {
+   "key": "got7|just right",
+   "artist": "Got7",
+   "title": "Just Right",
+   "rawTitle": "Just Right",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 96
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25131,
+    "youtubeViews": 461180497
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.243,
+   "playlistCount": 7,
+   "isrc": "US5TA1500041"
+  },
+  {
+   "key": "triple h|365 fresh",
+   "artist": "Triple H",
+   "title": "365 FRESH",
+   "rawTitle": "365 FRESH",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 43
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 280449,
+    "youtubeViews": 5844791
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.243,
+   "playlistCount": 7,
+   "isrc": "KRA391700014"
+  },
+  {
+   "key": "f|4 walls",
+   "artist": "F(x)",
+   "title": "4 Walls",
+   "rawTitle": "4 Walls",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 144
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 388605,
+    "youtubeViews": 54202782
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.243,
+   "playlistCount": 7,
+   "isrc": "KRA301500519"
+  }
+ ]
+}

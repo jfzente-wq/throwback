@@ -1,0 +1,6426 @@
+{
+ "genre": "bossa-nova",
+ "generatedAt": "2026-12-17T13:53:51.804Z",
+ "ranOn": "GitHub Actions",
+ "merged": 2327,
+ "afterOnePerSong": 2327,
+ "candidates": 250,
+ "seconds": 170,
+ "sources": {
+  "tidal": {
+   "playlists": 5,
+   "tracks": 248,
+   "time": "12 s"
+  },
+  "deezer": {
+   "playlists": 36,
+   "tracks": 2652,
+   "time": "26 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 500,
+   "time": "130 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 4,
+   "tracks": 97,
+   "time": "2 s"
+  }
+ },
+ "playlists": {
+  "tidal": [
+   {
+    "id": "23595647-74c0-4c60-9014-bff8a6bfc1b5",
+    "title": "The Bossa Nova Lounge",
+    "decade": null
+   },
+   {
+    "id": "ef98a319-9c26-4a52-8fbe-ccc19eb2bc9b",
+    "title": "Clássicos do Samba",
+    "decade": null
+   },
+   {
+    "id": "5584bbec-d8b4-4c57-a4ba-fbc44d1d8175",
+    "title": "Clássicos da MPB",
+    "decade": null
+   },
+   {
+    "id": "f299e04a-e1e7-43af-9d9c-13dbc29f4644",
+    "title": "Samba & Pagode 101",
+    "decade": null
+   },
+   {
+    "id": "d3909d78-784c-4327-a4cc-90c15581d9a8",
+    "title": "Brazilian Jazz Breeze",
+    "decade": null
+   }
+  ],
+  "deezer": [
+   {
+    "id": "556502217",
+    "title": "Clássicos da MPB",
+    "decade": null
+   },
+   {
+    "id": "5696878102",
+    "title": "Exportação Bossa Nova",
+    "decade": null
+   },
+   {
+    "id": "5691930502",
+    "title": "Best Bossa Nova",
+    "decade": null
+   },
+   {
+    "id": "1458038495",
+    "title": "Eu Sou o Samba",
+    "decade": null
+   },
+   {
+    "id": "1082898157",
+    "title": "Toca MPB!",
+    "decade": null
+   },
+   {
+    "id": "3934498142",
+    "title": "Sunny Bossa Nova | Bossa, Samba e Brazilian Jazz",
+    "decade": null
+   },
+   {
+    "id": "5923153024",
+    "title": "Sunny Bossa Nova",
+    "decade": null
+   },
+   {
+    "id": "16070509983",
+    "title": "Bossa Nova Classics",
+    "decade": null
+   },
+   {
+    "id": "12921466083",
+    "title": "Best bossa nova",
+    "decade": null
+   },
+   {
+    "id": "5691936222",
+    "title": "MPB Anos 90",
+    "decade": null
+   },
+   {
+    "id": "10791841842",
+    "title": "Brazilian Jazz",
+    "decade": null
+   },
+   {
+    "id": "16101676403",
+    "title": "BOSSA NOVA CLASSICS",
+    "decade": null
+   },
+   {
+    "id": "16015605803",
+    "title": "Best Bossa Nova Songs Of All Time | Jazz Bossa Nov",
+    "decade": null
+   },
+   {
+    "id": "5449764382",
+    "title": "Samba de Raiz",
+    "decade": null
+   },
+   {
+    "id": "5691936982",
+    "title": "MPB Anos 80",
+    "decade": null
+   },
+   {
+    "id": "14837763683",
+    "title": "Brazilian Jazz",
+    "decade": null
+   },
+   {
+    "id": "490929835",
+    "title": "Bossa Nova",
+    "decade": null
+   },
+   {
+    "id": "15893909883",
+    "title": "Best Bossa Nova Cool Music 🍒 Jazz Bossa Nova Songs",
+    "decade": null
+   },
+   {
+    "id": "5445037682",
+    "title": "Samba Anos 70",
+    "decade": null
+   },
+   {
+    "id": "945174685",
+    "title": "MPB Antigas - As Melhores e Mais Tocadas 🎵",
+    "decade": null
+   },
+   {
+    "id": "14136570921",
+    "title": "brazilian jazz",
+    "decade": null
+   },
+   {
+    "id": "11497024604",
+    "title": "Restaurant Bossa Nova : lounge, apéro bossanova",
+    "decade": null
+   },
+   {
+    "id": "15705684121",
+    "title": "Best Bossa Nova Songs Of All Time | Jazz Bossa Nov",
+    "decade": null
+   },
+   {
+    "id": "5445038642",
+    "title": "Samba Anos 60",
+    "decade": null
+   },
+   {
+    "id": "5691935322",
+    "title": "MPB Anos 2000",
+    "decade": null
+   },
+   {
+    "id": "10620516182",
+    "title": "BRAZILIAN JAZZ",
+    "decade": null
+   },
+   {
+    "id": "7848591922",
+    "title": "Best bossa nova",
+    "decade": null
+   },
+   {
+    "id": "5440034082",
+    "title": "Samba Rock",
+    "decade": null
+   },
+   {
+    "id": "12212937211",
+    "title": "Brazilian Jazz",
+    "decade": null
+   },
+   {
+    "id": "12516158823",
+    "title": "Ete Lounge : Bossa Nova & Jazz 🍹 Summer 2026",
+    "decade": null
+   },
+   {
+    "id": "15085084943",
+    "title": "Best-Bossa Nova",
+    "decade": null
+   },
+   {
+    "id": "5590904742",
+    "title": "Rainhas do Samba",
+    "decade": null
+   },
+   {
+    "id": "4809646448",
+    "title": "Brazilian Jazz",
+    "decade": null
+   },
+   {
+    "id": "5447818102",
+    "title": "Pioneiros do Samba",
+    "decade": null
+   },
+   {
+    "id": "15392149763",
+    "title": "brazilian jazz",
+    "decade": null
+   },
+   {
+    "id": "6463756084",
+    "title": "BEST BOSSA NOVA",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLA7RybLRXlDmN5cmm0iM9tDaOIdYmHRex",
+    "title": "Bossa Nova Classics",
+    "decade": null
+   },
+   {
+    "id": "PLAKBOjA-56-nOZk7jEFsydy2biIDIwX_g",
+    "title": "Bossa nova Classics",
+    "decade": null
+   },
+   {
+    "id": "PLnc_DSIiA-jYc5TmHvu-aB8YWPNDIhVVF",
+    "title": "BOSSA NOVA - MEJORES CANCIONES/ EXITOS",
+    "decade": null
+   },
+   {
+    "id": "PLDUAx1zZF7lt2idC6Gah-gkWAAQ_5S4ma",
+    "title": "Mpb das Antigas - Bossa Nova - Elis Regina Toquinho Vinícius de Moraes Milton Nascimento Tom Jobim",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "elis regina|aguas de marco",
+   "artist": "Elis Regina",
+   "title": "Águas De Março",
+   "rawTitle": "Águas De Março",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 4,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5317928517095318,
+    "deezerRank": 736364,
+    "youtubeViews": 32622028
+   },
+   "sourceCount": 3,
+   "genreAgree": 1.178,
+   "playlistCount": 14,
+   "isrc": "BRPGD7400001"
+  },
+  {
+   "key": "stan getz|so danco samba",
+   "artist": "Stan Getz",
+   "title": "Só Danço Samba",
+   "rawTitle": "Só Danço Samba",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 58
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 4,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5099936141613642,
+    "deezerRank": 603952,
+    "youtubeViews": 442399
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.95,
+   "playlistCount": 12,
+   "isrc": "USMG16490006"
+  },
+  {
+   "key": "stan getz|corcovado",
+   "artist": "Stan Getz",
+   "title": "Corcovado (Quiet Nights Of Quiet Stars)",
+   "rawTitle": "Corcovado (Quiet Nights Of Quiet Stars)",
+   "bySource": {
+    "deezer": {
+     "playlists": 10,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 4,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 598150,
+    "youtubeViews": 1255675
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.778,
+   "playlistCount": 12,
+   "isrc": "USPR36307074"
+  },
+  {
+   "key": "astrud gilberto|agua de beber",
+   "artist": "Astrud Gilberto",
+   "title": "Agua De Beber",
+   "rawTitle": "Agua De Beber",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 4,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 659412,
+    "youtubeViews": 7434768
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.75,
+   "playlistCount": 11,
+   "isrc": "USPR36500060"
+  },
+  {
+   "key": "joao gilberto|chega de saudade",
+   "artist": "João Gilberto",
+   "title": "Chega de Saudade",
+   "rawTitle": "Chega de Saudade",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.33545418119176657,
+    "deezerRank": 451655,
+    "youtubeViews": 1464717
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.672,
+   "playlistCount": 10,
+   "isrc": "QMDA61350236"
+  },
+  {
+   "key": "stan getz|desafinado",
+   "artist": "Stan Getz",
+   "title": "Desafinado",
+   "rawTitle": "Desafinado",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5911811830293557,
+    "deezerRank": 597534,
+    "youtubeViews": 452828
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.617,
+   "playlistCount": 8,
+   "isrc": "USMG16490004"
+  },
+  {
+   "key": "antonio carlos jobim|wave",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Wave",
+   "rawTitle": "Wave",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5325417436886718,
+    "deezerRank": 513210,
+    "youtubeViews": 7973669
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.617,
+   "playlistCount": 8,
+   "isrc": "USWWW0128914"
+  },
+  {
+   "key": "baden powell|canto de ossanha",
+   "artist": "Baden Powell",
+   "title": "Canto De Ossanha",
+   "rawTitle": "Canto De Ossanha",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.25730963677739604,
+    "deezerRank": 519905
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.594,
+   "playlistCount": 9,
+   "isrc": "BRMCA6600001"
+  },
+  {
+   "key": "stan getz|doralice",
+   "artist": "Stan Getz",
+   "title": "Doralice",
+   "rawTitle": "Doralice",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 4,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 487763,
+    "youtubeViews": 1505897
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.583,
+   "playlistCount": 5,
+   "isrc": "USF096400020"
+  },
+  {
+   "key": "gilberto gil|aquele abraco",
+   "artist": "Gilberto Gil",
+   "title": "Aquele abraço",
+   "rawTitle": "Aquele abraço",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 6
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.18197804886772057,
+    "deezerRank": 532852,
+    "wikiLangs": 2,
+    "youtubeViews": 2146951
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.528,
+   "playlistCount": 3,
+   "isrc": "BRWMB9701927"
+  },
+  {
+   "key": "vinicius de moraes|carta ao tom 74",
+   "artist": "Vinícius de Moraes",
+   "title": "Carta Ao Tom 74",
+   "rawTitle": "Carta Ao Tom 74",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 585586,
+    "wikiLangs": 1,
+    "youtubeViews": 379316
+   },
+   "decadeHints": {
+    "1970": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.522,
+   "playlistCount": 9,
+   "isrc": "BRMCA7500054"
+  },
+  {
+   "key": "cartola|preciso me encontrar",
+   "artist": "Cartola",
+   "title": "Preciso Me Encontrar",
+   "rawTitle": "Preciso Me Encontrar",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2973642824728021,
+    "deezerRank": 638646
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.483,
+   "playlistCount": 5,
+   "isrc": "BREMI7600160"
+  },
+  {
+   "key": "elis regina|so tinha de ser com voce",
+   "artist": "Elis Regina",
+   "title": "Só Tinha De Ser Com Voce (Com Tom)",
+   "rawTitle": "Só Tinha De Ser Com Voce (Com Tom)",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 554161,
+    "youtubeViews": 5993211
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.472,
+   "playlistCount": 9,
+   "isrc": "BRMCA7400001"
+  },
+  {
+   "key": "gilberto gil|aos pes da cruz",
+   "artist": "Gilberto Gil",
+   "title": "Aos Pés da Cruz",
+   "rawTitle": "Aos Pés da Cruz",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 535230,
+    "youtubeViews": 49480
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.472,
+   "playlistCount": 9,
+   "isrc": "BRGPG1400001"
+  },
+  {
+   "key": "adoniran barbosa|saudosa maloca",
+   "artist": "Adoniran Barbosa",
+   "title": "Saudosa Maloca",
+   "rawTitle": "Saudosa Maloca",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.12064542699215353,
+    "deezerRank": 481246
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.456,
+   "playlistCount": 4,
+   "isrc": "BREMI5500005"
+  },
+  {
+   "key": "paulinho da viola|coracao leviano",
+   "artist": "Paulinho Da Viola",
+   "title": "Coração Leviano",
+   "rawTitle": "Coração Leviano",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14189734688212893,
+    "deezerRank": 442599
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.456,
+   "playlistCount": 4,
+   "isrc": "BREMI7800104"
+  },
+  {
+   "key": "martinho da vila|canta canta minha gente",
+   "artist": "Martinho Da Vila",
+   "title": "Canta Canta, Minha Gente",
+   "rawTitle": "Canta Canta, Minha Gente",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3440575916606319,
+    "deezerRank": 509332
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.456,
+   "playlistCount": 4,
+   "isrc": "BRBMG7400052"
+  },
+  {
+   "key": "elis regina|essa mulher o bebado e a equilibrista",
+   "artist": "Elis Regina",
+   "title": "Essa Mulher - O bêbado e a equilibrista",
+   "rawTitle": "Essa Mulher - O bêbado e a equilibrista",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14179038418035897,
+    "deezerRank": 544528
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.456,
+   "playlistCount": 4,
+   "isrc": "BRWMB9701651"
+  },
+  {
+   "key": "milton nascimento|maria maria",
+   "artist": "Milton Nascimento",
+   "title": "Maria Maria",
+   "rawTitle": "Maria Maria",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 43
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.12898778894715457,
+    "youtubeViews": 4587841
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.45,
+   "playlistCount": 2,
+   "isrc": "BREMI7800105"
+  },
+  {
+   "key": "joao donato|manha de carnaval",
+   "artist": "João Donato",
+   "title": "Manha de Carnaval",
+   "rawTitle": "Manha de Carnaval",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 476964,
+    "youtubeViews": 154056
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.444,
+   "playlistCount": 8,
+   "isrc": "USRC16508006"
+  },
+  {
+   "key": "vinicius de moraes|samba da bencao",
+   "artist": "Vinícius de Moraes",
+   "title": "Samba da bênção",
+   "rawTitle": "Samba da bênção",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.16557389829244312,
+    "deezerRank": 515906
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.422,
+   "playlistCount": 9,
+   "isrc": "BRMCA6700003"
+  },
+  {
+   "key": "joao donato|a ra",
+   "artist": "João Donato",
+   "title": "A Rã",
+   "rawTitle": "A Rã",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 564124,
+    "youtubeViews": 31573
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.417,
+   "playlistCount": 7,
+   "isrc": "BREMI7300031"
+  },
+  {
+   "key": "stan getz|para machuchar meu coracao",
+   "artist": "Stan Getz",
+   "title": "Para Machuchar Meu Coracao",
+   "rawTitle": "Para Machuchar Meu Coracao",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 340032,
+    "youtubeViews": 1072894
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.417,
+   "playlistCount": 7,
+   "isrc": "USPR36312114"
+  },
+  {
+   "key": "clementina de jesus|ingenuidade",
+   "artist": "Clementina De Jesus",
+   "title": "Ingenuidade",
+   "rawTitle": "Ingenuidade",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 5,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.48612436524633473
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.4,
+   "playlistCount": 2,
+   "isrc": "BREMI0400850"
+  },
+  {
+   "key": "nara leao|diz que fui por ai",
+   "artist": "Nara Leão",
+   "title": "Diz Que Fui Por Ai",
+   "rawTitle": "Diz Que Fui Por Ai",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 455380,
+    "youtubeViews": 1258266
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "BRMCA6400083"
+  },
+  {
+   "key": "nara leao|o barquinho",
+   "artist": "Nara Leão",
+   "title": "O Barquinho",
+   "rawTitle": "O Barquinho",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 466010,
+    "youtubeViews": 2224657
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "BRMCA8500069"
+  },
+  {
+   "key": "nara leao|este seu olhar",
+   "artist": "Nara Leão",
+   "title": "Este Seu Olhar",
+   "rawTitle": "Este Seu Olhar",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 506048,
+    "youtubeViews": 33158
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "BRPGD7100013"
+  },
+  {
+   "key": "joao gilberto|rosa morena",
+   "artist": "João Gilberto",
+   "title": "Rosa Morena",
+   "rawTitle": "Rosa Morena",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 440382,
+    "youtubeViews": 115149
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "GBURZ1000590"
+  },
+  {
+   "key": "djavan|se",
+   "artist": "Djavan",
+   "title": "Se...",
+   "rawTitle": "Se...",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 75
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 793619,
+    "youtubeViews": 56434865
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "BRSME9200122"
+  },
+  {
+   "key": "elis regina|tiro ao alvaro",
+   "artist": "Elis Regina",
+   "title": "Tiro Ao Álvaro",
+   "rawTitle": "Tiro Ao Álvaro",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 571666,
+    "youtubeViews": 26134336
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "BREMI8000039"
+  },
+  {
+   "key": "luiz bonfa|samba de orfeu",
+   "artist": "Luiz Bonfá",
+   "title": "Samba de Orfeu",
+   "rawTitle": "Samba de Orfeu",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 554449,
+    "youtubeViews": 149247
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "USPM19301024"
+  },
+  {
+   "key": "luiz bonfa|sambalamento",
+   "artist": "Luiz Bonfá",
+   "title": "Sambalamento",
+   "rawTitle": "Sambalamento",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 416517,
+    "youtubeViews": 120189
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.389,
+   "playlistCount": 6,
+   "isrc": "DEBL60679126"
+  },
+  {
+   "key": "ze ramalho|chao de giz",
+   "artist": "Zé Ramalho",
+   "title": "Chão de Giz",
+   "rawTitle": "Chão de Giz",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 698166,
+    "wikiLangs": 1,
+    "youtubeViews": 329684541
+   },
+   "decadeHints": {
+    "1970": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.383,
+   "playlistCount": 4,
+   "isrc": "BRBMG9700271"
+  },
+  {
+   "key": "toquinho|aquarela",
+   "artist": "Toquinho",
+   "title": "Aquarela (Acquarello)",
+   "rawTitle": "Aquarela (Acquarello)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 532395,
+    "wikiLangs": 2,
+    "youtubeViews": 107181136
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.383,
+   "playlistCount": 4,
+   "isrc": "BRBMG9402164"
+  },
+  {
+   "key": "gal costa|coracao vagabundo",
+   "artist": "Gal Costa",
+   "title": "Coração Vagabundo",
+   "rawTitle": "Coração Vagabundo",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.19572033368866595,
+    "deezerRank": 558028
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.367,
+   "playlistCount": 7,
+   "isrc": "BRPGD6700006"
+  },
+  {
+   "key": "adoniran barbosa|trem das onze",
+   "artist": "Adoniran Barbosa",
+   "title": "Trem Das Onze",
+   "rawTitle": "Trem Das Onze",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2691221326115435,
+    "deezerRank": 616292,
+    "wikiLangs": 9
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.361,
+   "playlistCount": 5,
+   "isrc": "BREMI7400232"
+  },
+  {
+   "key": "chico buarque|construcao",
+   "artist": "Chico Buarque",
+   "title": "Construção",
+   "rawTitle": "Construção",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.39191127087005656,
+    "deezerRank": 640371,
+    "wikiLangs": 7
+   },
+   "decadeHints": {
+    "1970": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.361,
+   "playlistCount": 5,
+   "isrc": "BRPGD7100036"
+  },
+  {
+   "key": "joao gilberto|o pato",
+   "artist": "João Gilberto",
+   "title": "O Pato",
+   "rawTitle": "O Pato",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 459176,
+    "youtubeViews": 59870
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.361,
+   "playlistCount": 5,
+   "isrc": "USA561445919"
+  },
+  {
+   "key": "miucha|pela luz dos olhos teus",
+   "artist": "Miúcha",
+   "title": "Pela Luz dos Olhos Teus",
+   "rawTitle": "Pela Luz dos Olhos Teus",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 559532,
+    "youtubeViews": 47846
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.361,
+   "playlistCount": 5,
+   "isrc": "BRBMG7700013"
+  },
+  {
+   "key": "antonio carlos jobim|samba de uma nota so",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Samba de Uma Nota Só",
+   "rawTitle": "Samba de Uma Nota Só",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 329179,
+    "youtubeViews": 2893105
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.361,
+   "playlistCount": 5,
+   "isrc": "BRJ9B0500022"
+  },
+  {
+   "key": "caetano veloso|samba de verao",
+   "artist": "Caetano Veloso",
+   "title": "Samba De Verão",
+   "rawTitle": "Samba De Verão",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 536404,
+    "youtubeViews": 6170
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.361,
+   "playlistCount": 5,
+   "isrc": "BRLUM9800084"
+  },
+  {
+   "key": "joao gilberto|bim bom",
+   "artist": "João Gilberto",
+   "title": "Bim Bom",
+   "rawTitle": "Bim Bom",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 107549,
+    "wikiLangs": 2,
+    "youtubeViews": 231543
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.356,
+   "playlistCount": 3,
+   "isrc": "DELM40900939"
+  },
+  {
+   "key": "stan getz|girl from ipanema",
+   "artist": "Stan Getz",
+   "title": "The Girl From Ipanema",
+   "rawTitle": "The Girl From Ipanema",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6719657225521122,
+    "deezerRank": 750155
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.339,
+   "playlistCount": 6,
+   "isrc": "USPR36305146"
+  },
+  {
+   "key": "quarteto jobim morelenbaum|agua de beber",
+   "artist": "Quarteto Jobim-Morelenbaum",
+   "title": "Água de Beber",
+   "rawTitle": "Água de Beber",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 356949,
+    "youtubeViews": 83331
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "BRVLS9900030"
+  },
+  {
+   "key": "toquinho|escravo da alegria",
+   "artist": "Toquinho",
+   "title": "Escravo Da Alegria",
+   "rawTitle": "Escravo Da Alegria",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 515761,
+    "youtubeViews": 497553
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "BRPGD8000004"
+  },
+  {
+   "key": "antonio carlos jobim|children s games",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Children's Games",
+   "rawTitle": "Children's Games",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 20
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 482904,
+    "youtubeViews": 744666
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "USSM19927525"
+  },
+  {
+   "key": "marcos valle|nova bossa nova",
+   "artist": "Marcos Valle",
+   "title": "Nova Bossa Nova",
+   "rawTitle": "Nova Bossa Nova",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 354872,
+    "youtubeViews": 211807
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "GBDCR0400077"
+  },
+  {
+   "key": "ze keti|a voz do morro",
+   "artist": "Zé Kéti",
+   "title": "A Voz do Morro",
+   "rawTitle": "A Voz do Morro",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1350590003045277,
+    "deezerRank": 455438
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.311,
+   "playlistCount": 5,
+   "isrc": "BRBMG7100121"
+  },
+  {
+   "key": "os originais do samba|falador passa mal",
+   "artist": "Os Originais Do Samba",
+   "title": "Falador Passa Mal",
+   "rawTitle": "Falador Passa Mal",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.41636940795946403,
+    "deezerRank": 595309
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.311,
+   "playlistCount": 5,
+   "isrc": "BRBMG7300113"
+  },
+  {
+   "key": "cartola|o sol nascera",
+   "artist": "Cartola",
+   "title": "O Sol Nascerá (A Sorrir)",
+   "rawTitle": "O Sol Nascerá (A Sorrir)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.19221442347344145,
+    "deezerRank": 435693
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.311,
+   "playlistCount": 5,
+   "isrc": "BREMI7400190"
+  },
+  {
+   "key": "chico buarque|cotidiano",
+   "artist": "Chico Buarque",
+   "title": "Cotidiano",
+   "rawTitle": "Cotidiano",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 34
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 47
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.27647720898268524,
+    "deezerRank": 570803,
+    "wikiLangs": 2
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "BRPGD7100034"
+  },
+  {
+   "key": "antonio carlos jobim|a felicidade",
+   "artist": "Antonio Carlos Jobim",
+   "title": "A Felicidade",
+   "rawTitle": "A Felicidade (Vocal Version)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 393797,
+    "youtubeViews": 694346
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "QM4TX1767892"
+  },
+  {
+   "key": "elis regina|brigas nunca mais",
+   "artist": "Elis Regina",
+   "title": "Brigas Nunca Mais",
+   "rawTitle": "Brigas Nunca Mais",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 440583,
+    "youtubeViews": 939415
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "BRMCA7400161"
+  },
+  {
+   "key": "toquinho|tristeza",
+   "artist": "Toquinho",
+   "title": "Tristeza",
+   "rawTitle": "Tristeza",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 340967,
+    "youtubeViews": 62769
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "BRSGL7500052"
+  },
+  {
+   "key": "quarteto do rio|rio",
+   "artist": "Quarteto do Rio",
+   "title": "Rio",
+   "rawTitle": "Rio",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 33
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 269156,
+    "youtubeViews": 74972
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "BXMPO1700065"
+  },
+  {
+   "key": "toquinho|insensatez",
+   "artist": "Toquinho",
+   "title": "Insensatez",
+   "rawTitle": "Insensatez",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 40
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 329162,
+    "youtubeViews": 54551
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "BRRGE7500025"
+  },
+  {
+   "key": "antonio carlos jobim|girl from ipanema",
+   "artist": "Antonio Carlos Jobim",
+   "title": "The Girl From Ipanema",
+   "rawTitle": "The Girl From Ipanema",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 332858,
+    "youtubeViews": 161493
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "USRH10800977"
+  },
+  {
+   "key": "joao gilberto|tin tin por tin tin",
+   "artist": "João Gilberto",
+   "title": "Tin Tin Por Tin Tin",
+   "rawTitle": "Tin Tin Por Tin Tin",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 371041,
+    "youtubeViews": 2364997
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "USWB10104367"
+  },
+  {
+   "key": "luiz bonfa|bossa nova cha cha",
+   "artist": "Luiz Bonfá",
+   "title": "Bossa Nova Cha Cha",
+   "rawTitle": "Bossa Nova Cha Cha",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 429499,
+    "youtubeViews": 453608
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "USGR19906234"
+  },
+  {
+   "key": "stan getz|o grande amor",
+   "artist": "Stan Getz",
+   "title": "O Grande Amor",
+   "rawTitle": "O Grande Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 285202,
+    "youtubeViews": 107175
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "USPR36301958"
+  },
+  {
+   "key": "elis regina|triste",
+   "artist": "Elis Regina",
+   "title": "Triste",
+   "rawTitle": "Triste",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 368454,
+    "youtubeViews": 1339694
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "BRMCA7400157"
+  },
+  {
+   "key": "antonio carlos jobim|ela e carioca",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Ela É Carioca",
+   "rawTitle": "Ela É Carioca",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 323539,
+    "youtubeViews": 91206
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 3,
+   "isrc": "BRJ9B0900015"
+  },
+  {
+   "key": "clara nunes|canto das tres racas",
+   "artist": "Clara Nunes",
+   "title": "Canto Das Três Raças",
+   "rawTitle": "Canto Das Três Raças",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.24032369618487923,
+    "deezerRank": 518212
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.283,
+   "playlistCount": 4,
+   "isrc": "BREMI7900013"
+  },
+  {
+   "key": "djavan|oceano",
+   "artist": "Djavan",
+   "title": "Oceano",
+   "rawTitle": "Oceano",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.17597230418704343,
+    "deezerRank": 709709
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.283,
+   "playlistCount": 4,
+   "isrc": "BRSME8900064"
+  },
+  {
+   "key": "elza soares|se acaso voce chegasse",
+   "artist": "Elza Soares",
+   "title": "Se Acaso Você Chegasse",
+   "rawTitle": "Se Acaso Você Chegasse",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 40
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.034749195668590555,
+    "deezerRank": 348723
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.283,
+   "playlistCount": 4,
+   "isrc": "BREMI5900026"
+  },
+  {
+   "key": "elton medeiros|pressentimento",
+   "artist": "Elton Medeiros",
+   "title": "Pressentimento",
+   "rawTitle": "Pressentimento",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 9
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08912968399474226,
+    "deezerRank": 283160,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BREMI9700503"
+  },
+  {
+   "key": "jorge ben|taj mahal",
+   "artist": "Jorge Ben",
+   "title": "Taj Mahal",
+   "rawTitle": "Taj Mahal",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 19
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.15955943907470407,
+    "deezerRank": 548056,
+    "wikiLangs": 1
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRMCA7500201"
+  },
+  {
+   "key": "caetano veloso|drao",
+   "artist": "Caetano Veloso",
+   "title": "Drão",
+   "rawTitle": "Drão",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 497577,
+    "youtubeViews": 15548863
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRGPG1500039"
+  },
+  {
+   "key": "stan getz|saudade vem correndo",
+   "artist": "Stan Getz",
+   "title": "Saudade Vem Correndo",
+   "rawTitle": "Saudade Vem Correndo",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 351969,
+    "youtubeViews": 1376423
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USF096301050"
+  },
+  {
+   "key": "astrud gilberto|photograph",
+   "artist": "Astrud Gilberto",
+   "title": "Photograph",
+   "rawTitle": "Photograph",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 275821,
+    "youtubeViews": 53036
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USGR10110163"
+  },
+  {
+   "key": "joao gilberto|aquarela do brasil",
+   "artist": "João Gilberto",
+   "title": "Aquarela do Brasil (Participação especial de Gilberto Gil e Caetano Veloso)",
+   "rawTitle": "Aquarela do Brasil (Participação especial de Gilberto Gil e Caetano Veloso)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 353944,
+    "youtubeViews": 34985
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRWMB1700651"
+  },
+  {
+   "key": "antonio carlos jobim|o morro nao tem vez",
+   "artist": "Antonio Carlos Jobim",
+   "title": "O Morro Não Tem Vez",
+   "rawTitle": "O Morro Não Tem Vez",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 27
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 131982,
+    "youtubeViews": 166374
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRMCA6400211"
+  },
+  {
+   "key": "joao donato|bluchanga",
+   "artist": "João Donato",
+   "title": "Bluchanga",
+   "rawTitle": "Bluchanga",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 31
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 236859,
+    "youtubeViews": 67109
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRC9T1400001"
+  },
+  {
+   "key": "antonio carlos jobim|tereza my love",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Tereza My Love",
+   "rawTitle": "Tereza My Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 183803,
+    "youtubeViews": 19721
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USSM19919146"
+  },
+  {
+   "key": "elis regina|fotografia",
+   "artist": "Elis Regina",
+   "title": "Fotografia",
+   "rawTitle": "Fotografia",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 39
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 346671,
+    "youtubeViews": 631770
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRMCA7400183"
+  },
+  {
+   "key": "joao donato|e lala lay e",
+   "artist": "João Donato",
+   "title": "Ê Lalá Lay-Ê",
+   "rawTitle": "Ê Lalá Lay-Ê",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 42
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 50
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 237068,
+    "youtubeViews": 9835
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRDEP0700017"
+  },
+  {
+   "key": "paula sergio|garota de ipanema",
+   "artist": "Paula Sergio",
+   "title": "Garota de Ipanema",
+   "rawTitle": "Garota de Ipanema",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 47
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 387428,
+    "youtubeViews": 71275
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "ARG991001419"
+  },
+  {
+   "key": "chico buarque|gente humilde",
+   "artist": "Chico Buarque",
+   "title": "Gente Humilde",
+   "rawTitle": "Gente Humilde",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 310165,
+    "youtubeViews": 446368
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRPGD7000022"
+  },
+  {
+   "key": "cauby peixoto|ate quem sabe",
+   "artist": "Cauby Peixoto",
+   "title": "Até Quem Sabe",
+   "rawTitle": "Até Quem Sabe",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 214313,
+    "youtubeViews": 15972
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRPUI1500105"
+  },
+  {
+   "key": "ophelie gaillard|tarde em itapua",
+   "artist": "Ophélie Gaillard",
+   "title": "Tarde em itapuã",
+   "rawTitle": "Tarde em itapuã",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 52
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 297289,
+    "youtubeViews": 243428
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "FROV61410419"
+  },
+  {
+   "key": "stan getz|vivo sohando",
+   "artist": "Stan Getz",
+   "title": "Vivo Sohando",
+   "rawTitle": "Vivo Sohando",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 54
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 386146,
+    "youtubeViews": 21368
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USMG16490008"
+  },
+  {
+   "key": "antonio carlos jobim|red blouse",
+   "artist": "Antonio Carlos Jobim",
+   "title": "The Red Blouse",
+   "rawTitle": "The Red Blouse",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 61
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 362034,
+    "youtubeViews": 1938188
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USWWW0128916"
+  },
+  {
+   "key": "stan getz|vivo sonhando",
+   "artist": "Stan Getz",
+   "title": "Vivo Sonhando",
+   "rawTitle": "Vivo Sonhando",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 102142,
+    "youtubeViews": 232610
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USWWW0135542"
+  },
+  {
+   "key": "gilberto gil|andar com fe",
+   "artist": "Gilberto Gil",
+   "title": "Andar com fé",
+   "rawTitle": "Andar com fé",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 23682,
+    "youtubeViews": 169939
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BRWMB9701574"
+  },
+  {
+   "key": "toquinho|samba da bencao",
+   "artist": "Toquinho",
+   "title": "Samba Da Benção",
+   "rawTitle": "Samba Da Benção",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 15
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 412596,
+    "youtubeViews": 35181
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USWWW0201145"
+  },
+  {
+   "key": "caetano veloso|alegria alegria",
+   "artist": "Caetano Veloso",
+   "title": "Alegria, Alegria",
+   "rawTitle": "Alegria, Alegria",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 586644,
+    "youtubeViews": 4418444
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "BR3UN2400022"
+  },
+  {
+   "key": "sergio mendes|mais que nada",
+   "artist": "Sergio Mendes & Brasil '66",
+   "title": "Mais Que Nada",
+   "rawTitle": "Mais Que Nada",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 4,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22088,
+    "youtubeViews": 1068708
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.278,
+   "playlistCount": 2,
+   "isrc": "USUM70504150"
+  },
+  {
+   "key": "martinho da vila|casa de bamba",
+   "artist": "Martinho Da Vila",
+   "title": "Casa de Bamba",
+   "rawTitle": "Casa de Bamba",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1543073948345339,
+    "deezerRank": 456358
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BRBMG6800008"
+  },
+  {
+   "key": "paulinho da viola|argumento",
+   "artist": "Paulinho Da Viola",
+   "title": "Argumento",
+   "rawTitle": "Argumento",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.040346521735605996,
+    "deezerRank": 439578
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BREMI1200168"
+  },
+  {
+   "key": "elton medeiros|chove e nao molha",
+   "artist": "Elton Medeiros",
+   "title": "Chove e Não Molha",
+   "rawTitle": "Chove e Não Molha",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13905495601773232,
+    "deezerRank": 377718
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BRBMG7700178"
+  },
+  {
+   "key": "pixinguinha|batuque na cozinha",
+   "artist": "Pixinguinha",
+   "title": "Batuque Na Cozinha",
+   "rawTitle": "Batuque Na Cozinha",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.043286026711816146,
+    "deezerRank": 390613
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BREMI6800081"
+  },
+  {
+   "key": "os originais do samba|esperancas perdidas",
+   "artist": "Os Originais Do Samba",
+   "title": "Esperanças Perdidas",
+   "rawTitle": "Esperanças Perdidas",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 34
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09337994625676317,
+    "deezerRank": 489754
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BRBMG7200071"
+  },
+  {
+   "key": "tom ze|augusta angelica e consolacao",
+   "artist": "Tom Zé",
+   "title": "Augusta, Angélica e Consolação",
+   "rawTitle": "Augusta, Angélica e Consolação",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2062387552240058,
+    "deezerRank": 413931
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BRWMB9802555"
+  },
+  {
+   "key": "maria bethania|reconvexo",
+   "artist": "Maria Bethânia",
+   "title": "Reconvexo",
+   "rawTitle": "Reconvexo",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0790717955033868,
+    "deezerRank": 521876
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BRPUI1000684"
+  },
+  {
+   "key": "luiz melodia|perola negra",
+   "artist": "Luiz Melodia",
+   "title": "Pérola Negra",
+   "rawTitle": "Pérola Negra",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.18663707986764883,
+    "deezerRank": 452763
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.256,
+   "playlistCount": 3,
+   "isrc": "BRPGD7300076"
+  },
+  {
+   "key": "jorge ben jor|chove chuva",
+   "artist": "Jorge Ben Jor",
+   "title": "Chove Chuva",
+   "rawTitle": "Chove Chuva",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 645812
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "BRPGD6300024"
+  },
+  {
+   "key": "chico buarque|essa moca ta diferente",
+   "artist": "Chico Buarque",
+   "title": "Essa Moça Tá Diferente",
+   "rawTitle": "Essa Moça Tá Diferente",
+   "bySource": {
+    "deezer": {
+     "playlists": 9,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 639098
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 9,
+   "isrc": "BRPGD7100032"
+  },
+  {
+   "key": "sergio mendes|mas que nada",
+   "artist": "Sergio Mendes & Brasil '66",
+   "title": "Mas Que Nada",
+   "rawTitle": "Mas Que Nada",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 708055,
+    "wikiLangs": 0
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.244,
+   "playlistCount": 7,
+   "isrc": "USAM16600001"
+  },
+  {
+   "key": "bezerra da silva|malandro nao vacila",
+   "artist": "Bezerra Da Silva",
+   "title": "Malandro Não Vacila",
+   "rawTitle": "Malandro Não Vacila",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09027179375859604,
+    "deezerRank": 10267
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRCID2101001"
+  },
+  {
+   "key": "beth carvalho|se voce jurar",
+   "artist": "Beth Carvalho",
+   "title": "Se Você Jurar",
+   "rawTitle": "Se Você Jurar",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.04266989994831189,
+    "deezerRank": 502658
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRRGE9201514"
+  },
+  {
+   "key": "pedrinho da flor|voce me abandonou",
+   "artist": "Pedrinho Da Flor",
+   "title": "Você Me Abandonou",
+   "rawTitle": "Você Me Abandonou",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 343082
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRRGE8600075"
+  },
+  {
+   "key": "jorge aragao|identidade",
+   "artist": "Jorge Aragão",
+   "title": "Identidade",
+   "rawTitle": "Identidade",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5415898395353171,
+    "deezerRank": 638868
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRESM9900036"
+  },
+  {
+   "key": "grupo fundo de quintal|o show tem que continuar",
+   "artist": "Grupo Fundo De Quintal",
+   "title": "O Show Tem Que Continuar",
+   "rawTitle": "O Show Tem Que Continuar",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5005859141119048,
+    "deezerRank": 480632
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRSGL8800132"
+  },
+  {
+   "key": "zeca pagodinho|deixa a vida me levar",
+   "artist": "Zeca Pagodinho",
+   "title": "Deixa A Vida Me Levar",
+   "rawTitle": "Deixa A Vida Me Levar",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1970243205354317,
+    "deezerRank": 25956
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRMCA0200035"
+  },
+  {
+   "key": "clara nunes|e baiana",
+   "artist": "Clara Nunes",
+   "title": "Ê Baiana",
+   "rawTitle": "Ê Baiana",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 33
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.040346521735605996,
+    "deezerRank": 344925
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BREMI7100001"
+  },
+  {
+   "key": "candeia|pintura sem arte",
+   "artist": "Candeia",
+   "title": "Pintura sem arte",
+   "rawTitle": "Pintura sem arte",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 37
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.442448399147467,
+    "deezerRank": 323957
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRWMB9806718"
+  },
+  {
+   "key": "agepe|moro onde nao mora ninguem",
+   "artist": "Agepê",
+   "title": "Moro onde não mora ninguém",
+   "rawTitle": "Moro onde não mora ninguém",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 41
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.46684336645313124,
+    "deezerRank": 25186
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRWMB9700357"
+  },
+  {
+   "key": "paulinho da viola|no pagode do vava",
+   "artist": "Paulinho Da Viola",
+   "title": "No Pagode Do Vavá",
+   "rawTitle": "No Pagode Do Vavá",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 42
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08912968399474226,
+    "deezerRank": 8942
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BREMI7200018"
+  },
+  {
+   "key": "zeca pagodinho|jura",
+   "artist": "Zeca Pagodinho",
+   "title": "Jura",
+   "rawTitle": "Jura",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 45
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0291506334174923,
+    "deezerRank": 445324
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRMCA0000209"
+  },
+  {
+   "key": "jamelao|exaltacao a mangueira",
+   "artist": "Jamelão",
+   "title": "Exaltação à mangueira",
+   "rawTitle": "Exaltação à mangueira",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 50
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.43836071130673615,
+    "deezerRank": 234564
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRWMB9704602"
+  },
+  {
+   "key": "maria bethania|carcara",
+   "artist": "Maria Bethânia",
+   "title": "Carcará",
+   "rawTitle": "Carcará",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 160
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11386826951518081,
+    "deezerRank": 401320
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRBMG6500223"
+  },
+  {
+   "key": "milton nascimento|travessia",
+   "artist": "Milton Nascimento",
+   "title": "Travessia",
+   "rawTitle": "Travessia",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.18730765054022364,
+    "deezerRank": 538226
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRMVM0200004"
+  },
+  {
+   "key": "jorge ben jor|por causa de voce menina",
+   "artist": "Jorge Ben Jor",
+   "title": "Por Causa De Você, Menina",
+   "rawTitle": "Por Causa De Você, Menina",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2842309143134555,
+    "deezerRank": 479771
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRMCA6300094"
+  },
+  {
+   "key": "lo borges|um girassol da cor do seu cabelo",
+   "artist": "Lô Borges",
+   "title": "Um Girassol Da Cor Do Seu Cabelo",
+   "rawTitle": "Um Girassol Da Cor Do Seu Cabelo",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 37
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 183
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.17734800297852588,
+    "deezerRank": 527202
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BREMI7100101"
+  },
+  {
+   "key": "maria bethania|olhos nos olhos",
+   "artist": "Maria Bethânia",
+   "title": "Olhos Nos Olhos",
+   "rawTitle": "Olhos Nos Olhos",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 38
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1014929366551675,
+    "deezerRank": 444979
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BRPGD7600006"
+  },
+  {
+   "key": "clara nunes|conto de areia",
+   "artist": "Clara Nunes",
+   "title": "Conto De Areia",
+   "rawTitle": "Conto De Areia",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 44
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 113
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08912968399474226,
+    "deezerRank": 502067
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BREMI7400009"
+  },
+  {
+   "key": "benito di paula|retalhos de cetim",
+   "artist": "Benito Di Paula",
+   "title": "Retalhos De Cetim",
+   "rawTitle": "Retalhos De Cetim",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5137314222866307,
+    "deezerRank": 343591
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "BREMI7300001"
+  },
+  {
+   "key": "eliane elias|este seu olhar promessas",
+   "artist": "Eliane Elias",
+   "title": "Este Seu Olhar / Promessas",
+   "rawTitle": "Este Seu Olhar / Promessas",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 5,
+     "bestPos": 38
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.33981389580134613,
+    "deezerRank": 275646
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.228,
+   "playlistCount": 2,
+   "isrc": "USC4R1503302"
+  },
+  {
+   "key": "clara nunes|o mar serenou",
+   "artist": "Clara Nunes",
+   "title": "O Mar Serenou",
+   "rawTitle": "O Mar Serenou",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 520507
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.194,
+   "playlistCount": 7,
+   "isrc": "BREMI7500006"
+  },
+  {
+   "key": "os cariocas|tim tim por tim tim",
+   "artist": "Os Cariocas",
+   "title": "Tim-Tim-Por-Tim-Tim",
+   "rawTitle": "Tim-Tim-Por-Tim-Tim",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 458020
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "BRMCA6600102"
+  },
+  {
+   "key": "maria bethania|samba da bencao",
+   "artist": "Maria Bethânia",
+   "title": "Samba da Bênção",
+   "rawTitle": "Samba da Bênção",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 546009
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "BRPUI0400121"
+  },
+  {
+   "key": "joao gilberto|sorriu para mim",
+   "artist": "João Gilberto",
+   "title": "Sorriu Para Mim",
+   "rawTitle": "Sorriu Para Mim",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 482915
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "USWWW0128438"
+  },
+  {
+   "key": "nara leao|outra vez",
+   "artist": "Nara Leão",
+   "title": "Outra Vez",
+   "rawTitle": "Outra Vez",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 459704
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 6,
+   "isrc": "BRPGD7100014"
+  },
+  {
+   "key": "joao gilberto|doralice",
+   "artist": "João Gilberto",
+   "title": "Doralice",
+   "rawTitle": "Doralice",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 477981
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "FR6V82616411"
+  },
+  {
+   "key": "elizeth cardoso|outra vez",
+   "artist": "Elizeth Cardoso",
+   "title": "Outra Vez",
+   "rawTitle": "Outra Vez",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 446437
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "USA561366345"
+  },
+  {
+   "key": "caetano veloso|desde que o samba e samba",
+   "artist": "Caetano Veloso",
+   "title": "Desde Que O Samba É Samba",
+   "rawTitle": "Desde Que O Samba É Samba",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 399920
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "BRMCA9300002"
+  },
+  {
+   "key": "wilson simonal|nem vem que nao tem",
+   "artist": "Wilson Simonal",
+   "title": "Nem Vem Que Não Tem",
+   "rawTitle": "Nem Vem Que Não Tem",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 573357
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "BREMI6700074"
+  },
+  {
+   "key": "jorge ben jor|mas que nada",
+   "artist": "Jorge Ben Jor",
+   "title": "Mas, Que Nada!",
+   "rawTitle": "Mas, Que Nada!",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 608427
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "BRMCA6300083"
+  },
+  {
+   "key": "cartola|alvorada",
+   "artist": "Cartola",
+   "title": "Alvorada",
+   "rawTitle": "Alvorada",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 505444
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "BREMI7400028"
+  },
+  {
+   "key": "toquinho|a tonga da mironga do kabulete",
+   "artist": "Toquinho",
+   "title": "A Tonga Da Mironga Do Kabuletê",
+   "rawTitle": "A Tonga Da Mironga Do Kabuletê",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 486828
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "BRMCA7900048"
+  },
+  {
+   "key": "joao gilberto|palpite infeliz",
+   "artist": "João Gilberto",
+   "title": "Palpite Infeliz",
+   "rawTitle": "Palpite Infeliz",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 451543
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "USWWW0128446"
+  },
+  {
+   "key": "bossa nova covers|satisfaction",
+   "artist": "Bossa Nova Covers",
+   "title": "Satisfaction",
+   "rawTitle": "Satisfaction",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 476292
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "SEBGA1900580"
+  },
+  {
+   "key": "antonio carlos jobim|garota de ipanema",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Garota De Ipanema",
+   "rawTitle": "Garota De Ipanema",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 568301,
+    "wikiLangs": 33
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.133,
+   "playlistCount": 3,
+   "isrc": "BRPAD6700005"
+  },
+  {
+   "key": "djavan|eu te devoro",
+   "artist": "Djavan",
+   "title": "Eu Te Devoro",
+   "rawTitle": "Eu Te Devoro",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 745452,
+    "wikiLangs": 1
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.133,
+   "playlistCount": 3,
+   "isrc": "BRSME9900374"
+  },
+  {
+   "key": "chico buarque|roda viva",
+   "artist": "Chico Buarque",
+   "title": "Roda-Viva",
+   "rawTitle": "Roda-Viva",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 527047,
+    "wikiLangs": 2
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.133,
+   "playlistCount": 3,
+   "isrc": "BRSGL6800006"
+  },
+  {
+   "key": "djavan|sina",
+   "artist": "Djavan",
+   "title": "Sina",
+   "rawTitle": "Sina",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 25
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 664176,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.133,
+   "playlistCount": 3,
+   "isrc": "BRSME8200048"
+  },
+  {
+   "key": "marcos valle|samba de verao",
+   "artist": "Marcos Valle",
+   "title": "Samba de Verão",
+   "rawTitle": "Samba de Verão",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 464457
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BREMI6400006"
+  },
+  {
+   "key": "antonio carlos jobim|tide",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Tide",
+   "rawTitle": "Tide",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 505538
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USGR10000403"
+  },
+  {
+   "key": "adriana calcanhotto|esquadros",
+   "artist": "Adriana Calcanhotto",
+   "title": "Esquadros",
+   "rawTitle": "Esquadros",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 665853
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BRSME9200108"
+  },
+  {
+   "key": "paulinho da viola|foi um rio que passou em minha vida",
+   "artist": "Paulinho Da Viola",
+   "title": "Foi Um Rio Que Passou Em Minha Vida",
+   "rawTitle": "Foi Um Rio Que Passou Em Minha Vida",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 493853
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BREMI6900007"
+  },
+  {
+   "key": "sergio mendes|bim bom",
+   "artist": "Sergio Mendes & Brasil '66",
+   "title": "Bim-Bom",
+   "rawTitle": "Bim-Bom",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 598084
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USAM16700010"
+  },
+  {
+   "key": "sergio mendes|one note samba spanish flea",
+   "artist": "Sergio Mendes & Brasil '66",
+   "title": "One Note Samba / Spanish Flea",
+   "rawTitle": "One Note Samba / Spanish Flea",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15245
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USWWW0130138"
+  },
+  {
+   "key": "baden powell|consolacao",
+   "artist": "Baden Powell",
+   "title": "Consolação",
+   "rawTitle": "Consolação",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 527608
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "QMFMG1458813"
+  },
+  {
+   "key": "rio branco|let her go",
+   "artist": "Rio Branco",
+   "title": "Let Her Go",
+   "rawTitle": "Let Her Go",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 484775
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2000188"
+  },
+  {
+   "key": "nara|all of me",
+   "artist": "Nara",
+   "title": "All of Me",
+   "rawTitle": "All of Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 505189
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGE1900112"
+  },
+  {
+   "key": "nara|killing me softly",
+   "artist": "Nara",
+   "title": "Killing Me Softly With His Song",
+   "rawTitle": "Killing Me Softly With His Song",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 591058
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGE1900111"
+  },
+  {
+   "key": "nara|shape of you",
+   "artist": "Nara",
+   "title": "Shape of You",
+   "rawTitle": "Shape of You",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 525631
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGE1900113"
+  },
+  {
+   "key": "nara|ain t no sunshine",
+   "artist": "Nara",
+   "title": "Ain't No Sunshine",
+   "rawTitle": "Ain't No Sunshine",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 522603
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2100352"
+  },
+  {
+   "key": "bossa bros|fix you",
+   "artist": "Bossa Bros",
+   "title": "Fix You",
+   "rawTitle": "Fix You",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 575117
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2000464"
+  },
+  {
+   "key": "bossa bros|stayin alive",
+   "artist": "Bossa Bros",
+   "title": "Stayin´ Alive",
+   "rawTitle": "Stayin´ Alive",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 511369
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2100410"
+  },
+  {
+   "key": "rio branco|i gotta feeling",
+   "artist": "Rio Branco",
+   "title": "I Gotta Feeling",
+   "rawTitle": "I Gotta Feeling",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 415509
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2100321"
+  },
+  {
+   "key": "rio branco|love yourself",
+   "artist": "Rio Branco",
+   "title": "Love Yourself",
+   "rawTitle": "Love Yourself",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 415759
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2100620"
+  },
+  {
+   "key": "alana marie|rude",
+   "artist": "Alana Marie",
+   "title": "Rude",
+   "rawTitle": "Rude",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 417184
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "QM5WA1500011"
+  },
+  {
+   "key": "bossa nova covers|dance monkey",
+   "artist": "Bossa Nova Covers",
+   "title": "Dance Monkey",
+   "rawTitle": "Dance Monkey",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 638764
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2001499"
+  },
+  {
+   "key": "bossa nova covers|that s what i like",
+   "artist": "Bossa Nova Covers",
+   "title": "That's What I Like",
+   "rawTitle": "That's What I Like",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 590119
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGA2000056"
+  },
+  {
+   "key": "bossa nova covers|dancing in the moonlight",
+   "artist": "Bossa Nova Covers",
+   "title": "Dancing In the Moonlight",
+   "rawTitle": "Dancing In the Moonlight",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 653986
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "SEBGE1900006"
+  },
+  {
+   "key": "secos|sangue latino",
+   "artist": "Secos & Molhados",
+   "title": "Sangue latino",
+   "rawTitle": "Sangue latino",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 23
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 586391,
+    "wikiLangs": 1
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.106,
+   "playlistCount": 2,
+   "isrc": "BRWMB9802394"
+  },
+  {
+   "key": "chico buarque|o que sera",
+   "artist": "Chico Buarque",
+   "title": "O Que Será (A Flor Da Terra)",
+   "rawTitle": "O Que Será (A Flor Da Terra)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 557337,
+    "wikiLangs": 0
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.106,
+   "playlistCount": 2,
+   "isrc": "BRPGD7600069"
+  },
+  {
+   "key": "chico buarque|apesar de voce",
+   "artist": "Chico Buarque",
+   "title": "Apesar De Você",
+   "rawTitle": "Apesar De Você",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 609983,
+    "wikiLangs": 4
+   },
+   "decadeHints": {
+    "1970": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.106,
+   "playlistCount": 2,
+   "isrc": "BRPGD7800024"
+  },
+  {
+   "key": "luisa sonza|chico",
+   "artist": "Luísa Sonza",
+   "title": "Chico",
+   "rawTitle": "Chico",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 558035,
+    "wikiLangs": 3
+   },
+   "decadeHints": {
+    "2020": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.106,
+   "playlistCount": 2,
+   "isrc": "BRSME2301248"
+  },
+  {
+   "key": "roupa nova|dona",
+   "artist": "Roupa Nova",
+   "title": "Dona",
+   "rawTitle": "Dona",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 35
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 584273,
+    "wikiLangs": 1
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.106,
+   "playlistCount": 2,
+   "isrc": "BRBMG9000940"
+  },
+  {
+   "key": "nelson cavaquinho|juizo final",
+   "artist": "Nelson Cavaquinho",
+   "title": "Juízo Final",
+   "rawTitle": "Juízo Final",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 438226,
+    "wikiLangs": 1
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.106,
+   "playlistCount": 2,
+   "isrc": "BREMI7300347"
+  },
+  {
+   "key": "cazuza|codinome beija flor",
+   "artist": "Cazuza",
+   "title": "Codinome Beija-Flor",
+   "rawTitle": "Codinome Beija-Flor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 65
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 643277,
+    "wikiLangs": 1
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.106,
+   "playlistCount": 2,
+   "isrc": "BRRGE8500002"
+  },
+  {
+   "key": "joao gilberto|wave",
+   "artist": "João Gilberto",
+   "title": "Wave",
+   "rawTitle": "Wave",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 561121
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USWB10104369"
+  },
+  {
+   "key": "tim maia|que beleza",
+   "artist": "Tim Maia",
+   "title": "Que Beleza",
+   "rawTitle": "Que Beleza",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 589023
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USLB10710001"
+  },
+  {
+   "key": "lenine|paciencia",
+   "artist": "Lenine",
+   "title": "Paciência",
+   "rawTitle": "Paciência",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 644678
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRBMG9900158"
+  },
+  {
+   "key": "antonio carlos jobim|eu sei que vou te amar",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Eu Sei Que Vou Te Amar",
+   "rawTitle": "Eu Sei Que Vou Te Amar",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 471812
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRJ9B0500014"
+  },
+  {
+   "key": "joao gilberto|desafinado",
+   "artist": "João Gilberto",
+   "title": "Desafinado",
+   "rawTitle": "Desafinado",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 191857
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR6V81170007"
+  },
+  {
+   "key": "noel rosa|com que roupa",
+   "artist": "Noel Rosa",
+   "title": "Com Que Roupa?",
+   "rawTitle": "Com Que Roupa?",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 268578
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRVLS3000003"
+  },
+  {
+   "key": "antonio carlos jobim|triste",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Triste",
+   "rawTitle": "Triste",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 471090
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USPR37400060"
+  },
+  {
+   "key": "toquinho|onde anda voce",
+   "artist": "Toquinho",
+   "title": "Onde Anda Você",
+   "rawTitle": "Onde Anda Você",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 588580
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRPGD7500009"
+  },
+  {
+   "key": "astrud gilberto|berimbau",
+   "artist": "Astrud Gilberto",
+   "title": "Berimbau",
+   "rawTitle": "Berimbau",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 474503
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USPR36500068"
+  },
+  {
+   "key": "sylvia telles|discussao",
+   "artist": "Sylvia Telles",
+   "title": "Discussao",
+   "rawTitle": "Discussao",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 359834
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "DEA116702390"
+  },
+  {
+   "key": "marisa monte|amor i love you citacao trecho da obra intitulada primo basilio de eca de queiroz declamado por arnaldo antunes",
+   "artist": "Marisa Monte",
+   "title": "Amor I Love You / Citação: Trecho Da Obra Intitulada \"Primo Basilio\" De Eça De Queiroz Declamado Por Arnaldo Antunes",
+   "rawTitle": "Amor I Love You / Citação: Trecho Da Obra Intitulada \"Primo Basilio\" De Eça De Queiroz Declamado Por Arnaldo Antunes",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 692889
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRONE0400078"
+  },
+  {
+   "key": "alcione|nao deixe o samba morrer",
+   "artist": "Alcione",
+   "title": "Não Deixe O Samba Morrer",
+   "rawTitle": "Não Deixe O Samba Morrer",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 593639
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRMCA7500001"
+  },
+  {
+   "key": "beth carvalho|vou festejar",
+   "artist": "Beth Carvalho",
+   "title": "Vou Festejar",
+   "rawTitle": "Vou Festejar",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 532453
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRBMG7800024"
+  },
+  {
+   "key": "adriana calcanhotto|devolva me",
+   "artist": "Adriana Calcanhotto",
+   "title": "Devolva-Me (Ao Vivo)",
+   "rawTitle": "Devolva-Me (Ao Vivo)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 654609
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRBMG0000096"
+  },
+  {
+   "key": "marcos valle|so nice",
+   "artist": "Marcos Valle",
+   "title": "So Nice (Samba de Verão) (feat. Jim Tomlinson)",
+   "rawTitle": "So Nice (Samba de Verão) (feat. Jim Tomlinson)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 380258
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USPR36786908"
+  },
+  {
+   "key": "gilberto gil|milagre",
+   "artist": "Gilberto Gil",
+   "title": "Milagre",
+   "rawTitle": "Milagre",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30999
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRGPG1400007"
+  },
+  {
+   "key": "jorge ben jor|oba la vem ela",
+   "artist": "Jorge Ben Jor",
+   "title": "Oba, Lá Vem Ela",
+   "rawTitle": "Oba, Lá Vem Ela",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 614528
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRPGD7000076"
+  },
+  {
+   "key": "ana carolina|garganta",
+   "artist": "Ana Carolina",
+   "title": "Garganta",
+   "rawTitle": "Garganta",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 682557
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRBMG9900050"
+  },
+  {
+   "key": "bossa bros|can t take my eyes off you",
+   "artist": "Bossa Bros",
+   "title": "Can't Take My Eyes off You",
+   "rawTitle": "Can't Take My Eyes off You",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 477029
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGA2000746"
+  },
+  {
+   "key": "bossa nova covers|cake by the ocean",
+   "artist": "Bossa Nova Covers",
+   "title": "Cake By The Ocean",
+   "rawTitle": "Cake By The Ocean",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 566785
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGA2001556"
+  },
+  {
+   "key": "maria augusta|how deep is your love",
+   "artist": "Maria Augusta",
+   "title": "How Deep Is Your Love",
+   "rawTitle": "How Deep Is Your Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 400134
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FR6V81995074"
+  },
+  {
+   "key": "marcela mangabeira|poker face",
+   "artist": "Marcela Mangabeira",
+   "title": "Poker Face",
+   "rawTitle": "Poker Face",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 398682
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRB580900123"
+  },
+  {
+   "key": "tahta menezes|you ve got a friend",
+   "artist": "Tahta Menezes",
+   "title": "You´ve Got a Friend",
+   "rawTitle": "You´ve Got a Friend",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 345586
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRABZ0600057"
+  },
+  {
+   "key": "dudu braga|tears in heaven",
+   "artist": "Dudu Braga",
+   "title": "Tears In Heaven",
+   "rawTitle": "Tears In Heaven",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 378599
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRB580600034"
+  },
+  {
+   "key": "urban love|no woman no cry",
+   "artist": "Urban Love",
+   "title": "No Woman, No Cry",
+   "rawTitle": "No Woman, No Cry",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 388003
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARF410500183"
+  },
+  {
+   "key": "bossa nova covers|hey brother",
+   "artist": "Bossa Nova Covers",
+   "title": "Hey Brother",
+   "rawTitle": "Hey Brother",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 466352
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGA1900577"
+  },
+  {
+   "key": "rachelle spring|bleeding love",
+   "artist": "Rachelle Spring",
+   "title": "Bleeding Love",
+   "rawTitle": "Bleeding Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 363708
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRB580800019"
+  },
+  {
+   "key": "sarah menescal|don t speak",
+   "artist": "Sarah Menescal",
+   "title": "Don't Speak",
+   "rawTitle": "Don't Speak",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 439179
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "ARF410600416"
+  },
+  {
+   "key": "bossa nova covers|take on me",
+   "artist": "Bossa Nova Covers",
+   "title": "Take On Me",
+   "rawTitle": "Take On Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 576155
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGE1900005"
+  },
+  {
+   "key": "bossa nova covers|sweet child o mine",
+   "artist": "Bossa Nova Covers",
+   "title": "Sweet Child O' Mine",
+   "rawTitle": "Sweet Child O' Mine",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 608372
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGA2100021"
+  },
+  {
+   "key": "rio branco|hey soul sister",
+   "artist": "Rio Branco",
+   "title": "Hey, Soul Sister",
+   "rawTitle": "Hey, Soul Sister",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 518524
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGA2000189"
+  },
+  {
+   "key": "pablo cepeda|stand by me",
+   "artist": "Pablo Cepeda",
+   "title": "Stand By Me",
+   "rawTitle": "Stand By Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 476126
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGA2001554"
+  },
+  {
+   "key": "bossa nova covers|moves like jagger",
+   "artist": "Bossa Nova Covers",
+   "title": "Moves Like Jagger",
+   "rawTitle": "Moves Like Jagger",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 458443
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGE1900001"
+  },
+  {
+   "key": "bossa bros|yesterday",
+   "artist": "Bossa Bros",
+   "title": "Yesterday",
+   "rawTitle": "Yesterday",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 486589
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "SEBGA2100372"
+  },
+  {
+   "key": "nelson cavaquinho|folhas secas",
+   "artist": "Nelson Cavaquinho",
+   "title": "Folhas Secas",
+   "rawTitle": "Folhas Secas",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 391058
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BREMI7300358"
+  },
+  {
+   "key": "djavan|lilas",
+   "artist": "Djavan",
+   "title": "Lilás",
+   "rawTitle": "Lilás",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 655641
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRSME8400053"
+  },
+  {
+   "key": "joao gilberto|corcovado",
+   "artist": "João Gilberto",
+   "title": "Corcovado",
+   "rawTitle": "Corcovado",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 10
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2488,
+    "wikiLangs": 15
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.078,
+   "playlistCount": 1,
+   "isrc": "ITDD81900418"
+  },
+  {
+   "key": "antonio carlos jobim|aguas de marco",
+   "artist": "Antonio Carlos Jobim",
+   "title": "Águas de Março",
+   "rawTitle": "Águas de Março",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 65
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 227420,
+    "wikiLangs": 18
+   },
+   "decadeHints": {
+    "1970": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.078,
+   "playlistCount": 1,
+   "isrc": "BRJ9B0500021"
+  },
+  {
+   "key": "gilberto gil|palco",
+   "artist": "Gilberto Gil",
+   "title": "Palco",
+   "rawTitle": "Palco",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 663012
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRWMB9701926"
+  },
+  {
+   "key": "rita lee|mania de voce",
+   "artist": "Rita Lee",
+   "title": "Mania De Você",
+   "rawTitle": "Mania De Você",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 636616
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BREMI7500046"
+  },
+  {
+   "key": "ivan lins|lembra de mim",
+   "artist": "Ivan Lins",
+   "title": "Lembra de Mim",
+   "rawTitle": "Lembra de Mim",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 526214
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRVLS9500601"
+  },
+  {
+   "key": "orlando silva|carinhoso",
+   "artist": "Orlando Silva",
+   "title": "Carinhoso",
+   "rawTitle": "Carinhoso",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 423624
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG3700025"
+  },
+  {
+   "key": "luiz bonfa|manha de carnaval",
+   "artist": "Luiz Bonfá",
+   "title": "Manha De Carnaval",
+   "rawTitle": "Manha De Carnaval",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 377357
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USGR10300496"
+  },
+  {
+   "key": "dorival caymmi|o que e que a baiana tem",
+   "artist": "Dorival Caymmi",
+   "title": "O Que É Que A Baiana Tem",
+   "rawTitle": "O Que É Que A Baiana Tem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 342636
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BREMI6000007"
+  },
+  {
+   "key": "jorge ben jor|pais tropical",
+   "artist": "Jorge Ben Jor",
+   "title": "País Tropical",
+   "rawTitle": "País Tropical",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 630946
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRUM70500275"
+  },
+  {
+   "key": "frank sinatra|girl from ipanema",
+   "artist": "Frank Sinatra",
+   "title": "The Girl From Ipanema",
+   "rawTitle": "The Girl From Ipanema",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 616949
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USRH10723028"
+  },
+  {
+   "key": "gilberto gil|desafinado",
+   "artist": "Gilberto Gil",
+   "title": "Desafinado",
+   "rawTitle": "Desafinado",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11597
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRGPG1400074"
+  },
+  {
+   "key": "carlos lyra|influencia do jazz",
+   "artist": "Carlos Lyra",
+   "title": "Influência Do Jazz",
+   "rawTitle": "Influência Do Jazz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 353368
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRABZ9700046"
+  },
+  {
+   "key": "joao donato|samba de orfeu",
+   "artist": "João Donato",
+   "title": "Samba de Orfeu",
+   "rawTitle": "Samba de Orfeu",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 361616
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USRC16508022"
+  },
+  {
+   "key": "luiz bonfa|insensatez",
+   "artist": "Luiz Bonfá",
+   "title": "Insensatez",
+   "rawTitle": "Insensatez",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 403734
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USPR36307075"
+  },
+  {
+   "key": "caetano veloso|reconvexo",
+   "artist": "Caetano Veloso",
+   "title": "Reconvexo",
+   "rawTitle": "Reconvexo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 527471
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BR3UN1800045"
+  },
+  {
+   "key": "alceu valenca|anunciacao",
+   "artist": "Alceu Valença",
+   "title": "Anunciação",
+   "rawTitle": "Anunciação",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 679914
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRPGD8400020"
+  },
+  {
+   "key": "adriana calcanhotto|vambora",
+   "artist": "Adriana Calcanhotto",
+   "title": "Vambora",
+   "rawTitle": "Vambora",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 519253
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSME9800307"
+  },
+  {
+   "key": "alceu valenca|la belle de jour girassol",
+   "artist": "Alceu Valença",
+   "title": "La Belle de Jour / Girassol",
+   "rawTitle": "La Belle de Jour / Girassol",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 604485
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSME1600895"
+  },
+  {
+   "key": "nara leao|corcovado",
+   "artist": "Nara Leão",
+   "title": "Corcovado",
+   "rawTitle": "Corcovado",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 224610
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRPGD7100019"
+  },
+  {
+   "key": "gonzaguinha|o que e o que e",
+   "artist": "Gonzaguinha",
+   "title": "O Que É O Que É?",
+   "rawTitle": "O Que É O Que É?",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 590981
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BREMI8200018"
+  },
+  {
+   "key": "martinho da vila|pelo telefone",
+   "artist": "Martinho da Vila",
+   "title": "Pelo Telefone",
+   "rawTitle": "Pelo Telefone",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 362819
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG7300087"
+  },
+  {
+   "key": "paulinho da viola|timoneiro",
+   "artist": "Paulinho Da Viola",
+   "title": "Timoneiro",
+   "rawTitle": "Timoneiro",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 529691
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG9600852"
+  },
+  {
+   "key": "adoniran barbosa|despejo na favela",
+   "artist": "Adoniran Barbosa",
+   "title": "Despejo Na Favela",
+   "rawTitle": "Despejo Na Favela",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 347203
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BREMI8000182"
+  },
+  {
+   "key": "chico buarque|samba de orly",
+   "artist": "Chico Buarque",
+   "title": "Samba De Orly",
+   "rawTitle": "Samba De Orly",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 425574
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRPGD7100039"
+  },
+  {
+   "key": "chico buarque|samba do grande amor",
+   "artist": "Chico Buarque",
+   "title": "Samba Do Grande Amor",
+   "rawTitle": "Samba Do Grande Amor",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 364802
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRPGD8400011"
+  },
+  {
+   "key": "bezerra da silva|malandragem da um tempo",
+   "artist": "Bezerra Da Silva",
+   "title": "Malandragem dá um Tempo",
+   "rawTitle": "Malandragem dá um Tempo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 534499
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG8600058"
+  },
+  {
+   "key": "elza soares|sei la mangueira",
+   "artist": "Elza Soares",
+   "title": "Sei Lá Mangueira",
+   "rawTitle": "Sei Lá Mangueira",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 264924
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BREMI6800405"
+  },
+  {
+   "key": "ivan lins|madalena",
+   "artist": "Ivan Lins",
+   "title": "Madalena",
+   "rawTitle": "Madalena",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 411735
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRV3P2400004"
+  },
+  {
+   "key": "ze ramalho|sinonimos",
+   "artist": "Zé Ramalho",
+   "title": "Sinônimos (Ao Vivo)",
+   "rawTitle": "Sinônimos (Ao Vivo)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 683252
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG0500045"
+  },
+  {
+   "key": "chico buarque|que tal um samba",
+   "artist": "Chico Buarque",
+   "title": "Que Tal um Samba?",
+   "rawTitle": "Que Tal um Samba?",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 413258
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BXKBP2200053"
+  },
+  {
+   "key": "carlos lyra|voce e eu",
+   "artist": "Carlos Lyra",
+   "title": "Você e Eu (feat. Marcos Valle)",
+   "rawTitle": "Você e Eu (feat. Marcos Valle)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 129841
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSME1300926"
+  },
+  {
+   "key": "hamilton de holanda|flying chicken",
+   "artist": "Hamilton De Holanda",
+   "title": "Flying Chicken (feat. Thiago Rabello & Salomão Soares)",
+   "rawTitle": "Flying Chicken (feat. Thiago Rabello & Salomão Soares)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 102697
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BR56L2300001"
+  },
+  {
+   "key": "maria creuza|berimbau",
+   "artist": "Maria Creuza",
+   "title": "Berimbau",
+   "rawTitle": "Berimbau",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 199490
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG8200537"
+  },
+  {
+   "key": "joao gilberto|estate",
+   "artist": "João Gilberto",
+   "title": "Estate",
+   "rawTitle": "Estate",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 443610
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSME9400599"
+  },
+  {
+   "key": "milton banana trio|flor de lis",
+   "artist": "Milton Banana Trio",
+   "title": "Flor de Lis",
+   "rawTitle": "Flor de Lis",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 299973
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG8400063"
+  },
+  {
+   "key": "toquinho|tarde em itapoa",
+   "artist": "Toquinho",
+   "title": "Tarde em Itapoã (feat. Gilberto Gil)",
+   "rawTitle": "Tarde em Itapoã (feat. Gilberto Gil)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 286620
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG9402160"
+  },
+  {
+   "key": "vinicius de moraes|tarde em itapoan",
+   "artist": "Vinícius de Moraes",
+   "title": "Tarde em Itapoan",
+   "rawTitle": "Tarde em Itapoan",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 445894
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSGL7100075"
+  },
+  {
+   "key": "miucha|comigo e assim",
+   "artist": "Miúcha",
+   "title": "Comigo é Assim",
+   "rawTitle": "Comigo é Assim",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 86
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 173871
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG7700014"
+  },
+  {
+   "key": "toquinho|carta ao tom 74",
+   "artist": "Toquinho",
+   "title": "Carta ao Tom 74",
+   "rawTitle": "Carta ao Tom 74",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 157221
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRBMG9402156"
+  },
+  {
+   "key": "toquinho|carolina carol bela",
+   "artist": "Toquinho",
+   "title": "Carolina, Carol Bela",
+   "rawTitle": "Carolina, Carol Bela",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 594107
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSGL7000032"
+  },
+  {
+   "key": "astrud gilberto|how insensitive",
+   "artist": "Astrud Gilberto",
+   "title": "How Insensitive",
+   "rawTitle": "How Insensitive",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 476459
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USF096500580"
+  },
+  {
+   "key": "toquinho|samba de orly",
+   "artist": "Toquinho",
+   "title": "Samba De Orly (Samba De Fiumicino)",
+   "rawTitle": "Samba De Orly (Samba De Fiumicino)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 446331
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRMCA0500697"
+  },
+  {
+   "key": "walter wanderley|os grilos",
+   "artist": "Walter Wanderley",
+   "title": "Os Grilos",
+   "rawTitle": "Os Grilos",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15583
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "COVM11611334"
+  },
+  {
+   "key": "francis albert sinatra|how insensitive",
+   "artist": "Francis Albert Sinatra & Antonio Carlos Jobim",
+   "title": "How Insensitive (Insensatez)",
+   "rawTitle": "How Insensitive (Insensatez)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27901
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FRX201861458"
+  },
+  {
+   "key": "frank sinatra|how insensitive",
+   "artist": "Frank Sinatra",
+   "title": "How Insensitive (Insensatez)",
+   "rawTitle": "How Insensitive (Insensatez)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17750
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USRH10800983"
+  },
+  {
+   "key": "paulinho nogueira|insensatez",
+   "artist": "Paulinho Nogueira",
+   "title": "Insensatez",
+   "rawTitle": "Insensatez",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 132389
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRMVP0300159"
+  },
+  {
+   "key": "astrud gilberto|fly me to the moon",
+   "artist": "Astrud Gilberto",
+   "title": "Fly Me To The Moon",
+   "rawTitle": "Fly Me To The Moon",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 235263
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USPR36409921"
+  },
+  {
+   "key": "quarteto jobim morelenbaum|pot pourri eu e meu amor lamento no morro",
+   "artist": "Quarteto Jobim-Morelenbaum",
+   "title": "Pot Pourri: Eu e Meu Amor/ Lamento No Morro",
+   "rawTitle": "Pot Pourri: Eu e Meu Amor/ Lamento No Morro",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 261882
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRVLS9900035"
+  },
+  {
+   "key": "maria creuza|consolacao",
+   "artist": "Maria Creuza",
+   "title": "Consolaçao",
+   "rawTitle": "Consolaçao",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 275435
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "FR6V80803364"
+  },
+  {
+   "key": "eliane elias|garota de ipanema",
+   "artist": "Eliane Elias",
+   "title": "Garota De Ipanema",
+   "rawTitle": "Garota De Ipanema",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 152647
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "JPTO09807130"
+  },
+  {
+   "key": "jorge ben jor|balanca pema",
+   "artist": "Jorge Ben Jor",
+   "title": "Balança Pema",
+   "rawTitle": "Balança Pema",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 349144
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRMCA6300085"
+  }
+ ]
+}

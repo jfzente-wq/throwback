@@ -1,0 +1,7964 @@
+{
+ "genre": "gospel",
+ "generatedAt": "2026-12-17T14:15:22.569Z",
+ "ranOn": "GitHub Actions",
+ "merged": 3490,
+ "afterOnePerSong": 3490,
+ "candidates": 300,
+ "seconds": 121,
+ "sources": {
+  "tidal": {
+   "playlists": 24,
+   "tracks": 727,
+   "time": "40 s"
+  },
+  "deezer": {
+   "playlists": 36,
+   "tracks": 2998,
+   "time": "32 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 500,
+   "time": "43 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 10,
+   "tracks": 92,
+   "time": "6 s"
+  }
+ },
+ "playlists": {
+  "tidal": [
+   {
+    "id": "0065119e-8530-4e23-be70-908742bd80a9",
+    "title": "Nigerian Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "03cd876a-066c-49e0-8497-8aa9a9ca55b0",
+    "title": "Traditional Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "122d6efe-fc40-4ee3-9554-1a1835ebed56",
+    "title": "Best of Gospel 2020",
+    "decade": null
+   },
+   {
+    "id": "32d406e1-0c5b-4f97-8add-99d5b36fc610",
+    "title": "Easter Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "123fb6c9-8f30-406e-a4df-17cf1d6ea28d",
+    "title": "Erica Campbell: Gospel Heritage",
+    "decade": null
+   },
+   {
+    "id": "3afc7353-6079-4616-ba39-c256127c013e",
+    "title": "Spread The Gospel: Best New Tracks",
+    "decade": null
+   },
+   {
+    "id": "2168a87a-5b9e-439f-8d53-7e10ee18bf87",
+    "title": "Kirk Franklin: Gospel Heritage",
+    "decade": null
+   },
+   {
+    "id": "4e7433ac-2f36-405a-ae10-a17715a38a70",
+    "title": "Conscious Gospel",
+    "decade": null
+   },
+   {
+    "id": "4cd3a0fa-2d47-47e6-8cc6-3f9c01790c34",
+    "title": "2010s Gospel Hits",
+    "decade": null
+   },
+   {
+    "id": "8e08079b-9f88-44ad-88e8-2970f04dc2cb",
+    "title": "R&B Meets Gospel",
+    "decade": null
+   },
+   {
+    "id": "55040237-11ce-47be-b0fa-637b67808673",
+    "title": "Gospel: Headphone Classics",
+    "decade": null
+   },
+   {
+    "id": "915d9407-0618-42d9-926f-b0a2cd517b8e",
+    "title": "Gospel Funk",
+    "decade": null
+   },
+   {
+    "id": "56deff15-88af-44bc-8734-ff2921243361",
+    "title": "Donald Lawrence: Gospel Music Heritage Month",
+    "decade": null
+   },
+   {
+    "id": "53d4fcff-62a5-47b1-ad49-c3bc7f1e398e",
+    "title": "Best of Gospel 2021",
+    "decade": null
+   },
+   {
+    "id": "a496baab-3515-4c0a-82fa-ade0389479a7",
+    "title": "Contemporary Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "6a98a1c0-3206-411c-a11f-7de47e4901a2",
+    "title": "1990s Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "5bea00dd-aeba-47b8-8175-132264477e33",
+    "title": "Bri Babineaux: Gospel Music Heritage Month",
+    "decade": null
+   },
+   {
+    "id": "64a37b19-1fe7-44a7-bdb6-61a16e4f71db",
+    "title": "Gospel & Christian: Best of 2025",
+    "decade": null
+   },
+   {
+    "id": "694529bd-6a0b-48b4-81b4-5227ec5065df",
+    "title": "Aretha Franklin Gospel Essentials",
+    "decade": null
+   },
+   {
+    "id": "a8273c93-e8b9-4c5d-bfcb-171649a31e9b",
+    "title": "Gospel Hits",
+    "decade": null
+   },
+   {
+    "id": "7f9b6250-bdb8-4ecb-a146-cb4c08700374",
+    "title": "1960s Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "c864c37f-ebeb-40bf-bf79-e983dd0049f4",
+    "title": "Influential Gospel Artists",
+    "decade": null
+   },
+   {
+    "id": "8278e9d2-5bdf-4383-8daf-148daecb556b",
+    "title": "Maurette Brown Clark: Gospel Music Heritage Month",
+    "decade": null
+   },
+   {
+    "id": "80e1e0e4-0b0c-49ea-92a8-4c5b96bd9b43",
+    "title": "Gospel & Christian: Best of 2023",
+    "decade": null
+   }
+  ],
+  "deezer": [
+   {
+    "id": "16095434463",
+    "title": "GOSPEL CLASSICS",
+    "decade": null
+   },
+   {
+    "id": "2293317046",
+    "title": "Top Hits Gospel",
+    "decade": null
+   },
+   {
+    "id": "4635998088",
+    "title": "Best Gospel Songs",
+    "decade": null
+   },
+   {
+    "id": "6806034384",
+    "title": "Gospel Christmas",
+    "decade": null
+   },
+   {
+    "id": "1372403665",
+    "title": "Gospel Hits",
+    "decade": null
+   },
+   {
+    "id": "6755525424",
+    "title": "Black Gospel",
+    "decade": null
+   },
+   {
+    "id": "2293321906",
+    "title": "Novidades Gospel",
+    "decade": null
+   },
+   {
+    "id": "3186961526",
+    "title": "Best Gospel Songs",
+    "decade": null
+   },
+   {
+    "id": "13042332043",
+    "title": "Gospel choir",
+    "decade": null
+   },
+   {
+    "id": "3777010602",
+    "title": "Contemporary Gospel",
+    "decade": null
+   },
+   {
+    "id": "8319077842",
+    "title": "Black Gospel",
+    "decade": null
+   },
+   {
+    "id": "5974441264",
+    "title": "Best Gospel Songs",
+    "decade": null
+   },
+   {
+    "id": "14916153043",
+    "title": "Gospel choir",
+    "decade": null
+   },
+   {
+    "id": "5595115662",
+    "title": "Contemporary Gospel",
+    "decade": null
+   },
+   {
+    "id": "9335468022",
+    "title": "black gospel",
+    "decade": null
+   },
+   {
+    "id": "2093079228",
+    "title": "Gospel Internacional 2026 - O Melhor",
+    "decade": null
+   },
+   {
+    "id": "2482460308",
+    "title": "Best Gospel Songs",
+    "decade": null
+   },
+   {
+    "id": "14392343141",
+    "title": "Gospel Choir",
+    "decade": null
+   },
+   {
+    "id": "14718726721",
+    "title": "Contemporary Gospel",
+    "decade": null
+   },
+   {
+    "id": "13990298161",
+    "title": "BLACK GOSPEL",
+    "decade": null
+   },
+   {
+    "id": "5921523524",
+    "title": "Best Gospel songs",
+    "decade": null
+   },
+   {
+    "id": "15808583901",
+    "title": "gospel choir",
+    "decade": null
+   },
+   {
+    "id": "16048776163",
+    "title": "Contemporary Gospel",
+    "decade": null
+   },
+   {
+    "id": "16081252303",
+    "title": "Black Gospel",
+    "decade": null
+   },
+   {
+    "id": "13254796383",
+    "title": "Gospel 2026",
+    "decade": null
+   },
+   {
+    "id": "2112904364",
+    "title": "best gospel songs",
+    "decade": null
+   },
+   {
+    "id": "15871113101",
+    "title": "Gospel Choir",
+    "decade": null
+   },
+   {
+    "id": "13524760083",
+    "title": "Contemporary Gospel",
+    "decade": null
+   },
+   {
+    "id": "16073225703",
+    "title": "Best Gospel Songs of All Time",
+    "decade": null
+   },
+   {
+    "id": "15689013501",
+    "title": "Gospel Choir",
+    "decade": null
+   },
+   {
+    "id": "15938783483",
+    "title": "Contemporary Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "4045479646",
+    "title": "gospel music",
+    "decade": null
+   },
+   {
+    "id": "8655931802",
+    "title": "contemporary gospel",
+    "decade": null
+   },
+   {
+    "id": "11775724021",
+    "title": "Black Gospel",
+    "decade": null
+   },
+   {
+    "id": "16111863223",
+    "title": "Gospel Music",
+    "decade": null
+   },
+   {
+    "id": "1144016883",
+    "title": "Contemporary Gospel",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PL3UxAbOLmnyu-zYiCoolM8YstDx3zIthC",
+    "title": "Sunday Old School Gospel Song Collection – Black Gospel Classics from the 60s 70s 80s for Worship",
+    "decade": null
+   },
+   {
+    "id": "PL3UxAbOLmnytA4aiZDa5b_w1qlJtMEox5",
+    "title": "BLACK GOSPEL 60S 70S 80S",
+    "decade": null
+   },
+   {
+    "id": "PLl6Kpug5S7PM0fQMBuVZ7GTiHMqdIjn4q",
+    "title": "Black Gospel Classics",
+    "decade": null
+   },
+   {
+    "id": "PLIbP91CQtIvsj8-vjCIENFl705998yeYB",
+    "title": "Greatest Black Gospel Songs - Old School Gospel",
+    "decade": null
+   },
+   {
+    "id": "PLzeDrt4DR4mv9lHFqAcbER36Nj87847OS",
+    "title": "Old School Gospel Songs",
+    "decade": null
+   },
+   {
+    "id": "PLGBuKfnErZlAZ7oKWo3fnz4gUT0nRyEyf",
+    "title": "80s &amp; 90s Gospel Music Hits Playlist - Greatest 1980&#39;s &amp; 1990&#39;s Gospel Songs",
+    "decade": null
+   },
+   {
+    "id": "PLoN7rh3MpYGgDWu10g0Smbcz8cR-AtCAg",
+    "title": "Old Country Gospel Songs Of All Time - Inspirational Country Gospel Music - Beautiful Gospel Hymns",
+    "decade": null
+   },
+   {
+    "id": "PLnOSH5j1sQh-sFFKhbojdZTUIGVjcjcmw",
+    "title": "Vintage Black Gospel Music",
+    "decade": null
+   },
+   {
+    "id": "PLi7ihgkEws7T4pgoO2GOKTx5zalJl8p8A",
+    "title": "TOP 50 GOSPEL SONGS 2027",
+    "decade": null
+   },
+   {
+    "id": "PL6r9IXFoG3bPNQPf0NRsNDfKhgBBa3jCQ",
+    "title": "90s Gospel",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "kirk franklin|love theory",
+   "artist": "Kirk Franklin",
+   "title": "Love Theory",
+   "rawTitle": "Love Theory",
+   "bySource": {
+    "deezer": {
+     "playlists": 11,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 564609,
+    "youtubeViews": 72021652
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.406,
+   "playlistCount": 12,
+   "isrc": "USA5W1800322"
+  },
+  {
+   "key": "yolanda adams|battle is the lord s",
+   "artist": "Yolanda Adams",
+   "title": "The Battle Is the Lord's",
+   "rawTitle": "The Battle Is the Lord's",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08912968399474226,
+    "deezerRank": 195568,
+    "wikiLangs": 1,
+    "youtubeViews": 37918054
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.372,
+   "playlistCount": 8,
+   "isrc": "USVE20400232"
+  },
+  {
+   "key": "kirk franklin|i smile",
+   "artist": "Kirk Franklin",
+   "title": "I Smile",
+   "rawTitle": "I Smile",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3632766119030643,
+    "deezerRank": 528739
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.306,
+   "playlistCount": 10,
+   "isrc": "USGCR1000010"
+  },
+  {
+   "key": "smokie norful|i need you now",
+   "artist": "Smokie Norful",
+   "title": "I Need You Now",
+   "rawTitle": "I Need You Now",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.17037974254362842,
+    "deezerRank": 248373,
+    "youtubeViews": 31310431
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.294,
+   "playlistCount": 7,
+   "isrc": "USEG30216362"
+  },
+  {
+   "key": "tamela mann|take me to the king",
+   "artist": "Tamela Mann",
+   "title": "Take Me to the King (feat. Kirk Franklin)",
+   "rawTitle": "Take Me to the King (feat. Kirk Franklin)",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 8
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13807147559789848,
+    "deezerRank": 294965,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "2010": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.286,
+   "playlistCount": 7,
+   "isrc": "USACX1201540"
+  },
+  {
+   "key": "tamela mann|change me",
+   "artist": "Tamela Mann",
+   "title": "Change Me",
+   "rawTitle": "Change Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.16468005733237515,
+    "deezerRank": 269745,
+    "youtubeViews": 20495958
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.281,
+   "playlistCount": 6,
+   "isrc": "QZ4391600008"
+  },
+  {
+   "key": "kirk franklin|wanna be happy",
+   "artist": "Kirk Franklin",
+   "title": "Wanna Be Happy?",
+   "rawTitle": "Wanna Be Happy?",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13414782859664257,
+    "deezerRank": 397020,
+    "youtubeViews": 20158782
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.281,
+   "playlistCount": 7,
+   "isrc": "USRC11501469"
+  },
+  {
+   "key": "norman hutchins|god s got a blessing",
+   "artist": "Norman Hutchins",
+   "title": "God's Got a Blessing (with My Name on It!)",
+   "rawTitle": "God's Got a Blessing (with My Name on It!)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 98
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.17773931518378328,
+    "deezerRank": 390360,
+    "youtubeViews": 55283701
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.253,
+   "playlistCount": 6,
+   "isrc": "USFFL0626305"
+  },
+  {
+   "key": "whitney houston|i look to you",
+   "artist": "Whitney Houston",
+   "title": "I Look to You",
+   "rawTitle": "I Look to You",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 8,
+    "youtubeViews": 318577469
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "blind willie johnson|jesus is coming soon",
+   "artist": "Blind Willie Johnson",
+   "title": "Jesus Is Coming Soon",
+   "rawTitle": "Jesus Is Coming Soon",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 2,
+    "youtubeViews": 193819
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.25,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "mary mary|shackles",
+   "artist": "Mary Mary",
+   "title": "Shackles (Praise You)",
+   "rawTitle": "Shackles (Praise You)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6434956510454806,
+    "deezerRank": 282641,
+    "wikiLangs": 3
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.244,
+   "playlistCount": 6,
+   "isrc": "USSM19922334"
+  },
+  {
+   "key": "hezekiah walker|every praise",
+   "artist": "Hezekiah Walker",
+   "title": "Every Praise",
+   "rawTitle": "Every Praise",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.256754235867463,
+    "deezerRank": 380118
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.236,
+   "playlistCount": 7,
+   "isrc": "USRC11300587"
+  },
+  {
+   "key": "fred hammond|no weapon",
+   "artist": "Fred Hammond",
+   "title": "No Weapon",
+   "rawTitle": "No Weapon",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1557798603557655,
+    "deezerRank": 327577
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.236,
+   "playlistCount": 7,
+   "isrc": "USVE20300096"
+  },
+  {
+   "key": "marvin sapp|never would have made it",
+   "artist": "Marvin Sapp",
+   "title": "Never Would Have Made It",
+   "rawTitle": "Never Would Have Made It",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5682953675805043,
+    "deezerRank": 375845,
+    "wikiLangs": 2
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.231,
+   "playlistCount": 6,
+   "isrc": "USVE20700101"
+  },
+  {
+   "key": "vickie winans|long as i got king jesus",
+   "artist": "Vickie Winans",
+   "title": "Long As I Got King Jesus",
+   "rawTitle": "Long As I Got King Jesus",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 67
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 55
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11947620573034824,
+    "deezerRank": 150292,
+    "youtubeViews": 7981745
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.225,
+   "playlistCount": 5,
+   "isrc": "USCMG0400207"
+  },
+  {
+   "key": "edwin hawkins singers|oh happy day",
+   "artist": "The Edwin Hawkins Singers",
+   "title": "Oh Happy Day",
+   "rawTitle": "Oh Happy Day",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 24,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4665445328524091,
+    "deezerRank": 598112
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.222,
+   "playlistCount": 6,
+   "isrc": "USBR10100065"
+  },
+  {
+   "key": "karen clark sheard|balm in gilead",
+   "artist": "Karen Clark-Sheard",
+   "title": "Balm In Gilead",
+   "rawTitle": "Balm In Gilead",
+   "bySource": {
+    "tidal": {
+     "playlists": 4,
+     "nPl": 24,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 56891
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.222,
+   "playlistCount": 6,
+   "isrc": "USIR29700417"
+  },
+  {
+   "key": "sunday old school black gospel classics|timeless vintage gospel hits from the 60s 70s 80s",
+   "artist": "SUNDAY OLD SCHOOL BLACK GOSPEL CLASSICS",
+   "title": "TIMELESS VINTAGE GOSPEL HITS FROM THE 60S 70S 80S",
+   "rawTitle": "TIMELESS VINTAGE GOSPEL HITS FROM THE 60S 70S 80S",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 73567
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "sunday black gospel classics 60s 70s 80s|vintage old school gospel songs that still inspire today",
+   "artist": "Sunday Black Gospel Classics 60s 70s 80s",
+   "title": "Vintage Old School Gospel Songs That Still Inspire Today",
+   "rawTitle": "Vintage Old School Gospel Songs That Still Inspire Today",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 3699
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "tessie hill|just another day",
+   "artist": "Tessie Hill",
+   "title": "Just Another Day",
+   "rawTitle": "Just Another Day",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 1964749
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "koryn hawthorne|won t he do it",
+   "artist": "Koryn Hawthorne",
+   "title": "Won't He Do It",
+   "rawTitle": "Won't He Do It",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 69
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 278639,
+    "youtubeViews": 102887611
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.197,
+   "playlistCount": 4,
+   "isrc": "USA5W1700112"
+  },
+  {
+   "key": "andrae crouch|let the church say amen",
+   "artist": "Andrae Crouch",
+   "title": "Let The Church Say Amen (feat. Marvin Winans)",
+   "rawTitle": "Let The Church Say Amen (feat. Marvin Winans)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 177
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10381631486787339,
+    "deezerRank": 203557,
+    "youtubeViews": 23900628
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.197,
+   "playlistCount": 4,
+   "isrc": "USXL91100015"
+  },
+  {
+   "key": "winans|ain t no need to worry",
+   "artist": "The Winans",
+   "title": "Ain't No Need to Worry (feat. Anita Baker)",
+   "rawTitle": "Ain't No Need to Worry (feat. Anita Baker) [Single Version]",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 53
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1562694134906806,
+    "deezerRank": 226502,
+    "youtubeViews": 8333067
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.197,
+   "playlistCount": 4,
+   "isrc": "USWB10901613"
+  },
+  {
+   "key": "kirk franklin|all things",
+   "artist": "Kirk Franklin",
+   "title": "All Things",
+   "rawTitle": "All Things",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 55
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5487765158327774,
+    "deezerRank": 283897,
+    "youtubeViews": 6433986
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.197,
+   "playlistCount": 4,
+   "isrc": "USA5W2300222"
+  },
+  {
+   "key": "elevation worship|jireh",
+   "artist": "Elevation Worship",
+   "title": "Jireh (feat. Chandler Moore & Naomi Raine)",
+   "rawTitle": "Jireh (feat. Chandler Moore & Naomi Raine)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3674514363110103,
+    "deezerRank": 558098
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.194,
+   "playlistCount": 6,
+   "isrc": "USPJT2100004"
+  },
+  {
+   "key": "dottie peoples|he s an on time god",
+   "artist": "Dottie Peoples & The Peoples Choice Chorale ",
+   "title": "He's An On Time God",
+   "rawTitle": "He's An On Time God",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6330321195035976,
+    "deezerRank": 140909
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.181,
+   "playlistCount": 5,
+   "isrc": "USAL10900604"
+  },
+  {
+   "key": "rev paul jones|i won t complain",
+   "artist": "Rev. Paul Jones",
+   "title": "I Won’t Complain",
+   "rawTitle": "I Won’t Complain",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0790717955033868,
+    "deezerRank": 121627,
+    "youtubeViews": 15952104
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.169,
+   "playlistCount": 3,
+   "isrc": "USA2P1146878"
+  },
+  {
+   "key": "al green|everything s gonna be alright",
+   "artist": "Al Green",
+   "title": "Everything's Gonna Be Alright",
+   "rawTitle": "Everything's Gonna Be Alright",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 63
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 63
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.07906921118232345,
+    "deezerRank": 66394,
+    "youtubeViews": 9540388
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.169,
+   "playlistCount": 3,
+   "isrc": "USAM18700050"
+  },
+  {
+   "key": "kirk franklin|something about the name jesus",
+   "artist": "Kirk Franklin",
+   "title": "Something About the Name Jesus",
+   "rawTitle": "Something About the Name Jesus",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 54
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.25046198962672755,
+    "deezerRank": 302715,
+    "youtubeViews": 49163460
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.169,
+   "playlistCount": 3,
+   "isrc": "USGC19802104"
+  },
+  {
+   "key": "bebe|heaven",
+   "artist": "Bebe & Cece Winans",
+   "title": "Heaven",
+   "rawTitle": "Heaven",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 116
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.04829304696079354,
+    "deezerRank": 57459,
+    "youtubeViews": 3618878
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.169,
+   "playlistCount": 3,
+   "isrc": "USSP39656063"
+  },
+  {
+   "key": "rev timothy wright|trouble don t last always",
+   "artist": "REV. TIMOTHY WRIGHT",
+   "title": "Trouble Don't Last Always",
+   "rawTitle": "Trouble Don't Last Always",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09121902673024447,
+    "deezerRank": 145920
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.167,
+   "playlistCount": 5,
+   "isrc": "US1SR0814704"
+  },
+  {
+   "key": "kirk franklin|lean on me",
+   "artist": "Kirk Franklin",
+   "title": "Lean On Me",
+   "rawTitle": "Lean On Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 118
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14450533169103927,
+    "deezerRank": 320866,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.161,
+   "playlistCount": 3,
+   "isrc": "USGC19802103"
+  },
+  {
+   "key": "kirk franklin|looking for you",
+   "artist": "Kirk Franklin",
+   "title": "Looking for You",
+   "rawTitle": "Looking for You",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 388625,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.161,
+   "playlistCount": 4,
+   "isrc": "USGCR0500080"
+  },
+  {
+   "key": "winans|tomorrow",
+   "artist": "The Winans",
+   "title": "Tomorrow",
+   "rawTitle": "Tomorrow",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 80
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 50815,
+    "youtubeViews": 3752569
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.156,
+   "playlistCount": 3,
+   "isrc": "USI4R1201659"
+  },
+  {
+   "key": "tasha cobbs leonard|your spirit",
+   "artist": "Tasha Cobbs Leonard",
+   "title": "Your Spirit",
+   "rawTitle": "Your Spirit",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 354291,
+    "youtubeViews": 228667423
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.156,
+   "playlistCount": 3,
+   "isrc": "USUM71706008"
+  },
+  {
+   "key": "marvin sapp|best in me",
+   "artist": "Marvin Sapp",
+   "title": "The Best In Me",
+   "rawTitle": "The Best In Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7702821363201814,
+    "deezerRank": 186669
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 4,
+   "isrc": "USVE21000010"
+  },
+  {
+   "key": "cece winans|alabaster box",
+   "artist": "CeCe Winans",
+   "title": "Alabaster Box",
+   "rawTitle": "Alabaster Box",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.20831714430673584,
+    "deezerRank": 267121
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.153,
+   "playlistCount": 5,
+   "isrc": "USW1G9900022"
+  },
+  {
+   "key": "donald lawrence|best is yet to come",
+   "artist": "Donald Lawrence",
+   "title": "The Best Is Yet To Come",
+   "rawTitle": "The Best Is Yet To Come",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 30
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 57
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11565033444611778,
+    "deezerRank": 158321,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.147,
+   "playlistCount": 3,
+   "isrc": "USEG30216606"
+  },
+  {
+   "key": "richard smallwood|calvary",
+   "artist": "Richard Smallwood",
+   "title": "Calvary",
+   "rawTitle": "Calvary",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 44
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "youtubeViews": 680965
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.142,
+   "playlistCount": 2,
+   "isrc": "USWR61101154"
+  },
+  {
+   "key": "blessing offor|brighter days",
+   "artist": "Blessing Offor",
+   "title": "Brighter Days",
+   "rawTitle": "Brighter Days",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.265379337714847,
+    "youtubeViews": 16472712
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.142,
+   "playlistCount": 2,
+   "isrc": "USUM72117359"
+  },
+  {
+   "key": "tasha cobbs leonard|church",
+   "artist": "Tasha Cobbs Leonard",
+   "title": "Church",
+   "rawTitle": "Church",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0987127402162711,
+    "youtubeViews": 4566895
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.142,
+   "playlistCount": 2,
+   "isrc": "QT4RU2500190"
+  },
+  {
+   "key": "shirley caesar|jesus i love calling your name",
+   "artist": "Shirley Caesar",
+   "title": "Jesus, I Love Calling Your Name",
+   "rawTitle": "Jesus, I Love Calling Your Name",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.15420871552628787,
+    "deezerRank": 111424
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USWR60801246"
+  },
+  {
+   "key": "dorothy norwood|shake the devil off",
+   "artist": "Dorothy Norwood",
+   "title": "Shake the Devil Off",
+   "rawTitle": "Shake the Devil Off",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1562694134906806,
+    "deezerRank": 74540
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USMR50440482"
+  },
+  {
+   "key": "fred hammond|celebrate",
+   "artist": "Fred Hammond",
+   "title": "Celebrate (He Lives)",
+   "rawTitle": "Celebrate (He Lives)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1713945002086664,
+    "deezerRank": 177700
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USVE20400018"
+  },
+  {
+   "key": "todd dulaney|anthem",
+   "artist": "Todd Dulaney",
+   "title": "The Anthem",
+   "rawTitle": "The Anthem",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.32771763660692865,
+    "deezerRank": 270744
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "US5ED1500137"
+  },
+  {
+   "key": "andrae crouch|blood will never lose it s power",
+   "artist": "Andrae Crouch",
+   "title": "The Blood Will Never Lose It's Power",
+   "rawTitle": "The Blood Will Never Lose It's Power",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0291506334174923,
+    "deezerRank": 27104
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USCMG0500243"
+  },
+  {
+   "key": "andrae crouch|take me back",
+   "artist": "Andrae Crouch",
+   "title": "Take Me Back",
+   "rawTitle": "Take Me Back",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.07906921118232345,
+    "deezerRank": 112197
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USCMG0402891"
+  },
+  {
+   "key": "oleta adams|holy is the lamb",
+   "artist": "Oleta Adams",
+   "title": "Holy Is The Lamb",
+   "rawTitle": "Holy Is The Lamb",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10985054404598006,
+    "deezerRank": 229184
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USRE49700028"
+  },
+  {
+   "key": "richard smallwood|center of my joy",
+   "artist": "Richard Smallwood",
+   "title": "Center of My Joy",
+   "rawTitle": "Center of My Joy",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 83
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6915705174739712,
+    "deezerRank": 227168
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USVE20300282"
+  },
+  {
+   "key": "fred hammond|we re blessed",
+   "artist": "Fred Hammond",
+   "title": "We're Blessed",
+   "rawTitle": "We're Blessed",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 79
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.16882471745140143,
+    "deezerRank": 299821
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USVE20300097"
+  },
+  {
+   "key": "sounds of blackness|hold on",
+   "artist": "Sounds Of Blackness",
+   "title": "Hold On (Change Is Comin')",
+   "rawTitle": "Hold On (Change Is Comin')",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08912968399474226,
+    "deezerRank": 189198
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USPR19704455"
+  },
+  {
+   "key": "yolanda adams|open my heart",
+   "artist": "Yolanda Adams",
+   "title": "Open My Heart",
+   "rawTitle": "Open My Heart",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2571913378151243,
+    "deezerRank": 299643
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USEE19900457"
+  },
+  {
+   "key": "lashun pace|i know i ve been changed",
+   "artist": "LaShun Pace",
+   "title": "I Know I've Been Changed",
+   "rawTitle": "I Know I've Been Changed",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.19215765493038595,
+    "deezerRank": 149288
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "US1SR0414296"
+  },
+  {
+   "key": "rev james cleveland|lord do it",
+   "artist": "Rev. James Cleveland",
+   "title": "Lord Do It",
+   "rawTitle": "Lord Do It",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 71
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.573877859304228,
+    "deezerRank": 26867
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USZXT1126748"
+  },
+  {
+   "key": "voices of fire|joy",
+   "artist": "Voices of Fire",
+   "title": "JOY (Unspeakable) (feat. Pharrell Williams)",
+   "rawTitle": "JOY (Unspeakable) (feat. Pharrell Williams)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.258144806349639,
+    "deezerRank": 431775
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.139,
+   "playlistCount": 4,
+   "isrc": "USSM12303979"
+  },
+  {
+   "key": "nair nany|melhor amigo o que seria de mim",
+   "artist": "Nair Nany",
+   "title": "Melhor Amigo / O Que Seria de Mim",
+   "rawTitle": "Melhor Amigo / O Que Seria de Mim",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 711421
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.139,
+   "playlistCount": 5,
+   "isrc": "QZNJX2587284"
+  },
+  {
+   "key": "dante bowe|joyful",
+   "artist": "Dante Bowe",
+   "title": "joyful",
+   "rawTitle": "joyful",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 19
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1725054566654978,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "2020": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.133,
+   "playlistCount": 2,
+   "isrc": "USWFE2190830"
+  },
+  {
+   "key": "vickie winans|we shall behold him",
+   "artist": "Vickie Winans",
+   "title": "We Shall Behold Him",
+   "rawTitle": "We Shall Behold Him",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 62
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 159
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 31620,
+    "youtubeViews": 305943
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.128,
+   "playlistCount": 2,
+   "isrc": "USCMG0500298"
+  },
+  {
+   "key": "cece winans|come jesus come",
+   "artist": "CeCe Winans",
+   "title": "Come Jesus Come",
+   "rawTitle": "Come Jesus Come",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 75
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 445892,
+    "youtubeViews": 103161356
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.128,
+   "playlistCount": 2,
+   "isrc": "USM2C2400111"
+  },
+  {
+   "key": "for king|together",
+   "artist": "for KING & COUNTRY",
+   "title": "TOGETHER",
+   "rawTitle": "TOGETHER",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 69
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.28030899209879584,
+    "deezerRank": 461478
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USM1C2000000"
+  },
+  {
+   "key": "nicole c mullen|redeemer",
+   "artist": "Nicole C. Mullen",
+   "title": "Redeemer",
+   "rawTitle": "Redeemer",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 34
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10983715552966228,
+    "deezerRank": 243441
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USWR60251082"
+  },
+  {
+   "key": "travis greene|made a way",
+   "artist": "Travis Greene",
+   "title": "Made A Way",
+   "rawTitle": "Made A Way",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.16389347671099516,
+    "deezerRank": 312748
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USRC11502429"
+  },
+  {
+   "key": "michelle williams|say yes",
+   "artist": "Michelle Williams",
+   "title": "Say Yes (ft. Beyoncé & Kelly Rowland)",
+   "rawTitle": "Say Yes (ft. Beyoncé & Kelly Rowland)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3046602851919998,
+    "deezerRank": 421825
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "US5ED1300195"
+  },
+  {
+   "key": "maurette brown clark|it ain t over",
+   "artist": "Maurette Brown Clark",
+   "title": "It Ain't Over",
+   "rawTitle": "It Ain't Over",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10985054404598006,
+    "deezerRank": 176931
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USAL10700014"
+  },
+  {
+   "key": "cece winans|believe for it",
+   "artist": "CeCe Winans",
+   "title": "Believe For It",
+   "rawTitle": "Believe For It",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6236691748446015,
+    "deezerRank": 508636
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USM2C2209044"
+  },
+  {
+   "key": "kirk franklin|melodies from heaven",
+   "artist": "Kirk Franklin",
+   "title": "Melodies From Heaven",
+   "rawTitle": "Melodies From Heaven",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1697568271539114,
+    "deezerRank": 270771
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USGCR0600247"
+  },
+  {
+   "key": "marvin sapp|praise him in advance",
+   "artist": "Marvin Sapp",
+   "title": "Praise Him In Advance",
+   "rawTitle": "Praise Him In Advance",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 90
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.20918338114300428,
+    "deezerRank": 350980
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USVE20700053"
+  },
+  {
+   "key": "bishop paul s morton|don t do it without me",
+   "artist": "Bishop Paul S. Morton",
+   "title": "Don't Do It Without Me",
+   "rawTitle": "Don't Do It Without Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 91
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 223421
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "US2CS0900002"
+  },
+  {
+   "key": "jason nelson|nothing without you",
+   "artist": "Jason Nelson",
+   "title": "Nothing Without You",
+   "rawTitle": "Nothing Without You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 100
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6241093707124957,
+    "deezerRank": 126904
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USVE21200030"
+  },
+  {
+   "key": "deitrick haddon|well done",
+   "artist": "Deitrick Haddon",
+   "title": "Well Done",
+   "rawTitle": "Well Done",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09027161359661387,
+    "deezerRank": 190497
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 4,
+   "isrc": "USVE21000064"
+  },
+  {
+   "key": "nina simone|sinnerman",
+   "artist": "NINA SIMONE",
+   "title": "Sinnerman",
+   "rawTitle": "Sinnerman",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5153068668334811
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USPR36500095"
+  },
+  {
+   "key": "mahalia jackson|we shall overcome",
+   "artist": "Mahalia Jackson",
+   "title": "We Shall Overcome",
+   "rawTitle": "We Shall Overcome",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13618083856635294
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USSM10111263"
+  },
+  {
+   "key": "melvin crispell|god is",
+   "artist": "Melvin Crispell, III",
+   "title": "God Is",
+   "rawTitle": "God Is",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 24,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09027161359661387
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USA5W2200986"
+  },
+  {
+   "key": "mary mary|god in me",
+   "artist": "Mary Mary",
+   "title": "God in Me (feat. Kierra Sheard)",
+   "rawTitle": "God in Me (feat. Kierra Sheard)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 50
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 50
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1605582584037002,
+    "deezerRank": 279222,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.119,
+   "playlistCount": 2,
+   "isrc": "USSM10803570"
+  },
+  {
+   "key": "james cleveland|i don t feel noways tired",
+   "artist": "James Cleveland",
+   "title": "I Don't Feel Noways Tired",
+   "rawTitle": "I Don't Feel Noways Tired",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13358653478329607,
+    "deezerRank": 182704
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "US1SR0814627"
+  },
+  {
+   "key": "douglas miller|my soul has been anchored in the lord",
+   "artist": "Douglas Miller",
+   "title": "My Soul Has Been Anchored In the Lord",
+   "rawTitle": "My Soul Has Been Anchored In the Lord",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10826970726408257,
+    "deezerRank": 58483
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USCMG0402382"
+  },
+  {
+   "key": "georgia mass choir|come on in the room",
+   "artist": "The Georgia Mass Choir",
+   "title": "Come On In the Room",
+   "rawTitle": "Come On In the Room",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.12161324000818939,
+    "deezerRank": 126944
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "US1SR1014990"
+  },
+  {
+   "key": "james cleveland|god is",
+   "artist": "James Cleveland",
+   "title": "God Is",
+   "rawTitle": "God Is",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13459506341046668,
+    "deezerRank": 108114
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "US1SR0714578"
+  },
+  {
+   "key": "chicago mass choir|hold to god s unchanging hand",
+   "artist": "Chicago Mass Choir",
+   "title": "Hold to God's Unchanging Hand",
+   "rawTitle": "Hold to God's Unchanging Hand",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11838829630505089,
+    "deezerRank": 142773
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "QMDA71552315"
+  },
+  {
+   "key": "koryn hawthorne|speak to me",
+   "artist": "Koryn Hawthorne",
+   "title": "Speak To Me",
+   "rawTitle": "Speak To Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.040346521735605996,
+    "deezerRank": 211108
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USA5W2000161"
+  },
+  {
+   "key": "doe|when i pray",
+   "artist": "DOE",
+   "title": "When I Pray",
+   "rawTitle": "When I Pray",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.15912721226771676,
+    "deezerRank": 195390
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USA5W2100165"
+  },
+  {
+   "key": "doe|brighter",
+   "artist": "DOE",
+   "title": "Brighter",
+   "rawTitle": "Brighter",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5801057282093542,
+    "deezerRank": 105295
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USA5W2000206"
+  },
+  {
+   "key": "ricky dillard|amazing",
+   "artist": "Ricky Dillard",
+   "title": "Amazing",
+   "rawTitle": "Amazing",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 160
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1031274487558428,
+    "deezerRank": 144611
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "US5ED1400008"
+  },
+  {
+   "key": "h e r|hold us together",
+   "artist": "H.E.R.",
+   "title": "Hold Us Together",
+   "rawTitle": "Hold Us Together",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 85
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.21247858133222788,
+    "deezerRank": 260381
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USRC12100610"
+  },
+  {
+   "key": "marvin sapp|close",
+   "artist": "Marvin Sapp",
+   "title": "Close",
+   "rawTitle": "Close",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.040353035831782735,
+    "deezerRank": 182082
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USA5W1700197"
+  },
+  {
+   "key": "walter hawkins|be grateful",
+   "artist": "Walter Hawkins",
+   "title": "Be Grateful",
+   "rawTitle": "Be Grateful",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6619628387383595,
+    "deezerRank": 30272
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USCMG0300906"
+  },
+  {
+   "key": "walter hawkins|going up yonder",
+   "artist": "Walter Hawkins",
+   "title": "Going Up Yonder",
+   "rawTitle": "Going Up Yonder",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6593283632031902,
+    "deezerRank": 425
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USCMG0500562"
+  },
+  {
+   "key": "evvie mckinney|just like god",
+   "artist": "Evvie Mckinney",
+   "title": "Just Like God",
+   "rawTitle": "Just Like God",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09027179375859604,
+    "deezerRank": 167087
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USUM72014538"
+  },
+  {
+   "key": "sounds of blackness|optimistic",
+   "artist": "Sounds Of Blackness",
+   "title": "Optimistic",
+   "rawTitle": "Optimistic",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2909834029665014,
+    "deezerRank": 194568
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USPR19104475"
+  },
+  {
+   "key": "hezekiah walker|power belongs to god",
+   "artist": "Hezekiah Walker",
+   "title": "Power Belongs to God",
+   "rawTitle": "Power Belongs to God",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "deezerRank": 97102
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USVE29930321"
+  },
+  {
+   "key": "joe pace|stir up the gift",
+   "artist": "Joe Pace",
+   "title": "Stir Up The Gift",
+   "rawTitle": "Stir Up The Gift",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08918780022329177,
+    "deezerRank": 136078
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USVE20100001"
+  },
+  {
+   "key": "marvin sapp|lord send your anointing",
+   "artist": "Marvin Sapp",
+   "title": "Lord Send Your Anointing",
+   "rawTitle": "Lord Send Your Anointing",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 31
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.543882656250302,
+    "deezerRank": 96311
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USWR60252462"
+  },
+  {
+   "key": "kierra sheard|miracles",
+   "artist": "Kierra Sheard",
+   "title": "Miracles (feat. Pastor Mike Jr.)",
+   "rawTitle": "Miracles (feat. Pastor Mike Jr.)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 75
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1481184398783818,
+    "deezerRank": 238502
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.111,
+   "playlistCount": 3,
+   "isrc": "USA5W2200648"
+  },
+  {
+   "key": "deitrick haddon|love him like i do",
+   "artist": "Deitrick Haddon",
+   "title": "Love Him Like I Do",
+   "rawTitle": "Love Him Like I Do",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 225678
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USGCR0700063"
+  },
+  {
+   "key": "maria marcal|deserto",
+   "artist": "Maria Marçal",
+   "title": "Deserto (Ao Vivo)",
+   "rawTitle": "Deserto (Ao Vivo)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 746747
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BRMKP2200351"
+  },
+  {
+   "key": "preto no branco|ninguem explica deus",
+   "artist": "Preto no Branco",
+   "title": "Ninguém Explica Deus (feat. Gabriela Rocha)",
+   "rawTitle": "Ninguém Explica Deus (feat. Gabriela Rocha)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 771779
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BRB3I1500032"
+  },
+  {
+   "key": "maverick city music|promises",
+   "artist": "Maverick City Music",
+   "title": "Promises",
+   "rawTitle": "Promises",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 565227
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "TCAET2042835"
+  },
+  {
+   "key": "eli soares|tudo que eu sou",
+   "artist": "Eli Soares",
+   "title": "Tudo Que Eu Sou",
+   "rawTitle": "Tudo Que Eu Sou",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 437546
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BRUM72003119"
+  },
+  {
+   "key": "eli soares|os anjos te louvam",
+   "artist": "Eli Soares",
+   "title": "Os Anjos Te Louvam",
+   "rawTitle": "Os Anjos Te Louvam",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 475423
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BRUM71501701"
+  },
+  {
+   "key": "robson nascimento|deus e bom",
+   "artist": "Robson Nascimento",
+   "title": "Deus é Bom",
+   "rawTitle": "Deus é Bom",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 309255
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "BRRPG0500125"
+  },
+  {
+   "key": "kirk franklin|123 victory",
+   "artist": "Kirk Franklin",
+   "title": "123 Victory",
+   "rawTitle": "123 Victory",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 348563
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USRC11502525"
+  },
+  {
+   "key": "kirk franklin|just for me",
+   "artist": "Kirk Franklin",
+   "title": "Just for Me",
+   "rawTitle": "Just for Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 321700
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.111,
+   "playlistCount": 4,
+   "isrc": "USA5W1900022"
+  },
+  {
+   "key": "kirk franklin|strong god",
+   "artist": "Kirk Franklin",
+   "title": "Strong God",
+   "rawTitle": "Strong God",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.05007004798255406,
+    "deezerRank": 247159
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USA5W1900025"
+  },
+  {
+   "key": "kirk franklin|could ve been",
+   "artist": "Kirk Franklin",
+   "title": "Could've Been (with J Moss & Tye Tribbett)",
+   "rawTitle": "Could've Been (with J Moss & Tye Tribbett)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.12842265120791527,
+    "deezerRank": 316780
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USGCR0500095"
+  },
+  {
+   "key": "kirk franklin|my world needs you",
+   "artist": "Kirk Franklin",
+   "title": "My World Needs You (feat. Sarah Reeves, Tasha Cobbs & Tamela Mann)",
+   "rawTitle": "My World Needs You (feat. Sarah Reeves, Tasha Cobbs & Tamela Mann)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10914321399438746,
+    "deezerRank": 262061
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USRC11502533"
+  },
+  {
+   "key": "kirk franklin|my desire",
+   "artist": "Kirk Franklin",
+   "title": "My Desire",
+   "rawTitle": "My Desire",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 119
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10066545655423385,
+    "deezerRank": 291879
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USGC19802115"
+  },
+  {
+   "key": "kirk franklin|afterwhile",
+   "artist": "Kirk Franklin",
+   "title": "Afterwhile",
+   "rawTitle": "Afterwhile",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.11947620573034824,
+    "deezerRank": 138120
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USGCR0500097"
+  },
+  {
+   "key": "mary mary|go get it",
+   "artist": "Mary Mary",
+   "title": "Go Get It",
+   "rawTitle": "Go Get It",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.17363995945924018,
+    "deezerRank": 304625
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USSM11201085"
+  },
+  {
+   "key": "erica campbell|a little more jesus",
+   "artist": "Erica Campbell",
+   "title": "A Little More Jesus",
+   "rawTitle": "A Little More Jesus",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 188607
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USE981300049"
+  },
+  {
+   "key": "jekalyn carr|you re bigger",
+   "artist": "Jekalyn Carr",
+   "title": "You're Bigger",
+   "rawTitle": "You're Bigger",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4870975138193567,
+    "deezerRank": 204350
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "QMPDP1500097"
+  },
+  {
+   "key": "yolanda adams|in the midst of it all",
+   "artist": "Yolanda Adams",
+   "title": "In the Midst of It All",
+   "rawTitle": "In the Midst of It All",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 99
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10942224701410617,
+    "deezerRank": 188568
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USEE19900433"
+  },
+  {
+   "key": "tonex|make me over",
+   "artist": "Tonéx",
+   "title": "Make Me Over",
+   "rawTitle": "Make Me Over",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0291506334174923,
+    "deezerRank": 202581
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USVE20400208"
+  },
+  {
+   "key": "clark sisters|medley is my living in vain you brought the sunshine hallelujah",
+   "artist": "The Clark Sisters",
+   "title": "Medley: Is My Living In Vain? / You Brought The Sunshine / Hallelujah",
+   "rawTitle": "Medley: Is My Living In Vain? / You Brought The Sunshine / Hallelujah",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5443679991090298,
+    "deezerRank": 92792
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USM1C2300557"
+  },
+  {
+   "key": "shirley caesar|yes lord yes",
+   "artist": "Shirley Caesar",
+   "title": "Yes Lord, Yes",
+   "rawTitle": "Yes Lord, Yes",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5029646755633211,
+    "deezerRank": 153779
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USWR60801242"
+  },
+  {
+   "key": "gmwa women of worship|order my steps in your word",
+   "artist": "GMWA Women of Worship",
+   "title": "Order My Steps In Your Word",
+   "rawTitle": "Order My Steps In Your Word",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7209562979634925,
+    "deezerRank": 209224
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "QMAJE1440102"
+  },
+  {
+   "key": "mississippi mass choir|when i rose this morning",
+   "artist": "The Mississippi Mass Choir",
+   "title": "When I Rose This Morning",
+   "rawTitle": "When I Rose This Morning",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13905495601773232,
+    "deezerRank": 193118
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USMR50440382"
+  },
+  {
+   "key": "rev milton brunson|i m available to you",
+   "artist": "Rev. Milton Brunson",
+   "title": "I'm Available to You",
+   "rawTitle": "I'm Available to You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09914440731406979,
+    "deezerRank": 110901
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USWR60701420"
+  },
+  {
+   "key": "hezekiah walker|grateful",
+   "artist": "Hezekiah Walker",
+   "title": "Grateful",
+   "rawTitle": "Grateful",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 41
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13862274309586534,
+    "deezerRank": 299172
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USVE20500176"
+  },
+  {
+   "key": "tramaine hawkins|changed",
+   "artist": "Tramaine Hawkins",
+   "title": "Changed",
+   "rawTitle": "Changed",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 52
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.02914652348039677,
+    "deezerRank": 88479
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USCMG0302701"
+  },
+  {
+   "key": "georgia mass choir|joy",
+   "artist": "The Georgia Mass Choir",
+   "title": "Joy",
+   "rawTitle": "Joy",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 58
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 58
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.04266989994831189,
+    "deezerRank": 110862
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "US1SR0414158"
+  },
+  {
+   "key": "fred hammond|they that wait",
+   "artist": "Fred Hammond",
+   "title": "They That Wait (feat. John P. Kee)",
+   "rawTitle": "They That Wait (feat. John P. Kee)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 61
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10298842019844817,
+    "deezerRank": 229322
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USVE20900020"
+  },
+  {
+   "key": "marvin sapp|you are god alone",
+   "artist": "Marvin Sapp",
+   "title": "You Are God Alone",
+   "rawTitle": "You Are God Alone",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 77
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0291506334174923,
+    "deezerRank": 240288
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USVE20300080"
+  },
+  {
+   "key": "byron cage|presence of the lord is here",
+   "artist": "Byron Cage",
+   "title": "The Presence of the Lord Is Here",
+   "rawTitle": "The Presence of the Lord Is Here",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 78
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08042975507996178,
+    "deezerRank": 181153
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USGCR0300003"
+  },
+  {
+   "key": "bishop paul s morton|let it rain",
+   "artist": "Bishop Paul S. Morton",
+   "title": "Let It Rain",
+   "rawTitle": "Let It Rain",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 81
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 184525
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USCMG0400190"
+  },
+  {
+   "key": "donnie mcclurkin|lord i lift your name on high",
+   "artist": "Donnie McClurkin",
+   "title": "Lord I Lift Your Name On High",
+   "rawTitle": "Lord I Lift Your Name On High",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 84
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.027767375198125,
+    "deezerRank": 197338
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USVE20000066"
+  },
+  {
+   "key": "kirk franklin|try love",
+   "artist": "Kirk Franklin",
+   "title": "Try Love",
+   "rawTitle": "Try Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5493290705026778,
+    "deezerRank": 221050
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USA5W2300634"
+  },
+  {
+   "key": "todd galberth|joy is coming",
+   "artist": "Todd Galberth",
+   "title": "Joy is Coming (feat. Travis Greene)",
+   "rawTitle": "Joy is Coming (feat. Travis Greene)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5404821414343982,
+    "deezerRank": 205973
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "QMDA62204600"
+  },
+  {
+   "key": "le andria johnson|better days",
+   "artist": "Le'Andria Johnson",
+   "title": "Better Days",
+   "rawTitle": "Better Days",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10826970726408257,
+    "deezerRank": 608028
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USRC11600583"
+  },
+  {
+   "key": "marvin winans|just don t wanna know",
+   "artist": "Marvin Winans",
+   "title": "Just Don't Wanna Know",
+   "rawTitle": "Just Don't Wanna Know",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 93
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10826970726408257,
+    "deezerRank": 128872
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USW1G0100515"
+  },
+  {
+   "key": "koryn hawthorne|cry",
+   "artist": "Koryn Hawthorne",
+   "title": "Cry",
+   "rawTitle": "Cry",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10983715552966228,
+    "deezerRank": 332239
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.097,
+   "playlistCount": 3,
+   "isrc": "USA5W2300399"
+  },
+  {
+   "key": "elvis presley|crying in the chapel",
+   "artist": "Elvis Presley",
+   "title": "Crying In the Chapel",
+   "rawTitle": "Crying In the Chapel",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 5
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.24979628720290603,
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1950": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.092,
+   "playlistCount": 1,
+   "isrc": "USRC16000747"
+  },
+  {
+   "key": "mahalia jackson|take my hand precious lord",
+   "artist": "Mahalia Jackson",
+   "title": "Take My Hand, Precious Lord",
+   "rawTitle": "Take My Hand, Precious Lord",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.24686798200423526
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USSM19802089"
+  },
+  {
+   "key": "clara ward|how i got over",
+   "artist": "Clara Ward",
+   "title": "How I Got Over",
+   "rawTitle": "How I Got Over",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.07262014663066321
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "QM9X21400247"
+  },
+  {
+   "key": "tye tribbett|we gon be alright",
+   "artist": "Tye Tribbett",
+   "title": "We Gon’ Be Alright",
+   "rawTitle": "We Gon’ Be Alright",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6160536252158214
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USUG12001413"
+  },
+  {
+   "key": "jason nelson|residue",
+   "artist": "Jason Nelson",
+   "title": "Residue",
+   "rawTitle": "Residue",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5611497386209509
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USM2C2109018"
+  },
+  {
+   "key": "pastor mike jr|suddenly",
+   "artist": "Pastor Mike Jr.",
+   "title": "Suddenly",
+   "rawTitle": "Suddenly",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5030569208294189
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "QT2662600008"
+  },
+  {
+   "key": "tasha cobbs leonard|lift every voice and sing",
+   "artist": "Tasha Cobbs Leonard",
+   "title": "Lift Every Voice And Sing",
+   "rawTitle": "Lift Every Voice And Sing",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0790717955033868
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USUG12103428"
+  },
+  {
+   "key": "tasha cobbs leonard|in spite of me",
+   "artist": "Tasha Cobbs Leonard",
+   "title": "In Spite Of Me",
+   "rawTitle": "In Spite Of Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0987127402162711
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USUM72016375"
+  },
+  {
+   "key": "tasha cobbs leonard|gotta believe",
+   "artist": "Tasha Cobbs Leonard",
+   "title": "Gotta Believe",
+   "rawTitle": "Gotta Believe",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USUM72109224"
+  },
+  {
+   "key": "koryn hawthorne|his favorite",
+   "artist": "Koryn Hawthorne",
+   "title": "His Favorite",
+   "rawTitle": "His Favorite",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5595862338516013
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USUM72604795"
+  },
+  {
+   "key": "tye tribbett|walk by faith",
+   "artist": "Tye Tribbett",
+   "title": "Walk By Faith",
+   "rawTitle": "Walk By Faith",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.02914652348039677
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USUG12202862"
+  },
+  {
+   "key": "pj morton|mercy",
+   "artist": "PJ Morton",
+   "title": "Mercy",
+   "rawTitle": "Mercy",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10847847417836863
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "QM43A2601667"
+  },
+  {
+   "key": "cece winans|at the cross",
+   "artist": "CeCe Winans",
+   "title": "At The Cross",
+   "rawTitle": "At The Cross",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.030504483056971746
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USM2C2600101"
+  },
+  {
+   "key": "bebe winans|all to thee",
+   "artist": "Bebe Winans",
+   "title": "All to Thee",
+   "rawTitle": "All to Thee",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4076387551902946
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "QM4MA2500034"
+  },
+  {
+   "key": "bebe|addictive love",
+   "artist": "Bebe & Cece Winans",
+   "title": "Addictive Love",
+   "rawTitle": "Addictive Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.19965463818564996
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USSP39656057"
+  },
+  {
+   "key": "bri babineaux|i will wait",
+   "artist": "Bri Babineaux",
+   "title": "I Will Wait",
+   "rawTitle": "I Will Wait",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08911907384659026
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "US4Z62326160"
+  },
+  {
+   "key": "anthony brown|speak your name",
+   "artist": "Anthony Brown & group therAPy",
+   "title": "Speak Your Name",
+   "rawTitle": "Speak Your Name",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 24,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.48743103112530667
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 2,
+   "isrc": "USM2C2309022"
+  },
+  {
+   "key": "kirk franklin|imagine me",
+   "artist": "Kirk Franklin",
+   "title": "Imagine Me",
+   "rawTitle": "Imagine Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 249691
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USGCR0500094"
+  },
+  {
+   "key": "kirk franklin|hide me",
+   "artist": "Kirk Franklin",
+   "title": "Hide Me",
+   "rawTitle": "Hide Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 225680
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USGCR0700108"
+  },
+  {
+   "key": "martha munizzi|glorious",
+   "artist": "Martha Munizzi",
+   "title": "Glorious",
+   "rawTitle": "Glorious",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 234842
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USACX1000264"
+  },
+  {
+   "key": "fred hammond|i feel good",
+   "artist": "Fred Hammond",
+   "title": "I Feel Good",
+   "rawTitle": "I Feel Good",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 199083
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USVE21100056"
+  },
+  {
+   "key": "deitrick haddon|sinner s prayer",
+   "artist": "Deitrick Haddon",
+   "title": "Sinner's Prayer",
+   "rawTitle": "Sinner's Prayer",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 156825
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USVE20200170"
+  },
+  {
+   "key": "julliany souza|ah jesus coracao igual ao teu",
+   "artist": "Julliany Souza",
+   "title": "AH, JESUS / CORAÇÃO IGUAL AO TEU",
+   "rawTitle": "AH, JESUS / CORAÇÃO IGUAL AO TEU",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 916233
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BKU0A2600001"
+  },
+  {
+   "key": "nair nany|e tudo deus",
+   "artist": "Nair Nany",
+   "title": "É Tudo Deus",
+   "rawTitle": "É Tudo Deus",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 553645
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BKX582500002"
+  },
+  {
+   "key": "gabriela gomes|deus provera",
+   "artist": "Gabriela Gomes",
+   "title": "Deus Proverá",
+   "rawTitle": "Deus Proverá",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 692861
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRUM71800484"
+  },
+  {
+   "key": "anderson freire|raridade",
+   "artist": "Anderson Freire",
+   "title": "Raridade",
+   "rawTitle": "Raridade",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 718130
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRMKP1300092"
+  },
+  {
+   "key": "cory asbury|reckless love",
+   "artist": "Cory Asbury",
+   "title": "Reckless Love",
+   "rawTitle": "Reckless Love (Single)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 246398
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USWFE1790445"
+  },
+  {
+   "key": "hillsong united|oceans",
+   "artist": "Hillsong UNITED",
+   "title": "Oceans (Where Feet May Fail)",
+   "rawTitle": "Oceans (Where Feet May Fail)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 676621
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "AUHS01205284"
+  },
+  {
+   "key": "elevation worship|praise",
+   "artist": "Elevation Worship",
+   "title": "Praise (feat. Brandon Lake, Chris Brown & Chandler Moore)",
+   "rawTitle": "Praise (feat. Brandon Lake, Chris Brown & Chandler Moore)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 661736
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USPJT2300015"
+  },
+  {
+   "key": "ton carfi|cantico de moises",
+   "artist": "Ton Carfi",
+   "title": "Cântico de Moisés",
+   "rawTitle": "Cântico de Moisés",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 421518
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRWE82500001"
+  },
+  {
+   "key": "preto no branco|os sonhos de deus",
+   "artist": "Preto no Branco",
+   "title": "Os Sonhos de Deus (feat. Lukão Carvalho & Eli Soares)",
+   "rawTitle": "Os Sonhos de Deus (feat. Lukão Carvalho & Eli Soares)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 607545
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRB3I1500031"
+  },
+  {
+   "key": "raiz coral|pra louvar",
+   "artist": "Raiz Coral",
+   "title": "Pra Louvar",
+   "rawTitle": "Pra Louvar",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 404854
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "FRX282144005"
+  },
+  {
+   "key": "jesse alcantara|vem senhor",
+   "artist": "Jessé Alcântara",
+   "title": "Vem Senhor",
+   "rawTitle": "Vem Senhor",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 326709
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BX44O2403673"
+  },
+  {
+   "key": "sarah oliveira|deus esta no controle",
+   "artist": "Sarah Oliveira",
+   "title": "Deus Está No Controle",
+   "rawTitle": "Deus Está No Controle",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 374544
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BXFBA1400059"
+  },
+  {
+   "key": "thalles roberto|deus da minha vida",
+   "artist": "Thalles Roberto",
+   "title": "Deus da Minha Vida",
+   "rawTitle": "Deus da Minha Vida",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 635546
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BR4GA1100293"
+  },
+  {
+   "key": "elaine martins|mergulhar",
+   "artist": "Elaine Martins",
+   "title": "Mergulhar",
+   "rawTitle": "Mergulhar",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 315984
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRMKP2400346"
+  },
+  {
+   "key": "nivea soares|filho do deus vivo",
+   "artist": "Nivea Soares",
+   "title": "Filho Do Deus Vivo",
+   "rawTitle": "Filho Do Deus Vivo",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8817
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BR0561200001"
+  },
+  {
+   "key": "templo soul|caixa d agua",
+   "artist": "Templo Soul",
+   "title": "Caixa D'Água",
+   "rawTitle": "Caixa D'Água",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 350145
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRL340600303"
+  },
+  {
+   "key": "gabriela gomes|eu sei",
+   "artist": "Gabriela Gomes",
+   "title": "Eu Sei",
+   "rawTitle": "Eu Sei",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 517624
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRUM71902606"
+  },
+  {
+   "key": "pregador luo|marfim",
+   "artist": "Pregador Luo",
+   "title": "Marfim",
+   "rawTitle": "Marfim",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 303270
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRAP61500008"
+  },
+  {
+   "key": "luiz arcanjo|samba pra deus",
+   "artist": "Luiz Arcanjo",
+   "title": "Samba pra Deus",
+   "rawTitle": "Samba pra Deus",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 284499
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRUI50900003"
+  },
+  {
+   "key": "pregador luo|faca o bem",
+   "artist": "Pregador Luo",
+   "title": "Faça O Bem",
+   "rawTitle": "Faça O Bem",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 260624
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRAP61500016"
+  },
+  {
+   "key": "leidy murilho|forca pra encarar",
+   "artist": "Leidy Murilho",
+   "title": "Força Pra Encarar",
+   "rawTitle": "Força Pra Encarar",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 287755
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BCLV42000003"
+  },
+  {
+   "key": "eli soares|me ajude a melhorar",
+   "artist": "Eli Soares",
+   "title": "Me Ajude A Melhorar",
+   "rawTitle": "Me Ajude A Melhorar",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 705966
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRC921300029"
+  },
+  {
+   "key": "jessica augusto|betel",
+   "artist": "Jéssica Augusto",
+   "title": "Betel",
+   "rawTitle": "Betel",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 419660
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRAPD1800027"
+  },
+  {
+   "key": "jessica augusto|aviva me",
+   "artist": "Jéssica Augusto",
+   "title": "Aviva-me",
+   "rawTitle": "Aviva-me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 356364
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRAPD1800026"
+  },
+  {
+   "key": "preto no branco|tamo junto",
+   "artist": "Preto no Branco",
+   "title": "Tamo Junto",
+   "rawTitle": "Tamo Junto",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 288456
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BXKMK2000001"
+  },
+  {
+   "key": "ton carfi|x men",
+   "artist": "Ton Carfi",
+   "title": "X Men",
+   "rawTitle": "X Men",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 302385
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRWE81400006"
+  },
+  {
+   "key": "delino marcal|deus e deus",
+   "artist": "Delino Marçal",
+   "title": "Deus é Deus",
+   "rawTitle": "Deus é Deus",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 652469
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRMKP1500451"
+  },
+  {
+   "key": "kari jobe carnes|miracles",
+   "artist": "Kari Jobe Carnes",
+   "title": "Miracles",
+   "rawTitle": "Miracles",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 396468
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USUG11601721"
+  },
+  {
+   "key": "travis greene|intentional",
+   "artist": "Travis Greene",
+   "title": "Intentional",
+   "rawTitle": "Intentional",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230514
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USRC11500328"
+  },
+  {
+   "key": "eli soares|se eu cair",
+   "artist": "Eli Soares",
+   "title": "Se Eu Cair",
+   "rawTitle": "Se Eu Cair",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 93
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 680223
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BRUM72101125"
+  },
+  {
+   "key": "kirk franklin|before i die",
+   "artist": "Kirk Franklin",
+   "title": "Before I Die",
+   "rawTitle": "Before I Die",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 338805
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USGCR1000012"
+  },
+  {
+   "key": "kirk franklin|jesus",
+   "artist": "Kirk Franklin",
+   "title": "Jesus",
+   "rawTitle": "Jesus",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 251640
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USGCR0700102"
+  },
+  {
+   "key": "tony brown|i got that",
+   "artist": "Tony Brown",
+   "title": "I Got That",
+   "rawTitle": "I Got That",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 228541
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USM2C1700404"
+  },
+  {
+   "key": "thalles roberto|me faz viver",
+   "artist": "Thalles Roberto",
+   "title": "Me Faz Viver (Ao Vivo)",
+   "rawTitle": "Me Faz Viver (Ao Vivo)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 103
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 473504
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "BR4GA1100294"
+  },
+  {
+   "key": "casting crowns|who am i",
+   "artist": "Casting Crowns",
+   "title": "Who Am I",
+   "rawTitle": "Who Am I",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 470345
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USRR40300054"
+  },
+  {
+   "key": "maverick city music|melodies from heaven",
+   "artist": "Maverick City Music",
+   "title": "Melodies From Heaven (feat. Maryanne J. George, Chandler Moore)",
+   "rawTitle": "Melodies From Heaven (feat. Maryanne J. George, Chandler Moore)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 213245
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.083,
+   "playlistCount": 3,
+   "isrc": "USA5W2200174"
+  },
+  {
+   "key": "andrae crouch|soon and very soon",
+   "artist": "Andrae Crouch",
+   "title": "Soon and Very Soon",
+   "rawTitle": "Soon and Very Soon",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 186
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.18747771217658854,
+    "deezerRank": 97683
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USCMG0301652"
+  },
+  {
+   "key": "rance allen group|i belong to you",
+   "artist": "The Rance Allen Group",
+   "title": "I Belong To You",
+   "rawTitle": "I Belong To You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09027161359661387,
+    "deezerRank": 115642
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USFI87800197"
+  },
+  {
+   "key": "mississippi mass choir|your grace and mercy",
+   "artist": "The Mississippi Mass Choir",
+   "title": "Your Grace and Mercy",
+   "rawTitle": "Your Grace and Mercy",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10827620747513902,
+    "deezerRank": 160371
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USMR50440371"
+  },
+  {
+   "key": "rev james cleveland|get right church",
+   "artist": "Rev. James Cleveland",
+   "title": "Get Right Church",
+   "rawTitle": "Get Right Church",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 124
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "deezerRank": 15940
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USZXT1126751"
+  },
+  {
+   "key": "mississippi mass choir|near the cross trad arrangement",
+   "artist": "The Mississippi Mass Choir",
+   "title": "Near The Cross-Trad. Arrangement",
+   "rawTitle": "Near The Cross-Trad. Arrangement",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.12898778894715457,
+    "deezerRank": 32122
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USMR50440341"
+  },
+  {
+   "key": "albertina walker|i can go to god in prayer",
+   "artist": "Albertina Walker",
+   "title": "I Can Go To God In Prayer",
+   "rawTitle": "I Can Go To God In Prayer",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "deezerRank": 78584
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USVE20100079"
+  },
+  {
+   "key": "tauren wells|famous for",
+   "artist": "Tauren Wells",
+   "title": "Famous For (I Believe)",
+   "rawTitle": "Famous For (I Believe)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 98
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14227405781882405,
+    "deezerRank": 297979
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W1900247"
+  },
+  {
+   "key": "marvin sapp|thank you for it all",
+   "artist": "Marvin Sapp",
+   "title": "Thank You for It All",
+   "rawTitle": "Thank You for It All",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5271802694959823,
+    "deezerRank": 163586
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W2000104"
+  },
+  {
+   "key": "brian courtney wilson|still",
+   "artist": "Brian Courtney Wilson",
+   "title": "Still",
+   "rawTitle": "Still",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 123
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.44283498869187155,
+    "deezerRank": 125966
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USUM72014737"
+  },
+  {
+   "key": "tasha cobbs leonard|gracefully broken",
+   "artist": "Tasha Cobbs Leonard",
+   "title": "Gracefully Broken",
+   "rawTitle": "Gracefully Broken",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13103539187138588,
+    "deezerRank": 348315
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USUM71706003"
+  },
+  {
+   "key": "marvin sapp|never let me go",
+   "artist": "Marvin Sapp",
+   "title": "Never Let Me Go",
+   "rawTitle": "Never Let Me Go",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5528714383859165,
+    "deezerRank": 430963
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "NLRD52657872"
+  },
+  {
+   "key": "kirk franklin|hope in you",
+   "artist": "Kirk Franklin",
+   "title": "Hope In You",
+   "rawTitle": "Hope In You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.030368067042255142,
+    "deezerRank": 389894
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USUG12609350"
+  },
+  {
+   "key": "vashawn mitchell|nobody greater",
+   "artist": "Vashawn Mitchell",
+   "title": "Nobody Greater",
+   "rawTitle": "Nobody Greater",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.763487505443191,
+    "deezerRank": 254532
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USEG31000060"
+  },
+  {
+   "key": "forever jones|he wants it all",
+   "artist": "Forever Jones",
+   "title": "He Wants It All",
+   "rawTitle": "He Wants It All",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 85
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.040353035831782735,
+    "deezerRank": 252427
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USEG30900149"
+  },
+  {
+   "key": "anita wilson|jesus will",
+   "artist": "Anita Wilson",
+   "title": "Jesus Will",
+   "rawTitle": "Jesus Will",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14475650548821234,
+    "deezerRank": 172099
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "TCADO1890085"
+  },
+  {
+   "key": "anthony brown|trust in you",
+   "artist": "Anthony Brown & group therAPy",
+   "title": "Trust in You",
+   "rawTitle": "Trust in You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 78
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7297106992237757,
+    "deezerRank": 159301
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USM2C1709008"
+  },
+  {
+   "key": "charlie wilson|i m blessed",
+   "artist": "Charlie Wilson",
+   "title": "I'm Blessed",
+   "rawTitle": "I'm Blessed",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 191
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 218942
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USRC11602961"
+  },
+  {
+   "key": "bishop paul s morton|your best days yet",
+   "artist": "Bishop Paul S. Morton",
+   "title": "Your Best Days Yet",
+   "rawTitle": "Your Best Days Yet",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 200
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.040575045182081645,
+    "deezerRank": 155602
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US5ED1200069"
+  },
+  {
+   "key": "tamela mann|i can only imagine",
+   "artist": "Tamela Mann",
+   "title": "I Can Only Imagine",
+   "rawTitle": "I Can Only Imagine",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.12742034068157487,
+    "deezerRank": 220493
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USACX1302609"
+  },
+  {
+   "key": "james fortune|i believe",
+   "artist": "James Fortune",
+   "title": "I Believe",
+   "rawTitle": "I Believe",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 31
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.040353035831782735,
+    "deezerRank": 121123
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US4YK1000920"
+  },
+  {
+   "key": "mary mary|walking",
+   "artist": "Mary Mary",
+   "title": "Walking",
+   "rawTitle": "Walking",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 93
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.15625510608866983,
+    "deezerRank": 407422
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USSM11004768"
+  },
+  {
+   "key": "jamie grace|beautiful day",
+   "artist": "Jamie Grace",
+   "title": "Beautiful Day",
+   "rawTitle": "Beautiful Day",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 37
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13984017672062815,
+    "deezerRank": 7828
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USGOT1354028"
+  },
+  {
+   "key": "tasha cobbs leonard|you know my name",
+   "artist": "Tasha Cobbs Leonard",
+   "title": "You Know My Name",
+   "rawTitle": "You Know My Name",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 39
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1670891617585998,
+    "deezerRank": 312857
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USUM71706006"
+  },
+  {
+   "key": "forrest frank|miracle worker",
+   "artist": "Forrest Frank",
+   "title": "MIRACLE WORKER",
+   "rawTitle": "MIRACLE WORKER",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2719851061176935,
+    "deezerRank": 460976
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "QZJ842401721"
+  },
+  {
+   "key": "william murphy|everlasting god",
+   "artist": "William Murphy",
+   "title": "Everlasting God (feat. Bishop James Morton)",
+   "rawTitle": "Everlasting God (feat. Bishop James Morton)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.21351835827961127,
+    "deezerRank": 148744
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USRC11601006"
+  },
+  {
+   "key": "pastor t l barrett|father i stretch my hands",
+   "artist": "Pastor T.L. Barrett and the Youth for Christ Choir",
+   "title": "Father I Stretch My Hands",
+   "rawTitle": "Father I Stretch My Hands",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 134
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2310211071522953,
+    "deezerRank": 229285
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USCW61806907"
+  },
+  {
+   "key": "donald lawrence|deliver me",
+   "artist": "Donald Lawrence",
+   "title": "Deliver Me (This Is My Exodus) (feat. Le'Andria Johnson)",
+   "rawTitle": "Deliver Me (This Is My Exodus) (feat. Le'Andria Johnson)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 98
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10273788851446171,
+    "deezerRank": 234947
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W1800200"
+  },
+  {
+   "key": "lil baby|we win",
+   "artist": "Lil Baby",
+   "title": "We Win",
+   "rawTitle": "We Win",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.15265844915451698,
+    "deezerRank": 214246
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USUG12102245"
+  },
+  {
+   "key": "minister keith pringle|call him up",
+   "artist": "Minister Keith Pringle and The Pentecostal Community Choir",
+   "title": "Call Him Up",
+   "rawTitle": "Call Him Up",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.07906921118232345,
+    "deezerRank": 154364
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US1SR1816386"
+  },
+  {
+   "key": "gods property|it s rainin",
+   "artist": "Gods Property",
+   "title": "It's Rainin'",
+   "rawTitle": "It's Rainin'",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.06972833608631915,
+    "deezerRank": 72735
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USIR19701340"
+  },
+  {
+   "key": "yolanda adams|my liberty",
+   "artist": "Yolanda Adams and The Southeast Inspirational Choir",
+   "title": "My Liberty",
+   "rawTitle": "My Liberty",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4699842498608978,
+    "deezerRank": 38291
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US2Y30609164"
+  },
+  {
+   "key": "rev milton brunson|in my name",
+   "artist": "Rev. Milton Brunson",
+   "title": "In My Name",
+   "rawTitle": "In My Name",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5698042236919314,
+    "deezerRank": 60748
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USWR60500164"
+  },
+  {
+   "key": "bishop larry trotter|lord is blessing me",
+   "artist": "Bishop Larry Trotter",
+   "title": "The Lord Is Blessing Me",
+   "rawTitle": "The Lord Is Blessing Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "deezerRank": 112245
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US4Z69907202"
+  },
+  {
+   "key": "miami mass choir|it is for me",
+   "artist": "Miami Mass Choir",
+   "title": "It Is For Me",
+   "rawTitle": "It Is For Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.034749195668590555,
+    "deezerRank": 106061
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US1SR0414364"
+  },
+  {
+   "key": "gods property|my life is in your hands",
+   "artist": "Gods Property",
+   "title": "My Life Is In Your Hands",
+   "rawTitle": "My Life Is In Your Hands",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 31
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "deezerRank": 206096
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USIR19701336"
+  },
+  {
+   "key": "hezekiah walker|jesus is the light",
+   "artist": "Hezekiah Walker",
+   "title": "Jesus Is The Light",
+   "rawTitle": "Jesus Is The Light",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09686395087064605,
+    "deezerRank": 23101
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W0404306"
+  },
+  {
+   "key": "bebe|hold up the light",
+   "artist": "BeBe & CeCe Winans",
+   "title": "Hold Up The Light",
+   "rawTitle": "Hold Up The Light",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 36
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0790717955033868,
+    "deezerRank": 78072
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USEM38800054"
+  },
+  {
+   "key": "dr charles g hayes|jesus can work it out",
+   "artist": "Dr. Charles G. Hayes & The Cosmopolitan Church Of Prayer",
+   "title": "Jesus Can Work it Out",
+   "rawTitle": "Jesus Can Work it Out",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 37
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08912968399474226,
+    "deezerRank": 108148
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US1SR1015221"
+  },
+  {
+   "key": "hezekiah walker|oh my brother be encouraged",
+   "artist": "Hezekiah Walker",
+   "title": "Oh My Brother, Be Encouraged",
+   "rawTitle": "Oh My Brother, Be Encouraged",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 43
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 26482
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USVE20400555"
+  },
+  {
+   "key": "pastor t l barrett|i shall wear a crown",
+   "artist": "Pastor T.L. Barrett & The Youth For Christ Choir",
+   "title": "I Shall Wear a Crown",
+   "rawTitle": "I Shall Wear a Crown",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 46
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1000204711339359,
+    "deezerRank": 85215
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USCW61727005"
+  },
+  {
+   "key": "mississippi mass choir|having you there",
+   "artist": "The Mississippi Mass Choir",
+   "title": "Having You There",
+   "rawTitle": "Having You There",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 57
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.042676649108035494,
+    "deezerRank": 109973
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USMR50440342"
+  },
+  {
+   "key": "walter hawkins|when the battle is over",
+   "artist": "Walter Hawkins",
+   "title": "When The Battle Is Over",
+   "rawTitle": "When The Battle Is Over",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 59
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08912968399474226,
+    "deezerRank": 25951
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USCMG0500560"
+  },
+  {
+   "key": "sounds of blackness|i believe",
+   "artist": "Sounds Of Blackness",
+   "title": "I Believe",
+   "rawTitle": "I Believe",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 72
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 71
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6538885494807524,
+    "deezerRank": 123749
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USAM19400062"
+  },
+  {
+   "key": "chicago mass choir|i can go to the rock",
+   "artist": "Chicago Mass Choir",
+   "title": "I Can Go To The Rock",
+   "rawTitle": "I Can Go To The Rock",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 76
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 75
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.02914652348039677,
+    "deezerRank": 1626
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "NLG620408915"
+  },
+  {
+   "key": "john p kee|new life",
+   "artist": "John P. Kee",
+   "title": "New Life",
+   "rawTitle": "New Life",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 80
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 79
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6293505247961497,
+    "deezerRank": 49984
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USVE20300156"
+  },
+  {
+   "key": "james fortune|i trust you",
+   "artist": "James Fortune",
+   "title": "I Trust You",
+   "rawTitle": "I Trust You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 89
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 88
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5945533291808903,
+    "deezerRank": 88768
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US4YK0804503"
+  },
+  {
+   "key": "gods property|more than i can bear",
+   "artist": "Gods Property",
+   "title": "More Than I Can Bear",
+   "rawTitle": "More Than I Can Bear",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 93
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7294405146928052,
+    "deezerRank": 192737
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USIR19701345"
+  },
+  {
+   "key": "bishop paul s morton|how great is our god",
+   "artist": "Bishop Paul S. Morton",
+   "title": "How Great is Our God",
+   "rawTitle": "How Great is Our God",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 99
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 98
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6249602054624668,
+    "deezerRank": 132091
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US2CS0800023"
+  },
+  {
+   "key": "bebe|i ll take you there",
+   "artist": "Bebe & Cece Winans",
+   "title": "I'll Take You There",
+   "rawTitle": "I'll Take You There",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 139
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4695319872831842,
+    "deezerRank": 154410
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USEM39000149"
+  },
+  {
+   "key": "fred hammond|when the spirit of the lord",
+   "artist": "Fred Hammond",
+   "title": "When The Spirit Of The Lord",
+   "rawTitle": "When The Spirit Of The Lord",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08946504373053306,
+    "deezerRank": 164274
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USVE29830101"
+  },
+  {
+   "key": "doe|clarity",
+   "artist": "DOE",
+   "title": "Clarity",
+   "rawTitle": "Clarity",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.08911907384659026,
+    "deezerRank": 102046
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W2100164"
+  },
+  {
+   "key": "todd galberth|he won t fail",
+   "artist": "Todd Galberth",
+   "title": "He Won't Fail",
+   "rawTitle": "He Won't Fail",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5654490671253399,
+    "deezerRank": 152886
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "QMDA62204599"
+  },
+  {
+   "key": "bri|make me over",
+   "artist": "Bri (Briana Babineaux)",
+   "title": "Make Me Over",
+   "rawTitle": "Make Me Over",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 174781
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US4Z61722505"
+  },
+  {
+   "key": "josiah queen|dusty bibles",
+   "artist": "Josiah Queen",
+   "title": "Dusty Bibles",
+   "rawTitle": "Dusty Bibles",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3362268798809614,
+    "deezerRank": 500836
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "QZVR22500063"
+  },
+  {
+   "key": "brandon lake|hard fought hallelujah",
+   "artist": "Brandon Lake",
+   "title": "Hard Fought Hallelujah (with Jon Batiste & Jelly Roll)",
+   "rawTitle": "Hard Fought Hallelujah (with Jon Batiste & Jelly Roll)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.25661185520861995,
+    "deezerRank": 481605
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W2500671"
+  },
+  {
+   "key": "elevation worship|god i m just grateful",
+   "artist": "Elevation Worship",
+   "title": "God I'm Just Grateful",
+   "rawTitle": "God I'm Just Grateful",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3039417281810499,
+    "deezerRank": 580032
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USPJT2500094"
+  },
+  {
+   "key": "ariel fitz patrick|shadow",
+   "artist": "Ariel Fitz-Patrick",
+   "title": "Shadow",
+   "rawTitle": "Shadow",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 176
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.035907183086015614,
+    "deezerRank": 94779
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "QT4RU2500472"
+  },
+  {
+   "key": "pastor mike jr|amen",
+   "artist": "Pastor Mike Jr.",
+   "title": "Amen",
+   "rawTitle": "Amen",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 41
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 142
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.17477948548783445,
+    "deezerRank": 244488
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "QT2662400010"
+  },
+  {
+   "key": "jabari johnson|can t stop",
+   "artist": "Jabari Johnson",
+   "title": "Can’t Stop",
+   "rawTitle": "Can’t Stop",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 196
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.46713178231896174,
+    "deezerRank": 33498
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "QZLL92579953"
+  },
+  {
+   "key": "cece winans|more than this",
+   "artist": "CeCe Winans",
+   "title": "More Than This (feat. Todd Dulaney)",
+   "rawTitle": "More Than This (feat. Todd Dulaney)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 72
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.41317189466453275,
+    "deezerRank": 285493
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USM2C2400108"
+  },
+  {
+   "key": "shirley caesar|you re next in line for a miracle",
+   "artist": "Shirley Caesar",
+   "title": "You're Next In Line for a Miracle",
+   "rawTitle": "You're Next In Line for a Miracle",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13515447080000048,
+    "deezerRank": 106287
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USWR60251877"
+  },
+  {
+   "key": "rance allen group|something about the name jesus",
+   "artist": "The Rance Allen Group",
+   "title": "Something About the Name Jesus",
+   "rawTitle": "Something About the Name Jesus",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035,
+    "deezerRank": 83109
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "US4Z60414013"
+  },
+  {
+   "key": "walter hawkins|thank you",
+   "artist": "Walter Hawkins",
+   "title": "Thank You",
+   "rawTitle": "Thank You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 161
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6494932302210374,
+    "deezerRank": 238589
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USMR50440918"
+  },
+  {
+   "key": "smokie norful|i understand",
+   "artist": "Smokie Norful",
+   "title": "I Understand",
+   "rawTitle": "I Understand",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059918577764831144,
+    "deezerRank": 10193
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USEG30424842"
+  },
+  {
+   "key": "new life community choir|standing in the need",
+   "artist": "The New Life Community Choir",
+   "title": "Standing In The Need (feat. John P. Kee)",
+   "rawTitle": "Standing In The Need (feat. John P. Kee)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6254862832364846,
+    "deezerRank": 65837
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USVE20300152"
+  },
+  {
+   "key": "youthful praise|incredible god praise",
+   "artist": "Youthful Praise",
+   "title": "Incredible God/Praise",
+   "rawTitle": "Incredible God/Praise",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 33
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 87
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6744672830988881,
+    "deezerRank": 102089
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USCMG0500433"
+  },
+  {
+   "key": "victory|just like in heaven",
+   "artist": "Victory",
+   "title": "Just Like In Heaven",
+   "rawTitle": "Just Like In Heaven",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09560768814125131,
+    "deezerRank": 68661
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "QMJMT2304672"
+  },
+  {
+   "key": "tauren wells|take it all back",
+   "artist": "Tauren Wells",
+   "title": "Take It All Back",
+   "rawTitle": "Take It All Back",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 142
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.25406517468974077,
+    "deezerRank": 368356
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USUG12306796"
+  },
+  {
+   "key": "doe|holy hands",
+   "artist": "DOE",
+   "title": "Holy Hands",
+   "rawTitle": "Holy Hands",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 40
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4885190847018754,
+    "deezerRank": 72938
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W2300671"
+  },
+  {
+   "key": "kb|ez",
+   "artist": "KB",
+   "title": "EZ",
+   "rawTitle": "EZ",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 24,
+     "bestPos": 44
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 36,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4083650661689196,
+    "deezerRank": 257531
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.069,
+   "playlistCount": 2,
+   "isrc": "USA5W2200908"
+  },
+  {
+   "key": "mary mary|can t give up now",
+   "artist": "Mary Mary",
+   "title": "Can't Give Up Now",
+   "rawTitle": "Can't Give Up Now",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 245294
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USSM10002274"
+  },
+  {
+   "key": "shirley caesar|i remember mama",
+   "artist": "Shirley Caesar",
+   "title": "I Remember Mama",
+   "rawTitle": "I Remember Mama",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 183497
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USWR61000706"
+  },
+  {
+   "key": "shirley caesar|hold my mule",
+   "artist": "Shirley Caesar",
+   "title": "Hold My Mule",
+   "rawTitle": "Hold My Mule",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 128026
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USWR61000707"
+  },
+  {
+   "key": "shirley caesar|he s working it out for you",
+   "artist": "Shirley Caesar",
+   "title": "He's Working It Out For You",
+   "rawTitle": "He's Working It Out For You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 69
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 70093
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USWR61000704"
+  },
+  {
+   "key": "lashun pace|there s a leak in this old building",
+   "artist": "LaShun Pace",
+   "title": "There'S A Leak In This Old Building",
+   "rawTitle": "There'S A Leak In This Old Building",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 164615
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "US1SR0414120"
+  },
+  {
+   "key": "mary mary|yesterday",
+   "artist": "Mary Mary",
+   "title": "Yesterday",
+   "rawTitle": "Yesterday",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 122815
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USSM10501824"
+  },
+  {
+   "key": "dorinda clark cole|take it back",
+   "artist": "Dorinda Clark-Cole",
+   "title": "Take It Back",
+   "rawTitle": "Take It Back",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 153817
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USGCR0700119"
+  },
+  {
+   "key": "bebe|lost without you",
+   "artist": "BeBe & CeCe Winans",
+   "title": "Lost Without You",
+   "rawTitle": "Lost Without You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 108
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 287084
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USSP39656058"
+  },
+  {
+   "key": "martha munizzi|because of who you are",
+   "artist": "Martha Munizzi",
+   "title": "Because of Who You Are",
+   "rawTitle": "Because of Who You Are",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 62
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 179228
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USACX1000259"
+  },
+  {
+   "key": "shirley caesar|he ll do it again 9",
+   "artist": "Shirley Caesar",
+   "title": "He'll Do It Again 9",
+   "rawTitle": "He'll Do It Again 9",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 103926
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USWR61000708"
+  },
+  {
+   "key": "jessica reedy|put it on the altar",
+   "artist": "Jessica Reedy",
+   "title": "Put It On The Altar",
+   "rawTitle": "Put It On The Altar",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 212540
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "US5ED1100065"
+  },
+  {
+   "key": "james fortune|still able",
+   "artist": "James Fortune & FIYA",
+   "title": "Still Able",
+   "rawTitle": "Still Able",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 98039
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "US5ED1100086"
+  },
+  {
+   "key": "tamela mann|this place",
+   "artist": "Tamela Mann",
+   "title": "This Place",
+   "rawTitle": "This Place",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 41058
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USACX1201543"
+  },
+  {
+   "key": "andrae crouch|through it all",
+   "artist": "Andrae Crouch",
+   "title": "Through It All",
+   "rawTitle": "Through It All",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54614
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USCMG0401818"
+  },
+  {
+   "key": "maurette brown clark|just want to praise you",
+   "artist": "Maurette Brown Clark",
+   "title": "Just Want to Praise You",
+   "rawTitle": "Just Want to Praise You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 125
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 251696
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USAL10900258"
+  },
+  {
+   "key": "morada|e tudo sobre voce",
+   "artist": "MORADA",
+   "title": "É Tudo Sobre Você",
+   "rawTitle": "É Tudo Sobre Você",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22269
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BROOD1900217"
+  },
+  {
+   "key": "valesca mayssa|nao me deixe esquecer",
+   "artist": "Valesca Mayssa",
+   "title": "Não Me Deixe Esquecer",
+   "rawTitle": "Não Me Deixe Esquecer",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 705647
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BX44O2600019"
+  },
+  {
+   "key": "delino marcal|eu nao sabia",
+   "artist": "Delino Marçal",
+   "title": "Eu Não Sabia (Ao Vivo)",
+   "rawTitle": "Eu Não Sabia (Ao Vivo)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 557006
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRMKP2600277"
+  },
+  {
+   "key": "anderson freire|fiel no pouco",
+   "artist": "Anderson Freire",
+   "title": "Fiel no Pouco (Ao Vivo)",
+   "rawTitle": "Fiel no Pouco (Ao Vivo)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 554699
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRMKP2600134"
+  },
+  {
+   "key": "gabriela rocha|me atraiu",
+   "artist": "Gabriela Rocha",
+   "title": "Me Atraiu",
+   "rawTitle": "Me Atraiu",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10193
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BR4WM2300002"
+  },
+  {
+   "key": "renascer praise|escape",
+   "artist": "Renascer Praise",
+   "title": "Escape",
+   "rawTitle": "Escape",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 751220
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BKWAV2300002"
+  },
+  {
+   "key": "isadora pompeo|bencaos que nao tem fim",
+   "artist": "Isadora Pompeo",
+   "title": "Bênçãos Que Não Têm Fim (Counting My Blessings)",
+   "rawTitle": "Bênçãos Que Não Têm Fim (Counting My Blessings)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 752808
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSME2301957"
+  },
+  {
+   "key": "isadora pompeo|ovelha em treinamento",
+   "artist": "Isadora Pompeo",
+   "title": "Ovelha Em Treinamento",
+   "rawTitle": "Ovelha Em Treinamento",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 679340
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSME2600235"
+  },
+  {
+   "key": "carol tauber|os sonhos de deus",
+   "artist": "Carol Tauber",
+   "title": "Os Sonhos de Deus",
+   "rawTitle": "Os Sonhos de Deus",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 531857
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRSME2600621"
+  },
+  {
+   "key": "julliany souza|lindo momento",
+   "artist": "Julliany Souza",
+   "title": "Lindo Momento",
+   "rawTitle": "Lindo Momento",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 797473
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BKU0A2300037"
+  },
+  {
+   "key": "casa worship|a casa e sua",
+   "artist": "Casa Worship",
+   "title": "A Casa É Sua",
+   "rawTitle": "A Casa É Sua",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22085
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BRD9V1900001"
+  },
+  {
+   "key": "preto no branco|ta chorando por que",
+   "artist": "Preto no Branco",
+   "title": "Tá Chorando Por Quê?",
+   "rawTitle": "Tá Chorando Por Quê?",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17752
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "BXKMK2000005"
+  },
+  {
+   "key": "hillsong united|so will i",
+   "artist": "Hillsong UNITED",
+   "title": "So Will I (100 Billion X)",
+   "rawTitle": "So Will I (100 Billion X)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2235
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "AUHS01708944"
+  },
+  {
+   "key": "tauren wells|hills and valleys",
+   "artist": "Tauren Wells",
+   "title": "Hills and Valleys",
+   "rawTitle": "Hills and Valleys",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 36
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 268871
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA5W1700009"
+  },
+  {
+   "key": "lauren daigle|you say",
+   "artist": "Lauren Daigle",
+   "title": "You Say",
+   "rawTitle": "You Say",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 747874
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "US8391800158"
+  },
+  {
+   "key": "casting crowns|nobody",
+   "artist": "Casting Crowns",
+   "title": "Nobody (feat. Matthew West)",
+   "rawTitle": "Nobody (feat. Matthew West)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 569405
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA5W1800261"
+  },
+  {
+   "key": "elevation worship|here again",
+   "artist": "Elevation Worship",
+   "title": "Here Again",
+   "rawTitle": "Here Again",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 357916
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USPJT1800015"
+  },
+  {
+   "key": "elevation worship|worthy",
+   "artist": "Elevation Worship",
+   "title": "Worthy",
+   "rawTitle": "Worthy",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 529498
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USPJT1800017"
+  },
+  {
+   "key": "third day|your words",
+   "artist": "Third Day",
+   "title": "Your Words (feat. Harvest) (feat. Harvest)",
+   "rawTitle": "Your Words (feat. Harvest) (feat. Harvest)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 416544
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA5W1400299"
+  },
+  {
+   "key": "casting crowns|broken together",
+   "artist": "Casting Crowns",
+   "title": "Broken Together",
+   "rawTitle": "Broken Together",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 328164
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA5W1300246"
+  },
+  {
+   "key": "hillsong worship|no other name",
+   "artist": "Hillsong Worship",
+   "title": "No Other Name",
+   "rawTitle": "No Other Name",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 338490
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "AUHS01406573"
+  },
+  {
+   "key": "sons of sunday|one more day",
+   "artist": "Sons of Sunday",
+   "title": "One More Day",
+   "rawTitle": "One More Day",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 471209
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USPJT2500005"
+  },
+  {
+   "key": "forrest frank|your way s better",
+   "artist": "Forrest Frank",
+   "title": "YOUR WAY'S BETTER",
+   "rawTitle": "YOUR WAY'S BETTER",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 584740
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QZJ842403434"
+  },
+  {
+   "key": "cece winans|that s my king",
+   "artist": "CeCe Winans",
+   "title": "That's My King",
+   "rawTitle": "That's My King",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 421867
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USM2C2400102"
+  },
+  {
+   "key": "forrest frank|good day",
+   "artist": "Forrest Frank",
+   "title": "GOOD DAY",
+   "rawTitle": "GOOD DAY",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 592574
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "QZFZ22423696"
+  },
+  {
+   "key": "chris tomlin|good good father",
+   "artist": "Chris Tomlin",
+   "title": "Good Good Father",
+   "rawTitle": "Good Good Father",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 470715
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USUM71515415"
+  },
+  {
+   "key": "brandon lake|that s who i praise",
+   "artist": "Brandon Lake",
+   "title": "That's Who I Praise",
+   "rawTitle": "That's Who I Praise",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 36,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 570382
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.056,
+   "playlistCount": 2,
+   "isrc": "USA5W2400410"
+  }
+ ]
+}
