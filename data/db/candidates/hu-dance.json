@@ -1,0 +1,2067 @@
+{
+ "genre": "hu-dance",
+ "generatedAt": "2026-12-17T14:09:44.878Z",
+ "ranOn": "GitHub Actions",
+ "merged": 610,
+ "afterOnePerSong": 610,
+ "candidates": 91,
+ "seconds": 9,
+ "sources": {
+  "tidal": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "2 s"
+  },
+  "deezer": {
+   "playlists": 12,
+   "tracks": 719,
+   "time": "6 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "0 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 2,
+   "tracks": 24,
+   "time": "1 s"
+  }
+ },
+ "playlists": {
+  "tidal": [],
+  "deezer": [
+   {
+    "id": "1401708645",
+    "title": "Magyar Dance 90'",
+    "decade": null
+   },
+   {
+    "id": "3396276842",
+    "title": "Magyar House Zene",
+    "decade": null
+   },
+   {
+    "id": "10413277122",
+    "title": "Magyar Party",
+    "decade": null
+   },
+   {
+    "id": "14155375421",
+    "title": "Magyar Techno 2025",
+    "decade": null
+   },
+   {
+    "id": "2761556024",
+    "title": "magyar dance",
+    "decade": null
+   },
+   {
+    "id": "7821182802",
+    "title": "Magyar House Zene",
+    "decade": null
+   },
+   {
+    "id": "3454427302",
+    "title": "Magyar Party Hun",
+    "decade": null
+   },
+   {
+    "id": "7385102204",
+    "title": "Magyar dance",
+    "decade": null
+   },
+   {
+    "id": "14074373181",
+    "title": "magyar party 🇭🇺",
+    "decade": null
+   },
+   {
+    "id": "11440552364",
+    "title": "Magyar Dance",
+    "decade": null
+   },
+   {
+    "id": "15856006241",
+    "title": "Evelin Misi lagzi - magyar party retro",
+    "decade": null
+   },
+   {
+    "id": "12201432391",
+    "title": "90s Magyar Dance & Funky",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLxSePGpwtTJB3Q8XRnKoI65KH1jUAOz5C",
+    "title": "Magyar dance and music",
+    "decade": null
+   },
+   {
+    "id": "PLY-1x6Wl1dpTudMIQkXFPFXU1qV_jZR-t",
+    "title": "magyar dance",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "halott penz|hello lanyok",
+   "artist": "Halott Pénz",
+   "title": "Hello Lányok",
+   "rawTitle": "Hello Lányok",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 6
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 2,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 181680,
+    "youtubeViews": 29704323
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.75,
+   "playlistCount": 4,
+   "isrc": "FR6V82082269"
+  },
+  {
+   "key": "tankcsapda|be vagyok rugva",
+   "artist": "Tankcsapda",
+   "title": "Be Vagyok Rúgva",
+   "rawTitle": "Be Vagyok Rúgva",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 12,
+     "bestPos": 107
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 2,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18819,
+    "youtubeViews": 14406986
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.583,
+   "playlistCount": 2,
+   "isrc": "HUA611300820"
+  },
+  {
+   "key": "intim torna illegal|orokke",
+   "artist": "Intim Torna Illegál",
+   "title": "Örökké",
+   "rawTitle": "Örökké",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 12,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 2,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 195690,
+    "youtubeViews": 14546788
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.583,
+   "playlistCount": 2,
+   "isrc": "HUA181421610"
+  },
+  {
+   "key": "ham ko ham|elloptak a biciklim",
+   "artist": "Ham Ko Ham",
+   "title": "Ellopták A Biciklim",
+   "rawTitle": "Ellopták A Biciklim",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 12,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 2,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 203737,
+    "youtubeViews": 42086090
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.583,
+   "playlistCount": 2,
+   "isrc": "HUA791700068"
+  },
+  {
+   "key": "majka|tundi bundi",
+   "artist": "Majka",
+   "title": "Tündi Bündi",
+   "rawTitle": "Tündi Bündi",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 12,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 2,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 158178,
+    "youtubeViews": 13649519
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.583,
+   "playlistCount": 2,
+   "isrc": "HUMAG2004188"
+  },
+  {
+   "key": "ufo|napolaj",
+   "artist": "UFO",
+   "title": "Napolaj",
+   "rawTitle": "Napolaj",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 12,
+     "bestPos": 103
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 2,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1998,
+    "youtubeViews": 1365881
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.583,
+   "playlistCount": 2,
+   "isrc": "HUUM72100521"
+  },
+  {
+   "key": "animal cannibals|takaritono",
+   "artist": "Animal Cannibals",
+   "title": "Takarítónõ",
+   "rawTitle": "Takarítónõ",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 12,
+     "bestPos": 118
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 2,
+     "bestPos": 66
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21916,
+    "youtubeViews": 3445948
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.583,
+   "playlistCount": 2,
+   "isrc": "HUMAG2100165"
+  },
+  {
+   "key": "hip hop boyz|a hegyekbe fonn",
+   "artist": "Hip Hop Boyz",
+   "title": "A Hegyekbe Fönn",
+   "rawTitle": "A Hegyekbe Fönn",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 12,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 219565
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "HUA791100545"
+  },
+  {
+   "key": "rapulok|aj lav ju",
+   "artist": "Rapülök",
+   "title": "Áj lav jú",
+   "rawTitle": "Áj lav jú",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 12,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 111783
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "HUMAG9300038"
+  },
+  {
+   "key": "kft|afrika",
+   "artist": "Kft",
+   "title": "Afrika",
+   "rawTitle": "Afrika",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 12,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 183423
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "HUAC61300593"
+  },
+  {
+   "key": "halott penz|elnunk kellett volna",
+   "artist": "Halott Pénz",
+   "title": "Élnünk Kellett Volna",
+   "rawTitle": "Élnünk Kellett Volna",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 12,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 202717
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "FR59R1682816"
+  },
+  {
+   "key": "kozmix|kozmix a hazban",
+   "artist": "Kozmix",
+   "title": "Kozmix A Házban",
+   "rawTitle": "Kozmix A Házban",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 12,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 173765
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.333,
+   "playlistCount": 4,
+   "isrc": "HUAC69900184"
+  },
+  {
+   "key": "amokfutok|meghalok 1 csokodert",
+   "artist": "Ámokfutók",
+   "title": "Meghalok 1 csókodért",
+   "rawTitle": "Meghalok 1 csókodért",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10140
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG9700321"
+  },
+  {
+   "key": "bestiak|a reggel tul messze van",
+   "artist": "Bestiák",
+   "title": "A reggel túl messze van",
+   "rawTitle": "A reggel túl messze van",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 96577
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUA791300101"
+  },
+  {
+   "key": "4f club|balatoni laz",
+   "artist": "4F-Club",
+   "title": "Balatoni láz",
+   "rawTitle": "Balatoni láz",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 177934
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUUM71400023"
+  },
+  {
+   "key": "kerozin|halal a majra",
+   "artist": "Kerozin",
+   "title": "Halál A Májra",
+   "rawTitle": "Halál A Májra",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 137873
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUAC60401287"
+  },
+  {
+   "key": "carpe diem|alomhajo",
+   "artist": "Carpe Diem",
+   "title": "Álomhajó",
+   "rawTitle": "Álomhajó (Album Version)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24996
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG9700001"
+  },
+  {
+   "key": "bon bon|valami amerika",
+   "artist": "Bon-Bon",
+   "title": "Valami Amerika",
+   "rawTitle": "Valami Amerika",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 244249
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUUM71200146"
+  },
+  {
+   "key": "rapulok|lesz meg rosszabb",
+   "artist": "Rapülök",
+   "title": "Lesz még rosszabb",
+   "rawTitle": "Lesz még rosszabb",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24887
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG9300039"
+  },
+  {
+   "key": "hooligans|kiralylany",
+   "artist": "Hooligans",
+   "title": "Királylány",
+   "rawTitle": "Királylány",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 241619
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "USNPD1221037"
+  },
+  {
+   "key": "magna cum laude|palinka dal",
+   "artist": "Magna Cum Laude",
+   "title": "Palinka dal",
+   "rawTitle": "Palinka dal",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 9011
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG2009147"
+  },
+  {
+   "key": "tnt|titkos uzenet",
+   "artist": "TNT",
+   "title": "Titkos üzenet",
+   "rawTitle": "Titkos üzenet",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21441
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG9700101"
+  },
+  {
+   "key": "emergency house|duborog a haz",
+   "artist": "Emergency House",
+   "title": "Dübörög a ház",
+   "rawTitle": "Dübörög a ház",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 208495
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG9600219"
+  },
+  {
+   "key": "splash|tedd fel a kezedet",
+   "artist": "Splash",
+   "title": "Tedd Fel A Kezedet",
+   "rawTitle": "Tedd Fel A Kezedet",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 284450
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUAC69900045"
+  },
+  {
+   "key": "fiesta|bonita",
+   "artist": "Fiesta",
+   "title": "Bonita",
+   "rawTitle": "Bonita",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 115995
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUA320100031"
+  },
+  {
+   "key": "majka|belehalok",
+   "artist": "Majka",
+   "title": "Belehalok",
+   "rawTitle": "Belehalok",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 229422
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG2012100"
+  },
+  {
+   "key": "halott penz|darabokra torted a szivem",
+   "artist": "Halott Pénz",
+   "title": "Darabokra Törted A Szívem",
+   "rawTitle": "Darabokra Törted A Szívem",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 179193
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "FR2X41574871"
+  },
+  {
+   "key": "halott penz|valami van a levegoben",
+   "artist": "Halott Pénz",
+   "title": "Valami Van A Levegőben",
+   "rawTitle": "Valami Van A Levegőben",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 235133
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "FR10S1472300"
+  },
+  {
+   "key": "majka|mindenki tancol 90",
+   "artist": "Majka",
+   "title": "Mindenki táncol /90'/",
+   "rawTitle": "Mindenki táncol /90'/ (Radio Edit)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 12,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 133456
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.25,
+   "playlistCount": 3,
+   "isrc": "HUMAG1700305"
+  },
+  {
+   "key": "amokfutok|bad man",
+   "artist": "Ámokfutók",
+   "title": "Bad Man",
+   "rawTitle": "Bad Man",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 73000
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9400081"
+  },
+  {
+   "key": "amokfutok|szomoru szamuraj",
+   "artist": "Ámokfutók",
+   "title": "Szomorú szamuráj",
+   "rawTitle": "Szomorú szamuráj",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 16755
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9500309"
+  },
+  {
+   "key": "amokfutok|a hold dala",
+   "artist": "Ámokfutók",
+   "title": "A Hold dala",
+   "rawTitle": "A Hold dala",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18264
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG2001540"
+  },
+  {
+   "key": "amokfutok|ne sirj",
+   "artist": "Ámokfutók",
+   "title": "Ne sirj!",
+   "rawTitle": "Ne sirj!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18455
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9900082"
+  },
+  {
+   "key": "desperado|rajtad mulik",
+   "artist": "Desperado",
+   "title": "Rajtad Múlik",
+   "rawTitle": "Rajtad Múlik",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 88909
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC60200538"
+  },
+  {
+   "key": "bestiak|faj meg ha neha felhivsz",
+   "artist": "Bestiák",
+   "title": "Fáj még ha néha felhívsz",
+   "rawTitle": "Fáj még ha néha felhívsz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22341
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9800383"
+  },
+  {
+   "key": "digital scream|nagy szerelem",
+   "artist": "Digital Scream",
+   "title": "Nagy Szerelem",
+   "rawTitle": "Nagy Szerelem (Deejay Jankes Club Mix)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21365
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA611604005"
+  },
+  {
+   "key": "dj dezi|lala lanyok",
+   "artist": "DJ Dezi & Happy Gang",
+   "title": "Lálá Lányok",
+   "rawTitle": "Lálá Lányok (Club Mix)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18714
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA611603328"
+  },
+  {
+   "key": "szeva|egyedul",
+   "artist": "SzeVa",
+   "title": "Egyedül",
+   "rawTitle": "Egyedül (Main Version)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21755
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA611502564"
+  },
+  {
+   "key": "g roley|varj",
+   "artist": "G.Roley",
+   "title": "Várj!",
+   "rawTitle": "Várj! (Yan De Mol Radio Edit)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22466
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA611604006"
+  },
+  {
+   "key": "teenie minnie mal|4 akkordnak 2 a fele",
+   "artist": "Teenie Minnie Mal",
+   "title": "4 Akkordnak 2 A Fele",
+   "rawTitle": "4 Akkordnak 2 A Fele (Like-odalmas MNML Edit vagy Margit)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 13347
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA611601742"
+  },
+  {
+   "key": "daavid|valahol var ram",
+   "artist": "Daavid",
+   "title": "Valahol Vár Rám",
+   "rawTitle": "Valahol Vár Rám (Deejay Jankes Club Mix)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 30994
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA611600309"
+  },
+  {
+   "key": "kiraly l norbi|te is szereted tudom jol",
+   "artist": "Király L. Norbi",
+   "title": "Te Is Szereted Tudom Jól (Extended)",
+   "rawTitle": "Te Is Szereted Tudom Jól (Extended)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10304
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA611502682"
+  },
+  {
+   "key": "dolly roll|arrivederci amore",
+   "artist": "Dolly Roll",
+   "title": "Arrivederci amore",
+   "rawTitle": "Arrivederci amore",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 64894
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "FR6V80229545"
+  },
+  {
+   "key": "emergency house|csucs ez a party",
+   "artist": "Emergency House",
+   "title": "Csúcs ez a party",
+   "rawTitle": "Csúcs ez a party",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 26111
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9700189"
+  },
+  {
+   "key": "groovehouse|hajnal",
+   "artist": "Groovehouse",
+   "title": "Hajnal",
+   "rawTitle": "Hajnal",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10077
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA257108703"
+  },
+  {
+   "key": "takats tamas dirty blues band|pocsolyaba leptem",
+   "artist": "Takáts Tamás Dirty Blues Band",
+   "title": "POCSOLYÁBA LÉPTEM",
+   "rawTitle": "POCSOLYÁBA LÉPTEM",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 143833
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUUM70700036"
+  },
+  {
+   "key": "fresh|tancolj meg",
+   "artist": "Fresh",
+   "title": "Táncolj még!",
+   "rawTitle": "Táncolj még!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 283878
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC61300257"
+  },
+  {
+   "key": "kelemen kabatban|maradjatok gyerekek",
+   "artist": "Kelemen Kabátban",
+   "title": "Maradjatok Gyerekek",
+   "rawTitle": "Maradjatok Gyerekek",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 19355
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUC161400005"
+  },
+  {
+   "key": "pa do do|bye bye szasa",
+   "artist": "Pa-Dö-Dö",
+   "title": "Bye bye Szása",
+   "rawTitle": "Bye bye Szása",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18533
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUUM71400040"
+  },
+  {
+   "key": "little cow kistehen|szajber gyerek",
+   "artist": "Little Cow - kistehen",
+   "title": "Szajber gyerek",
+   "rawTitle": "Szajber gyerek",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 16038
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "USA370529356"
+  },
+  {
+   "key": "betty love|repulj tovabb",
+   "artist": "Betty Love",
+   "title": "Repülj Tovább",
+   "rawTitle": "Repülj Tovább",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 150225
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC60600693"
+  },
+  {
+   "key": "pa do do|azt csinalok amit en akarok",
+   "artist": "Pa-Dö-Dö",
+   "title": "Azt Csinálok Amit Én Akarok",
+   "rawTitle": "Azt Csinálok Amit Én Akarok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 120553
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUC271300155"
+  },
+  {
+   "key": "elso emelet|allj vagy lovok",
+   "artist": "Első Emelet",
+   "title": "Állj, Vagy Lövök!",
+   "rawTitle": "Állj, Vagy Lövök!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24868
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA253787809"
+  },
+  {
+   "key": "zoltan erika|szerelemre szulettem",
+   "artist": "Zoltán Erika",
+   "title": "Szerelemre születtem",
+   "rawTitle": "Szerelemre születtem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 153
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9800514"
+  },
+  {
+   "key": "neoton familia|nyar van",
+   "artist": "Neoton Familia",
+   "title": "Nyár van",
+   "rawTitle": "Nyár van",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18141
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9800169"
+  },
+  {
+   "key": "zoltan erika|casanova",
+   "artist": "Zoltán Erika",
+   "title": "Casanova",
+   "rawTitle": "Casanova",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 184971
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9800516"
+  },
+  {
+   "key": "neoton familia|santa maria",
+   "artist": "Neoton Familia",
+   "title": "Santa Maria",
+   "rawTitle": "Santa Maria",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 156242
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG9800166"
+  },
+  {
+   "key": "kowalsky meg a vega|mit mondjak meg",
+   "artist": "Kowalsky Meg a Vega",
+   "title": "Mit Mondjak Még",
+   "rawTitle": "Mit Mondjak Még",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 24953
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "FRX201700241"
+  },
+  {
+   "key": "republic|16 tonna fekete szen",
+   "artist": "Republic",
+   "title": "\"16 tonna\" fekete szén",
+   "rawTitle": "\"16 tonna\" fekete szén",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 216935
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA321100111"
+  },
+  {
+   "key": "back ii black|zene nelkul mit erek en",
+   "artist": "Back II Black",
+   "title": "Zene nelkul mit erek en",
+   "rawTitle": "Zene nelkul mit erek en",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8833
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG2003163"
+  },
+  {
+   "key": "republic|ha itt lennel velem",
+   "artist": "Republic",
+   "title": "Ha itt lennél velem",
+   "rawTitle": "Ha itt lennél velem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 235214
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUZ879400009"
+  },
+  {
+   "key": "beatrice|azok a boldog szep napok",
+   "artist": "Beatrice",
+   "title": "Azok A Boldog, Szép Napok",
+   "rawTitle": "Azok A Boldog, Szép Napok",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25632
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUC591500272"
+  },
+  {
+   "key": "bon bon|a sexepilem",
+   "artist": "Bon-Bon",
+   "title": "A sexepilem",
+   "rawTitle": "A sexepilem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 60
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 136521
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUUM71400028"
+  },
+  {
+   "key": "happy gang|fiatal szerelem",
+   "artist": "Happy Gang",
+   "title": "Fiatal Szerelem",
+   "rawTitle": "Fiatal Szerelem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 67
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 61242
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUUM71400037"
+  },
+  {
+   "key": "republic|neked konnyu lehet",
+   "artist": "Republic",
+   "title": "Neked könnyu lehet",
+   "rawTitle": "Neked könnyu lehet",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 208833
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUZ879300005"
+  },
+  {
+   "key": "fenyo miklos|made in hungaria",
+   "artist": "Fenyő Miklós",
+   "title": "Made In Hungaria",
+   "rawTitle": "Made In Hungaria",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 127349
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA320900050"
+  },
+  {
+   "key": "4f club|tanga",
+   "artist": "4F-Club",
+   "title": "Tanga",
+   "rawTitle": "Tanga",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 127526
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUUM71400039"
+  },
+  {
+   "key": "hungaria|csokkiraly",
+   "artist": "Hungaria",
+   "title": "Csókkirály",
+   "rawTitle": "Csókkirály",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8248
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA251764509"
+  },
+  {
+   "key": "napoleon boulevard|julia nem akar a foldon jarni",
+   "artist": "Napoleon Boulevard",
+   "title": "Júlia nem akar a földön járni",
+   "rawTitle": "Júlia nem akar a földön járni",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 186164
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA253720417"
+  },
+  {
+   "key": "children of distance|tegnap lattalak",
+   "artist": "Children Of Distance",
+   "title": "Tegnap Láttalak",
+   "rawTitle": "Tegnap Láttalak",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 202805
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA791400456"
+  },
+  {
+   "key": "wellhello|gyere es tancolj",
+   "artist": "Wellhello",
+   "title": "Gyere és táncolj",
+   "rawTitle": "Gyere és táncolj",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 159625
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG1500113"
+  },
+  {
+   "key": "wellhello|apuveddmeg",
+   "artist": "Wellhello",
+   "title": "apuveddmeg",
+   "rawTitle": "apuveddmeg",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11970
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG1400224"
+  },
+  {
+   "key": "wellhello|rakpart",
+   "artist": "Wellhello",
+   "title": "Rakpart",
+   "rawTitle": "Rakpart",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22350
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG2014141"
+  },
+  {
+   "key": "wellhello|emlekszem sopronban",
+   "artist": "Wellhello",
+   "title": "Emlékszem, Sopronban (a VOLT Fesztivál himnusza)",
+   "rawTitle": "Emlékszem, Sopronban (a VOLT Fesztivál himnusza)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 232372
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG1500089"
+  },
+  {
+   "key": "new level empire|szerteszet",
+   "artist": "New Level Empire",
+   "title": "Szerteszét",
+   "rawTitle": "Szerteszét",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15234
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG1600316"
+  },
+  {
+   "key": "mr rick|zarjon be a gyar 2017",
+   "artist": "Mr. Rick",
+   "title": "Zárjon Be A Gyár - 2017",
+   "rawTitle": "Zárjon Be A Gyár - 2017",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 155065
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUB291200742"
+  },
+  {
+   "key": "punnany massif|elvezd",
+   "artist": "Punnany Massif",
+   "title": "Élvezd",
+   "rawTitle": "Élvezd",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 284052
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUB881302114"
+  },
+  {
+   "key": "halott penz|amikor feladnad",
+   "artist": "Halott Pénz",
+   "title": "Amikor Feladnád",
+   "rawTitle": "Amikor Feladnád",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 267406
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "FR2X41910189"
+  },
+  {
+   "key": "valmar|eget a nap",
+   "artist": "Valmar",
+   "title": "Éget a nap",
+   "rawTitle": "Éget a nap",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 209771
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "FRX202120525"
+  },
+  {
+   "key": "ganxsta zolee es a kartel|a jo a rossz es a kartel",
+   "artist": "Ganxsta Zolee és a Kartel",
+   "title": "A Jó A Rossz És A Kartel",
+   "rawTitle": "A Jó A Rossz És A Kartel",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 126637
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "FR96X1869451"
+  },
+  {
+   "key": "united|hofeher jaguar",
+   "artist": "United",
+   "title": "Hófehér Jaguár",
+   "rawTitle": "Hófehér Jaguár",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 157105
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUZ879900300"
+  },
+  {
+   "key": "united|keseru mez",
+   "artist": "United",
+   "title": "Keserû Méz",
+   "rawTitle": "Keserû Méz",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 223995
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA320200026"
+  },
+  {
+   "key": "back ii black|szerelembomba",
+   "artist": "Back II Black",
+   "title": "Szerelembomba",
+   "rawTitle": "Szerelembomba",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 211921
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC60600017"
+  },
+  {
+   "key": "united|hajnalban meg a nap is mas",
+   "artist": "United",
+   "title": "Hajnalban még a nap is más",
+   "rawTitle": "Hajnalban még a nap is más",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 86731
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUA320100001"
+  },
+  {
+   "key": "csilla auth|jol vagyok es pont",
+   "artist": "Csilla Auth",
+   "title": "Jól Vagyok és Pont",
+   "rawTitle": "Jól Vagyok és Pont",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 43788
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC60600723"
+  },
+  {
+   "key": "desperado|tancolj",
+   "artist": "Desperado",
+   "title": "Táncolj!",
+   "rawTitle": "Táncolj!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 175529
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC60600478"
+  },
+  {
+   "key": "bereczki zoltan|kerek egesz",
+   "artist": "Bereczki Zoltán",
+   "title": "Kerek Egész",
+   "rawTitle": "Kerek Egész",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 255674
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUUM71000158"
+  },
+  {
+   "key": "kozmix|kell meg egy szo",
+   "artist": "Kozmix",
+   "title": "Kell meg egy szo",
+   "rawTitle": "Kell meg egy szo",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25386
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG2005295"
+  },
+  {
+   "key": "lotfi begi|kis vilag",
+   "artist": "Lotfi Begi",
+   "title": "Kis világ",
+   "rawTitle": "Kis világ",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 232525
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUMAG2300323"
+  },
+  {
+   "key": "soho party|gyere tancolj",
+   "artist": "Soho Party",
+   "title": "Gyere Táncolj!",
+   "rawTitle": "Gyere Táncolj!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 116572
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC60700607"
+  },
+  {
+   "key": "csilla auth|vigyel el",
+   "artist": "Csilla Auth",
+   "title": "Vigyél El",
+   "rawTitle": "Vigyél El",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 12,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 32609
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 2,
+   "isrc": "HUAC60502575"
+  }
+ ]
+}
