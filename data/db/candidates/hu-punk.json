@@ -1,0 +1,393 @@
+{
+ "genre": "hu-punk",
+ "generatedAt": "2026-12-17T14:15:26.109Z",
+ "ranOn": "GitHub Actions",
+ "merged": 167,
+ "afterOnePerSong": 167,
+ "candidates": 15,
+ "seconds": 8,
+ "sources": {
+  "tidal": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "1 s"
+  },
+  "deezer": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "1 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "0 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 7,
+   "tracks": 184,
+   "time": "5 s"
+  }
+ },
+ "playlists": {
+  "tidal": [],
+  "deezer": [],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PLQoyS1MG00fpi9yljhs9nbjt0I-HGPc6c",
+    "title": "Magyar Punk Rock",
+    "decade": null
+   },
+   {
+    "id": "PL-ZWvrhbFATqrXO4gk7EuG_AUtAb1xIsC",
+    "title": "Magyar Punk-Rock",
+    "decade": null
+   },
+   {
+    "id": "PL5p7FJmUZMi2UIaEteL-R7LR3KbdXzaeb",
+    "title": "Magyar Punk Rock klipek",
+    "decade": null
+   },
+   {
+    "id": "PLXycJ5tCVGVSs6gjNIOLMFzfL6-xtZEdd",
+    "title": "Magyar punk - Oi! - ska",
+    "decade": null
+   },
+   {
+    "id": "PL99747EFD294740B7",
+    "title": "Hungarian Punk-Rock,Post-Punk,etc... Classix",
+    "decade": null
+   },
+   {
+    "id": "PLen0TCni4ThRuA-IsuZQjUJt7QuYnykMm",
+    "title": "Magyar Punk",
+    "decade": null
+   },
+   {
+    "id": "PL8F97403DEACF0C68",
+    "title": "magyar punk",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "bankrupt|keresett a feri",
+   "artist": "Bankrupt",
+   "title": "Keresett A Feri",
+   "rawTitle": "Keresett A Feri",
+   "bySource": {
+    "youtube": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 691439
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": null
+  },
+  {
+   "key": "hetkoznapi csalodasok|neraktarkoncert",
+   "artist": "HétköznaPI CSAlódások",
+   "title": "NERaktárkoncert (2021)",
+   "rawTitle": "NERaktárkoncert (2021)",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 380495
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "hetkoznapi csalodasok|geciorszag",
+   "artist": "HétköznaPI CSAlódások",
+   "title": "Geciország",
+   "rawTitle": "Geciország",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 496408
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "kozponti hatalom|nemeth szilard",
+   "artist": "Központi Hatalom",
+   "title": "Németh Szilárd",
+   "rawTitle": "Németh Szilárd",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 2100293
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|a hulyeseg ara",
+   "artist": "Bankrupt",
+   "title": "A Hülyeség Ára",
+   "rawTitle": "A Hülyeség Ára",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 559817
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|viktorland",
+   "artist": "Bankrupt",
+   "title": "Viktorland",
+   "rawTitle": "Viktorland",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 614048
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|greta tunde",
+   "artist": "Bankrupt",
+   "title": "Gréta Tünde",
+   "rawTitle": "Gréta Tünde",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 177456
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|tropusi budapest",
+   "artist": "Bankrupt",
+   "title": "Trópusi Budapest",
+   "rawTitle": "Trópusi Budapest",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 102746
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|andromeda",
+   "artist": "Bankrupt",
+   "title": "Androméda",
+   "rawTitle": "Androméda",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 45405
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "fish|csipsz es kola",
+   "artist": "Fish!",
+   "title": "Csipsz és kóla",
+   "rawTitle": "Csipsz és kóla",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 121178
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|illiberal holiday",
+   "artist": "Bankrupt",
+   "title": "Illiberal Holiday",
+   "rawTitle": "Illiberal Holiday",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 270126
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|toni montana",
+   "artist": "Bankrupt",
+   "title": "Tóni Montana",
+   "rawTitle": "Tóni Montana",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 88853
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "prosectura|adzseszko",
+   "artist": "Prosectura",
+   "title": "Ádzseszkó",
+   "rawTitle": "Ádzseszkó",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 1030199
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "bankrupt|hol van a penz",
+   "artist": "Bankrupt",
+   "title": "Hol Van A Pénz?",
+   "rawTitle": "Hol Van A Pénz?",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 394761
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "alvin es a mokusok|kurva elet",
+   "artist": "Alvin és a mókusok",
+   "title": "Kurva élet",
+   "rawTitle": "Kurva élet",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 2408749
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": null
+  }
+ ]
+}
