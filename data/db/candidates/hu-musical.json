@@ -1,0 +1,1254 @@
+{
+ "genre": "hu-musical",
+ "generatedAt": "2026-12-17T14:17:58.632Z",
+ "ranOn": "GitHub Actions",
+ "merged": 271,
+ "afterOnePerSong": 271,
+ "candidates": 56,
+ "seconds": 11,
+ "sources": {
+  "tidal": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "2 s"
+  },
+  "deezer": {
+   "playlists": 7,
+   "tracks": 394,
+   "time": "9 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "0 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 0,
+   "tracks": 0,
+   "time": "0 s"
+  }
+ },
+ "playlists": {
+  "tidal": [],
+  "deezer": [
+   {
+    "id": "15797851241",
+    "title": "Magyar musicalek",
+    "decade": null
+   },
+   {
+    "id": "11156428584",
+    "title": "István a király",
+    "decade": null
+   },
+   {
+    "id": "4902850644",
+    "title": "István a király",
+    "decade": null
+   },
+   {
+    "id": "7331139704",
+    "title": "István a Király",
+    "decade": null
+   },
+   {
+    "id": "4982090104",
+    "title": "A Pál-utcai fiúk+István a király",
+    "decade": null
+   },
+   {
+    "id": "15367076703",
+    "title": "Istvan a kiraly",
+    "decade": null
+   },
+   {
+    "id": "15837694421",
+    "title": "Istvan a király",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": []
+ },
+ "songs": [
+  {
+   "key": "varga miklos|istvan a kiraly act i az orokseg toltsd el szivunk fenyesseg veni lumen cordium asztrik es a teritok gizella istvan es",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act I, \"Az örökség\": Töltsd el szívünk fényesség! - Veni lumen cordium (Asztrik és a Térítok, Gizella, István és",
+   "rawTitle": "István, a király, Act I, \"Az örökség\": Töltsd el szívünk fényesség! - Veni lumen cordium (Asztrik és a Térítok, Gizella, István és",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 88185
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413303"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act i az orokseg nem vagyunk meg hozzad meltok nem kell olyan isten",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act I, \"Az örökség\": Nem vagyunk még hozzád méltók - Nem kell olyan isten (Réka, Laborc és a Nép)",
+   "rawTitle": "István, a király, Act I, \"Az örökség\": Nem vagyunk még hozzád méltók - Nem kell olyan isten (Réka, Laborc és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 71118
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413305"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act i az orokseg nincs mas ut csak az isten utja",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act I, \"Az örökség\": Nincs más út, csak az Isten útja (István, Koppány és a Nép)",
+   "rawTitle": "István, a király, Act I, \"Az örökség\": Nincs más út, csak az Isten útja (István, Koppány és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 38205
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413307"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act ii esztergom istvan fiam",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act II, \"Esztergom\": István fiam (Sarolt, István)",
+   "rawTitle": "István, a király, Act II, \"Esztergom\": István fiam (Sarolt, István)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 82330
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413311"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act ii esztergom oly tavol vagy tolem",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act II, \"Esztergom\": Oly távol vagy tolem (és mégis közel) [István, Réka]",
+   "rawTitle": "István, a király, Act II, \"Esztergom\": Oly távol vagy tolem (és mégis közel) [István, Réka]",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 37301
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413314"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iii koppany vezer szallj fel szabad madar",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act III, \"Koppány vezér\": Szállj fel, szabad madár! (Torda, Koppány és a Nép)",
+   "rawTitle": "István, a király, Act III, \"Koppány vezér\": Szállj fel, szabad madár! (Torda, Koppány és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 138212
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413401"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iii koppany vezer te vagy a legszebb almunk",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act III, \"Koppány vezér\": Te vagy a legszebb álmunk (Koppány és Feleségei)",
+   "rawTitle": "István, a király, Act III, \"Koppány vezér\": Te vagy a legszebb álmunk (Koppány és Feleségei)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 87215
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413402"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iii koppany vezer elkesett bekevagy",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act III, \"Koppány vezér\": Elkésett békevágy (Réka, Koppány, István)",
+   "rawTitle": "István, a király, Act III, \"Koppány vezér\": Elkésett békevágy (Réka, Koppány, István)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 40550
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413406"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iv istvan a kiraly halld meg uram a keresem felnegyelni reka istvan sarolt lovagok",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act IV, \"István, a király\": Halld meg, Uram, a kérésem - Felnégyelni! [Réka, István, Sarolt, Lovagok",
+   "rawTitle": "István, a király, Act IV, \"István, a király\": Halld meg, Uram, a kérésem - Felnégyelni! [Réka, István, Sarolt, Lovagok",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 110177
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413410"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iv istvan a kiraly oly tavol vagy tolem",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act IV, \"István, a király\": Oly távol vagy tolem (István, Gizella)",
+   "rawTitle": "István, a király, Act IV, \"István, a király\": Oly távol vagy tolem (István, Gizella)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21410
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413411"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iv istvan a kiraly istvan a kiraly felkelt a napunk",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act IV, \"István, a király\": István, a király! - Felkelt a napunk (István és a Nép)",
+   "rawTitle": "István, a király, Act IV, \"István, a király\": István, a király! - Felkelt a napunk (István és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 7,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 95975
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.571,
+   "playlistCount": 4,
+   "isrc": "HUA251413413"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act i az orokseg te kit valasztanal",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act I, \"Az örökség\": Te kit választanál",
+   "rawTitle": "István, a király, Act I, \"Az örökség\": Te kit választanál",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 95044
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413302"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act i az orokseg gyarlo az ember",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act I, \"Az örökség\": Gyarló az ember (Sur, Solt, Bese)",
+   "rawTitle": "István, a király, Act I, \"Az örökség\": Gyarló az ember (Sur, Solt, Bese)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 94374
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413304"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act i az orokseg geza fejedelem temetese kyrie eleison",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act I, \"Az örökség\": Géza fejedelem temetése - Kyrie eleison (Asztrik, a Térítok és a Nép)",
+   "rawTitle": "István, a király, Act I, \"Az örökség\": Géza fejedelem temetése - Kyrie eleison (Asztrik, a Térítok és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 82330
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413306"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act ii esztergom adj beket uram da pacem domine",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act II, \"Esztergom\": Adj békét, Uram - Da pacem Domine (Réka, Gizella, István, Asztrik, Pázmány és a Nép)",
+   "rawTitle": "István, a király, Act II, \"Esztergom\": Adj békét, Uram - Da pacem Domine (Réka, Gizella, István, Asztrik, Pázmány és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 127865
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413308"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act ii esztergom udvoz legyen geza fia koppany kuldott jo urnom",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act II, \"Esztergom\": Üdvöz légyen Géza fia - Koppány küldött jó úrnom (Regosök, Sarolt, Laborc, Sur, Solt, Bese)",
+   "rawTitle": "István, a király, Act II, \"Esztergom\": Üdvöz légyen Géza fia - Koppány küldött jó úrnom (Regosök, Sarolt, Laborc, Sur, Solt, Bese)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 86674
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413309"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act ii esztergom unom a politikat",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act II, \"Esztergom\": Unom a politikát (Gizella, Vecellin)",
+   "rawTitle": "István, a király, Act II, \"Esztergom\": Unom a politikát (Gizella, Vecellin)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 80081
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413312"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act ii esztergom fejedelmunk istvan",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act II, \"Esztergom\": Fejedelmünk, István (Asztrik és a Nép)",
+   "rawTitle": "István, a király, Act II, \"Esztergom\": Fejedelmünk, István (Asztrik és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 108251
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413313"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iii koppany vezer szemtol szembe szembe",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act III, \"Koppány vezér\": Szemtol szembe szembe (Koppány, Torda és a Nép)",
+   "rawTitle": "István, a király, Act III, \"Koppány vezér\": Szemtol szembe szembe (Koppány, Torda és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 47744
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413404"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iii koppany vezer aldozatunk fogadjatok",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act III, \"Koppány vezér\": Áldozatunk fogadjátok! (Torda és a Nép)",
+   "rawTitle": "István, a király, Act III, \"Koppány vezér\": Áldozatunk fogadjátok! (Torda és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 118195
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413405"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iii koppany vezer veres kardot hoztam vezess minket istvan",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act III, \"Koppány vezér\": Véres kardot hoztam - Vezess minket, István! (Torda és a Nép)",
+   "rawTitle": "István, a király, Act III, \"Koppány vezér\": Véres kardot hoztam - Vezess minket, István! (Torda és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 68638
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413407"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iv istvan a kiraly gyaszba oltozott csillagom toltsd el szivunk fenyesseg regos asztrik a terito",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act IV, \"István, a király\": Gyászba öltözött csillagom - Töltsd el szívünk, Fényesség! (Regos, Asztrik, a Téríto",
+   "rawTitle": "István, a király, Act IV, \"István, a király\": Gyászba öltözött csillagom - Töltsd el szívünk, Fényesség! (Regos, Asztrik, a Téríto",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 70766
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413408"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iv istvan a kiraly hala neked fejedelem",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act IV, \"István, a király\": Hála néked, fejedelem! (Fourak, Lovagok, István, Asztrik, Sarolt és a Nép)",
+   "rawTitle": "István, a király, Act IV, \"István, a király\": Hála néked, fejedelem! (Fourak, Lovagok, István, Asztrik, Sarolt és a Nép)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 93681
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413409"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iv istvan a kiraly koppany felnegyelese gloria gloria istvan a kiraly asztrik a teritok istvan",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act IV, \"István, a király\": Koppány felnégyelése - Gloria, gloria - István, a király (Asztrik, a Térítok, István",
+   "rawTitle": "István, a király, Act IV, \"István, a király\": Koppány felnégyelése - Gloria, gloria - István, a király (Asztrik, a Térítok, István",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 54438
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413412"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iv istvan a kiraly himnusz",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act IV, \"István, a király\": Himnusz (After F. Erkel's Hungarian National Anthem)",
+   "rawTitle": "István, a király, Act IV, \"István, a király\": Himnusz (After F. Erkel's Hungarian National Anthem)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 52028
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA251413414"
+  },
+  {
+   "key": "a tarsulat|istvan a kiraly op 117 nyitany",
+   "artist": "A Társulat",
+   "title": "István a király, Op. 117: Nyitány",
+   "rawTitle": "István a király, Op. 117: Nyitány",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2776
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810401"
+  },
+  {
+   "key": "a tarsulat|te kit valasztanal",
+   "artist": "A Társulat",
+   "title": "Te kit választanál?",
+   "rawTitle": "Te kit választanál?",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7779
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810402"
+  },
+  {
+   "key": "a tarsulat|toltsd el szivunk fenyesseg veri lumen cordium",
+   "artist": "A Társulat",
+   "title": "Töltsd el szívünk fényesség / Veri lumen cordium",
+   "rawTitle": "Töltsd el szívünk fényesség / Veri lumen cordium",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 3247
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810403"
+  },
+  {
+   "key": "a tarsulat|gyarlo az ember",
+   "artist": "A Társulat",
+   "title": "Gyarló az ember",
+   "rawTitle": "Gyarló az ember",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 17493
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810404"
+  },
+  {
+   "key": "a tarsulat|nem vagyunk meg hozzad meltok nem kell olyan isten",
+   "artist": "A Társulat",
+   "title": "Nem vagyunk még hozzád méltók / Nem kell olyan Isten",
+   "rawTitle": "Nem vagyunk még hozzád méltók / Nem kell olyan Isten",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 6080
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810405"
+  },
+  {
+   "key": "a tarsulat|geza fejedelem temetese kyrie eleison",
+   "artist": "A Társulat",
+   "title": "Géza fejedelem temetése / Kyrie eleison",
+   "rawTitle": "Géza fejedelem temetése / Kyrie eleison",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18755
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810406"
+  },
+  {
+   "key": "a tarsulat|nincs mas ut csak az isten utja",
+   "artist": "A Társulat",
+   "title": "Nincs más út, csak az Isten útja",
+   "rawTitle": "Nincs más út, csak az Isten útja",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10246
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810407"
+  },
+  {
+   "key": "a tarsulat|adj beket uram da pacem domine",
+   "artist": "A Társulat",
+   "title": "Adj békét uram / Da pacem Domine",
+   "rawTitle": "Adj békét uram / Da pacem Domine",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21355
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810408"
+  },
+  {
+   "key": "a tarsulat|udvoz legyen geza fia koppany kuldott jo urnom",
+   "artist": "A Társulat",
+   "title": "Üdvöz légyen Géza fia / Koppány küldött jó úrnőm",
+   "rawTitle": "Üdvöz légyen Géza fia / Koppány küldött jó úrnőm",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18637
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810409"
+  },
+  {
+   "key": "a tarsulat|abcug koppany",
+   "artist": "A Társulat",
+   "title": "Abcug Koppány",
+   "rawTitle": "Abcug Koppány",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21507
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810410"
+  },
+  {
+   "key": "a tarsulat|istvan fiam",
+   "artist": "A Társulat",
+   "title": "István fiam!",
+   "rawTitle": "István fiam!",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11792
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810411"
+  },
+  {
+   "key": "a tarsulat|unom a politikat",
+   "artist": "A Társulat",
+   "title": "Unom a politikát",
+   "rawTitle": "Unom a politikát",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11662
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810412"
+  },
+  {
+   "key": "a tarsulat|fejedelmunk istvan",
+   "artist": "A Társulat",
+   "title": "Fejedelmünk István!",
+   "rawTitle": "Fejedelmünk István!",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15341
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810413"
+  },
+  {
+   "key": "a tarsulat|oly tavol vagy tolem",
+   "artist": "A Társulat",
+   "title": "Oly távol vagy tőlem(és mégis közel)",
+   "rawTitle": "Oly távol vagy tőlem(és mégis közel)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7908
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810414"
+  },
+  {
+   "key": "a tarsulat|szallj fel szabad madar",
+   "artist": "A Társulat",
+   "title": "Szállj fel szabad madár",
+   "rawTitle": "Szállj fel szabad madár",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10295
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810415"
+  },
+  {
+   "key": "a tarsulat|te vagy a legszebb almunk",
+   "artist": "A Társulat",
+   "title": "Te vagy a legszebb álmunk",
+   "rawTitle": "Te vagy a legszebb álmunk",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18507
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810416"
+  },
+  {
+   "key": "a tarsulat|abcug istvan",
+   "artist": "A Társulat",
+   "title": "Abcug István",
+   "rawTitle": "Abcug István",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11581
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810417"
+  },
+  {
+   "key": "a tarsulat|szemtol szembe",
+   "artist": "A Társulat",
+   "title": "Szemtől szembe",
+   "rawTitle": "Szemtől szembe",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 8201
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810418"
+  },
+  {
+   "key": "a tarsulat|aldozatunk fogadjatok",
+   "artist": "A Társulat",
+   "title": "Áldozatunk fogadjátok",
+   "rawTitle": "Áldozatunk fogadjátok",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 15959
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810419"
+  },
+  {
+   "key": "a tarsulat|elkesett a bekevagy",
+   "artist": "A Társulat",
+   "title": "Elkésett a békevágy",
+   "rawTitle": "Elkésett a békevágy",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 16006
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810420"
+  },
+  {
+   "key": "a tarsulat|veres kardot hoztam vezess minket istvan",
+   "artist": "A Társulat",
+   "title": "Véres kardot hoztam / Vezess minket István",
+   "rawTitle": "Véres kardot hoztam / Vezess minket István",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 12124
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810421"
+  },
+  {
+   "key": "a tarsulat|gyaszba oltozott csillagom toltsd el szivunk fenyesseg",
+   "artist": "A Társulat",
+   "title": "Gyászba öltözött csillagom / Töltsd el szívünk fényesség",
+   "rawTitle": "Gyászba öltözött csillagom / Töltsd el szívünk fényesség",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2223
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810422"
+  },
+  {
+   "key": "a tarsulat|hala neked fejedelem",
+   "artist": "A Társulat",
+   "title": "Hála néked fejedelem!",
+   "rawTitle": "Hála néked fejedelem!",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 18114
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810423"
+  },
+  {
+   "key": "a tarsulat|halld meg uram a keresem felnegyelni",
+   "artist": "A Társulat",
+   "title": "Halld meg uram a kérésem / Felnégyelni!",
+   "rawTitle": "Halld meg uram a kérésem / Felnégyelni!",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 7906
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810424"
+  },
+  {
+   "key": "a tarsulat|koppany felnegyelese gloria gloria",
+   "artist": "A Társulat",
+   "title": "Koppány felnégyelése / Gloria, gloria",
+   "rawTitle": "Koppány felnégyelése / Gloria, gloria",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2002
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810426"
+  },
+  {
+   "key": "a tarsulat|istvan a kiraly felkelt a napunk",
+   "artist": "A Társulat",
+   "title": "István, a király / Felkelt a napunk",
+   "rawTitle": "István, a király / Felkelt a napunk",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 7,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22031
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.429,
+   "playlistCount": 3,
+   "isrc": "HUA180810427"
+  },
+  {
+   "key": "vigszinhaz original cast|add at",
+   "artist": "Vígszínház Original Cast",
+   "title": "Add Át!",
+   "rawTitle": "Add Át!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 82068
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": "HUA181625501"
+  },
+  {
+   "key": "vigszinhaz original cast|felveszem a voros ingem",
+   "artist": "Vígszínház Original Cast",
+   "title": "Felveszem A Vörös Ingem",
+   "rawTitle": "Felveszem A Vörös Ingem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 96841
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": "HUA181625506"
+  },
+  {
+   "key": "vigszinhaz original cast|mi vagyunk a grund",
+   "artist": "Vígszínház Original Cast",
+   "title": "Mi Vagyunk A Grund!",
+   "rawTitle": "Mi Vagyunk A Grund!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 244404
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": "HUA181625513"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act ii esztergom abcug koppany",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act II, \"Esztergom\": Abcúg Koppány! (Sur, Solt, Bese, István)",
+   "rawTitle": "István, a király, Act II, \"Esztergom\": Abcúg Koppány! (Sur, Solt, Bese, István)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 74537
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": "HUA251413310"
+  },
+  {
+   "key": "varga miklos|istvan a kiraly act iii koppany vezer abcug istvan",
+   "artist": "Varga Miklós",
+   "title": "István, a király, Act III, \"Koppány vezér\": Abcúg István! (Sur, Solt, Bese, Koppány)",
+   "rawTitle": "István, a király, Act III, \"Koppány vezér\": Abcúg István! (Sur, Solt, Bese, Koppány)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 7,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 59450
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.286,
+   "playlistCount": 2,
+   "isrc": "HUA251413403"
+  }
+ ]
+}
