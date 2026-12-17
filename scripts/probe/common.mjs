@@ -46,7 +46,7 @@ async function cachedFetch(url, opts = {}, parse) {
     await throttle(host, gapMs);
     let r;
     try {
-      r = await fetch(url, { method, body, headers: { 'User-Agent': UA, ...headers } });
+      r = await fetch(url, { method, body, headers: { 'User-Agent': UA, ...headers }, signal: AbortSignal.timeout(60000) }); // a dead connection must not block a worker
     } catch (e) {
       if (i >= tries) throw e;
       await sleep(1000 * 2 ** Math.min(i, 5));

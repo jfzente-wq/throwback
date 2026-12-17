@@ -144,8 +144,10 @@ async function enrich() {
   const cands = loadCandidates(opt('genres', '') ? opt('genres').split(',') : null);
   const enriched = loadEnriched();
   // done = in this worker's own file, or (full workers) in any other full worker's file
-  const done = new Set(enriched[worker]?.keys() ?? []);
-  if (!tidalOnly) for (const [w, m] of Object.entries(enriched)) if (w !== 'tidal') for (const k of m.keys()) done.add(k);
+  // MusicBrainz was down for this song (no year, no tags): look it up again in a later run, three tries at most
+  const again = (r) => r.failed?.includes('musicbrainz') && (r.tries ?? 1) < 3;
+  const done = new Set([...(enriched[worker] ?? [])].filter(([, r]) => !again(r)).map(([k]) => k));
+  if (!tidalOnly) for (const [w, m] of Object.entries(enriched)) if (w !== 'tidal') for (const [k, r] of m) if (!again(r)) done.add(k);
   if (tidalOnly) for (const [w, m] of Object.entries(enriched)) for (const [k, r] of m) if (r.sources?.includes('tidal')) done.add(k);
   const todo = [...cands.values()].filter((s) => hashPart(s.key, pn) === pi && !done.has(s.key));
   // most agreed-on songs first, so a time-boxed run always finishes the important ones
@@ -164,7 +166,7 @@ async function enrich() {
     const s = { key: c.key, artist: c.artist, title: c.title, isrc: c.isrc, ids: { ...c.ids }, pin: c.pin, years: [], tags: {}, metrics: {} };
     // one genre's settings are enough: lookups do not depend on the genre
     await enrichSong(s, adapters, GENRES[Object.keys(c.genres)[0]], stats);
-    appendFileSync(file, JSON.stringify({ key: s.key, worker, sources: usable, at: now(), isrc: s.isrc, ids: s.ids, years: s.years, tags: Object.fromEntries(Object.entries(s.tags).filter(([k]) => !k.includes('@'))) /* people type e-mail addresses as tags */, metrics: s.metrics }) + '\n');
+    appendFileSync(file, JSON.stringify({ key: s.key, worker, sources: usable, at: now(), isrc: s.isrc, ids: s.ids, years: s.years, tags: Object.fromEntries(Object.entries(s.tags).filter(([k]) => !k.includes('@'))) /* people type e-mail addresses as tags */, metrics: s.metrics, ...(s.failed && { failed: s.failed, tries: (enriched[worker]?.get(c.key)?.tries ?? 0) + 1 }) }) + '\n');
     n++;
     if (n % 25 === 0) console.log(`${now()} ${n}/${todo.length} done (${((Date.now() - t0) / n / 1000).toFixed(1)} s/song)`);
     if (flag('commit') && Date.now() - lastCommit > 20 * 60000) { gitCommit(`DB enrich ${worker}: ${n} more songs`); lastCommit = Date.now(); }

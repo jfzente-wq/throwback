@@ -144,6 +144,7 @@ export async function enrichSong(s, adapters, genre, stats) {
       for (const [m, v] of Object.entries(e.metrics ?? {})) if (v != null) s.metrics[m] = m === 'deezerRank' ? Math.max(s.metrics[m] ?? 0, v) : v;
     } catch (err) {
       st.errors++;
+      (s.failed ??= []).push(a.name);
       if (st.firstErrors.length < 3) st.firstErrors.push(`${s.artist} - ${s.title}: ${err.message}`);
     } finally { st.ms += Date.now() - te; }
   }
