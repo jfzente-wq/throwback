@@ -1,0 +1,9460 @@
+{
+ "genre": "soundtracks",
+ "generatedAt": "2026-12-17T13:55:50.416Z",
+ "ranOn": "GitHub Actions",
+ "merged": 3046,
+ "afterOnePerSong": 3046,
+ "candidates": 350,
+ "seconds": 242,
+ "sources": {
+  "tidal": {
+   "playlists": 13,
+   "tracks": 479,
+   "time": "25 s"
+  },
+  "deezer": {
+   "playlists": 42,
+   "tracks": 3488,
+   "time": "29 s"
+  },
+  "musicbrainz": null,
+  "listenbrainz": null,
+  "wiki": {
+   "playlists": 0,
+   "tracks": 269,
+   "time": "181 s"
+  },
+  "apple": null,
+  "youtube": {
+   "playlists": 10,
+   "tracks": 409,
+   "time": "7 s"
+  }
+ },
+ "playlists": {
+  "tidal": [
+   {
+    "id": "439b1962-d84f-403b-b037-aeb6c6c51dba",
+    "title": "Soundtracking: 1960s Movie & TV Hits",
+    "decade": null
+   },
+   {
+    "id": "2cbdd0be-ca17-436e-9f37-3dce9c128912",
+    "title": "Songs That Made the Movie",
+    "decade": null
+   },
+   {
+    "id": "14560418-e480-438b-9740-26d6ac705126",
+    "title": "Best Songs By Movie Bands",
+    "decade": null
+   },
+   {
+    "id": "125bc770-6e26-4d9a-a308-fcadc02a373b",
+    "title": "Television Essentials",
+    "decade": null
+   },
+   {
+    "id": "3c13a38e-c4d0-4a79-9a3a-ce6b162a09f1",
+    "title": "Scores That Made the Movie",
+    "decade": null
+   },
+   {
+    "id": "463ad8e3-04ed-4b2d-a506-4f3ccfdc6d15",
+    "title": "Soundtracking: James Bond",
+    "decade": null
+   },
+   {
+    "id": "54bc4e66-9fa9-4445-9104-0acafb47424e",
+    "title": "Soundtracking: 1980s Movie & TV Hits",
+    "decade": null
+   },
+   {
+    "id": "4b4ff1f9-ae23-4ac0-8b82-b9fe298f3b95",
+    "title": "Hip-Hop 50: Soundtrack Songs",
+    "decade": null
+   },
+   {
+    "id": "6ffd6e1f-9b0e-428f-897b-6b13f8bda122",
+    "title": "Soundtrack Classics",
+    "decade": null
+   },
+   {
+    "id": "3d95bdb5-c83c-4ff2-b10d-dcd9de9a7674",
+    "title": "Producido Por Flow La Movie",
+    "decade": null
+   },
+   {
+    "id": "e947f6ab-c40a-442b-bd75-9ee03acaa678",
+    "title": "Soundtrack Hits",
+    "decade": null
+   },
+   {
+    "id": "e6580e99-b80a-40bf-a552-2a69ef1f49a8",
+    "title": "BHM: Classic Movie Soundtracks",
+    "decade": null
+   },
+   {
+    "id": "95d0dcee-20c4-44c4-994d-da833cbd9888",
+    "title": "Horror Soundtrack Classics",
+    "decade": null
+   }
+  ],
+  "deezer": [
+   {
+    "id": "754776991",
+    "title": "Film Classics",
+    "decade": null
+   },
+   {
+    "id": "6478306844",
+    "title": "00s Film Hits",
+    "decade": null
+   },
+   {
+    "id": "15751414181",
+    "title": "TV Theme Songs",
+    "decade": null
+   },
+   {
+    "id": "7206711884",
+    "title": "James Bond Classics",
+    "decade": null
+   },
+   {
+    "id": "1183094931",
+    "title": "Movie Hits",
+    "decade": null
+   },
+   {
+    "id": "15877524021",
+    "title": "Best movie songs",
+    "decade": null
+   },
+   {
+    "id": "1351825185",
+    "title": "Soundtrack Classics",
+    "decade": null
+   },
+   {
+    "id": "13013668743",
+    "title": "10s Film Hits",
+    "decade": null
+   },
+   {
+    "id": "11225662324",
+    "title": "100 Greatest Movie Songs",
+    "decade": null
+   },
+   {
+    "id": "16054119523",
+    "title": "TV Theme Songs",
+    "decade": null
+   },
+   {
+    "id": "1431973165",
+    "title": "James Bond - 1962-2021 : Billie Eilish, Shirley Ba",
+    "decade": null
+   },
+   {
+    "id": "7585959522",
+    "title": "Movie hits",
+    "decade": null
+   },
+   {
+    "id": "6152750164",
+    "title": "Stranger Things soundtrack",
+    "decade": null
+   },
+   {
+    "id": "5035215404",
+    "title": "film songs",
+    "decade": null
+   },
+   {
+    "id": "11609987644",
+    "title": "Twilight Soundtrack [Various songs from the movies",
+    "decade": null
+   },
+   {
+    "id": "3996955122",
+    "title": "James Bond 007 Original Themes, a playlist by Bill",
+    "decade": null
+   },
+   {
+    "id": "4533736728",
+    "title": "Movie hits",
+    "decade": null
+   },
+   {
+    "id": "16028376703",
+    "title": "Best movie songs",
+    "decade": null
+   },
+   {
+    "id": "14919950583",
+    "title": "Film Songs",
+    "decade": null
+   },
+   {
+    "id": "7788069122",
+    "title": "Movie songs",
+    "decade": null
+   },
+   {
+    "id": "10438067982",
+    "title": "Complete James Bond Themes",
+    "decade": null
+   },
+   {
+    "id": "16009087163",
+    "title": "Movie Hits",
+    "decade": null
+   },
+   {
+    "id": "11473095364",
+    "title": "Trolls Soundtrack",
+    "decade": null
+   },
+   {
+    "id": "14707582501",
+    "title": "Film Songs",
+    "decade": null
+   },
+   {
+    "id": "5648265702",
+    "title": "Movie Songs",
+    "decade": null
+   },
+   {
+    "id": "16105268263",
+    "title": "James Bond",
+    "decade": null
+   },
+   {
+    "id": "15975540063",
+    "title": "Best movie songs",
+    "decade": null
+   },
+   {
+    "id": "13283433663",
+    "title": "Emilia Pérez (Official Soundtrack)",
+    "decade": null
+   },
+   {
+    "id": "6992761744",
+    "title": "Film Songs",
+    "decade": null
+   },
+   {
+    "id": "16069243643",
+    "title": "Movie songs",
+    "decade": null
+   },
+   {
+    "id": "16102266323",
+    "title": "James Bond",
+    "decade": null
+   },
+   {
+    "id": "12596441423",
+    "title": "Movie Hits",
+    "decade": null
+   },
+   {
+    "id": "15941051403",
+    "title": "Best movie songs",
+    "decade": null
+   },
+   {
+    "id": "2255653526",
+    "title": "Best Soundtracks & Movie Music",
+    "decade": null
+   },
+   {
+    "id": "16061528803",
+    "title": "Film Songs",
+    "decade": null
+   },
+   {
+    "id": "7336629064",
+    "title": "Movie Songs",
+    "decade": null
+   },
+   {
+    "id": "12233502531",
+    "title": "TV Theme Songs",
+    "decade": null
+   },
+   {
+    "id": "15902698703",
+    "title": "James Bond",
+    "decade": null
+   },
+   {
+    "id": "15091797883",
+    "title": "Movie Hits",
+    "decade": null
+   },
+   {
+    "id": "15744437281",
+    "title": "Best Movie Songs",
+    "decade": null
+   },
+   {
+    "id": "13291055443",
+    "title": "Wicked Soundtrack",
+    "decade": null
+   },
+   {
+    "id": "15867400461",
+    "title": "movie songs",
+    "decade": null
+   }
+  ],
+  "wiki": [],
+  "youtube": [
+   {
+    "id": "PL4BrNFx1j7E5qDxSPIkeXgBqX0J7WaB2a",
+    "title": "The Ultimate Movie Score Playlist",
+    "decade": null
+   },
+   {
+    "id": "PLaW5W3NCWZ32IN68vwO-dbrshjsEyOZoQ",
+    "title": "Best Movie Soundtracks",
+    "decade": null
+   },
+   {
+    "id": "PLyORnIW1xT6zC14Z45V6c00JFwRBWdh8P",
+    "title": "100 Greatest Movie Songs of All Time - Best Movie Soundtracks",
+    "decade": null
+   },
+   {
+    "id": "PL4BrNFx1j7E4b5gjlEWX4OfB2TB4DEI28",
+    "title": "The Ultimate 80&#39;s Movie Songs Playlist",
+    "decade": null
+   },
+   {
+    "id": "PLPx8PacLtr6T4sHnKJc6MrJnYeSLd_CO6",
+    "title": "80s Movie Soundtrack Songs",
+    "decade": null
+   },
+   {
+    "id": "PLujlkA91w1IPYB83IzRb3tYAvN0vduPLz",
+    "title": "The Best Movie and TV Soundtracks",
+    "decade": null
+   },
+   {
+    "id": "PLDjT39khJRbHfZgb0EtZseEueYWIXpslT",
+    "title": "Peaceful Movie Soundtracks",
+    "decade": null
+   },
+   {
+    "id": "PL1P-vGd8vP0oAz6cAb4jQCfGDbDg3oEWf",
+    "title": "80&#39;s Movie Soundtracks",
+    "decade": null
+   },
+   {
+    "id": "PLXEg1KA5o1XlTxYy2_rX72MiQcsJzqdHi",
+    "title": "Best movie soundtracks for studying",
+    "decade": null
+   },
+   {
+    "id": "PL4BrNFx1j7E7UCPBiFDLNNppAmAemf9jN",
+    "title": "The Ultimate 90&#39;s Movie Songs Playlist",
+    "decade": null
+   }
+  ]
+ },
+ "songs": [
+  {
+   "key": "simple minds|don t you",
+   "artist": "Simple Minds",
+   "title": "Don't You (Forget About Me)",
+   "rawTitle": "Don't You (Forget About Me)",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.348916781914615,
+    "deezerRank": 773939,
+    "youtubeViews": 454118097
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.721,
+   "playlistCount": 14,
+   "isrc": "GBAAA8500001"
+  },
+  {
+   "key": "berlin|take my breath away",
+   "artist": "Berlin",
+   "title": "Take My Breath Away",
+   "rawTitle": "Take My Breath Away",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.8158708556723421,
+    "deezerRank": 833282,
+    "youtubeViews": 700402669
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.668,
+   "playlistCount": 14,
+   "isrc": "USSM19801613"
+  },
+  {
+   "key": "whitney houston|i will always love you",
+   "artist": "Whitney Houston",
+   "title": "I Will Always Love You",
+   "rawTitle": "I Will Always Love You",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7918980126383832,
+    "deezerRank": 852352,
+    "youtubeViews": 2000209247
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.645,
+   "playlistCount": 14,
+   "isrc": "USAR19200110"
+  },
+  {
+   "key": "survivor|eye of the tiger",
+   "artist": "Survivor",
+   "title": "Eye Of The Tiger",
+   "rawTitle": "Eye Of The Tiger",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.34990389385287435,
+    "deezerRank": 886061,
+    "youtubeViews": 1252458635
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.644,
+   "playlistCount": 13,
+   "isrc": "USVR19300001"
+  },
+  {
+   "key": "adele|skyfall",
+   "artist": "Adele",
+   "title": "Skyfall",
+   "rawTitle": "Skyfall",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 13,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.8581792030349052,
+    "deezerRank": 954166,
+    "wikiLangs": 0,
+    "youtubeViews": 849068873
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.636,
+   "playlistCount": 16,
+   "isrc": "GBBKS1200164"
+  },
+  {
+   "key": "bill medley|the time of my life",
+   "artist": "Bill Medley",
+   "title": "(I've Had) The Time Of My Life",
+   "rawTitle": "(I've Had) The Time Of My Life",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 10,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7437815875296441,
+    "deezerRank": 795897,
+    "youtubeViews": 71980624
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.569,
+   "playlistCount": 14,
+   "isrc": "USRC10300895"
+  },
+  {
+   "key": "kenny loggins|footloose",
+   "artist": "Kenny Loggins",
+   "title": "Footloose",
+   "rawTitle": "Footloose",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7651535552173301,
+    "deezerRank": 868809,
+    "youtubeViews": 209864795
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.568,
+   "playlistCount": 13,
+   "isrc": "USSM19803320"
+  },
+  {
+   "key": "ray parker jr|ghostbusters",
+   "artist": "Ray Parker Jr.",
+   "title": "Ghostbusters",
+   "rawTitle": "Ghostbusters",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 12
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5228244110223412,
+    "deezerRank": 690510,
+    "youtubeViews": 133169458
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.544,
+   "playlistCount": 11,
+   "isrc": "USAR18400117"
+  },
+  {
+   "key": "dolly parton|9 to 5",
+   "artist": "Dolly Parton",
+   "title": "9 to 5",
+   "rawTitle": "9 to 5",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 71
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7097552674473493,
+    "deezerRank": 758057,
+    "youtubeViews": 126282355
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.526,
+   "playlistCount": 9,
+   "isrc": "USRN19400384"
+  },
+  {
+   "key": "bee gees|stayin alive",
+   "artist": "Bee Gees",
+   "title": "Stayin' Alive",
+   "rawTitle": "Stayin' Alive",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6940395224116579,
+    "deezerRank": 923327,
+    "youtubeViews": 960049666
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.521,
+   "playlistCount": 11,
+   "isrc": "NLF057790034"
+  },
+  {
+   "key": "eric carmen|hungry eyes",
+   "artist": "Eric Carmen",
+   "title": "Hungry Eyes",
+   "rawTitle": "Hungry Eyes",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 4,
+     "nPl": 10,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 782285,
+    "youtubeViews": 405544549
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.519,
+   "playlistCount": 9,
+   "isrc": "USBMG0100041"
+  },
+  {
+   "key": "aerosmith|i don t want to miss a thing",
+   "artist": "Aerosmith",
+   "title": "I Don't Want To Miss A Thing",
+   "rawTitle": "I Don't Want To Miss A Thing",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 904734,
+    "youtubeViews": 787088431
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.49,
+   "playlistCount": 11,
+   "isrc": "USSM19801545"
+  },
+  {
+   "key": "celine dion|my heart will go on",
+   "artist": "Céline Dion",
+   "title": "My Heart Will Go On",
+   "rawTitle": "My Heart Will Go On",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.42049497171209765,
+    "deezerRank": 852618,
+    "youtubeViews": 70150959
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.468,
+   "playlistCount": 12,
+   "isrc": "CAC229700123"
+  },
+  {
+   "key": "kenny loggins|danger zone",
+   "artist": "Kenny Loggins",
+   "title": "Danger Zone",
+   "rawTitle": "Danger Zone",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7800603237495126,
+    "deezerRank": 731017,
+    "youtubeViews": 154703070
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.467,
+   "playlistCount": 11,
+   "isrc": "USSM18600108"
+  },
+  {
+   "key": "starship|nothing s gonna stop us now",
+   "artist": "Starship",
+   "title": "Nothing's Gonna Stop Us Now",
+   "rawTitle": "Nothing's Gonna Stop Us Now",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 796264,
+    "youtubeViews": 775559595
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.467,
+   "playlistCount": 10,
+   "isrc": "USRC18702968"
+  },
+  {
+   "key": "sam smith|writing s on the wall",
+   "artist": "Sam Smith",
+   "title": "Writing's On The Wall",
+   "rawTitle": "Writing's On The Wall",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6883109000307878,
+    "deezerRank": 765133,
+    "wikiLangs": 23,
+    "youtubeViews": 23220599
+   },
+   "decadeHints": {
+    "2010": 3
+   },
+   "sourceCount": 4,
+   "genreAgree": 0.441,
+   "playlistCount": 11,
+   "isrc": "GBUM71505354"
+  },
+  {
+   "key": "duran duran|a view to a kill",
+   "artist": "Duran Duran",
+   "title": "A View to a Kill",
+   "rawTitle": "A View to a Kill",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 11,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 69
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6499059198475299,
+    "deezerRank": 713800,
+    "youtubeViews": 17466289
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.439,
+   "playlistCount": 13,
+   "isrc": "USMG28500001"
+  },
+  {
+   "key": "lady gaga|shallow",
+   "artist": "Lady Gaga",
+   "title": "Shallow",
+   "rawTitle": "Shallow",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 33
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.8452794541710835,
+    "deezerRank": 968235,
+    "youtubeViews": 1903393726
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.421,
+   "playlistCount": 10,
+   "isrc": "USUM71813192"
+  },
+  {
+   "key": "shirley bassey|goldfinger",
+   "artist": "Shirley Bassey",
+   "title": "Goldfinger",
+   "rawTitle": "Goldfinger",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.38297525447046304,
+    "deezerRank": 526085
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.397,
+   "playlistCount": 10,
+   "isrc": "GBAYE6400302"
+  },
+  {
+   "key": "eminem|lose yourself",
+   "artist": "Eminem",
+   "title": "Lose Yourself",
+   "rawTitle": "Lose Yourself",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.438157872929096,
+    "deezerRank": 980436
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.374,
+   "playlistCount": 9,
+   "isrc": "USIR10211559"
+  },
+  {
+   "key": "survivor|burning heart",
+   "artist": "Survivor",
+   "title": "Burning Heart",
+   "rawTitle": "Burning Heart",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 35
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 77
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7044117997379742,
+    "deezerRank": 759514,
+    "youtubeViews": 299573770
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.372,
+   "playlistCount": 7,
+   "isrc": "USVR19300003"
+  },
+  {
+   "key": "bonnie tyler|holding out for a hero",
+   "artist": "Bonnie Tyler",
+   "title": "Holding Out for a Hero",
+   "rawTitle": "Holding Out for a Hero",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 3,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 776590,
+    "youtubeViews": 336362716
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.371,
+   "playlistCount": 6,
+   "isrc": "USSM19803326"
+  },
+  {
+   "key": "sheryl crow|tomorrow never dies",
+   "artist": "Sheryl Crow",
+   "title": "Tomorrow Never Dies",
+   "rawTitle": "Tomorrow Never Dies",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 9
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 132
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5242739992254114,
+    "deezerRank": 525592,
+    "youtubeViews": 81247
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.367,
+   "playlistCount": 10,
+   "isrc": "USAM19774851"
+  },
+  {
+   "key": "bryan adams|i do it for you",
+   "artist": "Bryan Adams",
+   "title": "(Everything I Do) I Do It For You",
+   "rawTitle": "(Everything I Do) I Do It For You",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 902554,
+    "youtubeViews": 1133409703
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.367,
+   "playlistCount": 9,
+   "isrc": "USAM19190012"
+  },
+  {
+   "key": "bette midler|wind beneath my wings",
+   "artist": "Bette Midler",
+   "title": "Wind Beneath My Wings",
+   "rawTitle": "Wind Beneath My Wings",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 25
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5132457824976514,
+    "deezerRank": 534526,
+    "youtubeViews": 28792866
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.349,
+   "playlistCount": 7,
+   "isrc": "USAT29900553"
+  },
+  {
+   "key": "james brown|living in america",
+   "artist": "James Brown",
+   "title": "Living in America",
+   "rawTitle": "Living in America",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 39
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 86
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5994059303793478,
+    "deezerRank": 540641,
+    "youtubeViews": 67704135
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.348,
+   "playlistCount": 6,
+   "isrc": "USVR10400306"
+  },
+  {
+   "key": "glenn frey|heat is on",
+   "artist": "Glenn Frey",
+   "title": "The Heat Is On",
+   "rawTitle": "The Heat Is On",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 37
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.46011258538652294,
+    "deezerRank": 598596,
+    "youtubeViews": 48078101
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.348,
+   "playlistCount": 6,
+   "isrc": "USMC18416576"
+  },
+  {
+   "key": "whitney houston|i have nothing",
+   "artist": "Whitney Houston",
+   "title": "I Have Nothing",
+   "rawTitle": "I Have Nothing",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 92
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7214408373007479,
+    "deezerRank": 827825,
+    "youtubeViews": 1074171350
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.348,
+   "playlistCount": 6,
+   "isrc": "USAR10300965"
+  },
+  {
+   "key": "huey lewis|power of love",
+   "artist": "Huey Lewis & The News",
+   "title": "The Power Of Love",
+   "rawTitle": "The Power Of Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.8243630164065133,
+    "deezerRank": 799076,
+    "youtubeViews": 24178081
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.344,
+   "playlistCount": 9,
+   "isrc": "USCA20600519"
+  },
+  {
+   "key": "tina turner|goldeneye",
+   "artist": "Tina Turner",
+   "title": "Goldeneye",
+   "rawTitle": "Goldeneye",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6531937036729122,
+    "deezerRank": 622188
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.344,
+   "playlistCount": 10,
+   "isrc": "GBAYE9500713"
+  },
+  {
+   "key": "a ha|living daylights",
+   "artist": "a-ha",
+   "title": "The Living Daylights",
+   "rawTitle": "The Living Daylights",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 128
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5674405497732572,
+    "deezerRank": 589497,
+    "youtubeViews": 4251449
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.32,
+   "playlistCount": 8,
+   "isrc": "USWB10003330"
+  },
+  {
+   "key": "coolio|gangsta s paradise",
+   "artist": "Coolio",
+   "title": "Gangsta's Paradise",
+   "rawTitle": "Gangsta's Paradise",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5253634698582945,
+    "deezerRank": 968342,
+    "youtubeViews": 2147117261
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.32,
+   "playlistCount": 8,
+   "isrc": "USTB10400128"
+  },
+  {
+   "key": "roxette|it must have been love",
+   "artist": "Roxette",
+   "title": "It Must Have Been Love",
+   "rawTitle": "It Must Have Been Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 861281,
+    "youtubeViews": 1089104876
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.319,
+   "playlistCount": 7,
+   "isrc": "SEAMA8777131"
+  },
+  {
+   "key": "christina aguilera|lady marmalade",
+   "artist": "Christina Aguilera",
+   "title": "Lady Marmalade",
+   "rawTitle": "Lady Marmalade",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 31
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.442257723083977,
+    "deezerRank": 782820,
+    "youtubeViews": 654275717
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.301,
+   "playlistCount": 5,
+   "isrc": "USIR10110334"
+  },
+  {
+   "key": "madonna|crazy for you",
+   "artist": "Madonna",
+   "title": "Crazy for You",
+   "rawTitle": "Crazy for You (Edit)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 43
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.465247651313661,
+    "deezerRank": 568536,
+    "youtubeViews": 105670676
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.301,
+   "playlistCount": 4,
+   "isrc": "USWB19903825"
+  },
+  {
+   "key": "debarge|rhythm of the night",
+   "artist": "DeBarge",
+   "title": "Rhythm Of The Night",
+   "rawTitle": "Rhythm Of The Night",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 43
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 22
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.40253825923821723,
+    "deezerRank": 451002,
+    "youtubeViews": 95533071
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.301,
+   "playlistCount": 4,
+   "isrc": "USMO18500526"
+  },
+  {
+   "key": "carmen twillie|circle of life",
+   "artist": "Carmen Twillie",
+   "title": "Circle of Life",
+   "rawTitle": "Circle of Life",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5517977304605718,
+    "deezerRank": 486359,
+    "youtubeViews": 625189207
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.301,
+   "playlistCount": 4,
+   "isrc": "USWD10220440"
+  },
+  {
+   "key": "henry mancini|pink panther theme",
+   "artist": "Henry Mancini & His Orchestra",
+   "title": "The Pink Panther Theme",
+   "rawTitle": "The Pink Panther Theme",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 44
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 40
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 171
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6573990413437729,
+    "deezerRank": 491020,
+    "youtubeViews": 3132501
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.296,
+   "playlistCount": 7,
+   "isrc": "USRC16302654"
+  },
+  {
+   "key": "patrick swayze|she s like the wind",
+   "artist": "Patrick Swayze",
+   "title": "She's Like the Wind",
+   "rawTitle": "She's Like the Wind",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 819683,
+    "youtubeViews": 342874724
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "USBMG0100040"
+  },
+  {
+   "key": "idina menzel|let it go",
+   "artist": "Idina Menzel",
+   "title": "Let It Go",
+   "rawTitle": "Let It Go",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 705025,
+    "youtubeViews": 3774060231
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "USWD11366376"
+  },
+  {
+   "key": "goo goo dolls|iris",
+   "artist": "The Goo Goo Dolls",
+   "title": "Iris",
+   "rawTitle": "Iris",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 944560,
+    "youtubeViews": 843327399
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.295,
+   "playlistCount": 6,
+   "isrc": "USWB10704707"
+  },
+  {
+   "key": "jack white|another way to die",
+   "artist": "Jack White",
+   "title": "Another Way to Die",
+   "rawTitle": "Another Way to Die",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 5
+    },
+    "deezer": {
+     "playlists": 9,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5383651641964251,
+    "deezerRank": 567061
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.291,
+   "playlistCount": 10,
+   "isrc": "USJAY0800153"
+  },
+  {
+   "key": "garbage|world is not enough",
+   "artist": "Garbage",
+   "title": "The World Is Not Enough",
+   "rawTitle": "The World Is Not Enough",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5172562662220436,
+    "deezerRank": 8945,
+    "youtubeViews": 2968339
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.272,
+   "playlistCount": 6,
+   "isrc": "USMC19959616"
+  },
+  {
+   "key": "ellie goulding|love me like you do",
+   "artist": "Ellie Goulding",
+   "title": "Love Me Like You Do",
+   "rawTitle": "Love Me Like You Do",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 4
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7101134392062861,
+    "deezerRank": 854364,
+    "youtubeViews": 2423664724
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.272,
+   "playlistCount": 6,
+   "isrc": "GBUM71406823"
+  },
+  {
+   "key": "kenny loggins|i m alright",
+   "artist": "Kenny Loggins",
+   "title": "I'm Alright (Theme from \"Caddyshack\")",
+   "rawTitle": "I'm Alright (Theme from \"Caddyshack\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 65
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 228901,
+    "youtubeViews": 11214506
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "USSM10211762"
+  },
+  {
+   "key": "naomi scott|speechless",
+   "artist": "Naomi Scott",
+   "title": "Speechless (Full)",
+   "rawTitle": "Speechless (Full)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 38
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 23
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 560815,
+    "youtubeViews": 467478030
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "USWD11993077"
+  },
+  {
+   "key": "boyz ii men|end of the road",
+   "artist": "Boyz II Men",
+   "title": "End Of The Road",
+   "rawTitle": "End Of The Road",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 58
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 81
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 800100,
+    "youtubeViews": 406186424
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.271,
+   "playlistCount": 5,
+   "isrc": "USMO19200465"
+  },
+  {
+   "key": "billie eilish|no time to die",
+   "artist": "Billie Eilish",
+   "title": "No Time To Die",
+   "rawTitle": "No Time To Die",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7916706688373881,
+    "deezerRank": 857902
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 9,
+   "isrc": "USUM72002771"
+  },
+  {
+   "key": "john travolta|summer nights",
+   "artist": "John Travolta",
+   "title": "Summer Nights",
+   "rawTitle": "Summer Nights",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 763842,
+    "youtubeViews": 48173268
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.267,
+   "playlistCount": 8,
+   "isrc": "NLF057890002"
+  },
+  {
+   "key": "public enemy|fight the power",
+   "artist": "Public Enemy",
+   "title": "Fight The Power",
+   "rawTitle": "Fight The Power",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 11
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.34959862133222874,
+    "deezerRank": 96843
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.255,
+   "playlistCount": 4,
+   "isrc": "USDJ20110629"
+  },
+  {
+   "key": "ice t|new jack hustler",
+   "artist": "Ice T",
+   "title": "New Jack Hustler (Nino's Theme)",
+   "rawTitle": "New Jack Hustler (Nino's Theme)",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 126
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4089073623035193,
+    "deezerRank": 214914
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.255,
+   "playlistCount": 4,
+   "isrc": "USWB19903952"
+  },
+  {
+   "key": "pras michel|ghetto supastar",
+   "artist": "Pras Michel",
+   "title": "Ghetto Supastar (That Is What You Are)",
+   "rawTitle": "Ghetto Supastar (That Is What You Are)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 44
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 74
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.1535621582320427,
+    "youtubeViews": 75717345
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.254,
+   "playlistCount": 3,
+   "isrc": "USIR19801767"
+  },
+  {
+   "key": "los lobos|la bamba",
+   "artist": "Los Lobos",
+   "title": "La Bamba",
+   "rawTitle": "La Bamba",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7472051567078415,
+    "deezerRank": 726002
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.249,
+   "playlistCount": 6,
+   "isrc": "USRH10802794"
+  },
+  {
+   "key": "prince|when doves cry",
+   "artist": "Prince",
+   "title": "When Doves Cry",
+   "rawTitle": "When Doves Cry (2015 Paisley Park Remaster)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 88
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.623782979717165,
+    "deezerRank": 721685,
+    "youtubeViews": 146753103
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.248,
+   "playlistCount": 5,
+   "isrc": "USWB10001877"
+  },
+  {
+   "key": "deniece williams|let s hear it for the boy",
+   "artist": "Deniece Williams",
+   "title": "Let's Hear It for the Boy",
+   "rawTitle": "Let's Hear It for the Boy",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4511836592796374,
+    "deezerRank": 461496,
+    "youtubeViews": 72502224
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.248,
+   "playlistCount": 5,
+   "isrc": "USSM18400032"
+  },
+  {
+   "key": "will smith|men in black",
+   "artist": "Will Smith",
+   "title": "Men In Black",
+   "rawTitle": "Men In Black",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 21
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6095072030149703,
+    "deezerRank": 534574,
+    "youtubeViews": 180832170
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.248,
+   "playlistCount": 5,
+   "isrc": "USSM19700762"
+  },
+  {
+   "key": "wham|wake me up before you go go",
+   "artist": "Wham!",
+   "title": "Wake Me Up Before You Go-Go",
+   "rawTitle": "Wake Me Up Before You Go-Go",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 845043,
+    "youtubeViews": 593634586
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "GBBBN0009712"
+  },
+  {
+   "key": "billy ocean|when the going gets tough the tough get going",
+   "artist": "Billy Ocean",
+   "title": "When the Going Gets Tough, The Tough Get Going",
+   "rawTitle": "When the Going Gets Tough, The Tough Get Going",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 67
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 318164,
+    "youtubeViews": 46540148
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "GBAHK9700110"
+  },
+  {
+   "key": "police|every breath you take",
+   "artist": "The Police",
+   "title": "Every Breath You Take",
+   "rawTitle": "Every Breath You Take",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 982603,
+    "youtubeViews": 1822846942
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "GBAAM8300001"
+  },
+  {
+   "key": "john williams|rey s theme",
+   "artist": "John Williams",
+   "title": "Rey's Theme",
+   "rawTitle": "Rey's Theme",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 61
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 521334,
+    "youtubeViews": 14562582
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "USWD11575426"
+  },
+  {
+   "key": "dan hartman|i can dream about you",
+   "artist": "Dan Hartman",
+   "title": "I Can Dream About You",
+   "rawTitle": "I Can Dream About You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 62
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 467971,
+    "youtubeViews": 76638193
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "USMC18415537"
+  },
+  {
+   "key": "madonna|into the groove",
+   "artist": "Madonna",
+   "title": "Into the Groove",
+   "rawTitle": "Into the Groove",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 196019,
+    "youtubeViews": 113358664
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.248,
+   "playlistCount": 4,
+   "isrc": "USWB10903605"
+  },
+  {
+   "key": "madonna|die another day",
+   "artist": "Madonna",
+   "title": "Die Another Day",
+   "rawTitle": "Die Another Day",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6049438947075674,
+    "deezerRank": 634749
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.244,
+   "playlistCount": 8,
+   "isrc": "USWB10202888"
+  },
+  {
+   "key": "shirley bassey|diamonds are forever",
+   "artist": "Shirley Bassey",
+   "title": "Diamonds Are Forever",
+   "rawTitle": "Diamonds Are Forever",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2458172385503606,
+    "deezerRank": 467173
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.244,
+   "playlistCount": 8,
+   "isrc": "USMG27100001"
+  },
+  {
+   "key": "tom jones|thunderball",
+   "artist": "Tom Jones",
+   "title": "Thunderball",
+   "rawTitle": "Thunderball",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.46141428961839703,
+    "deezerRank": 437988
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.244,
+   "playlistCount": 8,
+   "isrc": "GBF076520820"
+  },
+  {
+   "key": "queen|bohemian rhapsody",
+   "artist": "Queen",
+   "title": "Bohemian Rhapsody",
+   "rawTitle": "Bohemian Rhapsody",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 958949,
+    "youtubeViews": 2125919474
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.243,
+   "playlistCount": 7,
+   "isrc": "GBUM71029604"
+  },
+  {
+   "key": "irene cara|flashdance what a feeling",
+   "artist": "Irene Cara",
+   "title": "Flashdance...What A Feeling",
+   "rawTitle": "Flashdance...What A Feeling",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 850884,
+    "youtubeViews": 175390153
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.243,
+   "playlistCount": 7,
+   "isrc": "CAU118300354"
+  },
+  {
+   "key": "roy orbison|oh pretty woman",
+   "artist": "Roy Orbison",
+   "title": "Oh, Pretty Woman",
+   "rawTitle": "Oh, Pretty Woman",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 726083,
+    "youtubeViews": 3229984
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.243,
+   "playlistCount": 7,
+   "isrc": "USSM16401575"
+  },
+  {
+   "key": "sheena easton|for your eyes only",
+   "artist": "Sheena Easton",
+   "title": "For Your Eyes Only",
+   "rawTitle": "For Your Eyes Only",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 8
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 99
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 502778,
+    "youtubeViews": 10493285
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.243,
+   "playlistCount": 7,
+   "isrc": "USMG28100001"
+  },
+  {
+   "key": "eric b|know the ledge",
+   "artist": "Eric B. & Rakim",
+   "title": "Know The Ledge",
+   "rawTitle": "Know The Ledge",
+   "bySource": {
+    "tidal": {
+     "playlists": 3,
+     "nPl": 13,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.42806804773616686
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.231,
+   "playlistCount": 3,
+   "isrc": "USMC19238046"
+  },
+  {
+   "key": "cyndi lauper|goonies r good enough",
+   "artist": "Cyndi Lauper",
+   "title": "The Goonies 'R' Good Enough",
+   "rawTitle": "The Goonies 'R' Good Enough",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4080702473769102,
+    "deezerRank": 556161,
+    "youtubeViews": 31823736
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.225,
+   "playlistCount": 4,
+   "isrc": "USSM19927699"
+  },
+  {
+   "key": "whitney houston|exhale",
+   "artist": "Whitney Houston",
+   "title": "Exhale (Shoop Shoop)",
+   "rawTitle": "Exhale (Shoop Shoop)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 34
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5124606415624791,
+    "deezerRank": 265775,
+    "youtubeViews": 74922425
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.225,
+   "playlistCount": 4,
+   "isrc": "USAR19500118"
+  },
+  {
+   "key": "christopher cross|arthur s theme",
+   "artist": "Christopher Cross",
+   "title": "Arthur's Theme (Best That You Can Do)",
+   "rawTitle": "Arthur's Theme (Best That You Can Do)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 44
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 140
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6335185711134438,
+    "deezerRank": 718114,
+    "youtubeViews": 33764681
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.225,
+   "playlistCount": 4,
+   "isrc": "USWB10800109"
+  },
+  {
+   "key": "kendrick lamar|all the stars",
+   "artist": "Kendrick Lamar",
+   "title": "All The Stars",
+   "rawTitle": "All The Stars",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6363341344908989,
+    "deezerRank": 896962,
+    "youtubeViews": 794827643
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.225,
+   "playlistCount": 4,
+   "isrc": "USUM71713947"
+  },
+  {
+   "key": "huey lewis|back in time",
+   "artist": "Huey Lewis & The News",
+   "title": "Back In Time",
+   "rawTitle": "Back In Time",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 471411,
+    "youtubeViews": 8035864
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 3,
+   "isrc": "USCA20600526"
+  },
+  {
+   "key": "samuel e wright|under the sea",
+   "artist": "Samuel E. Wright",
+   "title": "Under the Sea (from \"The Little Mermaid\")",
+   "rawTitle": "Under the Sea (from \"The Little Mermaid\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 79
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 213815,
+    "youtubeViews": 422071873
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 3,
+   "isrc": "USWD10220463"
+  },
+  {
+   "key": "dwayne johnson|you re welcome",
+   "artist": "Dwayne Johnson",
+   "title": "You're Welcome",
+   "rawTitle": "You're Welcome",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 79
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 466817,
+    "youtubeViews": 1904075399
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 3,
+   "isrc": "USWD11677860"
+  },
+  {
+   "key": "bangles|hazy shade of winter",
+   "artist": "The Bangles",
+   "title": "Hazy Shade of Winter",
+   "rawTitle": "Hazy Shade of Winter",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 80
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 484862,
+    "youtubeViews": 26553945
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 3,
+   "isrc": "USSM19802609"
+  },
+  {
+   "key": "orchestral manoeuvres in the dark|if you leave",
+   "artist": "Orchestral Manoeuvres In The Dark",
+   "title": "If You Leave",
+   "rawTitle": "If You Leave",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 94
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 205002,
+    "youtubeViews": 51016451
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 3,
+   "isrc": "GBAAA8600027"
+  },
+  {
+   "key": "pointer sisters|neutron dance",
+   "artist": "The Pointer Sisters",
+   "title": "Neutron Dance",
+   "rawTitle": "Neutron Dance",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 20
+    },
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 109
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 104928,
+    "youtubeViews": 11829979
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.224,
+   "playlistCount": 3,
+   "isrc": "USRC18303292"
+  },
+  {
+   "key": "chris cornell|you know my name",
+   "artist": "Chris Cornell",
+   "title": "You Know My Name",
+   "rawTitle": "You Know My Name",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 6
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4879207458925737,
+    "deezerRank": 681813
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.22,
+   "playlistCount": 7,
+   "isrc": "USUM70613448"
+  },
+  {
+   "key": "shirley bassey|moonraker",
+   "artist": "Shirley Bassey",
+   "title": "Moonraker",
+   "rawTitle": "Moonraker (2000 Remastered Version)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.20278985450661804,
+    "deezerRank": 440884
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.22,
+   "playlistCount": 7,
+   "isrc": "USMG27900001"
+  },
+  {
+   "key": "smash mouth|all star",
+   "artist": "Smash Mouth",
+   "title": "All Star",
+   "rawTitle": "All Star",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 807187,
+    "youtubeViews": 573376373
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.219,
+   "playlistCount": 6,
+   "isrc": "USIR19902220"
+  },
+  {
+   "key": "pharrell williams|happy",
+   "artist": "Pharrell Williams",
+   "title": "Happy",
+   "rawTitle": "Happy",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 923864,
+    "youtubeViews": 1597998959
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.219,
+   "playlistCount": 6,
+   "isrc": "USQ4E1300686"
+  },
+  {
+   "key": "phil collins|against all odds",
+   "artist": "Phil Collins",
+   "title": "Against All Odds (Take a Look at Me Now)",
+   "rawTitle": "Against All Odds (Take a Look at Me Now)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 7
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 901464,
+    "youtubeViews": 20002999
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.219,
+   "playlistCount": 6,
+   "isrc": "USRH11603367"
+  },
+  {
+   "key": "stevie wonder|i just called to say i love you",
+   "artist": "Stevie Wonder",
+   "title": "I Just Called To Say I Love You",
+   "rawTitle": "I Just Called To Say I Love You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 41
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 35
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 55
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3554685606185704,
+    "deezerRank": 479358,
+    "youtubeViews": 44662835
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.201,
+   "playlistCount": 3,
+   "isrc": "USMO18400527"
+  },
+  {
+   "key": "blondie|call me",
+   "artist": "Blondie",
+   "title": "Call Me",
+   "rawTitle": "Call Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 57
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7663773503972743,
+    "deezerRank": 187297,
+    "youtubeViews": 88694613
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.201,
+   "playlistCount": 3,
+   "isrc": "USCH39800016"
+  },
+  {
+   "key": "warren g|regulate",
+   "artist": "Warren G.",
+   "title": "Regulate",
+   "rawTitle": "Regulate",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.48950492955010877,
+    "deezerRank": 605302,
+    "youtubeViews": 451357198
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.201,
+   "playlistCount": 3,
+   "isrc": "USPR39401366"
+  },
+  {
+   "key": "dr dre|keep their heads ringin",
+   "artist": "Dr. Dre",
+   "title": "Keep Their Heads Ringin'",
+   "rawTitle": "Keep Their Heads Ringin'",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 50
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 136
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 105
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6526478634902091,
+    "deezerRank": 15889,
+    "youtubeViews": 110336922
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.201,
+   "playlistCount": 3,
+   "isrc": "USPO10000797"
+  },
+  {
+   "key": "jay z|can i get a",
+   "artist": "JAŸ-Z",
+   "title": "Can I Get A...",
+   "rawTitle": "Can I Get A...",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 73
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 101
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 100
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.22414604754117617,
+    "deezerRank": 24,
+    "youtubeViews": 16416058
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.201,
+   "playlistCount": 3,
+   "isrc": "USRL19800893"
+  },
+  {
+   "key": "chuck berry|you never can tell",
+   "artist": "Chuck Berry",
+   "title": "You Never Can Tell",
+   "rawTitle": "You Never Can Tell",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5663349850163023,
+    "deezerRank": 682970
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.201,
+   "playlistCount": 4,
+   "isrc": "USMC16419660"
+  },
+  {
+   "key": "john barry orchestra|james bond theme",
+   "artist": "John Barry Orchestra",
+   "title": "James Bond Theme",
+   "rawTitle": "James Bond Theme",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.43798254967536315,
+    "deezerRank": 2945
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.201,
+   "playlistCount": 4,
+   "isrc": "USMG26200001"
+  },
+  {
+   "key": "gladiator soundtrack|battle",
+   "artist": "Gladiator Soundtrack",
+   "title": "The Battle",
+   "rawTitle": "The Battle",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 1605688
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "culture club|karma chameleon",
+   "artist": "Culture Club",
+   "title": "Karma Chameleon",
+   "rawTitle": "Karma Chameleon",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 22
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 939937613
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "verve|bitter sweet symphony",
+   "artist": "The Verve",
+   "title": "Bitter Sweet Symphony",
+   "rawTitle": "Bitter Sweet Symphony",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 1356769165
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "kenny loggins|meet me half way",
+   "artist": "Kenny Loggins",
+   "title": "Meet Me Half Way",
+   "rawTitle": "Meet Me Half Way",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 118361302
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "coming to america soundtrack|main theme",
+   "artist": "Coming To America Soundtrack",
+   "title": "Main Theme",
+   "rawTitle": "Main Theme",
+   "bySource": {
+    "youtube": {
+     "playlists": 2,
+     "nPl": 10,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "youtubeViews": 577760
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.2,
+   "playlistCount": 2,
+   "isrc": null
+  },
+  {
+   "key": "simon|mrs robinson",
+   "artist": "Simon & Garfunkel",
+   "title": "Mrs. Robinson",
+   "rawTitle": "Mrs. Robinson",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7709717588552772,
+    "deezerRank": 552012
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.196,
+   "playlistCount": 6,
+   "isrc": "USSM16800379"
+  },
+  {
+   "key": "louis armstrong|we have all the time in the world",
+   "artist": "Louis Armstrong",
+   "title": "We Have All The Time In The World",
+   "rawTitle": "We Have All The Time In The World",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5828313716792756,
+    "deezerRank": 431781
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.196,
+   "playlistCount": 6,
+   "isrc": "USMG20200041"
+  },
+  {
+   "key": "dusty springfield|son of a preacher man",
+   "artist": "Dusty Springfield",
+   "title": "Son Of A Preacher Man",
+   "rawTitle": "Son Of A Preacher Man",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 830557,
+    "youtubeViews": 32831569
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.195,
+   "playlistCount": 5,
+   "isrc": "USAT20004061"
+  },
+  {
+   "key": "ronan keating|when you say nothing at all",
+   "artist": "Ronan Keating",
+   "title": "When You Say Nothing At All",
+   "rawTitle": "When You Say Nothing At All",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 616280,
+    "youtubeViews": 195974127
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.195,
+   "playlistCount": 5,
+   "isrc": "GBAKW9900139"
+  },
+  {
+   "key": "cheap trick|mighty wings",
+   "artist": "Cheap Trick",
+   "title": "Mighty Wings",
+   "rawTitle": "Mighty Wings",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 13
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 153
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 441498,
+    "youtubeViews": 10837990
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.195,
+   "playlistCount": 5,
+   "isrc": "USSM19904567"
+  },
+  {
+   "key": "wiz khalifa|see you again",
+   "artist": "Wiz Khalifa",
+   "title": "See You Again (feat. Charlie Puth)",
+   "rawTitle": "See You Again (feat. Charlie Puth)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 862019,
+    "youtubeViews": 7180654587
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.195,
+   "playlistCount": 5,
+   "isrc": "USAT21500313"
+  },
+  {
+   "key": "phil collins|you ll be in my heart",
+   "artist": "Phil Collins",
+   "title": "You'll Be In My Heart",
+   "rawTitle": "You'll Be In My Heart",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 26
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 735982,
+    "youtubeViews": 19734011
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.195,
+   "playlistCount": 5,
+   "isrc": "USWD10220705"
+  },
+  {
+   "key": "cardigans|lovefool",
+   "artist": "The Cardigans",
+   "title": "Lovefool",
+   "rawTitle": "Lovefool",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 866221,
+    "youtubeViews": 162505558
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.195,
+   "playlistCount": 5,
+   "isrc": "SEBKB9629380"
+  },
+  {
+   "key": "james newton howard|hanging tree",
+   "artist": "James Newton Howard",
+   "title": "The Hanging Tree",
+   "rawTitle": "The Hanging Tree",
+   "bySource": {
+    "deezer": {
+     "playlists": 8,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 907733
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.19,
+   "playlistCount": 8,
+   "isrc": "USUG11401803"
+  },
+  {
+   "key": "isaac hayes|theme from shaft",
+   "artist": "Isaac Hayes",
+   "title": "Theme From Shaft",
+   "rawTitle": "Theme From Shaft",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 26
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 85
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5076284899603682,
+    "deezerRank": 638957
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.178,
+   "playlistCount": 3,
+   "isrc": "USC4R0920520"
+  },
+  {
+   "key": "sex bob omb|we are sex bob omb",
+   "artist": "Sex Bob-Omb",
+   "title": "We Are Sex Bob-Omb",
+   "rawTitle": "We Are Sex Bob-Omb",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 115
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2902565148671021,
+    "deezerRank": 161923
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.178,
+   "playlistCount": 3,
+   "isrc": "US3841000035"
+  },
+  {
+   "key": "nino rota|godfather waltz",
+   "artist": "Nino Rota",
+   "title": "The Godfather Waltz (Main Title)",
+   "rawTitle": "The Godfather Waltz (Main Title)",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.437081862246388,
+    "deezerRank": 8906
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.178,
+   "playlistCount": 3,
+   "isrc": "USMC17251829"
+  },
+  {
+   "key": "david bowie|as the world falls down",
+   "artist": "David Bowie",
+   "title": "As The World Falls Down",
+   "rawTitle": "As The World Falls Down",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 47
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.38922894956811405,
+    "youtubeViews": 7476088
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.177,
+   "playlistCount": 2,
+   "isrc": "USNPD0500068"
+  },
+  {
+   "key": "madonna|don t cry for me argentina",
+   "artist": "Madonna",
+   "title": "Don't Cry for Me Argentina",
+   "rawTitle": "Don't Cry for Me Argentina",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 51
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 39
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3894039100117679,
+    "youtubeViews": 79951726
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.177,
+   "playlistCount": 2,
+   "isrc": "USWB19600674"
+  },
+  {
+   "key": "julie andrews|supercalifragilisticexpialidocious",
+   "artist": "Julie Andrews",
+   "title": "Supercalifragilisticexpialidocious",
+   "rawTitle": "Supercalifragilisticexpialidocious",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 42
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 17
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.34283168667682207,
+    "deezerRank": 445723,
+    "wikiLangs": 30
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.175,
+   "playlistCount": 3,
+   "isrc": "USWD10320942"
+  },
+  {
+   "key": "phil collins|a groovy kind of love",
+   "artist": "Phil Collins",
+   "title": "A Groovy Kind of Love",
+   "rawTitle": "A Groovy Kind of Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 15
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 418512,
+    "wikiLangs": 1,
+    "youtubeViews": 38925515
+   },
+   "sourceCount": 3,
+   "genreAgree": 0.174,
+   "playlistCount": 2,
+   "isrc": "USWI19600266"
+  },
+  {
+   "key": "rita coolidge|all time high",
+   "artist": "Rita Coolidge",
+   "title": "All Time High",
+   "rawTitle": "All Time High",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2312081102373084,
+    "deezerRank": 427596
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.172,
+   "playlistCount": 5,
+   "isrc": "USAM18300855"
+  },
+  {
+   "key": "carly simon|nobody does it better",
+   "artist": "Carly Simon",
+   "title": "Nobody Does It Better",
+   "rawTitle": "Nobody Does It Better",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 16
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4708979064257946,
+    "deezerRank": 516543
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.172,
+   "playlistCount": 5,
+   "isrc": "USMG27700012"
+  },
+  {
+   "key": "lulu|man",
+   "artist": "Lulu",
+   "title": "The Man with the Golden Gun (Main Title)",
+   "rawTitle": "The Man with the Golden Gun (Main Title)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 17
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.41439384161158993,
+    "deezerRank": 356927
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.172,
+   "playlistCount": 5,
+   "isrc": "USMG27400001"
+  },
+  {
+   "key": "peter cetera|glory of love",
+   "artist": "Peter Cetera",
+   "title": "Glory of Love",
+   "rawTitle": "Glory of Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 44
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6932567823473651,
+    "deezerRank": 691925
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.172,
+   "playlistCount": 5,
+   "isrc": "USWB10000619"
+  },
+  {
+   "key": "hans zimmer|time",
+   "artist": "Hans Zimmer",
+   "title": "Time",
+   "rawTitle": "Time",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 32
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.8377332512561312,
+    "deezerRank": 842142
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.172,
+   "playlistCount": 5,
+   "isrc": "USRE11000577"
+  },
+  {
+   "key": "kate bush|running up that hill",
+   "artist": "Kate Bush",
+   "title": "Running Up That Hill (A Deal With God)",
+   "rawTitle": "Running Up That Hill (A Deal With God)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 49
+    },
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.8331292289737433,
+    "deezerRank": 953088
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.172,
+   "playlistCount": 5,
+   "isrc": "GBCNR8500002"
+  },
+  {
+   "key": "pixies|where is my mind",
+   "artist": "Pixies",
+   "title": "Where Is My Mind?",
+   "rawTitle": "Where Is My Mind?",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 14
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 85
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 935713,
+    "youtubeViews": 206829342
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "GBAFL9700100"
+  },
+  {
+   "key": "bruce springsteen|streets of philadelphia",
+   "artist": "Bruce Springsteen",
+   "title": "Streets of Philadelphia",
+   "rawTitle": "Streets of Philadelphia",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 61
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 649173,
+    "youtubeViews": 242747710
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USSM19303259"
+  },
+  {
+   "key": "four tops|loco in acapulco",
+   "artist": "Four Tops",
+   "title": "Loco in Acapulco",
+   "rawTitle": "Loco in Acapulco",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 64
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 361924,
+    "youtubeViews": 7609231
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USAR18800003"
+  },
+  {
+   "key": "yello|oh yeah",
+   "artist": "Yello",
+   "title": "Oh Yeah",
+   "rawTitle": "Oh Yeah",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 27
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 106
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 313791,
+    "youtubeViews": 30125238
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "DEF078402050"
+  },
+  {
+   "key": "madonna|beautiful stranger",
+   "artist": "Madonna",
+   "title": "Beautiful Stranger",
+   "rawTitle": "Beautiful Stranger",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 29
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 443312,
+    "youtubeViews": 30952023
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USWB19900669"
+  },
+  {
+   "key": "idina menzel|into the unknown",
+   "artist": "Idina Menzel",
+   "title": "Into the Unknown",
+   "rawTitle": "Into the Unknown",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 585980,
+    "youtubeViews": 778012332
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USWD11994667"
+  },
+  {
+   "key": "christina perri|a thousand years",
+   "artist": "Christina Perri",
+   "title": "a thousand years",
+   "rawTitle": "a thousand years",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 18
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 861754,
+    "youtubeViews": 2899422005
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USAT21102141"
+  },
+  {
+   "key": "bobby brown|on our own",
+   "artist": "Bobby Brown",
+   "title": "On Our Own",
+   "rawTitle": "On Our Own",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 129
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 399435,
+    "youtubeViews": 1334148
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USMC10001010"
+  },
+  {
+   "key": "en vogue|don t let go",
+   "artist": "En Vogue",
+   "title": "Don't Let Go (Love)",
+   "rawTitle": "Don't Let Go (Love)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 28
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 652161,
+    "youtubeViews": 106695057
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USEW19605702"
+  },
+  {
+   "key": "sixpence none the richer|kiss me",
+   "artist": "Sixpence None The Richer",
+   "title": "Kiss Me",
+   "rawTitle": "Kiss Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 890605,
+    "youtubeViews": 81643288
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.171,
+   "playlistCount": 4,
+   "isrc": "USEE19900312"
+  },
+  {
+   "key": "joe cocker|up where we belong",
+   "artist": "Joe Cocker",
+   "title": "Up Where We Belong",
+   "rawTitle": "Up Where We Belong",
+   "bySource": {
+    "deezer": {
+     "playlists": 7,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 727731
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.167,
+   "playlistCount": 7,
+   "isrc": "USIR28200024"
+  },
+  {
+   "key": "biohazard|judgment night",
+   "artist": "Biohazard",
+   "title": "Judgment Night",
+   "rawTitle": "Judgment Night",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4270545031477029
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "USSM10606386"
+  },
+  {
+   "key": "ice cube|friday",
+   "artist": "Ice Cube",
+   "title": "Friday",
+   "rawTitle": "Friday",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5006935379221737
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "USPO19550001"
+  },
+  {
+   "key": "dmx|grand finale",
+   "artist": "DMX",
+   "title": "Grand Finale",
+   "rawTitle": "Grand Finale",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2766080457794006
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "USRL19800945"
+  },
+  {
+   "key": "john williams|shark approaches",
+   "artist": "John Williams",
+   "title": "The Shark Approaches",
+   "rawTitle": "The Shark Approaches",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.23289992576386154
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "GBBBB4600018"
+  },
+  {
+   "key": "john carpenter|halloween",
+   "artist": "John Carpenter",
+   "title": "Halloween",
+   "rawTitle": "Halloween",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3781252861433146
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "US5NR1615601"
+  },
+  {
+   "key": "goblin|suspiria",
+   "artist": "Goblin",
+   "title": "Suspiria",
+   "rawTitle": "Suspiria",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3541223334975207
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "ITC047701327"
+  },
+  {
+   "key": "john carpenter|fog",
+   "artist": "John Carpenter",
+   "title": "The Fog",
+   "rawTitle": "The Fog",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.23555400498591428
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "US5NR1615702"
+  },
+  {
+   "key": "mervyn warren|i dream of love and you",
+   "artist": "Mervyn Warren & Mervyn Warren",
+   "title": "I Dream of Love and You",
+   "rawTitle": "I Dream of Love and You",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.0790717955033868
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "USJPL0800042"
+  },
+  {
+   "key": "melvin van peebles|mojo woman",
+   "artist": "Melvin Van Peebles",
+   "title": "Mojo Woman",
+   "rawTitle": "Mojo Woman",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.059925272022990035
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "USC4R1705993"
+  },
+  {
+   "key": "curtis mayfield|freddie s dead",
+   "artist": "Curtis Mayfield",
+   "title": "Freddie's Dead (Theme From 'Superfly')",
+   "rawTitle": "Freddie's Dead (Theme From 'Superfly')",
+   "bySource": {
+    "tidal": {
+     "playlists": 2,
+     "nPl": 13,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.42154664036009976
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.154,
+   "playlistCount": 2,
+   "isrc": "USRH11501653"
+  },
+  {
+   "key": "stealers wheel|stuck in the middle",
+   "artist": "Stealers Wheel",
+   "title": "Stuck In The Middle With You",
+   "rawTitle": "Stuck In The Middle With You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5709125942490471,
+    "deezerRank": 610173
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 4,
+   "isrc": "GBAAM7200002"
+  },
+  {
+   "key": "ennio morricone|good the bad and the ugly",
+   "artist": "Ennio Morricone",
+   "title": "The Good, The Bad And The Ugly",
+   "rawTitle": "The Good, The Bad And The Ugly",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 2
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 72
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6882873015146869,
+    "deezerRank": 630669
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 4,
+   "isrc": "USNPD0714249"
+  },
+  {
+   "key": "john parr|st elmos fire",
+   "artist": "John Parr",
+   "title": "St. Elmos Fire (Man in Motion)",
+   "rawTitle": "St. Elmos Fire (Man in Motion)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 29
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6889603036724715,
+    "deezerRank": 580269
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 4,
+   "isrc": "USAT20105874"
+  },
+  {
+   "key": "beach boys|kokomo",
+   "artist": "The Beach Boys",
+   "title": "Kokomo",
+   "rawTitle": "Kokomo",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 42
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6133681655543157,
+    "deezerRank": 721651
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 4,
+   "isrc": "USNPD0713481"
+  },
+  {
+   "key": "john travolta|you re the one that i want",
+   "artist": "John Travolta",
+   "title": "You're The One That I Want",
+   "rawTitle": "You're The One That I Want",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7603290201571596,
+    "deezerRank": 858785
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 4,
+   "isrc": "NLF057890004"
+  },
+  {
+   "key": "leann rimes|can t fight the moonlight",
+   "artist": "LeAnn Rimes",
+   "title": "Can't Fight The Moonlight",
+   "rawTitle": "Can't Fight The Moonlight",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 43
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5235210863777415,
+    "deezerRank": 721287
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 4,
+   "isrc": "USCRB0000703"
+  },
+  {
+   "key": "ramin djawadi|main title",
+   "artist": "Ramin Djawadi",
+   "title": "Main Title",
+   "rawTitle": "Main Title",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 44
+    },
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6142444279311535,
+    "deezerRank": 605093
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 4,
+   "isrc": "US3M51109701"
+  },
+  {
+   "key": "big mountain|baby i love your way",
+   "artist": "Big Mountain",
+   "title": "Baby, I Love Your Way",
+   "rawTitle": "Baby, I Love Your Way",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 773552,
+    "youtubeViews": 110057945
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USGI19400026"
+  },
+  {
+   "key": "iggy pop|lust for life",
+   "artist": "Iggy Pop",
+   "title": "Lust For Life",
+   "rawTitle": "Lust For Life",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 24
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 80
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 705776,
+    "youtubeViews": 40376363
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USTM39200001"
+  },
+  {
+   "key": "meghan trainor|better when i m dancin",
+   "artist": "Meghan Trainor",
+   "title": "Better When I'm Dancin'",
+   "rawTitle": "Better When I'm Dancin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 42
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 61
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 581546,
+    "youtubeViews": 494839184
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USSM11506387"
+  },
+  {
+   "key": "harry connick jr|it had to be you",
+   "artist": "Harry Connick Jr.",
+   "title": "It Had to Be You (Big Band and Vocals)",
+   "rawTitle": "It Had to Be You (Big Band and Vocals)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 52
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 484815,
+    "youtubeViews": 3125917
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USSM18900491"
+  },
+  {
+   "key": "boy meets girl|waiting for a star to fall",
+   "artist": "Boy Meets Girl",
+   "title": "Waiting for a Star to Fall",
+   "rawTitle": "Waiting for a Star to Fall",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 85
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 446332,
+    "youtubeViews": 92518159
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USRC18805429"
+  },
+  {
+   "key": "jamiroquai|deeper underground",
+   "artist": "Jamiroquai",
+   "title": "Deeper Underground",
+   "rawTitle": "Deeper Underground",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 91
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 95
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 532270,
+    "youtubeViews": 19964532
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "GBBBL9802020"
+  },
+  {
+   "key": "alice cooper|feed my frankenstein",
+   "artist": "Alice Cooper",
+   "title": "Feed My Frankenstein",
+   "rawTitle": "Feed My Frankenstein",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 92
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 94
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230096,
+    "youtubeViews": 12633420
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USSM19100028"
+  },
+  {
+   "key": "post malone|sunflower",
+   "artist": "Post Malone",
+   "title": "Sunflower",
+   "rawTitle": "Sunflower",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 20
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 911546,
+    "youtubeViews": 84492466
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USUM71814888"
+  },
+  {
+   "key": "lindsey buckingham|holiday road",
+   "artist": "Lindsey Buckingham",
+   "title": "Holiday Road",
+   "rawTitle": "Holiday Road",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 60
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 114
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 407073,
+    "youtubeViews": 11300353
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USRE10901266"
+  },
+  {
+   "key": "phil collins|in the air tonight",
+   "artist": "Phil Collins",
+   "title": "In the Air Tonight",
+   "rawTitle": "In the Air Tonight",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 10
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 911220,
+    "youtubeViews": 19044222
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USAT21502120"
+  },
+  {
+   "key": "jodi benson|part of your world",
+   "artist": "Jodi Benson",
+   "title": "Part of Your World",
+   "rawTitle": "Part of Your World",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 45
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 242515,
+    "youtubeViews": 335216055
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD10220403"
+  },
+  {
+   "key": "zayn|a whole new world",
+   "artist": "ZAYN",
+   "title": "A Whole New World (End Title)",
+   "rawTitle": "A Whole New World (End Title)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 22
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 481025,
+    "youtubeViews": 361234951
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD11993075"
+  },
+  {
+   "key": "idina menzel|show yourself",
+   "artist": "Idina Menzel",
+   "title": "Show Yourself",
+   "rawTitle": "Show Yourself",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 9
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 563095,
+    "youtubeViews": 661785526
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD11994671"
+  },
+  {
+   "key": "cher|shoop shoop song",
+   "artist": "Cher",
+   "title": "The Shoop Shoop Song (It's In His Kiss)",
+   "rawTitle": "The Shoop Shoop Song (It's In His Kiss)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 46
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 209257,
+    "youtubeViews": 10719904
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USGF19031001"
+  },
+  {
+   "key": "michael jackson|will you be there",
+   "artist": "Michael Jackson",
+   "title": "Will You Be There",
+   "rawTitle": "Will You Be There",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 128
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 677455,
+    "youtubeViews": 208312212
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USSM10501515"
+  },
+  {
+   "key": "ariana grande|beauty and the beast",
+   "artist": "Ariana Grande",
+   "title": "Beauty and the Beast",
+   "rawTitle": "Beauty and the Beast",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 22
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 23680,
+    "youtubeViews": 352303798
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD11778859"
+  },
+  {
+   "key": "shakira|try everything",
+   "artist": "Shakira",
+   "title": "Try Everything",
+   "rawTitle": "Try Everything",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 672261,
+    "youtubeViews": 818039031
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD11575402"
+  },
+  {
+   "key": "randy newman|you ve got a friend in me",
+   "artist": "Randy Newman",
+   "title": "You've Got a Friend in Me",
+   "rawTitle": "You've Got a Friend in Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 126
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 48
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 567851,
+    "youtubeViews": 41998893
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD11993400"
+  },
+  {
+   "key": "jessica darrow|surface pressure",
+   "artist": "Jessica Darrow",
+   "title": "Surface Pressure",
+   "rawTitle": "Surface Pressure",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 85
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 515888,
+    "youtubeViews": 488461708
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD12112914"
+  },
+  {
+   "key": "onerepublic|i ain t worried",
+   "artist": "OneRepublic",
+   "title": "I Ain't Worried",
+   "rawTitle": "I Ain't Worried",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 19
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 742436,
+    "youtubeViews": 518031115
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USUM72206227"
+  },
+  {
+   "key": "justin timberlake|can t stop the feeling",
+   "artist": "Justin Timberlake",
+   "title": "CAN'T STOP THE FEELING!",
+   "rawTitle": "CAN'T STOP THE FEELING!",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 1
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 859374,
+    "youtubeViews": 2020931108
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USRC11601599"
+  },
+  {
+   "key": "celine dion|beauty and the beast",
+   "artist": "Céline Dion",
+   "title": "Beauty and the Beast",
+   "rawTitle": "Beauty and the Beast",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 33
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 601004,
+    "youtubeViews": 54832384
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USLIC0601944"
+  },
+  {
+   "key": "elton john|circle of life",
+   "artist": "Elton John",
+   "title": "Circle of Life",
+   "rawTitle": "Circle of Life",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 116
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 520040,
+    "youtubeViews": 26928224
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWD10110145"
+  },
+  {
+   "key": "bryan adams|all for love",
+   "artist": "Bryan Adams",
+   "title": "All for Love",
+   "rawTitle": "All for Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 46
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 616125,
+    "youtubeViews": 181032186
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USWB19600851"
+  },
+  {
+   "key": "boyzone|picture of you",
+   "artist": "Boyzone",
+   "title": "Picture Of You",
+   "rawTitle": "Picture Of You",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 57
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 575320,
+    "youtubeViews": 37745123
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "IEAAA9700014"
+  },
+  {
+   "key": "temptations|my girl",
+   "artist": "The Temptations",
+   "title": "My Girl",
+   "rawTitle": "My Girl",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 21
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 693591,
+    "youtubeViews": 38250686
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "USMO16490001"
+  },
+  {
+   "key": "wet wet wet|love is all around",
+   "artist": "Wet Wet Wet",
+   "title": "Love is All Around",
+   "rawTitle": "Love is All Around",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 16
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 742607,
+    "youtubeViews": 103424842
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.148,
+   "playlistCount": 3,
+   "isrc": "GBHPC2100131"
+  },
+  {
+   "key": "vangelis|chariots of fire",
+   "artist": "Vangelis",
+   "title": "Chariots Of Fire",
+   "rawTitle": "Chariots Of Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 3
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 566142,
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "1980": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.145,
+   "playlistCount": 4,
+   "isrc": "GBUM71204411"
+  },
+  {
+   "key": "nancy sinatra|bang bang",
+   "artist": "Nancy Sinatra",
+   "title": "Bang Bang",
+   "rawTitle": "Bang Bang",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 383353
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USRHD0530690"
+  },
+  {
+   "key": "lisa gerrard|now we are free",
+   "artist": "Lisa Gerrard",
+   "title": "Now We Are Free",
+   "rawTitle": "Now We Are Free",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 834781
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USUMC0000062"
+  },
+  {
+   "key": "john barry|james bond theme",
+   "artist": "John Barry",
+   "title": "The James Bond Theme (From \"Dr. No\")",
+   "rawTitle": "The James Bond Theme (From \"Dr. No\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 529216
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "GBBBN6600001"
+  },
+  {
+   "key": "ben e king|stand by me",
+   "artist": "Ben E. King",
+   "title": "Stand By Me",
+   "rawTitle": "Stand By Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 897978
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USAT21402270"
+  },
+  {
+   "key": "prince|purple rain",
+   "artist": "Prince",
+   "title": "Purple Rain",
+   "rawTitle": "Purple Rain",
+   "bySource": {
+    "deezer": {
+     "playlists": 6,
+     "nPl": 42,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 831391
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.143,
+   "playlistCount": 6,
+   "isrc": "USWB10001880"
+  },
+  {
+   "key": "john williams|star wars",
+   "artist": "John Williams",
+   "title": "Star Wars (Main Theme)",
+   "rawTitle": "Star Wars (Main Theme)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 18
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.578475050908132,
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "1970": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.127,
+   "playlistCount": 1,
+   "isrc": "USWD11785362"
+  },
+  {
+   "key": "hugo montenegro|good the bad and the ugly",
+   "artist": "Hugo Montenegro",
+   "title": "The Good, The Bad and The Ugly",
+   "rawTitle": "The Good, The Bad and The Ugly",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 7
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 43
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.39954540652312304,
+    "deezerRank": 185758
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USRC16701597"
+  },
+  {
+   "key": "steppenwolf|born to be wild",
+   "artist": "Steppenwolf",
+   "title": "Born To Be Wild",
+   "rawTitle": "Born To Be Wild",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 14
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.23423612950178446,
+    "deezerRank": 150422
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USMC16846563"
+  },
+  {
+   "key": "judy garland|over the rainbow",
+   "artist": "Judy Garland",
+   "title": "Over the Rainbow",
+   "rawTitle": "Over the Rainbow",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 105
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4231518724253232,
+    "deezerRank": 25120
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "UST1C0101893"
+  },
+  {
+   "key": "loren allred|never enough",
+   "artist": "Loren Allred",
+   "title": "Never Enough",
+   "rawTitle": "Never Enough",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 35
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 95
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7047584971737705,
+    "deezerRank": 839486
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USAT21704621"
+  },
+  {
+   "key": "tim cappello|i still believe",
+   "artist": "Tim Cappello",
+   "title": "I Still Believe",
+   "rawTitle": "I Still Believe",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 46
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.3448735736694399,
+    "deezerRank": 371440
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USAT20109090"
+  },
+  {
+   "key": "tlc|get it up",
+   "artist": "TLC",
+   "title": "Get It Up",
+   "rawTitle": "Get It Up",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 52
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 145
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.22125597909676875,
+    "deezerRank": 120694
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USAR10301208"
+  },
+  {
+   "key": "john williams|hedwig s theme",
+   "artist": "John Williams",
+   "title": "Hedwig's Theme",
+   "rawTitle": "Hedwig's Theme",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5859758017460129,
+    "deezerRank": 675514
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USAT20109275"
+  },
+  {
+   "key": "bernard herrmann|main title",
+   "artist": "Bernard Herrmann",
+   "title": "Main Title (from \"Taxi Driver\")",
+   "rawTitle": "Main Title (from \"Taxi Driver\")",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 28
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.38010421994153293,
+    "deezerRank": 402990
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USAR17600242"
+  },
+  {
+   "key": "john williams|imperial march",
+   "artist": "John Williams",
+   "title": "The Imperial March (Darth Vader's Theme)",
+   "rawTitle": "The Imperial March (Darth Vader's Theme)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 30
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6974928824618579,
+    "deezerRank": 605807
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USWD11785366"
+  },
+  {
+   "key": "lionel richie|say you say me",
+   "artist": "Lionel Richie",
+   "title": "Say You, Say Me",
+   "rawTitle": "Say You, Say Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 10
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.40620030722813866,
+    "deezerRank": 763362
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USMO18582864"
+  },
+  {
+   "key": "ludacris|area codes",
+   "artist": "Ludacris",
+   "title": "Area Codes",
+   "rawTitle": "Area Codes",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 36
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.13903765161142143,
+    "deezerRank": 678092
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USDJ20110475"
+  },
+  {
+   "key": "ice cube|you can do it",
+   "artist": "Ice Cube",
+   "title": "You Can Do It",
+   "rawTitle": "You Can Do It",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 41
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4905035699818505,
+    "deezerRank": 565386
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USPO19900507"
+  },
+  {
+   "key": "lana del rey|first light",
+   "artist": "Lana Del Rey",
+   "title": "First Light",
+   "rawTitle": "First Light",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.45103993776957035,
+    "deezerRank": 680295
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "GBUM72602150"
+  },
+  {
+   "key": "inner circle|bad boys",
+   "artist": "Inner Circle",
+   "title": "Bad Boys",
+   "rawTitle": "Bad Boys",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 31
+    },
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.23033151567863375,
+    "deezerRank": 779156
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.125,
+   "playlistCount": 3,
+   "isrc": "USA2P1004784"
+  },
+  {
+   "key": "weeknd|earned it",
+   "artist": "The Weeknd",
+   "title": "Earned It (Fifty Shades Of Grey)",
+   "rawTitle": "Earned It (Fifty Shades Of Grey)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 628658,
+    "youtubeViews": 836336303
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USUG11401951"
+  },
+  {
+   "key": "eagles|hotel california",
+   "artist": "Eagles",
+   "title": "Hotel California",
+   "rawTitle": "Hotel California",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 64
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 977590,
+    "youtubeViews": 601648613
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USEE11300353"
+  },
+  {
+   "key": "psychedelic furs|pretty in pink",
+   "artist": "The Psychedelic Furs",
+   "title": "Pretty In Pink",
+   "rawTitle": "Pretty In Pink",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 29
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 117
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 25024,
+    "youtubeViews": 1968626
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBBBN0102458"
+  },
+  {
+   "key": "extreme|play",
+   "artist": "Extreme",
+   "title": "Play With Me",
+   "rawTitle": "Play With Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 41
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 133
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 5439,
+    "youtubeViews": 473811
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USAM18923370"
+  },
+  {
+   "key": "will smith|wild wild west",
+   "artist": "Will Smith",
+   "title": "Wild Wild West",
+   "rawTitle": "Wild Wild West",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 87
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 573081,
+    "youtubeViews": 56760196
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USSM10213189"
+  },
+  {
+   "key": "queen|flash",
+   "artist": "Queen",
+   "title": "Flash",
+   "rawTitle": "Flash",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 88
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 70
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11653,
+    "youtubeViews": 34573280
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBUM71103537"
+  },
+  {
+   "key": "whitney houston|run to you",
+   "artist": "Whitney Houston",
+   "title": "Run to You",
+   "rawTitle": "Run to You",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 139
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 101
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 680510,
+    "youtubeViews": 274272760
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USAR19200112"
+  },
+  {
+   "key": "janet jackson|again",
+   "artist": "Janet Jackson",
+   "title": "Again",
+   "rawTitle": "Again",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 142
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 88
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 384022,
+    "youtubeViews": 10954093
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBAAA9300179"
+  },
+  {
+   "key": "jemaine clement|shiny",
+   "artist": "Jemaine Clement",
+   "title": "Shiny",
+   "rawTitle": "Shiny",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 136
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 403102,
+    "youtubeViews": 708325784
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USWD11677861"
+  },
+  {
+   "key": "miley cyrus|climb",
+   "artist": "Miley Cyrus",
+   "title": "The Climb",
+   "rawTitle": "The Climb",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 31
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 56
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 732346,
+    "youtubeViews": 555878185
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USWD10935758"
+  },
+  {
+   "key": "whitney houston|i wanna dance",
+   "artist": "Whitney Houston",
+   "title": "I Wanna Dance with Somebody (Who Loves Me)",
+   "rawTitle": "I Wanna Dance with Somebody (Who Loves Me)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 92
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 841880,
+    "youtubeViews": 236114873
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USAR18700121"
+  },
+  {
+   "key": "modern english|i melt",
+   "artist": "Modern English",
+   "title": "I Melt with You",
+   "rawTitle": "I Melt with You",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 159
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 653952,
+    "youtubeViews": 64087109
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBAFL8200036"
+  },
+  {
+   "key": "patti labelle|stir it up",
+   "artist": "Patti LaBelle",
+   "title": "Stir It Up",
+   "rawTitle": "Stir It Up",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 189
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 156
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 303989,
+    "youtubeViews": 4162475
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USMC18616578"
+  },
+  {
+   "key": "phil collins|two hearts",
+   "artist": "Phil Collins",
+   "title": "Two Hearts",
+   "rawTitle": "Two Hearts",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 23
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 426833,
+    "youtubeViews": 35362189
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USWI19600240"
+  },
+  {
+   "key": "lisa loeb|stay",
+   "artist": "Lisa Loeb",
+   "title": "Stay (I Missed You)",
+   "rawTitle": "Stay (I Missed You)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 30
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 437483,
+    "youtubeViews": 45264112
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USGF19573414"
+  },
+  {
+   "key": "jon bon jovi|blaze of glory",
+   "artist": "Jon Bon Jovi",
+   "title": "Blaze Of Glory",
+   "rawTitle": "Blaze Of Glory",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 31
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 660901,
+    "youtubeViews": 226027512
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USPG19090003"
+  },
+  {
+   "key": "ub40|falling in love",
+   "artist": "UB40",
+   "title": "(I Can't Help) Falling In Love With You",
+   "rawTitle": "(I Can't Help) Falling In Love With You",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 39
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 157206,
+    "youtubeViews": 98189506
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBAAA9300027"
+  },
+  {
+   "key": "celine dion|because you loved me",
+   "artist": "Céline Dion",
+   "title": "Because You Loved Me (Theme from \"Up Close and Personal\")",
+   "rawTitle": "Because You Loved Me (Theme from \"Up Close and Personal\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 50
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 454705,
+    "youtubeViews": 38663253
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "CAC229600025"
+  },
+  {
+   "key": "madonna|who s that girl",
+   "artist": "Madonna",
+   "title": "Who's That Girl",
+   "rawTitle": "Who's That Girl",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 71
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 260646,
+    "youtubeViews": 33138434
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USWB10903623"
+  },
+  {
+   "key": "peter gabriel|in your eyes",
+   "artist": "Peter Gabriel",
+   "title": "In Your Eyes",
+   "rawTitle": "In Your Eyes",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 79
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 68
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 607930,
+    "youtubeViews": 28290482
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBCPB1200871"
+  },
+  {
+   "key": "david bowie|absolute beginners",
+   "artist": "David Bowie",
+   "title": "Absolute Beginners",
+   "rawTitle": "Absolute Beginners",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 85
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 116
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 649214,
+    "youtubeViews": 20161761
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USJT10500038"
+  },
+  {
+   "key": "queen|a kind of magic",
+   "artist": "Queen",
+   "title": "A Kind Of Magic",
+   "rawTitle": "A Kind Of Magic",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 92
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 40
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 27959,
+    "youtubeViews": 115703646
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBUM71029621"
+  },
+  {
+   "key": "tears for fears|everybody wants to rule the world",
+   "artist": "Tears For Fears",
+   "title": "Everybody Wants To Rule The World",
+   "rawTitle": "Everybody Wants To Rule The World",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 95
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 50
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 910449,
+    "youtubeViews": 604971881
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBF088590110"
+  },
+  {
+   "key": "philip oakey|together in electric dreams",
+   "artist": "Philip Oakey",
+   "title": "Together In Electric Dreams",
+   "rawTitle": "Together In Electric Dreams",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 96
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 412358,
+    "youtubeViews": 41536585
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBAAA0300612"
+  },
+  {
+   "key": "aqua|turn back time",
+   "artist": "Aqua",
+   "title": "Turn Back Time",
+   "rawTitle": "Turn Back Time",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 111
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 251319,
+    "youtubeViews": 28839605
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "DKBKA9700410"
+  },
+  {
+   "key": "maria mckee|show me heaven",
+   "artist": "Maria McKee",
+   "title": "Show Me Heaven",
+   "rawTitle": "Show Me Heaven",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 129
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 230376,
+    "youtubeViews": 5412953
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USIR10000625"
+  },
+  {
+   "key": "go west|king of wishful thinking",
+   "artist": "Go West",
+   "title": "King of Wishful Thinking",
+   "rawTitle": "King of Wishful Thinking",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 130
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 62814,
+    "youtubeViews": 37120230
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "QMFME1481029"
+  },
+  {
+   "key": "elton john|can you feel the love tonight",
+   "artist": "Elton John",
+   "title": "Can You Feel the Love Tonight",
+   "rawTitle": "Can You Feel the Love Tonight",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 134
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 754169,
+    "youtubeViews": 67536605
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USWD10220758"
+  },
+  {
+   "key": "diana king|shy guy",
+   "artist": "Diana King",
+   "title": "Shy Guy",
+   "rawTitle": "Shy Guy",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 20
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 53
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 416609,
+    "youtubeViews": 14838920
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USSM19400411"
+  },
+  {
+   "key": "guns n roses|sweet child o mine",
+   "artist": "Guns N' Roses",
+   "title": "Sweet Child O' Mine",
+   "rawTitle": "Sweet Child O' Mine",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 49
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 29
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22084,
+    "youtubeViews": 581065259
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USGF18714809"
+  },
+  {
+   "key": "eurythmics|sweet dreams",
+   "artist": "Eurythmics",
+   "title": "Sweet Dreams (Are Made of This)",
+   "rawTitle": "Sweet Dreams (Are Made of This)",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 58
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 19
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 965623,
+    "youtubeViews": 1252861597
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "GBARL0300589"
+  },
+  {
+   "key": "alexandre desplat|heroic weather conditions of the universe part 1 a veiled mist",
+   "artist": "Alexandre Desplat",
+   "title": "The Heroic Weather-Conditions of the Universe, Part 1: A Veiled Mist",
+   "rawTitle": "The Heroic Weather-Conditions of the Universe, Part 1: A Veiled Mist",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 57
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 10753,
+    "youtubeViews": 540446
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USA171291017"
+  },
+  {
+   "key": "elvis costello|she",
+   "artist": "Elvis Costello",
+   "title": "She",
+   "rawTitle": "She",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 92
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 430087,
+    "youtubeViews": 39588844
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USIR29900128"
+  },
+  {
+   "key": "robert tepper|no easy way out",
+   "artist": "Robert Tepper",
+   "title": "No Easy Way Out",
+   "rawTitle": "No Easy Way Out",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 53
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 16
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 548464,
+    "youtubeViews": 96336420
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USVR10200060"
+  },
+  {
+   "key": "bob seger|old time rock and roll",
+   "artist": "Bob Seger & The Silver Bullet Band",
+   "title": "Old Time Rock & Roll",
+   "rawTitle": "Old Time Rock & Roll",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 54
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 594923,
+    "youtubeViews": 208289936
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USCA28600270"
+  },
+  {
+   "key": "jimmy cliff|i can see clearly now",
+   "artist": "Jimmy Cliff",
+   "title": "I Can See Clearly Now",
+   "rawTitle": "I Can See Clearly Now",
+   "bySource": {
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 32
+    },
+    "youtube": {
+     "playlists": 1,
+     "nPl": 10,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 706751,
+    "youtubeViews": 158427153
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.124,
+   "playlistCount": 2,
+   "isrc": "USSM19303258"
+  },
+  {
+   "key": "hans zimmer|chevaliers de sangreal",
+   "artist": "Hans Zimmer",
+   "title": "Chevaliers De Sangreal",
+   "rawTitle": "Chevaliers De Sangreal",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 79
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 671228,
+    "wikiLangs": 0
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.121,
+   "playlistCount": 3,
+   "isrc": "USUM70602461"
+  },
+  {
+   "key": "lynyrd skynyrd|sweet home alabama",
+   "artist": "Lynyrd Skynyrd",
+   "title": "Sweet Home Alabama",
+   "rawTitle": "Sweet Home Alabama",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 901744
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USMC17446153"
+  },
+  {
+   "key": "luis bacalov|django",
+   "artist": "Luis Bacalov",
+   "title": "Django",
+   "rawTitle": "Django",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 583975
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USUG11201339"
+  },
+  {
+   "key": "elvis presley|jailhouse rock",
+   "artist": "Elvis Presley",
+   "title": "Jailhouse Rock",
+   "rawTitle": "Jailhouse Rock",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 753962
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "AUXN22053109"
+  },
+  {
+   "key": "ryan gosling|city of stars",
+   "artist": "Ryan Gosling",
+   "title": "City Of Stars",
+   "rawTitle": "City Of Stars",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 745155
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USUG11600656"
+  },
+  {
+   "key": "kelly clarkson|breakaway",
+   "artist": "Kelly Clarkson",
+   "title": "Breakaway",
+   "rawTitle": "Breakaway",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 34
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 764119
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "GBCTA0400230"
+  },
+  {
+   "key": "rembrandts|i ll be there for you",
+   "artist": "The Rembrandts",
+   "title": "I'll Be There for You (Theme from Friends)",
+   "rawTitle": "I'll Be There for You (Theme from Friends)",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 721445
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USEE10412479"
+  },
+  {
+   "key": "seal|kiss from a rose",
+   "artist": "Seal",
+   "title": "Kiss from a Rose",
+   "rawTitle": "Kiss from a Rose",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 815689
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USWB19900917"
+  },
+  {
+   "key": "gladys knight|licence to kill",
+   "artist": "Gladys Knight",
+   "title": "Licence To Kill",
+   "rawTitle": "Licence To Kill",
+   "bySource": {
+    "deezer": {
+     "playlists": 5,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 521843
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.119,
+   "playlistCount": 5,
+   "isrc": "USMC18928828"
+  },
+  {
+   "key": "lulu|to sir",
+   "artist": "Lulu",
+   "title": "To Sir With Love (From 'To Sir With Love')",
+   "rawTitle": "To Sir With Love (From 'To Sir With Love')",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 4
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2989325619498577,
+    "deezerRank": 154479
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "GBAYE0500002"
+  },
+  {
+   "key": "curtis mayfield|superfly",
+   "artist": "Curtis Mayfield",
+   "title": "Superfly",
+   "rawTitle": "Superfly",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 3
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 105
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4059652456791843,
+    "deezerRank": 244428
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USRH11501659"
+  },
+  {
+   "key": "joe bean esposito|you re the best",
+   "artist": "Joe \"Bean\" Esposito",
+   "title": "You're The Best",
+   "rawTitle": "You're The Best",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 45
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5752172861167206,
+    "deezerRank": 532922
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USUM70981433"
+  },
+  {
+   "key": "john williams|theme from jurassic park",
+   "artist": "John Williams",
+   "title": "Theme From Jurassic Park",
+   "rawTitle": "Theme From Jurassic Park",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 8
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 163
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.642894814286071,
+    "deezerRank": 635016
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USMC19340943"
+  },
+  {
+   "key": "john barry|from russia",
+   "artist": "John Barry",
+   "title": "From Russia with Love",
+   "rawTitle": "From Russia with Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 24
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.365865178343026,
+    "deezerRank": 21762
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USSM11606572"
+  },
+  {
+   "key": "lionel richie|endless love",
+   "artist": "Lionel Richie",
+   "title": "Endless Love",
+   "rawTitle": "Endless Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 1
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6256038225820268,
+    "deezerRank": 308454
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USMO18190008"
+  },
+  {
+   "key": "olivia newton john|magic",
+   "artist": "Olivia Newton-John",
+   "title": "Magic",
+   "rawTitle": "Magic",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 33
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2985645332956005,
+    "deezerRank": 438624
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USWWW0202213"
+  },
+  {
+   "key": "neil diamond|love on the rocks",
+   "artist": "Neil Diamond",
+   "title": "Love On The Rocks",
+   "rawTitle": "Love On The Rocks",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 20
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.23203118727780103,
+    "deezerRank": 452385
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USSM18000081"
+  },
+  {
+   "key": "phil collins|separate lives",
+   "artist": "Phil Collins",
+   "title": "Separate Lives (Love Theme from White Nights)",
+   "rawTitle": "Separate Lives (Love Theme from White Nights)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.24335207454698524,
+    "deezerRank": 513828
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USWI19600133"
+  },
+  {
+   "key": "prince|kiss",
+   "artist": "Prince",
+   "title": "Kiss",
+   "rawTitle": "Kiss",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 30
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 145
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.7803601351835526,
+    "deezerRank": 839151
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USWB19903319"
+  },
+  {
+   "key": "ludacris|act a fool",
+   "artist": "Ludacris",
+   "title": "Act A Fool",
+   "rawTitle": "Act A Fool",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 18
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5874812367061891,
+    "deezerRank": 655310
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USDJ20300493"
+  },
+  {
+   "key": "m o p|ante up",
+   "artist": "M.O.P.",
+   "title": "Ante Up (Robbin Hoodz Theory)",
+   "rawTitle": "Ante Up (Robbin Hoodz Theory)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 66
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 190
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.2149725287512105,
+    "deezerRank": 608420
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USLR50000533"
+  },
+  {
+   "key": "big daddy kane|rap summary",
+   "artist": "Big Daddy Kane",
+   "title": "Rap Summary (Lean on Me)",
+   "rawTitle": "Rap Summary (Lean on Me)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 81
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 122
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10985054404598006,
+    "deezerRank": 104573
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USWB10106690"
+  },
+  {
+   "key": "bone thugs n harmony|days of our livez",
+   "artist": "Bone Thugs-N-Harmony",
+   "title": "Days of Our Livez (Soundtrack)",
+   "rawTitle": "Days of Our Livez (Soundtrack)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 84
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 82
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.18463001024727013,
+    "deezerRank": 303877
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USEE10183527"
+  },
+  {
+   "key": "heavy d|now that we found love",
+   "artist": "Heavy D & The Boyz",
+   "title": "Now That We Found Love",
+   "rawTitle": "Now That We Found Love",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 85
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 65
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.35905510068603536,
+    "deezerRank": 286262
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USMC19135589"
+  },
+  {
+   "key": "john williams|main title somewhere in my memory",
+   "artist": "John Williams",
+   "title": "Main Title \"Somewhere in My Memory\" (From \"Home Alone\" Soundtrack)",
+   "rawTitle": "Main Title \"Somewhere in My Memory\" (From \"Home Alone\" Soundtrack)",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 12
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 165
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6824328963557699,
+    "deezerRank": 942893
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USSM19909870"
+  },
+  {
+   "key": "ronettes|be my baby",
+   "artist": "The Ronettes",
+   "title": "Be My Baby",
+   "rawTitle": "Be My Baby",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 13
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.5625699576307033,
+    "deezerRank": 840756
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USBMG0100039"
+  },
+  {
+   "key": "whitney houston|i m every woman",
+   "artist": "Whitney Houston",
+   "title": "I'm Every Woman",
+   "rawTitle": "I'm Every Woman",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 23
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 86
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6444253910084968,
+    "deezerRank": 641815
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USAR19200003"
+  },
+  {
+   "key": "gavin greenaway|honor him",
+   "artist": "Gavin Greenaway",
+   "title": "Honor Him",
+   "rawTitle": "Honor Him",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 27
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 51
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.6546611892932842,
+    "deezerRank": 650013
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USUMC0000052"
+  },
+  {
+   "key": "stillwater|fever dog",
+   "artist": "Stillwater",
+   "title": "Fever Dog",
+   "rawTitle": "Fever Dog",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 49
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 32
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.09560768814125131,
+    "deezerRank": 7736
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USDW10022058"
+  },
+  {
+   "key": "taylor swift|i knew it i knew you",
+   "artist": "Taylor Swift",
+   "title": "I Knew It, I Knew You",
+   "rawTitle": "I Knew It, I Knew You",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 15
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 64
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.528565557584705,
+    "deezerRank": 823701
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USWD12641055"
+  },
+  {
+   "key": "charli xcx|always everywhere",
+   "artist": "Charli xcx",
+   "title": "Always Everywhere",
+   "rawTitle": "Always Everywhere",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 46
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.4453237518701587,
+    "deezerRank": 654658
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USAT22508731"
+  },
+  {
+   "key": "winans|lean on me",
+   "artist": "The Winans",
+   "title": "Lean on Me",
+   "rawTitle": "Lean on Me",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 19
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 83
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.10985054404598006,
+    "deezerRank": 95508
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USWB10106681"
+  },
+  {
+   "key": "boyz ii men|a song for mama",
+   "artist": "Boyz II Men",
+   "title": "A Song For Mama",
+   "rawTitle": "A Song For Mama",
+   "bySource": {
+    "tidal": {
+     "playlists": 1,
+     "nPl": 13,
+     "bestPos": 22
+    },
+    "deezer": {
+     "playlists": 1,
+     "nPl": 42,
+     "bestPos": 84
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "tidalPopularity": 0.14806919803663396,
+    "deezerRank": 22454
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.101,
+   "playlistCount": 2,
+   "isrc": "USMO19783236"
+  },
+  {
+   "key": "hans zimmer|cornfield chase",
+   "artist": "Hans Zimmer",
+   "title": "Cornfield Chase",
+   "rawTitle": "Cornfield Chase",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 5
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 870201,
+    "wikiLangs": 0
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USNLR1400774"
+  },
+  {
+   "key": "judy kuhn|just around the riverbend",
+   "artist": "Judy Kuhn",
+   "title": "Just Around the Riverbend",
+   "rawTitle": "Just Around the Riverbend",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 2
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 435799,
+    "wikiLangs": 1
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USWD10220442"
+  },
+  {
+   "key": "roger bart|go the distance",
+   "artist": "Roger Bart",
+   "title": "Go The Distance (Reprise)",
+   "rawTitle": "Go The Distance (Reprise)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 11
+    },
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 447709,
+    "wikiLangs": 9
+   },
+   "decadeHints": {
+    "1990": 3
+   },
+   "sourceCount": 2,
+   "genreAgree": 0.098,
+   "playlistCount": 2,
+   "isrc": "USWD10423479"
+  },
+  {
+   "key": "marvin gaye|ain t no mountain high enough",
+   "artist": "Marvin Gaye",
+   "title": "Ain't No Mountain High Enough",
+   "rawTitle": "Ain't No Mountain High Enough",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 506854
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USSM16701549"
+  },
+  {
+   "key": "paul engemann|scarface",
+   "artist": "Paul Engemann",
+   "title": "Scarface (Push It To The Limit)",
+   "rawTitle": "Scarface (Push It To The Limit)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 605133
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USMC10346186"
+  },
+  {
+   "key": "hans zimmer|gun barrel",
+   "artist": "Hans Zimmer",
+   "title": "Gun Barrel",
+   "rawTitle": "Gun Barrel",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 541340
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "GBUM72003904"
+  },
+  {
+   "key": "matt monro|from russia",
+   "artist": "Matt Monro",
+   "title": "From Russia With Love",
+   "rawTitle": "From Russia With Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 22452
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USMG26300001"
+  },
+  {
+   "key": "john barry|on her majesty s secret service",
+   "artist": "John Barry",
+   "title": "On Her Majesty's Secret Service",
+   "rawTitle": "On Her Majesty's Secret Service",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 450923
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USMG20200046"
+  },
+  {
+   "key": "beyonce|listen",
+   "artist": "Beyoncé",
+   "title": "Listen (From the Motion Picture \"Dreamgirls\")",
+   "rawTitle": "Listen (From the Motion Picture \"Dreamgirls\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 37
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 433389
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USSM10603618"
+  },
+  {
+   "key": "r kelly|i believe i can fly",
+   "artist": "R.Kelly",
+   "title": "I Believe I Can Fly",
+   "rawTitle": "I Believe I Can Fly",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 609198
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "GBAHK9600240"
+  },
+  {
+   "key": "tina turner|we don t need another hero",
+   "artist": "Tina Turner",
+   "title": "We Don't Need Another Hero (Thunderdome)",
+   "rawTitle": "We Don't Need Another Hero (Thunderdome)",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 813922
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USCA29100186"
+  },
+  {
+   "key": "ed sheeran|i see fire",
+   "artist": "Ed Sheeran",
+   "title": "I See Fire",
+   "rawTitle": "I See Fire",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 720604
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USNLR1300728"
+  },
+  {
+   "key": "michael sembello|maniac",
+   "artist": "Michael Sembello",
+   "title": "Maniac",
+   "rawTitle": "Maniac",
+   "bySource": {
+    "deezer": {
+     "playlists": 4,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 863564
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.095,
+   "playlistCount": 4,
+   "isrc": "USPR38302462"
+  },
+  {
+   "key": "creedence clearwater revival|fortunate son",
+   "artist": "Creedence Clearwater Revival",
+   "title": "Fortunate Son",
+   "rawTitle": "Fortunate Son",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 901963
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USLIC0500107"
+  },
+  {
+   "key": "meryl streep|dancing queen",
+   "artist": "Meryl Streep",
+   "title": "Dancing Queen",
+   "rawTitle": "Dancing Queen",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 513304
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBUM70809213"
+  },
+  {
+   "key": "moby|extreme ways",
+   "artist": "Moby",
+   "title": "Extreme Ways (Bourne's Ultimatum)",
+   "rawTitle": "Extreme Ways (Bourne's Ultimatum)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 657733
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USUG10701295"
+  },
+  {
+   "key": "billy idol|eyes without a face",
+   "artist": "Billy Idol",
+   "title": "Eyes Without A Face",
+   "rawTitle": "Eyes Without A Face",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 947449
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USCH38400023"
+  },
+  {
+   "key": "kavinsky|nightcall",
+   "artist": "Kavinsky",
+   "title": "Nightcall",
+   "rawTitle": "Nightcall",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 902167
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "FRS710900410"
+  },
+  {
+   "key": "ennio morricone|ecstasy of gold",
+   "artist": "Ennio Morricone",
+   "title": "The Ecstasy Of Gold",
+   "rawTitle": "The Ecstasy Of Gold",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 712553
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USNPD0800979"
+  },
+  {
+   "key": "air|playground love",
+   "artist": "Air",
+   "title": "Playground Love (with Gordon Tracks)",
+   "rawTitle": "Playground Love (with Gordon Tracks)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 11640
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "FR71S9900001"
+  },
+  {
+   "key": "elvis presley|all shook up",
+   "artist": "Elvis Presley",
+   "title": "All Shook Up",
+   "rawTitle": "All Shook Up",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 564966
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USLIC0600296"
+  },
+  {
+   "key": "aretha franklin|respect",
+   "artist": "Aretha Franklin",
+   "title": "Respect",
+   "rawTitle": "Respect",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 24
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21145
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT29902241"
+  },
+  {
+   "key": "henry mancini|moon river",
+   "artist": "Henry Mancini",
+   "title": "Moon River(Vocal Audrey Hepburn)",
+   "rawTitle": "Moon River(Vocal Audrey Hepburn)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 57
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 21091
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBHFB1136001"
+  },
+  {
+   "key": "smash mouth|i m a believer",
+   "artist": "Smash Mouth",
+   "title": "I'm A Believer",
+   "rawTitle": "I'm A Believer",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 641514
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USDW10110177"
+  },
+  {
+   "key": "rodrigo amarante|tuyo",
+   "artist": "Rodrigo Amarante",
+   "title": "Tuyo (Narcos Theme)",
+   "rawTitle": "Tuyo (Narcos Theme) [Extended Version]",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 728733
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USLS51551202"
+  },
+  {
+   "key": "a r rahman|jai ho",
+   "artist": "A. R. Rahman",
+   "title": "Jai Ho (From \"Slumdog Millionaire\")",
+   "rawTitle": "Jai Ho (From \"Slumdog Millionaire\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 683539
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USUM70954362"
+  },
+  {
+   "key": "destiny s child|independent women pt 1",
+   "artist": "Destiny's Child",
+   "title": "Independent Women, Pt. 1",
+   "rawTitle": "Independent Women, Pt. 1",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 3
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 712456
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USSM10013276"
+  },
+  {
+   "key": "barenaked ladies|big bang theory theme",
+   "artist": "Barenaked Ladies",
+   "title": "Big Bang Theory Theme",
+   "rawTitle": "Big Bang Theory Theme",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 431694
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRH11102320"
+  },
+  {
+   "key": "radiohead|spectre",
+   "artist": "Radiohead",
+   "title": "Spectre",
+   "rawTitle": "Spectre",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 684331
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBU4B1600050"
+  },
+  {
+   "key": "hans zimmer|matera",
+   "artist": "Hans Zimmer",
+   "title": "Matera",
+   "rawTitle": "Matera",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 9
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 519465
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBUM72003909"
+  },
+  {
+   "key": "p nk|just like fire",
+   "artist": "P!nk",
+   "title": "Just Like Fire (From the Original Motion Picture \"Alice Through The Looking Glass\")",
+   "rawTitle": "Just Like Fire (From the Original Motion Picture \"Alice Through The Looking Glass\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 770741
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWD11676311"
+  },
+  {
+   "key": "harry nilsson|everybody s talkin",
+   "artist": "Harry Nilsson",
+   "title": "Everybody's Talkin'",
+   "rawTitle": "Everybody's Talkin'",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 292623
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRC19901102"
+  },
+  {
+   "key": "twenty one pilots|heathens",
+   "artist": "Twenty One Pilots",
+   "title": "Heathens",
+   "rawTitle": "Heathens",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 27
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 898592
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT21601930"
+  },
+  {
+   "key": "rodriguez|sugar man",
+   "artist": "Rodriguez",
+   "title": "Sugar Man",
+   "rawTitle": "Sugar Man",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 28
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 662408
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USUM71810955"
+  },
+  {
+   "key": "diana king|i say a little prayer",
+   "artist": "Diana King",
+   "title": "I Say a Little Prayer",
+   "rawTitle": "I Say a Little Prayer",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 360075
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USSM19700699"
+  },
+  {
+   "key": "common|glory",
+   "artist": "Common",
+   "title": "Glory",
+   "rawTitle": "Glory",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 31
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 2007
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USUM71417189"
+  },
+  {
+   "key": "jimi hendrix|all along the watchtower",
+   "artist": "Jimi Hendrix",
+   "title": "All Along the Watchtower",
+   "rawTitle": "All Along the Watchtower",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 5
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 525052
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USQX90900749"
+  },
+  {
+   "key": "rita ora|grateful",
+   "artist": "Rita Ora",
+   "title": "Grateful",
+   "rawTitle": "Grateful",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 379318
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "US6LQ1400060"
+  },
+  {
+   "key": "tegan|everything is awesome",
+   "artist": "Tegan and Sara",
+   "title": "Everything Is AWESOME!!! (feat. The Lonely Island)",
+   "rawTitle": "Everything Is AWESOME!!! (feat. The Lonely Island)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 35
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 452271
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USNLR1300792"
+  },
+  {
+   "key": "amerie|1 thing",
+   "artist": "Amerie",
+   "title": "1 Thing",
+   "rawTitle": "1 Thing",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 47
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 715228
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USSM10500100"
+  },
+  {
+   "key": "harold faltermeyer|axel f",
+   "artist": "Harold Faltermeyer",
+   "title": "Axel F",
+   "rawTitle": "Axel F",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 17
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 379913
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USMC18416586"
+  },
+  {
+   "key": "barbra streisand|way we were",
+   "artist": "Barbra Streisand",
+   "title": "The Way We Were",
+   "rawTitle": "The Way We Were",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 52
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 390062
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USSM10001354"
+  },
+  {
+   "key": "barbra streisand|evergreen",
+   "artist": "Barbra Streisand",
+   "title": "Evergreen (Love Theme from \"A Star Is Born\")",
+   "rawTitle": "Evergreen (Love Theme from \"A Star Is Born\")",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 49
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 450008
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USSM10001384"
+  },
+  {
+   "key": "hans zimmer|oogway ascends",
+   "artist": "Hans Zimmer",
+   "title": "Oogway Ascends",
+   "rawTitle": "Oogway Ascends",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 6
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 650222
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USUM70812423"
+  },
+  {
+   "key": "zamfir|lonely shepherd",
+   "artist": "Zamfir",
+   "title": "The Lonely Shepherd",
+   "rawTitle": "The Lonely Shepherd",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 1
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 1618
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USRHD0500712"
+  },
+  {
+   "key": "michael nyman|heart asks pleasure first the promise",
+   "artist": "Michael Nyman",
+   "title": "The Heart Asks Pleasure First / The Promise",
+   "rawTitle": "The Heart Asks Pleasure First / The Promise",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 559127
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBDVE9300041"
+  },
+  {
+   "key": "city of prague philharmonic orchestra|end credits",
+   "artist": "The City of Prague Philharmonic Orchestra",
+   "title": "End Credits",
+   "rawTitle": "End Credits",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 48705
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBAJC0900449"
+  },
+  {
+   "key": "john williams|finale",
+   "artist": "John Williams",
+   "title": "Finale (from the motion picture, \"Home Alone 2: Lost In New York)",
+   "rawTitle": "Finale (from the motion picture, \"Home Alone 2: Lost In New York)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 393185
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAR10200468"
+  },
+  {
+   "key": "michael giacchino|ratatouille main theme",
+   "artist": "Michael Giacchino",
+   "title": "Ratatouille Main Theme",
+   "rawTitle": "Ratatouille Main Theme",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 59
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 348577
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWD10732130"
+  },
+  {
+   "key": "patrick doyle|harry in winter",
+   "artist": "Patrick Doyle",
+   "title": "Harry in Winter",
+   "rawTitle": "Harry in Winter",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 90
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 565686
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWB10504708"
+  },
+  {
+   "key": "alexandre desplat|swings of central park",
+   "artist": "Alexandre Desplat",
+   "title": "The Swings Of Central Park",
+   "rawTitle": "The Swings Of Central Park",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 44
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 345591
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USNLR1100799"
+  },
+  {
+   "key": "alan silvestri|captain america",
+   "artist": "Alan Silvestri",
+   "title": "Captain America",
+   "rawTitle": "Captain America",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 63
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 400776
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWD11157661"
+  },
+  {
+   "key": "john barry|main title",
+   "artist": "John Barry",
+   "title": "Main Title (I Had A Farm In Africa)",
+   "rawTitle": "Main Title (I Had A Farm In Africa)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 54
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 439619
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USMC18519348"
+  },
+  {
+   "key": "various artists|women of ireland",
+   "artist": "Various Artists",
+   "title": "Women Of Ireland (From Barry Lyndon)",
+   "rawTitle": "Women Of Ireland (From Barry Lyndon)",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 38
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 203214
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBAJC9902165"
+  },
+  {
+   "key": "vladimir cosma|la cabra",
+   "artist": "Vladimir Cosma",
+   "title": "La Cabra",
+   "rawTitle": "La Cabra",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 11
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 518242
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "NLF360900470"
+  },
+  {
+   "key": "eric serra|big blue",
+   "artist": "Eric Serra",
+   "title": "The Big Blue",
+   "rawTitle": "The Big Blue",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 4
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 494783
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "FRR418800001"
+  },
+  {
+   "key": "nino rota|love theme from the godfather",
+   "artist": "Nino Rota",
+   "title": "Love Theme From \"The Godfather\"",
+   "rawTitle": "Love Theme From \"The Godfather\"",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 546920
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USMC17251835"
+  },
+  {
+   "key": "harry gregson williams|arrival at aslan s how",
+   "artist": "Harry Gregson-Williams",
+   "title": "Arrival at Aslan's How",
+   "rawTitle": "Arrival at Aslan's How",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 77
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 446477
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWD10834168"
+  },
+  {
+   "key": "vangelis|conquest of paradise",
+   "artist": "Vangelis",
+   "title": "Conquest of Paradise",
+   "rawTitle": "Conquest of Paradise",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 15
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 782913
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBAHS0200210"
+  },
+  {
+   "key": "james horner|becoming one of the people becoming one",
+   "artist": "James Horner",
+   "title": "Becoming one of \"The People\" Becoming one with Neytiri",
+   "rawTitle": "Becoming one of \"The People\" Becoming one with Neytiri",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 569304
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT20903996"
+  },
+  {
+   "key": "celine dion|ashes",
+   "artist": "Céline Dion",
+   "title": "Ashes",
+   "rawTitle": "Ashes",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 20
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 725212
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "CAC221800008"
+  },
+  {
+   "key": "zac efron|rewrite the stars",
+   "artist": "Zac Efron",
+   "title": "Rewrite The Stars",
+   "rawTitle": "Rewrite The Stars",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 13
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 781384
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT21704623"
+  },
+  {
+   "key": "blues brothers|everybody needs somebody to love",
+   "artist": "The Blues Brothers",
+   "title": "Everybody Needs Somebody to Love",
+   "rawTitle": "Everybody Needs Somebody to Love",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 2
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 716233
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USAT29200092"
+  },
+  {
+   "key": "chicago|you re the inspiration",
+   "artist": "Chicago",
+   "title": "You're the Inspiration",
+   "rawTitle": "You're the Inspiration",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 7
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 480181
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWB18400039"
+  },
+  {
+   "key": "jackson browne|somebody s baby",
+   "artist": "Jackson Browne",
+   "title": "Somebody's Baby",
+   "rawTitle": "Somebody's Baby",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 282808
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USEE18200001"
+  },
+  {
+   "key": "enya|may it be",
+   "artist": "Enya",
+   "title": "May It Be",
+   "rawTitle": "May It Be",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 26
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 637599
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBAHT0108619"
+  },
+  {
+   "key": "donny osmond|i ll make a man out of you",
+   "artist": "Donny Osmond",
+   "title": "I'll Make a Man Out of You",
+   "rawTitle": "I'll Make a Man Out of You",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 581705
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWD10423004"
+  },
+  {
+   "key": "phil collins|strangers like me",
+   "artist": "Phil Collins",
+   "title": "Strangers Like Me",
+   "rawTitle": "Strangers Like Me",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 41
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 500087
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "USWD10110151"
+  },
+  {
+   "key": "bruno coulais|caresse sur l ocean",
+   "artist": "Bruno Coulais",
+   "title": "Caresse sur l'océan",
+   "rawTitle": "Caresse sur l'océan",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 14
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 683805
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "FR26S2004007"
+  },
+  {
+   "key": "max richter|richter on the nature of daylight",
+   "artist": "Max Richter",
+   "title": "Richter: On the Nature of Daylight",
+   "rawTitle": "Richter: On the Nature of Daylight",
+   "bySource": {
+    "deezer": {
+     "playlists": 3,
+     "nPl": 42,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 765834
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.071,
+   "playlistCount": 3,
+   "isrc": "GBDCA0300279"
+  },
+  {
+   "key": "billie eillish|no time to die",
+   "artist": "Billie Eillish",
+   "title": "No Time to Die",
+   "rawTitle": "No Time to Die",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 22
+   },
+   "decadeHints": {
+    "2020": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "destiny s child|independent women part i",
+   "artist": "Destiny's Child",
+   "title": "Independent Women Part I",
+   "rawTitle": "Independent Women Part I",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 19
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "ennio morricone|l estasi dell oro",
+   "artist": "Ennio Morricone",
+   "title": "L'estasi dell'oro",
+   "rawTitle": "L'estasi dell'oro",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 17
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "sukhwinder singh|jai ho",
+   "artist": "Sukhwinder Singh & Tanvi Shah & Mahalakshmi Iyer & Vijay Prakash",
+   "title": "Jai Ho",
+   "rawTitle": "Jai Ho",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 16
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "julie andrews|chim chim cher ee",
+   "artist": "Julie Andrews & Dick Van Dyke",
+   "title": "Chim Chim Cher-ee",
+   "rawTitle": "Chim Chim Cher-ee",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 12
+   },
+   "decadeHints": {
+    "1960": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "peter gabriel|down to earth",
+   "artist": "Peter Gabriel & Soweto Gospel Choir",
+   "title": "Down to Earth",
+   "rawTitle": "Down to Earth",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 12
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "alicia keys|another way to die",
+   "artist": "Alicia Keys & Jack White",
+   "title": "Another Way to Die",
+   "rawTitle": "Another Way to Die",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 11
+   },
+   "decadeHints": {
+    "2000": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "karen o|moon song",
+   "artist": "Karen O",
+   "title": "The Moon Song",
+   "rawTitle": "The Moon Song",
+   "bySource": {
+    "wiki": {
+     "playlists": 0,
+     "nPl": 1,
+     "bestPos": null
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "wikiLangs": 10
+   },
+   "decadeHints": {
+    "2010": 3
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.05,
+   "playlistCount": 0,
+   "isrc": null
+  },
+  {
+   "key": "nirvana|something in the way",
+   "artist": "Nirvana",
+   "title": "Something In The Way",
+   "rawTitle": "Something In The Way",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 12
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 815212
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USGF19942512"
+  },
+  {
+   "key": "lana del rey|young and beautiful",
+   "artist": "Lana Del Rey",
+   "title": "Young And Beautiful",
+   "rawTitle": "Young And Beautiful",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 18
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 929561
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "GBUM71301823"
+  },
+  {
+   "key": "michael andrews|mad world",
+   "artist": "Michael Andrews",
+   "title": "Mad World",
+   "rawTitle": "Mad World",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 30
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 794029
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USER80100317"
+  },
+  {
+   "key": "sylvester|you make me feel",
+   "artist": "Sylvester",
+   "title": "You Make Me Feel (Mighty Real)",
+   "rawTitle": "You Make Me Feel (Mighty Real)",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 42
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 721560
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USFI87800059"
+  },
+  {
+   "key": "harold faltermeyer|top gun anthem",
+   "artist": "Harold Faltermeyer",
+   "title": "Top Gun Anthem",
+   "rawTitle": "Top Gun Anthem",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 25
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 606351
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USSM19904574"
+  },
+  {
+   "key": "hank levy|whiplash",
+   "artist": "Hank Levy",
+   "title": "Whiplash",
+   "rawTitle": "Whiplash",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 8
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 540085
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "US3M51428604"
+  },
+  {
+   "key": "all saints|pure shores",
+   "artist": "All Saints",
+   "title": "Pure Shores",
+   "rawTitle": "Pure Shores",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 10
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 483214
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "GBAAP0000001"
+  },
+  {
+   "key": "catherine zeta jones|cell block tango",
+   "artist": "Catherine Zeta-Jones",
+   "title": "Cell Block Tango",
+   "rawTitle": "Cell Block Tango",
+   "bySource": {
+    "deezer": {
+     "playlists": 2,
+     "nPl": 42,
+     "bestPos": 21
+    }
+   },
+   "ids": {},
+   "metrics": {
+    "deezerRank": 534732
+   },
+   "sourceCount": 1,
+   "genreAgree": 0.048,
+   "playlistCount": 2,
+   "isrc": "USSM10213102"
+  }
+ ]
+}
