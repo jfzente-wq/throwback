@@ -1,177 +1,176 @@
 # Song database
 
-Built 2026-12-18T07:11:02.980Z from 44602 candidate songs (43426 looked up so far).
+Built 2026-12-18T10:54:10.949Z from 44602 candidate songs (44602 looked up so far).
 
-- Playable: **26813**
-- Review (never in the game): 16613: 6023 × only one source has a year, 5131 × not on TIDAL, 4402 × no year from any source, 1520 × genre unclear, 1270 × played recording may be a later re-recording, 725 × sources disagree, 455 × outside the genre years, 89 × held by hand, 78 × year in doubt (Gemini remembers another), 27 × duplicate, 9 × another version of this song is used
+- Playable: **27034**
+- Review (never in the game): 17568: 6277 × only one source has a year, 5162 × not on TIDAL, 4455 × no year from any source, 1817 × genre unclear, 1315 × played recording may be a later re-recording, 740 × sources disagree, 456 × outside the genre years, 415 × held by hand, 96 × year in doubt (Gemini remembers another), 27 × duplicate, 9 × another version of this song is used, 5 × genre too small for the menu
 
 ## Per genre and decade (playable songs)
 
 | Genre | Total | 1940s | 1950s | 1960s | 1970s | 1980s | 1990s | 2000s | 2010s | 2020s |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Afrobeats & Amapiano | 167 |  |  |  |  |  |  | 9 | 50 | 108 |
-| Around the world | 2000 | 3 | 19 | 69 | 108 | 202 | 139 | 277 | 482 | 700 |
-| Pop | 3025 |  |  | 222 | 203 | 325 | 312 | 356 | 810 | 797 |
+| Afrobeats & Amapiano | 145 |  |  |  |  |  |  | 9 | 46 | 90 |
+| Around the world | 2016 | 3 | 24 | 76 | 113 | 211 | 145 | 282 | 481 | 680 |
+| Pop | 3028 |  |  | 224 | 204 | 325 | 312 | 356 | 811 | 796 |
 | House | 316 |  |  |  |  | 10 | 57 | 72 | 99 | 78 |
-| Electronic | 4308 |  |  |  | 20 | 271 | 866 | 797 | 1333 | 1021 |
+| Electronic | 4342 |  |  |  | 23 | 279 | 879 | 805 | 1351 | 1005 |
 | Modern R&B | 282 |  |  |  |  |  |  |  | 58 | 224 |
-| R&B & Soul | 1858 |  |  | 138 | 149 | 176 | 368 | 477 | 256 | 294 |
-| Latin | 1496 |  |  | 20 | 33 | 91 | 181 | 298 | 353 | 520 |
-| French rap | 240 |  |  |  |  |  | 48 | 39 | 13 | 140 |
-| Hip-hop | 2144 |  |  |  | 2 | 103 | 356 | 372 | 673 | 638 |
+| R&B & Soul | 1861 |  |  | 137 | 150 | 179 | 369 | 477 | 255 | 294 |
+| Latin | 1493 |  |  | 22 | 37 | 91 | 180 | 297 | 352 | 514 |
+| French rap | 249 |  |  |  |  |  | 48 | 41 | 20 | 140 |
+| Hip-hop | 2165 |  |  |  | 2 | 104 | 356 | 385 | 681 | 637 |
 | Alt-pop | 604 |  |  |  |  |  |  | 30 | 302 | 272 |
 | Indie | 424 |  |  |  |  |  | 22 | 260 | 104 | 38 |
-| Rock | 4830 |  |  | 408 | 429 | 861 | 932 | 928 | 901 | 371 |
+| Rock | 4934 |  |  | 413 | 429 | 874 | 959 | 947 | 922 | 390 |
 | Synth-pop & Electropop | 283 |  |  |  | 3 | 103 | 16 | 40 | 71 | 50 |
-| Pop rock | 672 |  |  | 136 | 139 | 207 | 98 | 63 | 26 | 3 |
-| French house | 169 |  |  |  |  |  | 25 | 78 | 44 | 22 |
-| Shoegaze & Dream pop | 308 |  |  |  |  | 21 | 103 | 27 | 102 | 55 |
-| Synthwave | 209 |  |  |  |  |  |  | 6 | 174 | 29 |
-| Emo & Post-hardcore | 288 |  |  |  |  |  | 25 | 170 | 70 | 23 |
+| Pop rock | 676 |  |  | 139 | 139 | 207 | 98 | 64 | 26 | 3 |
+| French house | 173 |  |  |  |  |  | 25 | 78 | 48 | 22 |
+| Shoegaze & Dream pop | 318 |  |  |  |  | 25 | 104 | 31 | 103 | 55 |
+| Synthwave | 214 |  |  |  |  |  |  | 5 | 178 | 31 |
+| Emo & Post-hardcore | 304 |  |  |  |  |  | 33 | 173 | 71 | 27 |
 | EDM & Big room | 369 |  |  |  |  |  |  | 15 | 245 | 109 |
-| Film & TV songs | 763 | 2 | 2 | 24 | 25 | 93 | 113 | 127 | 307 | 69 |
+| Film & TV songs | 780 | 2 | 2 | 25 | 26 | 94 | 115 | 129 | 312 | 74 |
 | One-hit wonders | 199 |  |  | 3 | 13 | 72 | 61 | 47 | 2 | 1 |
-| New wave & Post-punk | 452 |  |  |  | 64 | 344 | 16 | 21 | 6 | 1 |
-| Indie folk | 178 |  |  |  |  |  | 5 | 31 | 79 | 63 |
-| Folk & Singer-songwriter | 594 | 1 | 2 | 48 | 108 | 38 | 45 | 98 | 134 | 120 |
-| Prog & Psychedelic | 185 |  |  | 68 | 51 | 11 | 15 | 11 | 17 | 12 |
-| Folk & Country rock | 298 |  |  | 40 | 89 | 23 | 21 | 31 | 49 | 45 |
+| New wave & Post-punk | 453 |  |  |  | 64 | 345 | 16 | 21 | 6 | 1 |
+| Indie folk | 178 |  |  |  |  |  | 5 | 31 | 77 | 65 |
+| Folk & Singer-songwriter | 602 | 1 | 2 | 50 | 113 | 41 | 49 | 100 | 128 | 118 |
+| Prog & Psychedelic | 185 |  |  | 68 | 51 | 11 | 16 | 10 | 17 | 12 |
+| Folk & Country rock | 299 |  |  | 40 | 89 | 23 | 22 | 31 | 49 | 45 |
 | Dance-pop | 201 |  |  |  |  | 21 | 23 | 35 | 75 | 47 |
 | Emo rap | 286 |  |  |  |  |  |  |  | 198 | 88 |
 | Grunge & Alternative | 447 |  |  |  |  | 17 | 275 | 105 | 22 | 28 |
 | Blues rock | 304 |  |  | 69 | 49 | 12 | 23 | 62 | 84 | 5 |
-| Britpop | 217 |  |  |  |  | 7 | 174 | 36 |  |  |
-| Grunge | 252 |  |  |  |  | 10 | 203 | 39 |  |  |
+| Britpop | 219 |  |  |  |  | 7 | 174 | 38 |  |  |
+| Grunge | 258 |  |  |  |  | 13 | 203 | 42 |  |  |
 | Soft rock & Ballads | 192 |  |  | 10 | 77 | 51 | 24 | 16 | 10 | 4 |
-| Hyperpop | 171 |  |  |  |  |  |  |  | 47 | 124 |
-| UK garage | 192 |  |  |  |  |  | 27 | 58 | 37 | 70 |
-| Eurovision | 252 |  |  | 9 | 9 | 5 | 9 | 16 | 53 | 151 |
+| Hyperpop | 171 |  |  |  |  |  |  |  | 48 | 123 |
+| UK garage | 190 |  |  |  |  |  | 28 | 58 | 34 | 70 |
+| Eurovision | 249 |  |  | 9 | 9 | 5 | 9 | 16 | 51 | 150 |
 | Teen pop & Boy bands | 109 |  |  | 2 | 2 |  | 32 | 39 | 32 | 2 |
 | Roots reggae | 211 |  |  | 6 | 66 | 40 | 17 | 44 | 33 | 5 |
-| Reggae | 729 |  |  | 20 | 96 | 93 | 158 | 155 | 151 | 56 |
+| Reggae | 730 |  |  | 20 | 97 | 94 | 161 | 152 | 150 | 56 |
 | Dance classics | 251 |  |  |  |  | 16 | 164 | 63 | 8 |  |
-| Swing & Big band | 175 | 16 | 22 | 28 | 7 | 7 | 15 | 16 | 37 | 16 |
-| Jazz | 1680 | 32 | 133 | 249 | 234 | 83 | 112 | 199 | 384 | 204 |
-| K-pop | 286 |  |  |  |  |  |  | 17 | 80 | 189 |
+| Swing & Big band | 170 | 16 | 22 | 27 | 7 | 6 | 13 | 16 | 36 | 16 |
+| Jazz | 1662 | 32 | 130 | 257 | 234 | 84 | 111 | 196 | 371 | 196 |
+| K-pop | 286 |  |  |  |  |  | 1 | 18 | 78 | 189 |
 | Hard rock & Glam | 312 |  |  |  | 34 | 184 | 67 | 15 | 6 | 6 |
-| Metal | 2084 |  |  |  | 43 | 288 | 334 | 664 | 485 | 270 |
+| Metal | 2113 |  |  |  | 43 | 288 | 339 | 671 | 493 | 279 |
 | Alternative & Industrial metal | 363 |  |  |  |  | 6 | 92 | 214 | 34 | 17 |
 | Punk & Pop-punk | 288 |  |  |  | 36 | 17 | 47 | 161 | 19 | 8 |
 | Nu-metal | 339 |  |  |  |  |  | 76 | 248 | 15 |  |
 | Gangsta & Hardcore rap | 143 |  |  |  |  | 13 | 64 | 55 | 10 | 1 |
 | East Coast | 222 |  |  |  |  | 33 | 114 | 64 | 10 | 1 |
-| Alternative & Conscious hip-hop | 136 |  |  |  |  | 19 | 76 | 26 | 9 | 6 |
-| Americana & Alt-country | 281 |  |  |  |  | 7 | 47 | 51 | 68 | 108 |
-| Country | 930 |  |  | 39 | 71 | 87 | 196 | 152 | 191 | 194 |
+| Alternative & Conscious hip-hop | 132 |  |  |  |  | 19 | 76 | 22 | 9 | 6 |
+| Americana & Alt-country | 290 |  |  |  |  | 10 | 48 | 52 | 70 | 110 |
+| Country | 959 |  |  | 44 | 74 | 94 | 199 | 157 | 196 | 195 |
 | Ska & Rocksteady | 171 |  |  | 23 | 23 | 41 | 45 | 27 | 11 | 1 |
-| Goth & Darkwave | 224 |  |  |  | 11 | 130 | 23 | 13 | 36 | 11 |
+| Goth & Darkwave | 240 |  |  |  | 11 | 133 | 28 | 15 | 39 | 14 |
 | Heavy & Thrash metal | 308 |  |  |  | 28 | 172 | 64 | 25 | 13 | 6 |
-| Stoner & Doom | 260 |  |  |  | 8 | 17 | 49 | 67 | 101 | 18 |
-| Trip-hop & Downtempo | 262 |  |  |  |  |  | 141 | 67 | 39 | 15 |
-| Blues | 329 | 6 | 20 | 44 | 24 | 18 | 34 | 25 | 103 | 22 |
-| J-rock & Visual kei | 153 |  |  |  |  | 1 | 23 | 48 | 64 | 17 |
-| Industrial & EBM | 219 |  |  |  | 3 | 42 | 62 | 58 | 41 | 13 |
-| Post-rock & Math rock | 274 |  |  |  |  |  | 27 | 45 | 152 | 50 |
-| Progressive & Power metal | 438 |  |  |  |  | 22 | 56 | 164 | 137 | 59 |
-| Symphonic & Gothic metal | 272 |  |  |  |  |  | 29 | 92 | 110 | 41 |
-| Ambient & New age | 229 |  |  |  | 27 | 29 | 38 | 61 | 56 | 18 |
-| Celtic & Irish | 167 |  |  | 1 | 10 | 19 | 25 | 46 | 43 | 23 |
-| Modern country | 311 |  |  |  |  |  | 139 | 77 | 59 | 36 |
-| Classic country | 148 |  |  | 26 | 47 | 75 |  |  |  |  |
+| Stoner & Doom | 264 |  |  |  | 8 | 20 | 53 | 61 | 103 | 19 |
+| Trip-hop & Downtempo | 259 |  |  |  |  |  | 141 | 67 | 38 | 13 |
+| Blues | 319 | 6 | 19 | 43 | 22 | 16 | 34 | 24 | 100 | 22 |
+| J-rock & Visual kei | 157 |  |  |  |  | 1 | 25 | 51 | 63 | 17 |
+| Industrial & EBM | 234 |  |  |  | 5 | 43 | 65 | 61 | 46 | 14 |
+| Post-rock & Math rock | 298 |  |  |  |  |  | 34 | 51 | 158 | 55 |
+| Progressive & Power metal | 449 |  |  |  |  | 22 | 60 | 166 | 141 | 60 |
+| Symphonic & Gothic metal | 285 |  |  |  |  |  | 32 | 95 | 114 | 44 |
+| Ambient & New age | 249 |  |  |  | 29 | 35 | 40 | 61 | 62 | 22 |
+| Celtic & Irish | 167 |  |  | 3 | 12 | 20 | 28 | 48 | 38 | 18 |
+| Modern country | 316 |  |  |  |  |  | 140 | 80 | 59 | 37 |
+| Classic country | 151 |  |  | 29 | 47 | 75 |  |  |  |  |
 | Classic rock | 370 |  |  | 56 | 198 | 116 |  |  |  |  |
-| Bluegrass | 224 | 2 | 3 | 11 | 20 | 16 | 24 | 57 | 66 | 25 |
-| 40s & 50s Country | 112 | 30 | 72 | 5 |  |  |  |  |  |  |
+| Bluegrass | 241 | 2 | 3 | 13 | 23 | 20 | 26 | 61 | 69 | 24 |
+| 40s & 50s Country | 115 | 29 | 71 | 8 |  |  |  |  |  |  |
 | 50s Rock'n'roll & Doo-wop | 155 | 1 | 93 | 61 |  |  |  |  |  |  |
-| Anime songs | 120 |  |  |  |  |  | 4 | 22 | 59 | 35 |
-| J-pop | 104 |  |  |  |  | 8 | 11 | 19 | 25 | 41 |
+| Anime songs | 120 |  |  |  |  | 1 | 4 | 22 | 58 | 35 |
+| J-pop | 107 |  |  |  |  | 8 | 11 | 22 | 26 | 40 |
 | 90s & 2000s R&B | 337 |  |  |  |  | 1 | 84 | 244 | 8 |  |
-| French hits & Chanson | 293 | 3 | 8 | 45 | 49 | 46 | 26 | 34 | 22 | 59 |
+| French hits & Chanson | 310 | 3 | 9 | 48 | 50 | 50 | 28 | 36 | 24 | 61 |
 | Reggaeton | 282 |  |  |  |  |  |  | 104 | 72 | 106 |
-| Easy listening & Lounge | 152 | 2 | 12 | 24 | 73 | 41 |  |  |  |  |
-| Dancehall | 217 |  |  |  |  | 11 | 86 | 63 | 39 | 18 |
-| Pop rap | 133 |  |  |  |  | 7 | 25 | 52 | 31 | 18 |
-| Fusion & Smooth jazz | 231 |  |  | 5 | 55 | 45 | 48 | 33 | 25 | 20 |
-| Nu-disco & Modern funk | 128 |  |  |  |  |  |  | 16 | 57 | 55 |
-| Vocal jazz & Crooners | 202 | 9 | 47 | 49 | 17 | 10 | 9 | 26 | 20 | 8 |
+| Easy listening & Lounge | 159 | 3 | 14 | 27 | 74 | 41 |  |  |  |  |
+| Dancehall | 216 |  |  |  |  | 11 | 86 | 63 | 39 | 17 |
+| Pop rap | 135 |  |  |  |  | 7 | 25 | 54 | 31 | 18 |
+| Fusion & Smooth jazz | 227 |  |  | 5 | 54 | 45 | 48 | 32 | 24 | 19 |
+| Nu-disco & Modern funk | 124 |  |  |  |  |  |  | 17 | 58 | 49 |
+| Vocal jazz & Crooners | 200 | 9 | 47 | 48 | 17 | 10 | 9 | 26 | 19 | 8 |
 | Neo soul | 292 |  |  |  |  |  | 74 | 172 | 36 | 10 |
 | Latin pop | 247 |  |  |  |  | 7 | 38 | 82 | 79 | 41 |
 | Metalcore | 298 |  |  |  |  |  |  | 136 | 85 | 77 |
-| Big beat & Breakbeat | 187 |  |  |  |  | 2 | 140 | 36 | 9 |  |
+| Big beat & Breakbeat | 189 |  |  |  |  | 2 | 138 | 41 | 8 |  |
 | Trap & Southern rap | 171 |  |  |  |  |  | 9 | 27 | 81 | 54 |
 | Soul & Motown | 249 |  |  | 105 | 112 | 32 |  |  |  |  |
 | Tropical house | 124 |  |  |  |  |  |  |  | 93 | 31 |
 | Disco & Funk | 325 |  |  | 4 | 199 | 118 | 4 |  |  |  |
-| Film scores | 222 | 1 |  | 5 | 11 | 11 | 32 | 48 | 81 | 33 |
+| Film scores | 233 | 1 |  | 6 | 12 | 12 | 34 | 51 | 83 | 34 |
 | West Coast | 102 |  |  |  |  | 13 | 53 | 20 | 11 | 5 |
-| Soul jazz & Groove | 80 |  | 5 | 51 | 23 | 1 |  |  |  |  |
+| Soul jazz & Groove | 89 |  | 6 | 58 | 24 | 1 |  |  |  |  |
 | Dubstep & Bass | 213 |  |  |  |  |  |  | 44 | 152 | 17 |
-| Surf & 60s garage | 95 |  | 2 | 90 | 3 |  |  |  |  |  |
-| Modern & Nu jazz | 285 |  |  |  |  |  | 16 | 29 | 160 | 80 |
+| Surf & 60s garage | 97 |  | 2 | 92 | 3 |  |  |  |  |  |
+| Modern & Nu jazz | 280 |  |  |  |  |  | 17 | 29 | 155 | 79 |
 | Thrash metal | 232 |  |  |  |  | 142 | 53 | 19 | 14 | 4 |
 | Disco | 203 |  |  |  | 135 | 68 |  |  |  |  |
 | Techno & Trance | 217 |  |  |  |  | 3 | 76 | 73 | 17 | 48 |
-| British Invasion & Beat | 155 |  |  | 151 | 4 |  |  |  |  |  |
-| 60s pop & Girl groups | 152 |  | 7 | 144 | 1 |  |  |  |  |  |
-| Dub | 170 |  |  |  | 18 | 23 | 15 | 36 | 54 | 24 |
-| Eurodance & Hands up | 242 |  |  |  |  | 4 | 159 | 71 | 8 |  |
-| Psytrance & Goa | 220 |  |  |  |  |  | 22 | 49 | 92 | 57 |
-| Mexican music | 193 |  | 1 | 1 | 9 | 9 | 10 | 10 | 40 | 113 |
+| British Invasion & Beat | 158 |  |  | 154 | 4 |  |  |  |  |  |
+| 60s pop & Girl groups | 151 |  | 7 | 143 | 1 |  |  |  |  |  |
+| Dub | 171 |  |  |  | 19 | 24 | 18 | 33 | 53 | 24 |
+| Eurodance & Hands up | 245 |  |  |  |  | 4 | 159 | 73 | 9 |  |
+| Psytrance & Goa | 228 |  |  |  |  |  | 25 | 54 | 96 | 53 |
+| Mexican music | 187 |  | 2 | 2 | 9 | 9 | 10 | 11 | 37 | 107 |
 | Funk | 127 |  |  | 3 | 75 | 48 | 1 |  |  |  |
-| Rock en espanol | 219 |  |  | 3 | 2 | 51 | 82 | 39 | 31 | 11 |
-| Musicals & Disney | 165 | 1 | 2 | 5 | 5 | 3 | 29 | 27 | 77 | 15 |
-| Death & Groove metal | 335 |  |  |  |  | 21 | 124 | 76 | 63 | 51 |
-| Bossa nova & Samba | 159 |  | 2 | 24 | 36 | 10 | 19 | 22 | 30 | 16 |
+| Rock en espanol | 224 |  |  | 4 | 5 | 51 | 81 | 39 | 33 | 11 |
+| Musicals & Disney | 164 | 1 | 2 | 5 | 5 | 3 | 29 | 27 | 76 | 15 |
+| Death & Groove metal | 342 |  |  |  |  | 21 | 127 | 78 | 65 | 51 |
+| Bossa nova & Samba | 156 |  | 2 | 24 | 36 | 10 | 19 | 20 | 29 | 16 |
 | Salsa, Bachata & Tropical | 235 |  |  |  | 15 | 21 | 45 | 45 | 66 | 43 |
-| New jack swing | 242 |  |  |  |  | 72 | 170 |  |  |  |
+| New jack swing | 242 |  |  |  |  | 73 | 169 |  |  |  |
 | Magyar rap | 391 |  |  |  |  |  | 3 | 13 | 178 | 197 |
-| Magyar | 1621 |  |  | 6 | 28 | 92 | 164 | 240 | 733 | 358 |
+| Magyar | 1610 |  |  | 6 | 28 | 90 | 163 | 240 | 725 | 358 |
 | Magyar pop | 321 |  |  |  | 1 | 19 | 51 | 52 | 118 | 80 |
 | Magyar rock | 285 |  |  | 1 | 5 | 18 | 38 | 86 | 108 | 29 |
-| Magyar alter | 256 |  |  |  |  |  | 7 | 30 | 190 | 29 |
-| Táncdal & Beat | 64 |  |  | 6 | 14 | 44 |  |  |  |  |
+| Magyar alter | 253 |  |  |  |  |  | 7 | 30 | 187 | 29 |
+| Táncdal & Beat | 62 |  |  | 6 | 14 | 42 |  |  |  |  |
 | Magyar metal | 109 |  |  |  |  | 1 | 3 | 9 | 70 | 26 |
-| Balkan & Gypsy | 149 |  |  |  | 4 | 22 | 16 | 51 | 39 | 17 |
-| Video game music | 143 |  |  |  |  |  | 1 | 24 | 105 | 13 |
+| Balkan & Gypsy | 143 |  |  |  | 4 | 24 | 13 | 46 | 41 | 15 |
+| Video game music | 154 |  |  |  |  |  | 1 | 24 | 112 | 17 |
 | Bebop & Hard bop | 79 | 2 | 23 | 43 | 11 |  |  |  |  |  |
-| Cool & Modal jazz | 92 | 1 | 38 | 42 | 11 |  |  |  |  |  |
-| Free & Spiritual jazz | 123 |  | 7 | 45 | 68 | 3 |  |  |  |  |
+| Cool & Modal jazz | 86 | 1 | 33 | 41 | 11 |  |  |  |  |  |
+| Free & Spiritual jazz | 130 |  | 8 | 49 | 68 | 5 |  |  |  |  |
 | Drum & bass | 223 |  |  |  |  |  | 66 | 39 | 42 | 76 |
-| Hardstyle & Hardcore | 217 |  |  |  |  |  | 24 | 48 | 108 | 37 |
-| Modern blues | 111 |  |  |  |  | 6 | 12 | 11 | 71 | 11 |
-| 50s R&B & Early soul | 124 | 3 | 93 | 28 |  |  |  |  |  |  |
-| Bollywood | 121 |  | 3 | 3 | 4 | 5 | 17 | 40 | 38 | 11 |
-| Italo disco & Eurobeat | 130 |  |  |  | 1 | 114 | 15 |  |  |  |
+| Hardstyle & Hardcore | 209 |  |  |  |  |  | 27 | 42 | 105 | 35 |
+| Modern blues | 108 |  |  |  |  | 6 | 12 | 11 | 68 | 11 |
+| 50s R&B & Early soul | 124 | 4 | 92 | 28 |  |  |  |  |  |  |
+| Bollywood | 128 |  | 6 | 5 | 4 | 5 | 18 | 40 | 38 | 12 |
+| Italo disco & Eurobeat | 134 |  |  |  | 1 | 115 | 18 |  |  |  |
 | Christmas | 215 |  | 12 | 28 | 19 | 13 | 19 | 13 | 54 | 57 |
-| Old school hip-hop | 95 |  |  |  | 2 | 69 | 24 |  |  |  |
-| UK rap, Grime & Drill | 217 |  |  |  |  |  | 2 | 31 | 70 | 114 |
-| Italian hits | 193 |  | 4 | 8 | 25 | 31 | 24 | 18 | 23 | 60 |
-| Gospel | 169 | 1 | 1 | 2 | 9 | 10 | 18 | 33 | 52 | 43 |
-| Electro swing | 163 |  |  |  |  |  | 2 | 16 | 87 | 58 |
-| Gypsy jazz | 87 | 2 |  |  |  | 2 | 6 | 46 | 21 | 3 |
-| Hardcore punk | 202 |  |  |  | 3 | 76 | 15 | 17 | 72 | 19 |
-| German hits & Schlager | 212 |  | 4 | 7 | 17 | 71 | 11 | 16 | 52 | 34 |
-| Folk & Viking metal | 232 |  |  |  |  |  | 11 | 69 | 121 | 31 |
-| Tango | 60 |  | 3 | 4 | 4 |  | 8 | 27 | 13 | 1 |
-| German rap | 261 |  |  |  |  |  | 20 | 22 | 114 | 105 |
+| Old school hip-hop | 96 |  |  |  | 2 | 70 | 24 |  |  |  |
+| UK rap, Grime & Drill | 224 |  |  |  |  |  | 2 | 36 | 73 | 113 |
+| Italian hits | 200 |  | 4 | 8 | 26 | 31 | 25 | 18 | 27 | 61 |
+| Gospel | 173 | 1 | 2 | 1 | 10 | 12 | 20 | 33 | 51 | 43 |
+| Electro swing | 155 |  |  |  |  |  | 2 | 16 | 84 | 53 |
+| Gypsy jazz | 86 | 2 |  |  |  | 2 | 6 | 46 | 20 | 3 |
+| Hardcore punk | 227 |  |  |  | 3 | 78 | 18 | 23 | 80 | 25 |
+| German hits & Schlager | 219 |  | 5 | 9 | 20 | 72 | 13 | 17 | 51 | 32 |
+| Folk & Viking metal | 248 |  |  |  |  |  | 13 | 73 | 125 | 37 |
+| German rap | 265 |  |  |  |  |  | 20 | 28 | 112 | 105 |
 | Magyar dance | 62 |  |  |  |  | 1 | 29 | 12 | 18 | 2 |
-| Mulatós | 82 |  |  |  |  | 1 | 10 | 11 | 56 | 4 |
-| Magyar népzene & Folk | 105 |  |  |  |  | 6 | 21 | 30 | 47 | 1 |
-| Phonk | 207 |  |  |  |  |  |  |  | 12 | 195 |
+| Mulatós | 78 |  |  |  |  | 1 | 10 | 11 | 52 | 4 |
+| Magyar népzene & Folk | 103 |  |  |  |  | 6 | 20 | 30 | 46 | 1 |
+| Phonk | 199 |  |  |  |  |  |  |  | 13 | 186 |
 
-Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When You're Down and Out: blues + jazz; Ella Fitzgerald – A-Tisket, A-Tasket: jazz + swing + vocal-jazz; Judy Garland – Over the Rainbow: jazz + musicals + soundtracks; Nat King Cole Trio – Straighten Up And Fly Right: swing + vocal-jazz + jazz; Lionel Hampton And His Orchestra – Hey! Ba-Ba-Re-Bop: early-rnb + swing + jazz; Merle Travis – Nine Pound Hammer: early-country + bluegrass)
+Songs in more than one genre: 5130 (e.g. Bessie Smith – Nobody Knows You When You're Down and Out: blues + jazz; Ella Fitzgerald – A-Tisket, A-Tasket: jazz + swing + vocal-jazz; Judy Garland – Over the Rainbow: jazz + musicals + soundtracks; Nat King Cole Trio – Straighten Up And Fly Right: swing + vocal-jazz + jazz; Lionel Hampton And His Orchestra – Hey! Ba-Ba-Re-Bop: early-rnb + swing + jazz; Merle Travis – Nine Pound Hammer: early-country + bluegrass)
 
 ### Afrobeats & Amapiano: top 15 by popularity in the genre
 
 1. Rema – Calm Down (2022, easy)
 2. Tyla – Water (2023, easy)
 3. Tyla – CHANEL (2025, easy)
-4. Oxlade – KU LO SA - A COLORS SHOW (2022, easy)
-5. Shakira – Dai Dai (2026, easy)
-6. Drake – One Dance (2016, easy)
+4. Shakira – Dai Dai (2026, easy)
+5. Drake – One Dance (2016, easy)
+6. Oxlade – KU LO SA - A COLORS SHOW (2022, easy)
 7. Wizkid – Essence (feat. Justin Bieber & Tems) (2020, easy)
 8. CKay – love nwantiti (ah ah ah) (2019, easy)
-9. Tyla – PUSH 2 START (2024, easy)
-10. Tems – Me & U (2023, easy)
+9. Tems – Me & U (2023, easy)
+10. Tyla – PUSH 2 START (2024, easy)
 11. Libianca – People (feat. Ayra Starr & Omah Lay) (2022, easy)
 12. Burna Boy – Last Last (2022, easy)
 13. Ayra Starr – Rush (2021, easy)
@@ -187,8 +186,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 5. Alexander Rybak – Fairytale (2009, easy)
 6. ABBA – Waterloo (1974, easy)
 7. Duncan Laurence – Arcade (2019, easy)
-8. Loreen – Tattoo (2023, easy)
-9. Rema – Calm Down (2022, easy)
+8. Rema – Calm Down (2022, easy)
+9. Loreen – Tattoo (2023, easy)
 10. BLACKPINK – How You Like That (2020, easy)
 11. Coldplay – My Universe (2021, easy)
 12. JENNIE – like JENNIE (2025, easy)
@@ -234,16 +233,16 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 
 ### Electronic: top 15 by popularity in the genre
 
-1. Avicii – Wake Me Up (2013, easy)
-2. Aqua – Barbie Girl (1997, easy)
-3. David Guetta – Titanium (feat. Sia) (2011, easy)
+1. David Guetta – Titanium (feat. Sia) (2011, easy)
+2. Avicii – Wake Me Up (2013, easy)
+3. Aqua – Barbie Girl (1997, easy)
 4. Daft Punk – One More Time (2000, easy)
 5. Cher – Believe (1998, easy)
 6. The Weeknd – Blinding Lights (2019, easy)
 7. Kylie Minogue – Can't Get You out of My Head (2001, easy)
 8. Flo Rida – Right Round (2009, easy)
-9. Robert Miles – Children (1995, easy)
-10. Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) (1987, easy)
+9. Whitney Houston – I Wanna Dance with Somebody (Who Loves Me) (1987, easy)
+10. Robert Miles – Children (1995, easy)
 11. LMFAO – Party Rock Anthem (2011, easy)
 12. a-ha – Take on Me (1984, easy)
 13. Britney Spears – ...Baby One More Time (1998, easy)
@@ -299,8 +298,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 9. Ricky Martin – Livin' la Vida Loca (1999, easy)
 10. Bad Bunny – BAILE INoLVIDABLE (2025, easy)
 11. Bad Bunny – Tití Me Preguntó (2022, easy)
-12. Enrique Iglesias – I Like It (2010, easy)
-13. KAROL G – Si Antes Te Hubiera Conocido (2024, easy)
+12. KAROL G – Si Antes Te Hubiera Conocido (2024, easy)
+13. Enrique Iglesias – I Like It (2010, easy)
 14. Cardi B – I Like It (2018, easy)
 15. Juanes – La Camisa Negra (2004, easy)
 
@@ -316,8 +315,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 8. GIMS & DYSTINCT – SPIDER (2024, easy)
 9. Hamza – KYKY2BONDY (2025, easy)
 10. RnBoi – MON BÉBÉ (2025, easy)
-11. PNL – Au DD (2019, easy)
-12. SDM – CARTIER SANTOS (2024, easy)
+11. SDM – CARTIER SANTOS (2024, easy)
+12. PNL – Au DD (2019, easy)
 13. Lacrim – No lo sé (2024, easy)
 14. IAM – Je danse le Mia (1993, easy)
 15. Tiakola – Meuda (2022, easy)
@@ -424,8 +423,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 8. Queen – Bohemian Rhapsody (1975, easy)
 9. Bon Jovi – Livin' On A Prayer (1986, easy)
 10. Foster The People – Pumped Up Kicks (2010, easy)
-11. The Beatles – Let It Be (1970, easy)
-12. Blur – Song 2 (1997, easy)
+11. Blur – Song 2 (1997, easy)
+12. The Beatles – Let It Be (1970, easy)
 13. Cyndi Lauper – Girls Just Want to Have Fun (1983, easy)
 14. Bon Jovi – It's My Life (2000, easy)
 15. Kate Bush – Running Up That Hill (A Deal With God) (1985, easy)
@@ -443,8 +442,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 9. Daft Punk – Get Lucky (2013, easy)
 10. Breakbot – Baby I'm Yours (2010, easy)
 11. Daft Punk – Digital Love (2001, easy)
-12. Justice – D.A.N.C.E (2007, easy)
-13. Justice – Genesis (2007, easy)
+12. Justice – Genesis (2007, easy)
+13. Justice – D.A.N.C.E (2007, easy)
 14. Daft Punk – Instant Crush (2013, easy)
 15. Air – Sexy Boy (1998, easy)
 
@@ -454,33 +453,33 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Cocteau Twins – Cherry-coloured Funk (1990, easy)
 3. Mazzy Star – Fade Into You (1993, easy)
 4. Deftones – Be Quiet and Drive (Far Away) (1997, easy)
-5. my bloody valentine – Sometimes (1991, easy)
-6. Cocteau Twins – Lorelei (1984, easy)
+5. Cocteau Twins – Lorelei (1984, easy)
+6. my bloody valentine – Sometimes (1991, easy)
 7. Spiritualized – Ladies and gentlemen we are floating in space (1997, easy)
-8. Cigarettes After Sex – K. (2016, easy)
-9. my bloody valentine – When You Sleep (1991, easy)
-10. Duster – Inside Out (1998, easy)
-11. Cigarettes After Sex – Nothing's Gonna Hurt You Baby (2012, easy)
-12. Julee Cruise – Falling (1989, easy)
-13. Lana Del Rey – Video Games (2011, easy)
-14. Youth Lagoon – 17 (2011, easy)
-15. Slowdive – Sugar for the Pill (2017, easy)
+8. Have a Nice Life – Bloodhail (2008, easy)
+9. This Mortal Coil – Song To The Siren (1983, easy)
+10. Cigarettes After Sex – K. (2016, easy)
+11. my bloody valentine – When You Sleep (1991, easy)
+12. Duster – Inside Out (1998, easy)
+13. Julee Cruise – Falling (1989, easy)
+14. Lana Del Rey – Video Games (2011, easy)
+15. Cigarettes After Sex – Nothing's Gonna Hurt You Baby (2012, easy)
 
 ### Synthwave: top 15 by popularity in the genre
 
 1. The Weeknd – Blinding Lights (2019, easy)
 2. Tycho – A Walk (2011, easy)
-3. Perturbator – Future Club (2014, easy)
-4. Mr.Kitty – After Dark (2014, easy)
+3. Mr.Kitty – After Dark (2014, easy)
+4. Perturbator – Future Club (2014, easy)
 5. FM-84 – Running in the Night (2016, easy)
 6. Kyle Dixon & Michael Stein – Stranger Things (2016, easy)
 7. Kavinsky – Nightcall (2010, easy)
-8. Gunship – Tech Noir (2015, easy)
-9. The Midnight – Jason (2016, easy)
-10. The Midnight – Los Angeles (2014, easy)
-11. Gunship – When You Grow Up, Your Heart Dies (2018, easy)
-12. Lazerhawk – Overdrive (2010, easy)
-13. The Midnight – Sunset (2016, easy)
+8. Neon Indian – Polish Girl (2011, easy)
+9. Gunship – Tech Noir (2015, easy)
+10. Com Truise – Brokendate (2011, easy)
+11. The Midnight – Jason (2016, easy)
+12. The Midnight – Los Angeles (2014, easy)
+13. Gunship – When You Grow Up, Your Heart Dies (2018, easy)
 14. The Weeknd – In Your Eyes (2020, easy)
 15. Kavinsky – Pacific Coast Highway (2010, easy)
 
@@ -494,13 +493,13 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 6. Green Day – American Idiot (2004, easy)
 7. Green Day – Wake Me up When September Ends (2004, easy)
 8. My Chemical Romance – Welcome to the Black Parade (2006, easy)
-9. Avril Lavigne – Sk8er Boi (2002, easy)
-10. Thirty Seconds To Mars – The Kill (Bury Me) (2005, easy)
+9. Thirty Seconds To Mars – The Kill (Bury Me) (2005, easy)
+10. Avril Lavigne – Sk8er Boi (2002, easy)
 11. Paramore – Misery Business (2007, easy)
 12. Evanescence – My Immortal (2003, easy)
 13. Hoobastank – The Reason (2003, easy)
-14. My Chemical Romance – Teenagers (2006, easy)
-15. My Chemical Romance – Helena (2004, easy)
+14. My Chemical Romance – Helena (2004, easy)
+15. My Chemical Romance – Teenagers (2006, easy)
 
 ### EDM & Big room: top 15 by popularity in the genre
 
@@ -523,8 +522,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 ### Film & TV songs: top 15 by popularity in the genre
 
 1. Whitney Houston – I Will Always Love You (1992, easy)
-2. Survivor – Eye of the Tiger (1982, easy)
-3. The Police – Every Breath You Take (1983, easy)
+2. The Police – Every Breath You Take (1983, easy)
+3. Survivor – Eye of the Tiger (1982, easy)
 4. Eminem – Lose Yourself (2002, easy)
 5. Bryan Adams – (Everything I Do) I Do It For You (1991, easy)
 6. The Verve – Bitter Sweet Symphony (1997, easy)
@@ -536,7 +535,7 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 12. Whitney Houston – I Have Nothing (1992, easy)
 13. Berlin – Take My Breath Away (1986, easy)
 14. Starship – Nothing's Gonna Stop Us Now (1987, easy)
-15. Wiz khalifa – See You Again (feat. Charlie Puth) (2015, easy)
+15. Phil Collins – In the Air Tonight (1981, easy)
 
 ### One-hit wonders: top 15 by popularity in the genre
 
@@ -580,8 +579,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. The Lumineers – Ho Hey (2012, easy)
 3. Arcade Fire – The Suburbs (2010, easy)
 4. Vance Joy – Riptide (2013, easy)
-5. Edward Sharpe & The Magnetic Zeros – Home (2009, easy)
-6. Bon Iver – Skinny Love (2007, easy)
+5. Bon Iver – Skinny Love (2007, easy)
+6. Edward Sharpe & The Magnetic Zeros – Home (2009, easy)
 7. Mumford & Sons – I Will Wait (2012, easy)
 8. Radical Face – Welcome Home, Son (2007, easy)
 9. The Shins – New Slang (2000, easy)
@@ -589,8 +588,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 11. Mumford & Sons – Little Lion Man (2008, easy)
 12. The Strumbellas – Spirits (2015, easy)
 13. Of Monsters and Men – Dirty Paws (2011, easy)
-14. Adrianne Lenker – anything (2020, easy)
-15. Noah Kahan – Stick Season (2022, easy)
+14. Noah Kahan – Stick Season (2022, easy)
+15. Adrianne Lenker – anything (2020, easy)
 
 ### Folk & Singer-songwriter: top 15 by popularity in the genre
 
@@ -604,8 +603,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 8. Dolly Parton – Jolene (1973, easy)
 9. Jason Mraz – I'm Yours (2008, easy)
 10. Simon & Garfunkel – The Boxer (1969, easy)
-11. The Pogues – Fairytale of New York (feat. Kirsty MacColl) (1987, easy)
-12. Paul Simon – You Can Call Me Al (1986, easy)
+11. Paul Simon – You Can Call Me Al (1986, easy)
+12. The Pogues – Fairytale of New York (feat. Kirsty MacColl) (1987, easy)
 13. Simon & Garfunkel – Bridge Over Troubled Water (1970, easy)
 14. Ed Sheeran – The A Team (2010, easy)
 15. Billy Joel – Piano Man (1973, easy)
@@ -750,8 +749,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 10. Pearl Jam – Alive (1991, easy)
 11. Alice In Chains – Would? (1992, easy)
 12. The Smashing Pumpkins – 1979 (1995, easy)
-13. Linkin Park – Numb (2003, easy)
-14. Foo Fighters – Learn to Fly (1999, easy)
+13. Foo Fighters – Learn to Fly (1999, easy)
+14. Linkin Park – Numb (2003, easy)
 15. Red Hot Chili Peppers – Scar Tissue (1999, easy)
 
 ### Soft rock & Ballads: top 15 by popularity in the genre
@@ -774,21 +773,21 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 
 ### Hyperpop: top 15 by popularity in the genre
 
-1. Rebzyyx – all I want is you (feat. hoshie star) (2021, easy)
-2. ElyOtto – SugarCrash! (2020, easy)
+1. ElyOtto – SugarCrash! (2020, easy)
+2. Rebzyyx – all I want is you (feat. hoshie star) (2021, easy)
 3. Underscores – Music (2025, easy)
 4. Charli xcx – 360 (2024, easy)
-5. 2hollis – crush (2024, easy)
-6. 100 gecs – hand crushed by a mallet (2019, easy)
-7. glaive – astrid (2020, easy)
-8. PinkPantheress – Pain (2021, easy)
-9. Charli xcx – claws (2020, easy)
-10. 100 gecs – stupid horse (2019, easy)
-11. SOPHIE – Ponyboy (2017, easy)
-12. Madonna & Nicki Minaj – Bitch I'm Madonna (2014, easy)
-13. 2hollis – poster boy (2023, easy)
-14. Moe Shop – Notice (2018, easy)
-15. Charli xcx – Unlock it (Lock It) (2017, easy)
+5. 100 gecs – hand crushed by a mallet (2019, easy)
+6. Charli xcx – claws (2020, easy)
+7. PinkPantheress – Pain (2021, easy)
+8. glaive – astrid (2020, easy)
+9. 100 gecs – stupid horse (2019, easy)
+10. SOPHIE – Ponyboy (2017, easy)
+11. Madonna & Nicki Minaj – Bitch I'm Madonna (2014, easy)
+12. Charli xcx – Unlock it (Lock It) (2017, easy)
+13. Moe Shop – Notice (2018, easy)
+14. LIZ – When I Rule the World (2015, easy)
+15. SOPHIE – Immaterial (2018, easy)
 
 ### UK garage: top 15 by popularity in the genre
 
@@ -798,14 +797,14 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 4. Gorillaz – Clint Eastwood (2000, easy)
 5. PinkPantheress – Illegal (2025, easy)
 6. BL3SS x CamrinWatsin – Kisses (ft. bbyclose) (2024, easy)
-7. Notion – Hooked (2019, easy)
-8. Craig David – Fill Me In (2000, easy)
+7. Craig David – Fill Me In (2000, easy)
+8. Notion – Hooked (2019, easy)
 9. Sammy Virji – If U Need It (2023, easy)
-10. Ian Asher – Black Out Days (Stay Away) (2025, easy)
-11. Daniel Bedingfield – Gotta Get Thru This (2000, easy)
-12. Disclosure – White Noise (2013, easy)
+10. Daniel Bedingfield – Gotta Get Thru This (2000, easy)
+11. Disclosure – White Noise (2013, easy)
+12. Ian Asher – Black Out Days (Stay Away) (2025, easy)
 13. Jamie xx – Sleep Sound (2015, easy)
-14. Overmono – Good Lies (2023, easy)
+14. PinkPantheress – Just for Me (2021, easy)
 15. James Hype – Waterfalls (2025, easy)
 
 ### Eurovision: top 15 by popularity in the genre
@@ -824,7 +823,7 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 12. Joost – Europapa (2024, easy)
 13. JJ – Wasted Love (2025, easy)
 14. Käärijä – Cha Cha Cha (2023, easy)
-15. Kaj – Bara Bada Bastu (2025, easy)
+15. Måns Zelmerlöw – Heroes (2015, easy)
 
 ### Teen pop & Boy bands: top 15 by popularity in the genre
 
@@ -912,8 +911,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 10. Christina Aguilera – Candyman (2006, easy)
 11. Frank Sinatra – That's Life (1966, easy)
 12. Tones and I – Dance Monkey (2019, easy)
-13. Paul Anka – Smells Like Teen Spirit (2005, easy)
-14. Frank Sinatra – Strangers In The Night (1966, easy)
+13. Frank Sinatra – Strangers In The Night (1966, easy)
+14. Paul Anka – Smells Like Teen Spirit (2005, easy)
 15. Nat King Cole – L-O-V-E (1964, easy)
 
 ### Jazz: top 15 by popularity in the genre
@@ -922,17 +921,17 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Frank Sinatra – Fly Me To The Moon (1964, easy)
 3. Laufey – From The Start (2023, easy)
 4. Parov Stelar – Catgroove (2009, easy)
-5. St Germain – Rose rouge (2000, easy)
-6. Nina Simone – Feeling Good (1965, easy)
-7. The Dave Brubeck Quartet – Take Five (1959, easy)
-8. Frank Sinatra – Theme From New York, New York (1980, easy)
+5. Nina Simone – Feeling Good (1965, easy)
+6. St Germain – Rose rouge (2000, easy)
+7. Frank Sinatra – Theme From New York, New York (1980, easy)
+8. The Dave Brubeck Quartet – Take Five (1959, easy)
 9. Dua Lipa – Levitating (2020, easy)
 10. Bill Withers – Ain't No Sunshine (1971, easy)
 11. Koop – Koop Island Blues (2006, easy)
 12. Caravan Palace – Jolie Coquine (2008, easy)
-13. Dave Brubeck – Take Five (1959, easy)
-14. Elis Regina – Águas De Março (1974, easy)
-15. Alannah Myles – Black Velvet (1989, easy)
+13. Alannah Myles – Black Velvet (1989, easy)
+14. Dave Brubeck – Take Five (1959, easy)
+15. Elis Regina – Águas De Março (1974, easy)
 
 ### K-pop: top 15 by popularity in the genre
 
@@ -949,8 +948,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 11. BTS – Permission to Dance (2021, easy)
 12. BLACKPINK – Pink Venom (2022, easy)
 13. BLACKPINK – Shut Down (2022, easy)
-14. BTS – DNA (2017, easy)
-15. NewJeans – Super Shy (2023, easy)
+14. NewJeans – Super Shy (2023, easy)
+15. BTS – DNA (2017, easy)
 
 ### Hard rock & Glam: top 15 by popularity in the genre
 
@@ -1098,21 +1097,21 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 
 ### Americana & Alt-country: top 15 by popularity in the genre
 
-1. The Lumineers – Ho Hey (2012, easy)
-2. Johnny Cash – The Man Comes Around (2002, easy)
-3. The Wallflowers – One Headlight (1996, easy)
-4. The Offspring – Why Don't You Get A Job (1998, easy)
-5. The Dead South – In Hell I'll Be in Good Company (2014, easy)
-6. Marc Cohn – Walking in Memphis (1991, easy)
-7. Johnny Cash – God's Gonna Cut You Down (2006, easy)
-8. Ella Langley – Choosin' Texas (2025, easy)
-9. Noah Kahan – The Great Divide (2026, easy)
+1. Chris Isaak – Wicked Game (1989, easy)
+2. The Lumineers – Ho Hey (2012, easy)
+3. Johnny Cash – The Man Comes Around (2002, easy)
+4. The Wallflowers – One Headlight (1996, easy)
+5. The Offspring – Why Don't You Get A Job (1998, easy)
+6. The Dead South – In Hell I'll Be in Good Company (2014, easy)
+7. Marc Cohn – Walking in Memphis (1991, easy)
+8. Johnny Cash – God's Gonna Cut You Down (2006, easy)
+9. Ella Langley – Choosin' Texas (2025, easy)
 10. The Offspring – Americana (1998, easy)
-11. Uncle Lucius – Keep The Wolves Away (2012, easy)
-12. The Offspring – Staring At The Sun (1998, easy)
-13. The Red Clay Strays – Wondering Why (2022, easy)
-14. Tyler Childers – Feathered Indians (2017, easy)
-15. The Offspring – Have You Ever (1998, easy)
+11. Noah Kahan – The Great Divide (2026, easy)
+12. Uncle Lucius – Keep The Wolves Away (2012, easy)
+13. Cowboy Junkies – Sweet Jane (1988, easy)
+14. The Offspring – Staring At The Sun (1998, easy)
+15. The Red Clay Strays – Wondering Why (2022, easy)
 
 ### Country: top 15 by popularity in the genre
 
@@ -1165,8 +1164,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 11. HIM – Join Me in Death (1999, easy)
 12. Joy Division – Love Will Tear Us Apart (1980, easy)
 13. Siouxsie And The Banshees – Spellbound (1981, easy)
-14. Bauhaus – Bela Lugosi's Dead (1979, easy)
-15. Joy Division – Disorder (1979, easy)
+14. This Mortal Coil – Song To The Siren (1983, easy)
+15. Bauhaus – Bela Lugosi's Dead (1979, easy)
 
 ### Heavy & Thrash metal: top 15 by popularity in the genre
 
@@ -1195,9 +1194,9 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 5. Electric Wizard – Funeralopolis (2000, easy)
 6. DOWN – Bury Me in Smoke (1995, easy)
 7. Black Sabbath – Iron Man (1970, easy)
-8. Red Fang – Wires (2011, easy)
-9. Electric Wizard – Dopethrone (2000, easy)
-10. Black Sabbath – Paranoid (1970, easy)
+8. Electric Wizard – Dopethrone (2000, easy)
+9. Black Sabbath – Paranoid (1970, easy)
+10. Red Fang – Wires (2011, easy)
 11. Black Sabbath – Planet Caravan (1970, easy)
 12. Queens of the Stone Age – The Lost Art Of Keeping A Secret (2000, easy)
 13. Type O Negative – Love You to Death (1996, easy)
@@ -1220,7 +1219,7 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 12. Massive Attack – Karmacoma (1994, easy)
 13. Massive Attack – Dissolved Girl (1998, easy)
 14. Air – All I Need (feat. Beth Hirsch) (1998, easy)
-15. Hooverphonic – Mad About You (2000, easy)
+15. Björk – Army Of Me (1995, easy)
 
 ### Blues: top 15 by popularity in the genre
 
@@ -1250,13 +1249,13 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 6. LiSA – Gurenge (2019, easy)
 7. Sakanaction – Kaiju (2025, easy)
 8. QUEEN BEE – Mephisto (2023, easy)
-9. ONE OK ROCK – Clock Strikes (2013, easy)
-10. Flow – Sign (2010, easy)
+9. Flow – Sign (2010, easy)
+10. ONE OK ROCK – Clock Strikes (2013, easy)
 11. SiM – The Rumbling (TV Size) (2022, easy)
 12. Flow – Go!!! (2004, easy)
 13. Flow – Colors (2006, easy)
-14. Asian Kung-Fu Generation – After Dark (2007, easy)
-15. L'Arc-en-Ciel – READY STEADY GO (2004, easy)
+14. L'Arc-en-Ciel – READY STEADY GO (2004, easy)
+15. Asian Kung-Fu Generation – After Dark (2007, easy)
 
 ### Industrial & EBM: top 15 by popularity in the genre
 
@@ -1264,17 +1263,17 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Rammstein – Pussy (2008, easy)
 3. Rammstein – Engel (1997, easy)
 4. Nine Inch Nails – Closer (1994, easy)
-5. Rob Zombie – Dragula (1998, easy)
-6. Rammstein – Deutschland (2019, easy)
-7. Rammstein – Du hast (1997, easy)
-8. Marilyn Manson – The Beautiful People (1996, easy)
+5. Rammstein – Deutschland (2019, easy)
+6. Rob Zombie – Dragula (1998, easy)
+7. Marilyn Manson – The Beautiful People (1996, easy)
+8. Rammstein – Du hast (1997, easy)
 9. Rammstein – Du riechst so gut (1995, easy)
 10. Nine Inch Nails – The Hand That Feeds (2005, easy)
 11. Nine Inch Nails – Head Like A Hole (1989, easy)
 12. Marilyn Manson – This Is The New Shit (2003, easy)
 13. Rammstein – Sonne (2001, easy)
-14. Depeche Mode – Stripped (1986, easy)
-15. Nine Inch Nails – Down In It (1989, easy)
+14. Eisbrecher – Verrückt (2012, easy)
+15. Depeche Mode – Stripped (1986, easy)
 
 ### Post-rock & Math rock: top 15 by popularity in the genre
 
@@ -1284,15 +1283,15 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 4. Sigur Rós – Svefn-g-englar (1999, easy)
 5. Balmorhea – Remembrance (2009, easy)
 6. Black Country, New Road – The Place Where He Inserted the Blade (2022, easy)
-7. Russian Circles – Harper Lewis (2008, easy)
-8. The Fall of Troy – F.C.P.R.E.M.I.X. (2005, easy)
-9. Sigur Rós – Olsen olsen (1999, easy)
-10. This Will Destroy You – The Mighty Rio Grande (2008, easy)
-11. Slint – Good Morning, Captain (1991, easy)
-12. American Football – Never Meant (1999, easy)
-13. God Is An Astronaut – All Is Violent, All Is Bright (2005, easy)
-14. This Will Destroy You – They Move on Tracks of Never-Ending Light (2008, easy)
-15. Talk Talk – After The Flood (1991, normal)
+7. Polyphia – Playing God (2022, easy)
+8. Explosions in the Sky – First Breath After Coma (2003, easy)
+9. Russian Circles – Harper Lewis (2008, easy)
+10. The Fall of Troy – F.C.P.R.E.M.I.X. (2005, easy)
+11. Sigur Rós – Olsen olsen (1999, easy)
+12. This Will Destroy You – The Mighty Rio Grande (2008, easy)
+13. Slint – Good Morning, Captain (1991, easy)
+14. God Is An Astronaut – All Is Violent, All Is Bright (2005, easy)
+15. American Football – Never Meant (1999, easy)
 
 ### Progressive & Power metal: top 15 by popularity in the genre
 
@@ -1306,9 +1305,9 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 8. Evanescence – Lithium (2006, easy)
 9. TOOL – The Pot (2006, easy)
 10. Iron Maiden – Seventh Son of a Seventh Son (1988, easy)
-11. TOOL – Sober (1993, easy)
-12. TOOL – Lateralus (2001, easy)
-13. System of A Down – Question! (2005, easy)
+11. TOOL – Lateralus (2001, easy)
+12. System of A Down – Question! (2005, easy)
+13. TOOL – Sober (1993, easy)
 14. Nightwish – Amaranth (2007, easy)
 15. TOOL – Stinkfist (1996, easy)
 
@@ -1339,8 +1338,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 5. Dead Can Dance – The Host of Seraphim (1988, easy)
 6. Enya – Only Time (2000, easy)
 7. Tycho – A Walk (2011, easy)
-8. Brian Eno – 1/1 (1978, easy)
-9. Era – Ameno (1996, easy)
+8. Era – Ameno (1996, easy)
+9. Brian Eno – 1/1 (1978, easy)
 10. Enigma – Return To Innocence (1993, easy)
 11. Yiruma – River Flows in You (2001, easy)
 12. Secret Garden – Nocturne (1995, easy)
@@ -1350,21 +1349,21 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 
 ### Celtic & Irish: top 15 by popularity in the genre
 
-1. Hozier – Take Me to Church (2013, easy)
-2. Enya – Only Time (2000, easy)
-3. Loreena McKennitt – The Mystic's Dream (1994, easy)
-4. Dropkick Murphys – I'm Shipping Up To Boston (2005, easy)
-5. Secret Garden – Nocturne (1995, easy)
-6. Enya – Orinoco Flow (1988, easy)
-7. The Pogues – Dirty Old Town (1985, easy)
-8. The Irish Rovers – Drunken Sailor (2012, easy)
-9. The Corrs – Runaway (1995, easy)
-10. The Real McKenzies – Chip (2008, easy)
+1. Thin Lizzy – Whiskey In The Jar (1972, easy)
+2. Hozier – Take Me to Church (2013, easy)
+3. Enya – Only Time (2000, easy)
+4. Loreena McKennitt – The Mystic's Dream (1994, easy)
+5. Dropkick Murphys – I'm Shipping Up To Boston (2005, easy)
+6. Secret Garden – Nocturne (1995, easy)
+7. Enya – Orinoco Flow (1988, easy)
+8. The Pogues – Dirty Old Town (1985, easy)
+9. The Irish Rovers – Drunken Sailor (2012, easy)
+10. The Corrs – Runaway (1995, easy)
 11. Dropkick Murphys – Rose Tattoo (2012, easy)
-12. The Pogues – Fairytale of New York (feat. Kirsty MacColl) (1987, easy)
-13. The Dubliners – Whiskey in the Jar (1967, easy)
-14. Dropkick Murphys – Johnny I Hardly Knew Ya (2007, easy)
-15. Dropkick Murphys – The Boys Are Back (2013, easy)
+12. The Real McKenzies – Chip (2008, easy)
+13. The Pogues – Fairytale of New York (feat. Kirsty MacColl) (1987, easy)
+14. Loreena McKennitt – All Souls Night (1991, easy)
+15. Dropkick Murphys – Johnny I Hardly Knew Ya (2007, easy)
 
 ### Modern country: top 15 by popularity in the genre
 
@@ -1430,13 +1429,13 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 6. The Dead South – Banjo Odyssey (2013, easy)
 7. The Devil Makes Three – Old Number Seven (2002, easy)
 8. The SteelDrivers – Blue Side Of The Mountain (2008, easy)
-9. Colter Wall – The Devil Wears a Suit and Tie (2015, easy)
-10. The Osborne Brothers – Rocky Top (1967, easy)
+9. The Osborne Brothers – Rocky Top (1967, easy)
+10. Colter Wall – The Devil Wears a Suit and Tie (2015, easy)
 11. Doc Watson – Deep River Blues (1964, normal)
-12. The Dead South – The Recap (2014, easy)
-13. Kenny Rogers – Coward Of The County (1979, easy)
+12. Trampled By Turtles – Wait so Long (2010, easy)
+13. The Dead South – The Recap (2014, easy)
 14. The Dead South – Gunslinger's Glory (2016, easy)
-15. Trampled By Turtles – Wait so Long (2010, easy)
+15. Kenny Rogers – Coward Of The County (1979, easy)
 
 ### 40s & 50s Country: top 15 by popularity in the genre
 
@@ -1447,8 +1446,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 5. Patsy Cline – I Fall To Pieces (1961, fan)
 6. Johnny Horton – The Battle Of New Orleans (1959, easy)
 7. Hank Williams – I'm So Lonesome I Could Cry (1949, easy)
-8. Johnny Cash – Folsom Prison Blues (1955, easy)
-9. Hank Williams – I Saw The Light (1948, easy)
+8. Hank Williams – I Saw The Light (1948, easy)
+9. Johnny Cash – Folsom Prison Blues (1955, easy)
 10. Elvis Presley – Don't Be Cruel (1956, easy)
 11. Patsy Cline – Walkin' After Midnight (1957, easy)
 12. Jimmie Rodgers – In the Jailhouse Now (1928, fan)
@@ -1481,8 +1480,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 3. Ikimonogakari – Blue Bird (2008, easy)
 4. yui – Again (2009, easy)
 5. SiM – The Rumbling (TV Size) (2022, easy)
-6. LiSA – Crossing Field (2012, easy)
-7. Creepy Nuts – Otonoke (2024, easy)
+6. Creepy Nuts – Otonoke (2024, easy)
+7. LiSA – Crossing Field (2012, easy)
 8. Kenshi Yonezu – IRIS OUT (2025, easy)
 9. KANA-BOON – Silhouette (2014, easy)
 10. Creepy Nuts – Bling-Bang-Bang-Born (2024, easy)
@@ -1498,17 +1497,17 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Kenshi Yonezu – Lemon (2018, easy)
 3. Creepy Nuts – Bling-Bang-Bang-Born (2024, easy)
 4. Kenshi Yonezu – IRIS OUT (2025, easy)
-5. Teriyaki Boyz – Tokyo Drift (Fast & Furious) (2006, easy)
-6. Creepy Nuts – Otonoke (2024, easy)
+5. Creepy Nuts – Otonoke (2024, easy)
+6. Teriyaki Boyz – Tokyo Drift (Fast & Furious) (2006, easy)
 7. YOASOBI – Idol (2023, easy)
-8. ONE OK ROCK – The Beginning (2012, easy)
-9. Kenshi Yonezu – JANE DOE (2025, easy)
+8. Kenshi Yonezu – JANE DOE (2025, easy)
+9. ONE OK ROCK – The Beginning (2012, easy)
 10. King Gnu – SPECIALZ (2023, easy)
 11. LiSA – Gurenge (2019, easy)
 12. yui – Again (2009, easy)
 13. LiSA – Crossing Field (2012, easy)
-14. Kenshi Yonezu – Peace Sign (2017, easy)
-15. OFFICIAL HIGE DANDISM – Pretender (2019, normal)
+14. OFFICIAL HIGE DANDISM – Pretender (2019, easy)
+15. Kenshi Yonezu – Peace Sign (2017, normal)
 
 ### 90s & 2000s R&B: top 15 by popularity in the genre
 
@@ -1541,10 +1540,10 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 9. Joe Dassin – Et si tu n'existais pas (1975, easy)
 10. ZAZ – Je veux (2010, easy)
 11. Édith Piaf – Hymne à l'amour (1950, easy)
-12. Céline Dion – Pour que tu m'aimes encore (1995, easy)
-13. Joe Dassin – L'été indien (1975, easy)
+12. Joe Dassin – L'été indien (1975, easy)
+13. Céline Dion – Pour que tu m'aimes encore (1995, easy)
 14. Joe Dassin – Les Champs-Elysées (1969, easy)
-15. Stromae – Ma Meilleure Ennemie ft. Coldplay (2025, easy)
+15. Stromae – Tous les mêmes (2013, easy)
 
 ### Reggaeton: top 15 by popularity in the genre
 
@@ -1574,8 +1573,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 6. Frank Sinatra – Fly Me To The Moon (1964, easy)
 7. Bee Gees – How Deep Is Your Love (1977, easy)
 8. Toto – Rosanna (1982, easy)
-9. Elton John – Your Song (1970, easy)
-10. Frank Sinatra – Theme From New York, New York (1980, easy)
+9. Frank Sinatra – Theme From New York, New York (1980, easy)
+10. Elton John – Your Song (1970, easy)
 11. Roberta Flack – Killing Me Softly With His Song (1973, easy)
 12. Cyndi Lauper – Time After Time (1983, easy)
 13. Simply Red – Holding Back the Years (1985, easy)
@@ -1649,10 +1648,10 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 9. Calvin Harris – Promises (2018, easy)
 10. Justice – D.A.N.C.E (2007, easy)
 11. Jamiroquai – Little L (2001, easy)
-12. Calvin Harris – Slide (feat. Frank Ocean & Migos) (2017, easy)
+12. Jungle – Casio (2018, easy)
 13. Duck Sauce – Barbra Streisand (2009, easy)
-14. Jungle – Back On 74 (2023, easy)
-15. Tom Misch – Disco Yes (2018, easy)
+14. Calvin Harris – Slide (feat. Frank Ocean & Migos) (2017, easy)
+15. Jungle – Back On 74 (2023, easy)
 
 ### Vocal jazz & Crooners: top 15 by popularity in the genre
 
@@ -1664,13 +1663,13 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 6. Frank Sinatra – Theme From New York, New York (1980, easy)
 7. Amy Winehouse – Back To Black (2006, easy)
 8. Amy Winehouse – You Know I'm No Good (2006, easy)
-9. Frank Sinatra – Strangers In The Night (1966, easy)
-10. Michael Bublé – Sway (2003, easy)
+9. Michael Bublé – Sway (2003, easy)
+10. Frank Sinatra – Strangers In The Night (1966, easy)
 11. Andy Williams – It's the Most Wonderful Time of the Year (1963, easy)
 12. Tom Jones – It's Not Unusual (1965, easy)
 13. Frank Sinatra – That's Life (1966, easy)
 14. Etta James – At Last (1960, easy)
-15. Frank Sinatra – Somethin' Stupid (1967, easy)
+15. Nat King Cole – L-O-V-E (1964, easy)
 
 ### Neo soul: top 15 by popularity in the genre
 
@@ -1729,8 +1728,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 ### Big beat & Breakbeat: top 15 by popularity in the genre
 
 1. The Prodigy – Firestarter (1996, easy)
-2. The Prodigy – Smack My Bitch Up (1997, easy)
-3. The Prodigy – Breathe (1996, easy)
+2. The Prodigy – Breathe (1996, easy)
+3. The Prodigy – Smack My Bitch Up (1997, easy)
 4. The Chemical Brothers – Hey Boy Hey Girl (1999, easy)
 5. The Chemical Brothers – Galvanize (2004, easy)
 6. The Prodigy – No Good (Start the Dance) (1994, easy)
@@ -1828,8 +1827,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 8. Hans Zimmer – Day One (Interstellar Theme) (2014, easy)
 9. Hans Zimmer – Davy Jones (2006, easy)
 10. Hans Zimmer – Time (2010, easy)
-11. Hans Zimmer – A Way of Life (2003, easy)
-12. Harold Faltermeyer – Axel F (1984, easy)
+11. Harold Faltermeyer – Axel F (1984, easy)
+12. Hans Zimmer – A Way of Life (2003, easy)
 13. Hans Zimmer – One Day (2007, easy)
 14. John Williams – Theme From Schindler's List (1993, easy)
 15. Hans Zimmer – No Time For Caution (2014, easy)
@@ -1902,9 +1901,9 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 10. The Beach Boys – I Get Around (1964, easy)
 11. The Beach Boys – Surfin' Safari (1962, easy)
 12. The Lively Ones – Surf Rider (1963, easy)
-13. The Beach Boys – Surfin' U.S.A. (1963, easy)
-14. 13th Floor Elevators – You're Gonna Miss Me (1966, easy)
-15. The Electric Prunes – I Had Too Much to Dream (Last Night) (1966, easy)
+13. The Stooges – 1969 (1969, easy)
+14. The Beach Boys – Surfin' U.S.A. (1963, easy)
+15. 13th Floor Elevators – You're Gonna Miss Me (1966, easy)
 
 ### Modern & Nu jazz: top 15 by popularity in the genre
 
@@ -1914,15 +1913,15 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 4. Koop – Koop Island Blues (2006, easy)
 5. Amy Winehouse – Stronger Than Me (2003, easy)
 6. Caravan Palace – Jolie Coquine (2008, easy)
-7. Esperanza Spalding – I Know You Know (2008, easy)
-8. The Comet Is Coming – Summon The Fire (2019, easy)
-9. Thundercat – Dragonball Durag (2020, easy)
-10. Koop – Summer Sun (2001, easy)
+7. Masego – Tadow (2017, easy)
+8. Esperanza Spalding – I Know You Know (2008, easy)
+9. The Comet Is Coming – Summon The Fire (2019, easy)
+10. Thundercat – Dragonball Durag (2020, easy)
 11. Jamie Cullum – Mind Trick (2005, easy)
-12. Diana Krall – Frim Fram Sauce (1996, easy)
+12. Koop – Summer Sun (2001, easy)
 13. Caravan Palace – Suzy (2008, easy)
-14. Yussef Dayes – Rust (feat. Tom Misch) (2023, easy)
-15. Laufey – Silver Lining (2025, easy)
+14. Diana Krall – Frim Fram Sauce (1996, easy)
+15. Yussef Dayes – Rust (feat. Tom Misch) (2023, easy)
 
 ### Thrash metal: top 15 by popularity in the genre
 
@@ -1987,14 +1986,14 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 5. The Kinks – You Really Got Me (1964, easy)
 6. The Beatles – I Saw Her Standing There (1963, easy)
 7. Gerry & The Pacemakers – You'll Never Walk Alone (1963, easy)
-8. The Beatles – All My Loving (1963, easy)
-9. The Rolling Stones – Ruby Tuesday (1967, easy)
-10. The Beatles – Love Me Do (1962, easy)
-11. Tom Jones – It's Not Unusual (1965, easy)
-12. The Rolling Stones – Paint It, Black (1966, easy)
-13. The Beatles – Strawberry Fields Forever (1967, easy)
-14. The Beatles – Back In The U.S.S.R. (1968, easy)
-15. The Beatles – I Want To Hold Your Hand (1963, easy)
+8. The Beatles – Lady Madonna (1968, easy)
+9. The Beatles – All My Loving (1963, easy)
+10. The Rolling Stones – Ruby Tuesday (1967, easy)
+11. The Beatles – Love Me Do (1962, easy)
+12. Tom Jones – It's Not Unusual (1965, easy)
+13. The Rolling Stones – Paint It, Black (1966, easy)
+14. The Beatles – Strawberry Fields Forever (1967, easy)
+15. The Beatles – Back In The U.S.S.R. (1968, easy)
 
 ### 60s pop & Girl groups: top 15 by popularity in the genre
 
@@ -2019,17 +2018,17 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 1. Fat Freddy's Drop – Ernie (2005, easy)
 2. John Holt – Police In Helicopter (1983, easy)
 3. Dawn Penn – You Don't Love Me (No, No, No) (1994, easy)
-4. Gorillaz – Clint Eastwood (2000, easy)
-5. Fat Freddy's Drop – The Raft (2009, easy)
-6. Bob Marley & The Wailers – Could You Be Loved (1980, easy)
-7. Sister Nancy – Bam Bam (1982, easy)
+4. Fat Freddy's Drop – The Raft (2009, easy)
+5. Gorillaz – Clint Eastwood (2000, easy)
+6. Sister Nancy – Bam Bam (1982, easy)
+7. Bob Marley & The Wailers – Could You Be Loved (1980, easy)
 8. Gorillaz – 19-2000 (2001, easy)
-9. Stand High Patrol – Brest Bay (2012, easy)
-10. Brother Culture – Jump up Pon It (2018, easy)
-11. Pupajim – Business of War (2009, easy)
+9. Ott – The Queen Of All Everything (2008, easy)
+10. Stand High Patrol – Brest Bay (2012, easy)
+11. Brother Culture – Jump up Pon It (2018, easy)
 12. The Architect – Dreader Than Dread (2013, easy)
-13. Ott – The Queen Of All Everything (2008, easy)
-14. Bob Marley & The Wailers – Is This Love (1978, easy)
+13. Bob Marley & The Wailers – Is This Love (1978, easy)
+14. Pupajim – Business of War (2009, easy)
 15. Stand High Patrol – The Big Tree (2012, easy)
 
 ### Eurodance & Hands up: top 15 by popularity in the genre
@@ -2044,11 +2043,11 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 8. Culture Beat – Mr. Vain (1993, easy)
 9. Vengaboys – Boom, Boom, Boom, Boom!! (1998, easy)
 10. SNAP! – Rhythm Is a Dancer (1992, easy)
-11. O-Zone – Dragostea din tei (2003, easy)
-12. Cascada – Evacuate The Dancefloor (2008, easy)
+11. Cascada – Evacuate The Dancefloor (2008, easy)
+12. O-Zone – Dragostea din tei (2003, easy)
 13. Robert Miles – Children (1995, easy)
-14. Ace of Base – The Sign (1993, easy)
-15. Rednex – Cotton Eye Joe (1994, easy)
+14. Ace of Base – Beautiful Life (1995, easy)
+15. Ace of Base – The Sign (1993, easy)
 
 ### Psytrance & Goa: top 15 by popularity in the genre
 
@@ -2056,35 +2055,35 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Timmy Trumpet – Oracle (2016, easy)
 3. Vini Vici – Adhana (2017, easy)
 4. Timmy Trumpet & Dimatik – Punjabi (2017, easy)
-5. Armin van Buuren – Great Spirit (2016, easy)
-6. 1200 Micrograms – Acid For Nothing (2003, easy)
+5. 1200 Micrograms – Acid For Nothing (2003, easy)
+6. Armin van Buuren – Great Spirit (2016, easy)
 7. Belik boom – Avada kadabra (Harry potter) (2016, easy)
 8. Astrix – Sahara (2018, easy)
 9. Infected Mushroom – Bliss on Mushrooms (2018, easy)
-10. Astrix – Universo (2020, easy)
-11. Sajanka – Sun Is Coming (2018, easy)
-12. Phaxe – Lost (2017, easy)
-13. Neelix – Wonders (2022, easy)
-14. Omiki – Balkan (2017, easy)
-15. Armin van Buuren – United (2018, easy)
+10. Astrix – Poison (2004, easy)
+11. Astrix – Universo (2020, easy)
+12. Sajanka – Sun Is Coming (2018, easy)
+13. Phaxe – Lost (2017, easy)
+14. Neelix – Wonders (2022, easy)
+15. Omiki – Balkan (2017, easy)
 
 ### Mexican music: top 15 by popularity in the genre
 
 1. Grupo Frontera – EL AMOR DE SU VIDA (2023, easy)
 2. Eslabon Armado – Ella Baila Sola (2023, easy)
-3. Christian Nodal – De Los Besos Que Te Di (2019, easy)
-4. Grupo Frontera – un x100to (2023, easy)
+3. Grupo Frontera – un x100to (2023, easy)
+4. Christian Nodal – De Los Besos Que Te Di (2019, easy)
 5. Banda Los Recoditos – Mi Último Deseo (2013, easy)
-6. Valentin Elizalde – Te Quiero Así (2006, easy)
+6. Vicente Fernández – Mujeres Divinas (1988, easy)
 7. Yuridia – Qué Agonía (2022, easy)
-8. Vicente Fernández – Mujeres Divinas (1988, easy)
-9. La Arrolladora Banda El Limón De René Camacho – Ya Es Muy Tarde (2009, easy)
-10. Christian Nodal – Aquí Abajo (2020, easy)
+8. Valentin Elizalde – Te Quiero Así (2006, easy)
+9. Fuerza Regida – Marlboro Rojo (2025, easy)
+10. La Arrolladora Banda El Limón De René Camacho – Ya Es Muy Tarde (2009, easy)
 11. José Alfredo Jiménez – El Rey (1971, easy)
-12. Los Tigres Del Norte – Ni Parientes Somos (1989, easy)
-13. Xavi – La Diabla (2023, easy)
-14. Conjunto Primavera – Necesito Decirte (1998, easy)
-15. Christian Nodal – No Te Contaron Mal (2018, easy)
+12. Christian Nodal – Aquí Abajo (2020, easy)
+13. Los Tigres Del Norte – Ni Parientes Somos (1989, easy)
+14. Xavi – La Diabla (2023, easy)
+15. Conjunto Primavera – Necesito Decirte (1998, easy)
 
 ### Funk: top 15 by popularity in the genre
 
@@ -2106,21 +2105,21 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 
 ### Rock en espanol: top 15 by popularity in the genre
 
-1. Juanes – A Dios Le Pido (2002, easy)
-2. Jarabe de Palo – La flaca (1996, easy)
-3. Soda Stereo – De Música Ligera (1990, easy)
+1. Santana – Evil Ways (1969, fan)
+2. Juanes – A Dios Le Pido (2002, easy)
+3. Jarabe de Palo – La flaca (1996, easy)
 4. Los Lobos – La Bamba (1987, easy)
-5. Santana – Corazon Espinado (feat. Mana) (1999, easy)
+5. Soda Stereo – De Música Ligera (1990, easy)
 6. Manu Chao – Me Gustas Tu (2001, easy)
-7. Mecano – Hijo de la Luna (1986, easy)
-8. Maná – En El Muelle de San Blas (1997, easy)
-9. Héroes del Silencio – Entre dos tierras (1990, easy)
-10. Café Tacvba – Eres (2003, easy)
-11. Caifanes – La Célula Que Explota (1990, easy)
-12. La Mosca Tsé-Tsé – Para No Verte Más (1999, easy)
-13. Los Fabulosos Cadillacs – Matador (1993, easy)
-14. Caifanes – Afuera (1994, easy)
-15. Maná – Labios Compartidos (2006, easy)
+7. Santana – Corazon Espinado (feat. Mana) (1999, easy)
+8. Mecano – Hijo de la Luna (1986, easy)
+9. Maná – En El Muelle de San Blas (1997, easy)
+10. Héroes del Silencio – Entre dos tierras (1990, easy)
+11. Café Tacvba – Eres (2003, easy)
+12. Caifanes – La Célula Que Explota (1990, easy)
+13. La Mosca Tsé-Tsé – Para No Verte Más (1999, easy)
+14. Los Fabulosos Cadillacs – Matador (1993, easy)
+15. Caifanes – Afuera (1994, easy)
 
 ### Musicals & Disney: top 15 by popularity in the genre
 
@@ -2130,8 +2129,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 4. Auli'i Cravalho – How Far I'll Go (2016, easy)
 5. Idina Menzel – Let It Go (2013, easy)
 6. Phil Collins – You'll Be In My Heart (1999, easy)
-7. Hugh Jackman – The Greatest Show (2017, easy)
-8. Frankie Valli – Grease (1978, easy)
+7. Frankie Valli – Grease (1978, easy)
+8. Hugh Jackman – The Greatest Show (2017, easy)
 9. Keala Settle – This Is Me (2017, easy)
 10. Rascal Flatts – Life is a Highway (2006, easy)
 11. Hugh Jackman – From Now On (2017, easy)
@@ -2305,8 +2304,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 ### Táncdal & Beat: top 15 by popularity in the genre
 
 1. Omega – Gyöngyhajú lány (1969, easy)
-2. Demjén Ferenc – Szabadság vándorai (1989, easy)
-3. Neoton Familia – Nyár van (1985, easy)
+2. Neoton Familia – Nyár van (1985, easy)
+3. Demjén Ferenc – Szabadság vándorai (1989, easy)
 4. Demjén Ferenc – Szerelemvonat (1989, easy)
 5. Cserháti Zsuzsa – Száguldás, Porsche, Szerelem (1984, easy)
 6. Neoton Familia – Kétszázhúsz felett (1981, easy)
@@ -2317,8 +2316,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 11. Első Emelet – Csakazértis Szerelem (1987, easy)
 12. Locomotiv GT – Egy elfelejtett szó (1975, easy)
 13. Edda Mûvek – Kölyköd voltam (1981, easy)
-14. Bikini – Legyek jó (1988, easy)
-15. Neoton Familia – Santa Maria (1979, easy)
+14. Neoton Familia – Santa Maria (1979, easy)
+15. Bikini – Legyek jó (1988, easy)
 
 ### Magyar metal: top 15 by popularity in the genre
 
@@ -2344,35 +2343,35 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Balkan Beat Box – Bulgarian Chicks (2005, easy)
 3. Watcha Clan – Balkan Qoulou (2008, easy)
 4. Divlje Jagode – Kap Po Kap (2003, easy)
-5. Shantel – Disko Partizani (2007, easy)
-6. Bajaga i Instruktori – Sa druge strane jastuka (1985, easy)
-7. Grše – Forza (2024, easy)
-8. La Caravane Passe – Gypsy for One Day (2012, easy)
-9. Devito – Ego (2025, easy)
-10. Amsterdam Klezmer Band – Sadagora Hot Dub - Remixed by Shantel (2006, easy)
-11. Seka Aleksic – Aspirin (2007, easy)
-12. Balkan Beat Box – Move It (2010, easy)
-13. Peki – Mangio Pasta (2024, easy)
-14. Divlje Jagode – Marija (2003, easy)
-15. Balkan Beat Box – Balcumbia (2010, easy)
+5. Bajaga i Instruktori – Sa druge strane jastuka (1985, easy)
+6. Grše – Forza (2024, easy)
+7. La Caravane Passe – Gypsy for One Day (2012, easy)
+8. Devito – Ego (2025, easy)
+9. Amsterdam Klezmer Band – Sadagora Hot Dub - Remixed by Shantel (2006, easy)
+10. Seka Aleksic – Aspirin (2007, easy)
+11. Balkan Beat Box – Move It (2010, easy)
+12. Goran Bregović – Kustino Oro (1990, easy)
+13. Divlje Jagode – Marija (2003, easy)
+14. Balkan Beat Box – Balcumbia (2010, easy)
+15. Peki – Mangio Pasta (2024, easy)
 
 ### Video game music: top 15 by popularity in the genre
 
 1. Jesper Kyd – Ezio's Family (2009, easy)
 2. P.T. Adamczyk – The Rebel Path (2020, easy)
 3. Gustavo Santaolalla – The Last of Us (2013, easy)
-4. Christopher Tin – Baba Yetu (feat. Soweto Gospel Choir) (2009, easy)
-5. C418 – Sweden (2011, easy)
-6. Clint Mansell – Leaving Earth (2012, easy)
-7. C418 – Aria Math (2013, easy)
-8. C418 – Wet Hands (2011, easy)
-9. Gustavo Santaolalla – The Last of Us Part II (2020, easy)
-10. Skrillex – Make It Bun Dem (2012, easy)
-11. Lena Raine – otherside (2021, easy)
-12. Lorien Testard – Une vie à t'aimer (2025, easy)
-13. Brian Tyler – Assassin's Creed IV Black Flag Main Theme (2013, easy)
-14. Trevor Morris – Dragon Age Inquisition Theme (2014, easy)
-15. Austin Wintory – Nascence (2012, easy)
+4. Lorien Testard – Alicia (2025, easy)
+5. Christopher Tin – Baba Yetu (feat. Soweto Gospel Choir) (2009, easy)
+6. Lena Raine – Pigstep (2020, easy)
+7. C418 – Sweden (2011, easy)
+8. Clint Mansell – Leaving Earth (2012, easy)
+9. C418 – Aria Math (2013, easy)
+10. C418 – Wet Hands (2011, easy)
+11. Toby Fox – Fallen Down (2015, easy)
+12. Gustavo Santaolalla – The Last of Us Part II (2020, easy)
+13. Skrillex – Make It Bun Dem (2012, easy)
+14. Andrew Prahlow – Travelers (2019, easy)
+15. Toby Fox – BIG SHOT (2021, easy)
 
 ### Bebop & Hard bop: top 15 by popularity in the genre
 
@@ -2405,10 +2404,10 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 9. Herbie Hancock – Watermelon Man (1962, easy)
 10. Miles Davis – All Blues (feat. John Coltrane, Cannonball Adderley & Bill Evans) (1959, easy)
 11. Oscar Peterson – I Got It Bad And That Ain't Good (1963, easy)
-12. The Dave Brubeck Quartet – Strange Meadow Lark (1959, normal)
-13. Wayne Shorter – Footprints (1967, easy)
-14. The Dave Brubeck Quartet – Unsquare Dance (1961, easy)
-15. The Dave Brubeck Quartet – Everybody's Jumpin' (1959, normal)
+12. Wayne Shorter – Footprints (1967, easy)
+13. Miles Davis – Freddie Freeloader (feat. John Coltrane, Cannonball Adderley, Wynton Kelly & Paul Chambers) (1959, normal)
+14. The Dave Brubeck Quartet – Strange Meadow Lark (1959, normal)
+15. The Dave Brubeck Quartet – Unsquare Dance (1961, easy)
 
 ### Free & Spiritual jazz: top 15 by popularity in the genre
 
@@ -2451,8 +2450,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 1. Scooter – How Much Is The Fish? (1998, easy)
 2. Ran-D – Zombie (2017, easy)
 3. Scooter – Hyper Hyper (1994, easy)
-4. Scooter – Nessaja (2002, easy)
-5. Da Tweekaz – Jägermeister (2018, easy)
+4. Da Tweekaz – Jägermeister (2018, easy)
+5. Scooter – Nessaja (2002, easy)
 6. Evil Activities – Nobody Said It Was Easy (2008, easy)
 7. Sickmode – TOO COLD (2021, easy)
 8. Scooter – Fire (1997, easy)
@@ -2470,8 +2469,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Stevie Ray Vaughan & Double Trouble – Mary Had a Little Lamb (1983, easy)
 3. Stevie Ray Vaughan & Double Trouble – Pride and Joy (1983, easy)
 4. Joe Bonamassa – Drive (2016, easy)
-5. Beth Hart, Joe Bonamassa – I'll Take Care Of You (2011, easy)
-6. Joe Bonamassa – Sloe Gin (2007, easy)
+5. Joe Bonamassa – Sloe Gin (2007, easy)
+6. Beth Hart, Joe Bonamassa – I'll Take Care Of You (2011, easy)
 7. Kenny Wayne Shepherd – Blue on Black (1997, easy)
 8. Joe Bonamassa – Blues Deluxe (2003, easy)
 9. Jonny Lang – Lie To Me (1996, easy)
@@ -2503,38 +2502,38 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 ### Bollywood: top 15 by popularity in the genre
 
 1. Daler Mehndi – Tunak Tunak Tun (1998, easy)
-2. Akon – Chammak Challo (2011, easy)
-3. Diljit Dosanjh – Naina (From "Crew") (2024, easy)
+2. Diljit Dosanjh – Naina (From "Crew") (2024, easy)
+3. Akon – Chammak Challo (2011, easy)
 4. Shreya Ghoshal – Ye Ishq Hai (2007, easy)
-5. Sonu Nigam – Tumse Milke Dil Ka (From "Main Hoon Na") (2024, easy)
-6. Lehmber Hussainpuri – Sadi Gali (2011, easy)
-7. KK – It's the Time to Disco (2003, easy)
-8. King – Maan Meri Jaan (Afterlife) (2023, normal)
-9. Kailash Kher – Chand Sifarish (2006, easy)
+5. KK – It's the Time to Disco (2003, easy)
+6. King – Maan Meri Jaan (Afterlife) (2023, easy)
+7. Lehmber Hussainpuri – Sadi Gali (2011, easy)
+8. Kailash Kher – Chand Sifarish (2006, easy)
+9. Pritam – Janam Janam (2015, easy)
 10. Zack Knight – Bom Diggy Diggy (2018, easy)
-11. Pritam – Janam Janam (2015, easy)
-12. Lata Mangeshkar – Humko Humise Chura Lo (2000, easy)
-13. Parvati Khan – Jimmy Jimmy Jimmy Aaja (1982, fan)
-14. Arijit Singh – Mast Magan (2014, easy)
-15. Vishal & Shekhar – I Hate Luv Storys (2010, easy)
+11. Lata Mangeshkar – Humko Humise Chura Lo (2000, easy)
+12. Parvati Khan – Jimmy Jimmy Jimmy Aaja (1982, fan)
+13. Vishal & Shekhar – Radha (2012, easy)
+14. Sunidhi Chauhan – Dhoom Machale (2004, easy)
+15. Arijit Singh – Mast Magan (2014, easy)
 
 ### Italo disco & Eurobeat: top 15 by popularity in the genre
 
 1. Modern Talking – Cheri Cheri Lady (1985, easy)
 2. Modern Talking – You're My Heart, You're My Soul (1984, easy)
 3. Modern Talking – Brother Louie (1986, easy)
-4. Sandra – Maria Magdalena (1985, easy)
-5. Gazebo – I Like Chopin (1983, easy)
+4. Gazebo – I Like Chopin (1983, easy)
+5. Sandra – Maria Magdalena (1985, easy)
 6. Pino D'Angiò – Ma quale idea (1980, easy)
 7. Silver Pozzoli – Around My Dream (1985, easy)
-8. Dead Or Alive – You Spin Me Round (Like A Record) (1984, easy)
-9. Sabrina – Boys (Summertime Love) (1986, easy)
-10. Samantha Fox – Touch Me (I Want Your Body) (1986, easy)
-11. Ken Laszlo – Tonight (1985, easy)
+8. Sabrina – Boys (Summertime Love) (1986, easy)
+9. Dead Or Alive – You Spin Me Round (Like A Record) (1984, easy)
+10. Ken Laszlo – Tonight (1985, easy)
+11. Samantha Fox – Touch Me (I Want Your Body) (1986, easy)
 12. Baltimora – Tarzan Boy (1984, easy)
 13. Ryan Paris – Dolce Vita (1983, easy)
-14. Raf – Self Control (1984, easy)
-15. Baby's Gang – Challenger (1984, easy)
+14. Baby's Gang – Challenger (1984, easy)
+15. Raf – Self Control (1984, easy)
 
 ### Christmas: top 15 by popularity in the genre
 
@@ -2585,8 +2584,8 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 9. Central Cee – Commitment Issues (2021, easy)
 10. Dave – Thiago Silva (2016, easy)
 11. Jordan Adetunji – KEHLANI (2024, easy)
-12. SR – Welcome To Brixton (2020, easy)
-13. Central Cee – LET GO (2022, easy)
+12. Central Cee – LET GO (2022, easy)
+13. SR – Welcome To Brixton (2020, easy)
 14. Central Cee & 21 Savage – GBP (2025, easy)
 15. Central Cee – Truth In The Lies (2025, easy)
 
@@ -2615,16 +2614,16 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 3. Kirk Franklin – Love Theory (2019, easy)
 4. Kirk Franklin – Something About the Name Jesus (1998, easy)
 5. Hillsong UNITED – Oceans (Where Feet May Fail) (2013, easy)
-6. Johnny Cash – Daddy Sang Bass (1968, easy)
-7. Elvis Presley – Crying In the Chapel (1965, easy)
+6. Johnny Cash – Daddy Sang Bass (1968, fan)
+7. Elvis Presley – Peace in the Valley (1957, fan)
 8. Marvin Sapp – Never Would Have Made It (2007, easy)
 9. Fred Hammond – Celebrate (He Lives) (2004, easy)
 10. Michelle Williams – Say Yes (ft. Beyoncé & Kelly Rowland) (2014, easy)
-11. Casting Crowns – Who Am I (2003, easy)
-12. Elevation Worship – Praise (feat. Brandon Lake, Chris Brown & Chandler Moore) (2024, easy)
-13. Sounds Of Blackness – Optimistic (1991, easy)
-14. Preto no Branco – Ninguém Explica Deus (feat. Gabriela Rocha) (2015, easy)
-15. Deitrick Haddon – Well Done (2011, easy)
+11. Trin-i-tee 5:7 – God's Grace (1998, easy)
+12. Casting Crowns – Who Am I (2003, easy)
+13. Elevation Worship – Praise (feat. Brandon Lake, Chris Brown & Chandler Moore) (2024, easy)
+14. Sounds Of Blackness – Optimistic (1991, easy)
+15. Tasha Cobbs Leonard – I'm Getting Ready (2017, easy)
 
 ### Electro swing: top 15 by popularity in the genre
 
@@ -2633,16 +2632,16 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 3. Caravan Palace – Jolie Coquine (2008, easy)
 4. AronChupa – I'm an Albatraoz (2014, easy)
 5. Caravan Palace – Suzy (2008, easy)
-6. AronChupa – Rave in the Grave (2018, easy)
-7. Parov Stelar – All Night (2012, easy)
-8. Kormac – Wash My Hands (2010, easy)
-9. Caravan Palace – Wonderland (2015, easy)
-10. AronChupa – Little Swing (2016, easy)
-11. Caravan Palace – Lone Digger (2015, easy)
-12. Caravan Palace – Black Betty (2017, easy)
-13. Parov Stelar – The Sun (2014, easy)
-14. Parov Stelar – Clap Your Hands (2014, easy)
-15. Parov Stelar – Jimmy´s Gang (Original) (2012, easy)
+6. Parov Stelar – All Night (2012, easy)
+7. AronChupa – Rave in the Grave (2018, easy)
+8. Caravan Palace – Wonderland (2015, easy)
+9. AronChupa – Little Swing (2016, easy)
+10. Caravan Palace – Lone Digger (2015, easy)
+11. Caravan Palace – Black Betty (2017, easy)
+12. Parov Stelar – The Sun (2014, easy)
+13. Parov Stelar – Clap Your Hands (2014, easy)
+14. Parov Stelar – Jimmy´s Gang (Original) (2012, easy)
+15. Bakermat – Baianá (2019, easy)
 
 ### Gypsy jazz: top 15 by popularity in the genre
 
@@ -2672,13 +2671,13 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 6. Black Flag – My War (1984, easy)
 7. Suicidal Tendencies – Subliminal (1983, easy)
 8. Turnstile – BLACKOUT (2021, easy)
-9. Rise Against – Prayer Of The Refugee (2006, easy)
-10. Black Flag – Six Pack (1981, easy)
-11. Knocked Loose – Counting Worms (2016, easy)
-12. Converge – Concubine (2001, easy)
-13. Turnstile – NEVER ENOUGH (2025, easy)
-14. Knocked Loose – Blinding Faith (2024, easy)
-15. Gorilla Biscuits – New Direction (1989, easy)
+9. Bad Religion – Suffer (1988, easy)
+10. Rise Against – Prayer Of The Refugee (2006, easy)
+11. Fugazi – Repeater (1990, easy)
+12. Rise Against – Give It All (2004, easy)
+13. Hatebreed – Looking Down the Barrel of Today (2016, easy)
+14. Knocked Loose – Counting Worms (2016, easy)
+15. Black Flag – Six Pack (1981, easy)
 
 ### German hits & Schlager: top 15 by popularity in the genre
 
@@ -2694,9 +2693,9 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 10. Spider Murphy Gang – Skandal im Sperrbezirk (1981, easy)
 11. Trio – Da Da Da ich lieb dich nicht du liebst mich nicht Aha Aha Aha (1982, easy)
 12. Helene Fischer – Atemlos durch die Nacht (2013, easy)
-13. Nena – Nur geträumt (1982, easy)
-14. Die Toten Hosen – Tage wie diese (2012, easy)
-15. Die Ärzte – Westerland (1988, easy)
+13. Die Toten Hosen – Zehn kleine Jägermeister (1996, easy)
+14. Die Ärzte – Westerland (1988, easy)
+15. Nena – Nur geträumt (1982, easy)
 
 ### Folk & Viking metal: top 15 by popularity in the genre
 
@@ -2711,28 +2710,10 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 9. Amon Amarth – The Pursuit of Vikings (2004, easy)
 10. Alestorm – The Sunk'n Norwegian (2011, easy)
 11. Equilibrium – Blut Im Auge (2008, easy)
-12. Korpiklaani – Vodka (2009, easy)
-13. Eluveitie – Inis Mona (2008, easy)
-14. Alestorm – Mexico (2017, easy)
-15. Alestorm – Captain Morgan`s Revenge (2008, easy)
-
-### Tango: top 15 by popularity in the genre
-
-1. Gotan Project – Santa María (del Buen Ayre) (2001, easy)
-2. Gotan Project – Diferente (2006, easy)
-3. Astor Piazzolla – Libertango (1974, easy)
-4. Yasmin Levy – Una Noche Mas (2007, easy)
-5. Julio Iglesias – La Cumparsita (1996, easy)
-6. Soha – Mil pasos (feat. Antoine Essertier) (2007, easy)
-7. Gotan Project – La Gloria (2010, easy)
-8. Gotan Project – Mi Confesión (2006, easy)
-9. Bebe – Siempre me quedará (2004, easy)
-10. Carlos Libedinsky – Otra Luna (2003, normal)
-11. Edith Piaf – Padam padam (1951, easy)
-12. Lhasa – El Desierto (1997, easy)
-13. Bajofondo – El Anden (2007, normal)
-14. Bajofondo – Borges Y Paraguay (2007, normal)
-15. Bajofondo – El Mareo (2007, normal)
+12. Eluveitie – Inis Mona (2008, easy)
+13. Korpiklaani – Vodka (2009, easy)
+14. Alestorm – Captain Morgan`s Revenge (2008, easy)
+15. Alestorm – Mexico (2017, easy)
 
 ### German rap: top 15 by popularity in the genre
 
@@ -2743,13 +2724,13 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 5. Haftbefehl – 069 (2015, easy)
 6. Summer Cem – Tamam Tamam (2018, easy)
 7. Capital Bra – Neymar (2018, easy)
-8. Capital Bra – Tilidin (2019, easy)
-9. Samy Deluxe – Weck mich auf (2001, easy)
+8. Samy Deluxe – Weck mich auf (2001, easy)
+9. Capital Bra – Tilidin (2019, easy)
 10. Pashanim – Ms. Jackson (2023, easy)
 11. Bonez MC – Palmen aus Plastik (2016, easy)
 12. Summer Cem – Casanova (2018, easy)
-13. AYLIVA – Wunder (2024, easy)
-14. Apache 207 – Roller (2019, easy)
+13. Apache 207 – Roller (2019, easy)
+14. AYLIVA – Wunder (2024, easy)
 15. Kontra K – Follow (2022, easy)
 
 ### Magyar dance: top 15 by popularity in the genre
@@ -2778,15 +2759,15 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 4. Magna Cum Laude – Videki sanzon (2006, easy)
 5. Hip Hop Boyz – A Hegyekbe Fönn (1996, easy)
 6. Carpe Diem – Álomhajó (1997, easy)
-7. Kis Grófo – Mert a nézését, meg a járását (2015, easy)
-8. Delta – Két Pejló (2014, easy)
-9. Jolly – No Roxa Áj (2012, easy)
-10. Kis Grófo – #Lávkóma (2017, easy)
+7. Jolly – No Roxa Áj (2012, easy)
+8. Kis Grófo – Mert a nézését, meg a járását (2015, easy)
+9. Kis Grófo – #Lávkóma (2017, easy)
+10. Republic – Szállj el kismadár (1995, easy)
 11. Nótár Mary – Tequila (feat. Kis Grófo) (2021, easy)
-12. Republic – Szállj el kismadár (1995, easy)
-13. Republic – Neked könnyu lehet (1991, easy)
+12. Republic – Neked könnyu lehet (1991, easy)
+13. Nótár Mary – Csók Csók Puszi (2014, easy)
 14. Bikini – Közeli helyeken (1989, easy)
-15. Nótár Mary – Csók Csók Puszi (2014, easy)
+15. Nagy Mulatós – Lent a dorozsmai határban (2010, easy)
 
 ### Magyar népzene & Folk: top 15 by popularity in the genre
 
@@ -2794,16 +2775,16 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 2. Csík zenekar – Most múlik pontosan (2008, easy)
 3. Muzsikas – Azt gondoltam eso esik (I Thought It Was Raining) (1986, easy)
 4. Fonó Zenekar – Mezőségi (2009, easy)
-5. Fonó Zenekar – Kalotaszegi (2009, easy)
-6. Csík zenekar – Ez a vonat, ha elindult, hadd menjen... (2008, easy)
+5. Csík zenekar – Ez a vonat, ha elindult, hadd menjen... (2008, easy)
+6. Fonó Zenekar – Kalotaszegi (2009, easy)
 7. Eszterlánc – Jegesen (2014, fan)
 8. Csík zenekar – Én Vagyok Az Aki Nem Jó (2001, normal)
 9. Fonó Zenekar – Széki (2009, normal)
 10. Szászcsávás Band – Mahala (1998, fan)
 11. Zagyva Banda – Icike - picike (2017, fan)
 12. Csík zenekar – A Faluban...szászcsávási Tánczene (2014, easy)
-13. Muzsikas – Hej, Dunáról Fúj a Szél (1995, easy)
-14. Muzsikas – Forgácskúti Legényes (1998, fan)
+13. Muzsikas – Forgácskúti Legényes (1998, fan)
+14. Csík zenekar – De szeretnék (2005, fan)
 15. Muzsikas – Mezosegi tanc (Folkdance) (1982, normal)
 
 ### Phonk: top 15 by popularity in the genre
@@ -2814,12 +2795,12 @@ Songs in more than one genre: 5097 (e.g. Bessie Smith – Nobody Knows You When 
 4. MoonDeity – NEON BLADE (2022, easy)
 5. Hensonn – Sahara (2021, easy)
 6. g3ox_em – GigaChad Theme (2022, easy)
-7. MUPP – vendetta! (2022, easy)
-8. PLAYAMANE – MIDNIGHT (feat. Nateki) (2022, easy)
+7. PLAYAMANE – MIDNIGHT (feat. Nateki) (2022, easy)
+8. MUPP – vendetta! (2022, easy)
 9. Isolate.exe – Crystals (2022, easy)
 10. Ghostface Playa – Why Not (2022, easy)
 11. Eternxlkz – SLAY! (2024, easy)
 12. MC Orsen – INCOMING (2021, easy)
-13. Kute – AVOID ME (2022, easy)
-14. Playaphonk – Phonky Town (2021, easy)
+13. Playaphonk – Phonky Town (2021, easy)
+14. Kute – AVOID ME (2022, easy)
 15. 1nonly – Step Back! (2022, easy)
