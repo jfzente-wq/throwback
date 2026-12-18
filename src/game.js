@@ -1,4 +1,5 @@
 import { info, warn, error, installGlobalHandlers } from './log.js';
+import { withFrom } from './core/songs.js';
 import { initTidal, startLogin, handleRedirect, pastedToQuery, isLoggedIn, loadUser, doLogout, tidalStart, tidalPause, tidalResume, tidalStop, user } from './tidal.js';
 
 // ===== Game (from throwback-prototype.html; gameplay unchanged, audio routed to TIDAL) =====
@@ -549,7 +550,7 @@ async function findSongs(){
       return bl.some(b=>(tid&&(b.tid===tid||b.tidalId===tid))||(s.wiki&&b.wiki===s.wiki)||(b.a===a&&b.t===t));
     };
     tidalSongs=rawList
-      .map(s=>({...s,tid:s.tidalId||s.tid,a:s.artist||s.a,t:s.title||s.t,y:s.year||s.y,sc:s.score}))
+      .map(s=>({...s,tid:s.tidalId||s.tid,a:s.artist||s.a,t:withFrom(s.title||s.t,s.from),y:s.year||s.y,sc:s.score}))
       .filter(s=>s.tid&&!blocked(s))
       .map((s,i)=>({...s,seed:i+1}));
     fillYears(tidalSongs);

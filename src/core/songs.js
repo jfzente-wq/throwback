@@ -17,6 +17,19 @@ const BANDS = { easy: ['easy'], normal: ['easy', 'normal'], hard: ['easy', 'norm
 const BAND_RANK = { easy: 0, normal: 1, hard: 2, fan: 3 };
 export const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
+// A soundtrack song shows the film, game or show it is from first ("Top Gun: Danger Zone"): that is what most players know.
+// Not when the title already names it ("Theme from Shaft"). A long title is cut at the end, so the film stays readable.
+const plain = x => String(x).toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, ' ').trim();
+// Looks cut "(...)" and " - ..." off long titles, so a film named only there moves to the front.
+export const withFrom = (t, from) => {
+  if (!from) return t;
+  const f = ` ${plain(from)} `, core = t.replace(/\s*[([].*$/, '').replace(/\s+-\s+.*$/, '');
+  const c = ` ${plain(core)} `;
+  // the title names the film, or is the film's own name minus a part ("Conquest of Paradise" from "1492: Conquest of Paradise")
+  if (!plain(core) || c.includes(f) || (c.length > 9 && f.includes(c))) return t;
+  const rest = t.replace(/\s*[([][^)\]]*[)\]]/g, m => ` ${plain(m)} `.includes(f) ? '' : m).trim();
+  return `${from}: ${rest || t}`;
+};
 let db = null, v1 = null, blocked = null;
 const get = async f => { const r = await fetch(BASE + f); if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`); return r.json(); };
 
@@ -38,7 +51,7 @@ export async function loadSongs(catOrCats) {
     if (!tid || !y || blocked.some(b => b.tid === tid || (b.a === a && b.t === t))) return;
     const k = tid || `${String(a || '').trim().toLowerCase()}|${String(t || '').trim().toLowerCase()}`;
     const prev = byKey.get(k);
-    if (!prev) { byKey.set(k, { a, t, y, tid, st: s.st, band: s.band, sc: s.sc, cats: { [cat]: s.sc } }); return; }
+    if (!prev) { byKey.set(k, { a, t: withFrom(t, s.from), y, tid, st: s.st, band: s.band, sc: s.sc, cats: { [cat]: s.sc } }); return; }
     prev.cats[cat] = s.sc;
     if ((BAND_RANK[s.band] ?? 9) < (BAND_RANK[prev.band] ?? 9)) prev.band = s.band;
     if (typeof s.sc === 'number' && (typeof prev.sc !== 'number' || s.sc > prev.sc)) prev.sc = s.sc;

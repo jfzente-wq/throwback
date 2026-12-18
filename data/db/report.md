@@ -1,9 +1,9 @@
 # Song database
 
-Built 2026-12-18T10:54:10.949Z from 44602 candidate songs (44602 looked up so far).
+Built 2026-12-18T11:52:05.254Z from 44602 candidate songs (44602 looked up so far).
 
-- Playable: **27034**
-- Review (never in the game): 17568: 6277 × only one source has a year, 5162 × not on TIDAL, 4455 × no year from any source, 1817 × genre unclear, 1315 × played recording may be a later re-recording, 740 × sources disagree, 456 × outside the genre years, 415 × held by hand, 96 × year in doubt (Gemini remembers another), 27 × duplicate, 9 × another version of this song is used, 5 × genre too small for the menu
+- Playable: **27030**
+- Review (never in the game): 17572: 6277 × only one source has a year, 5162 × not on TIDAL, 4455 × no year from any source, 1817 × genre unclear, 1315 × played recording may be a later re-recording, 740 × sources disagree, 456 × outside the genre years, 419 × held by hand, 96 × year in doubt (Gemini remembers another), 27 × duplicate, 9 × another version of this song is used, 5 × genre too small for the menu
 
 ## Per genre and decade (playable songs)
 
@@ -29,7 +29,7 @@ Built 2026-12-18T10:54:10.949Z from 44602 candidate songs (44602 looked up so fa
 | Synthwave | 214 |  |  |  |  |  |  | 5 | 178 | 31 |
 | Emo & Post-hardcore | 304 |  |  |  |  |  | 33 | 173 | 71 | 27 |
 | EDM & Big room | 369 |  |  |  |  |  |  | 15 | 245 | 109 |
-| Film & TV songs | 780 | 2 | 2 | 25 | 26 | 94 | 115 | 129 | 312 | 74 |
+| Film & TV songs | 776 | 2 | 2 | 25 | 26 | 94 | 115 | 125 | 312 | 74 |
 | One-hit wonders | 199 |  |  | 3 | 13 | 72 | 61 | 47 | 2 | 1 |
 | New wave & Post-punk | 453 |  |  |  | 64 | 345 | 16 | 21 | 6 | 1 |
 | Indie folk | 178 |  |  |  |  |  | 5 | 31 | 77 | 65 |
@@ -101,7 +101,7 @@ Built 2026-12-18T10:54:10.949Z from 44602 candidate songs (44602 looked up so fa
 | Soul & Motown | 249 |  |  | 105 | 112 | 32 |  |  |  |  |
 | Tropical house | 124 |  |  |  |  |  |  |  | 93 | 31 |
 | Disco & Funk | 325 |  |  | 4 | 199 | 118 | 4 |  |  |  |
-| Film scores | 233 | 1 |  | 6 | 12 | 12 | 34 | 51 | 83 | 34 |
+| Film scores | 229 | 1 |  | 6 | 12 | 12 | 34 | 47 | 83 | 34 |
 | West Coast | 102 |  |  |  |  | 13 | 53 | 20 | 11 | 5 |
 | Soul jazz & Groove | 89 |  | 6 | 58 | 24 | 1 |  |  |  |  |
 | Dubstep & Bass | 213 |  |  |  |  |  |  | 44 | 152 | 17 |
@@ -531,8 +531,8 @@ Songs in more than one genre: 5130 (e.g. Bessie Smith – Nobody Knows You When 
 8. Aerosmith – I Don't Want to Miss a Thing (1998, easy)
 9. Lady Gaga – Shallow (2018, easy)
 10. Wham! – Wake Me Up Before You Go-Go (1984, easy)
-11. Dolly Parton – 9 to 5 (1980, easy)
-12. Whitney Houston – I Have Nothing (1992, easy)
+11. Whitney Houston – I Have Nothing (1992, easy)
+12. Dolly Parton – 9 to 5 (1980, easy)
 13. Berlin – Take My Breath Away (1986, easy)
 14. Starship – Nothing's Gonna Stop Us Now (1987, easy)
 15. Phil Collins – In the Air Tonight (1981, easy)
@@ -1829,8 +1829,8 @@ Songs in more than one genre: 5130 (e.g. Bessie Smith – Nobody Knows You When 
 10. Hans Zimmer – Time (2010, easy)
 11. Harold Faltermeyer – Axel F (1984, easy)
 12. Hans Zimmer – A Way of Life (2003, easy)
-13. Hans Zimmer – One Day (2007, easy)
-14. John Williams – Theme From Schindler's List (1993, easy)
+13. John Williams – Theme From Schindler's List (1993, easy)
+14. Hans Zimmer – One Day (2007, easy)
 15. Hans Zimmer – No Time For Caution (2014, easy)
 
 ### West Coast: top 15 by popularity in the genre

@@ -138,7 +138,7 @@ export default {
     const win = G.active?.st === 'window';
     if (playing !== wasPlaying) { wasPlaying = playing; G.root.classList.toggle('sound', playing); }
     bandUI?.frame(G);
-    const a = G.active; if (a) { if (a !== lvlOf) { lvlOf = a; lvl = a.el.querySelector('.lvl'); lastLvl = -1; } const p = Math.round(G.progress * 500) / 500; if (p !== lastLvl && lvl) { lastLvl = p; lvl.style.transform = `translateY(${(104 - p * 113).toFixed(1)}%)`; } }
+    const a = G.active; if (a) { if (a !== lvlOf) { lvlOf = a; lvl = a.el.querySelector('.lvl'); lastLvl = -1; } const p = Math.round(G.progress * 500) / 500; if (p !== lastLvl && lvl) { lastLvl = p; lvl.style.transform = `translateY(${(112 - p * 121).toFixed(1)}%)`; } }
     if (win && G.arming == null) { const c = Math.ceil(G.windowLeft || 0); if (c !== lastTick && c > 0) { lastTick = c; snd.tick(c <= 2); } }
   },
   async reveal({ card, song, team, wait }) {

@@ -234,6 +234,8 @@ function wrongGenres(cand, tags) {
 // Songs held back by hand: the year is right for the recording but it is a later re-recording / reissue of an older
 // song (both year sources come from the same later album, so the automatic check cannot see it). Review only, the list
 // never sets a year. [{ artist, title, reason }]
+// The film, game or show a soundtrack song is from (from.json: tidalId -> name), shown with the title in the game.
+const FROM = new Map(Object.entries(JSON.parse(readFileSync(new URL('./from.json', import.meta.url), 'utf8'))));
 const HOLD = new Map(JSON.parse(readFileSync(new URL('./hold.json', import.meta.url), 'utf8')).map((h) => [normKey(h.artist, h.title), h.reason]));
 // Second independent year source for songs stuck on "only one source has a year" (never overrides yearVerdict:
 // only supplies documented publication years with verbatim quotes and URLs so yearVerdict still requires agreement).
@@ -497,7 +499,7 @@ function build() {
       id: s.isrc || s.key, artist: s.artist, title: s.title, year: s.year.year, yearNote: s.year.note ?? null,
       isrc: s.isrc, tidalId: s.ids.tidal, durationSec: dur, clipStartSec: dur ? Math.round(Math.min(45, dur * 0.3)) : 30,
       genres: Object.fromEntries(s.okGenres.map((g) => [g, { score: s.genres[g].score, band: s.genres[g].band }])),
-      yearSources: s.year.by,
+      yearSources: s.year.by, ...(FROM.has(String(s.ids.tidal)) && { from: FROM.get(String(s.ids.tidal)) }),
     });
   }
   out.sort((a, b) => a.year - b.year || a.artist.localeCompare(b.artist));
@@ -510,7 +512,7 @@ function build() {
   // what the game downloads: same songs, only the fields it uses, no whitespace
   const gameMeta = readJson(join(DB, 'songs.json'), {}).genres;
   writeFileSync(join(DB, 'game.json'), JSON.stringify({ version: 2, generatedAt: now(), genres: gameMeta,
-    songs: out.map((s) => ({ artist: s.artist, title: s.title, year: s.year, tidalId: s.tidalId, genres: Object.fromEntries(Object.entries(s.genres).map(([g, x]) => [g, { band: x.band, score: x.score }])) })) }));
+    songs: out.map((s) => ({ artist: s.artist, title: s.title, ...(s.from && { from: s.from }), year: s.year, tidalId: s.tidalId, genres: Object.fromEntries(Object.entries(s.genres).map(([g, x]) => [g, { band: x.band, score: x.score }])) })) }));
   writeJson(join(DB, 'review.json'), { generatedAt: now(), songs: review });
 
   // report
