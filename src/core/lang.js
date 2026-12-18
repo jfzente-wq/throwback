@@ -70,6 +70,22 @@ const HU = {
   'US charts': 'US slágerlista', Christmas: 'Karácsonyi', Electronic: 'Elektronikus', 'Classic rock': 'Klasszikus rock', 'Classic country': 'Klasszikus country', 'Dance classics': 'Dance klasszikusok',
   'Soft rock & Ballads': 'Soft rock & balladák', 'Teen pop & Boy bands': 'Tinipop & fiúbandák', 'Grunge & Alternative': 'Grunge & alternatív', 'Alternative & Conscious hip-hop': 'Alternatív hip-hop',
   'Alternative & Industrial metal': 'Alternatív & indusztriális metal', 'Progressive & Power metal': 'Progresszív & power metal', 'Prog & Psychedelic': 'Progresszív & pszichedelikus', '90s & 2000s R&B': '90-es & 2000-es R&B',
+  // added 2026-12-18
+  'Swing & Big band': 'Swing & big band', 'Cool & Modal jazz': 'Cool & modális jazz', 'Fusion & Smooth jazz': 'Fúzió & smooth jazz', 'Vocal jazz & Crooners': 'Vokális jazz & crooner',
+  'Bossa nova & Samba': 'Bossa nova & szamba', "50s Rock'n'roll & Doo-wop": "50-es évek rock'n'roll & doo-wop", 'Folk & Singer-songwriter': 'Folk & dalszerzők',
+  'Around the world': 'A világ körül', 'French hits & Chanson': 'Francia slágerek & sanzon', 'Italian hits': 'Olasz slágerek', 'Film & TV songs': 'Film- és tévédalok',
+  'Musicals & Disney': 'Musicalek & Disney', 'Film scores': 'Filmzenék', 'Video game music': 'Videojáték-zenék', 'TV theme songs': 'Tévés főcímdalok', 'Anime songs': 'Animés dalok',
+  'German hits & Schlager': 'Német slágerek & schlager', 'Balkan & Gypsy': 'Balkán & cigányzene', 'Celtic & Irish': 'Kelta & ír', 'Eurodance & Hands up': 'Eurodance & hands up',
+  'Ambient & New age': 'Ambient & new age', 'Hardstyle & Hardcore': 'Hardstyle & hardcore', 'Big beat & Breakbeat': 'Big beat & breakbeat', 'French house': 'Francia house',
+  'Tropical house': 'Trópusi house', 'Nu-disco & Modern funk': 'Nu-disco & modern funk', 'Emo & Post-hardcore': 'Emo & poszt-hardcore', 'Shoegaze & Dream pop': 'Shoegaze & dream pop',
+  'Surf & 60s garage': 'Surf & 60-as évek garázsrock', 'British Invasion & Beat': 'Brit invázió & beat', 'Goth & Darkwave': 'Gót & darkwave', 'Post-rock & Math rock': 'Poszt-rock & math rock',
+  'Stoner & Doom': 'Stoner & doom', 'Symphonic & Gothic metal': 'Szimfonikus & gót metal', 'Folk & Viking metal': 'Folk & viking metal', '60s pop & Girl groups': '60-as évek pop & lánycsapatok',
+  'Easy listening & Lounge': 'Easy listening & lounge', 'One-hit wonders': 'Egyslágeres előadók', 'UK rap, Grime & Drill': 'Brit rap, grime & drill', 'Old school hip-hop': 'Old school hip-hop',
+  'French rap': 'Francia rap', 'German rap': 'Német rap', '50s R&B & Early soul': '50-es évek R&B & korai soul', '40s & 50s Country': '40-es & 50-es évek country',
+  'Mexican music': 'Mexikói zene', 'Rock en espanol': 'Spanyol nyelvű rock', 'Early jazz & Dixieland': 'Korai jazz & dixieland', 'Soul jazz & Groove': 'Soul jazz & groove',
+  'Modern & Nu jazz': 'Modern & nu jazz', 'Gypsy jazz': 'Manouche jazz', 'Free & Spiritual jazz': 'Free & spirituális jazz', 'Delta & Early blues': 'Delta & korai blues', 'Modern blues': 'Modern blues',
+  'Trip-hop & Downtempo': 'Trip-hop & downtempo', 'Afrobeats & Amapiano': 'Afrobeats & amapiano', 'Bebop & Hard bop': 'Bebop & hard bop', 'Electro swing': 'Electro swing',
+  'Americana & Alt-country': 'Americana & alternatív country', 'Industrial & EBM': 'Indusztriális & EBM',
 };
 const DICT = { hu: HU };
 

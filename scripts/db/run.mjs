@@ -465,6 +465,8 @@ function build() {
   const derived = deriveGenres(playable, discogs);
   console.log('derived subgenres:', JSON.stringify(derived));
   console.log('too small for the menu:', JSON.stringify(hideSmall(playable)));
+  // a song whose only genre was hidden (and too old for the parent genre) has no genre left: no card without a genre
+  for (let i = playable.length - 1; i >= 0; i--) if (!playable[i].okGenres.length) { const s = playable[i]; review.push({ artist: s.artist, title: s.title, genres: Object.keys(s.genres), reasons: ['genre too small for the menu'], years: s.year.by, isrc: s.isrc, tidal: s.ids.tidal ?? null }); playable.splice(i, 1); }
 
   // Popularity within each genre: mean percentile of the signals the song has (needs 2+), then band per genre and
   // decade: easy = top 30 %, normal = top 70 %, hard = all. Songs found through their artist (no playlist) do not move these
