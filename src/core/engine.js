@@ -15,7 +15,7 @@ export const wait = ms => new Promise(r => setTimeout(r, ms));
 const h = (html) => { const t = document.createElement('template'); t.innerHTML = html.trim(); return t.content.firstElementChild; };
 const fits = (cs, i, y) => (i === 0 || cs[i - 1].y <= y) && (i === cs.length || cs[i].y >= y);
 
-const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', mix: [], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, controls: 'gestures', sound: true, dev: false, lang: null };
+const DEF = { n0: 'Team 1', n1: 'Team 2', cat: 'pop', mix: [], diff: 'normal', y0: 0, y1: 0, clip: 15, start: -1, target: 10, tokens: 2, price: 2, window: 5, skips: 1, controls: 'gestures', sound: true, dev: false, lang: null };
 const OPTS = {
   diff: [['easy', 'Easy'], ['normal', 'Normal'], ['hard', 'Hard'], ['fan', 'Fan']],
   clip: [[8, '8 s'], [15, '15 s'], [25, '25 s']],
@@ -24,6 +24,7 @@ const OPTS = {
   tokens: [[0, '0'], [2, '2'], [3, '3']],
   price: [[1, '1'], [2, '2'], [3, '3']],
   window: [[0, 'Off'], [5, '5 s'], [8, '8 s']],
+  skips: [[1, '1 free'], [0, 'Always free']],
   controls: [['gestures', 'Tap & drag'], ['buttons', 'Buttons']],
   sound: [[true, 'On'], [false, 'Off']],
   lang: LANGS,
@@ -65,7 +66,7 @@ export function createGame(skin) {
   let cats = [], songs = [], loading = true, loadErr = '', tidalMod = null, tidalUser = null;
 
   const g = {
-    skin, root, scene, play, set, sfx, phase: 'menu', turn: 0, teams: [], deck: [], bin: [], tokens: [], active: null, steal: null, arming: null, L: null,
+    skin, root, scene, play, set, sfx, phase: 'menu', turn: 0, teams: [], deck: [], bin: [], tokens: [], skipped: [0, 0], active: null, steal: null, arming: null, L: null,
     get target() { return set.target; }, progress: 0, seats: [], run: 0,
   };
   let hover = null, dragging = null, stopT = null, winT = null, winLeft = 0;
@@ -202,6 +203,9 @@ export function createGame(skin) {
   const fill = (r, f, v) => r.querySelectorAll(`[data-f="${f}"]`).forEach(e => { if (e.textContent !== String(v)) e.textContent = v; });
   const owned = t => g.tokens.filter(k => k.owner === t && !g.steal?.toks.includes(k)).length;
   const canSteal = e => { const a = g.active; return !!a && (a.st === 'placed' || a.st === 'window') && a.team === 1 - e && !g.steal && owned(e) >= set.price && g.teams[a.team].cards.length > 0; };
+  /** Skipping: the first card of a turn is free, every further one costs a token (setting "skips"; 0 = always free). */
+  const skipCost = t => (set.skips && g.skipped[t] >= set.skips ? 1 : 0);
+  const canSkip = t => owned(t) >= skipCost(t);
   /** a team that wins with its next card */
   const near1 = t => g.phase === 'play' && !!g.teams[t] && g.teams[t].cards.length === set.target - 1;
   function seatState(t) {
@@ -212,7 +216,8 @@ export function createGame(skin) {
     if (a.team == null) return g.turn === t ? ['turn', tr('Drag it to your side'), ''] : ['idle', tr('{o} is up', { o }), ''];
     if (a.team === t) {
       const gest = set.controls === 'gestures';
-      if (a.k == null) return ['listen', tr(mine ? 'This card can win it!' : 'Listen…'), tr(gest ? 'Slide into timeline, or bin to skip' : 'Slide the card into your timeline')];
+      if (a.fail) return ['listen', tr('No sound from TIDAL'), tr('Tap the card to try again')];
+      if (a.k == null) return ['listen', tr(mine ? 'This card can win it!' : 'Listen…'), tr(!canSkip(t) ? 'No skips left: slide it into your timeline' : skipCost(t) ? 'Slide into timeline, or skip for 1 token' : gest ? 'Slide into timeline, or bin to skip' : 'Slide the card into your timeline')];
       if (g.steal) return ['placed', tr('{o} is stealing!', { o }), tr(gest ? 'Double-tap the card to flip it' : 'Flip the card')];
       if (a.st === 'window') return ['window', tr('{o} can steal', { o }), tr('The card flips when time is up')];
       return ['placed', tr('Happy with the spot?'), tr(gest ? 'Move or double-tap to flip' : 'Move the card or flip it')];
@@ -229,7 +234,7 @@ export function createGame(skin) {
       const [st, big, sub] = seatState(t), T = g.teams[t]; s.dataset.state = st;
       fill(s, 'name', T.name); fill(s, 'score', T.cards.length); fill(s, 'target', set.target); fill(s, 'tokens', owned(t)); fill(s, 'hint', big); fill(s, 'sub', sub); fill(s, 'deck', g.deck.length);
       const me = a?.team === t, en = {
-        play: me && a.au !== 'done' && a.st !== 'revealed', flip: me && a.st === 'placed', skip: me && (a.st === 'loose' || a.st === 'placed') && !g.steal,
+        play: me && a.au !== 'done' && a.st !== 'revealed', flip: me && a.st === 'placed', skip: me && (a.st === 'loose' || a.st === 'placed') && !g.steal && canSkip(t),
         steal: canSteal(t) || g.arming === t || (g.steal?.by === t && a?.st !== 'revealed'), pass: a?.st === 'window' && a.team === 1 - t && g.arming !== t, draw: !a && g.turn === t && g.phase === 'play',
       };
       for (const k in en) s.querySelectorAll(`[data-act="${k}"]`).forEach(b => { b.disabled = !en[k]; });
@@ -286,30 +291,41 @@ export function createGame(skin) {
       },
       start() { if (locked) return; a.drag = true; a.k = null; a.st = 'loose'; if (g.arming != null) g.arming = null; el.style.zIndex = 100; layoutGaps(); emit('grab', { card: el }); refresh(); },
       move(x, y, px, py) {
-        if (locked) return; const t = py < g.L.H / 2 ? 1 : 0, bin = a.team != null && inBin(px, py); place(el, x, y, t ? 180 : 0);
+        if (locked) return; const t = py < g.L.H / 2 ? 1 : 0, bin = a.team != null && inBin(px, py) && canSkip(a.team); place(el, x, y, t ? 180 : 0);
         setHover(!bin && near(t, py) ? { t, k: insertIndex(t, px), kind: 'card' } : null); binEl.classList.toggle('hot', bin);
       },
       cancel() { this.drop(el._x, el._y, el._x, el._y); },
       drop(x, y, px, py) {
         if (locked) return; a.drag = false; binEl.classList.remove('hot'); const t = py < g.L.H / 2 ? 1 : 0, hv = hover; setHover(null);
         if (hv) { take(a, hv.t); a.k = hv.k; a.st = 'placed'; a.x = a.y = null; emit('place', { team: hv.t, k: hv.k, card: el }); }
-        else if (inBin(px, py) && a.team != null) return discard();
+        else if (inBin(px, py) && a.team != null && canSkip(a.team)) return discard();
         else { if (Math.abs(py - g.L.H / 2) > g.L.ch * .45) take(a, t); a.x = clamp(x, g.L.cw / 2, g.L.W - g.L.cw / 2); a.y = clamp(y, g.L.ch / 2, g.L.H - g.L.ch / 2); if (a.team == null) { a.x = a.y = null; } }
         update(); if (a.team != null && a.au === 'idle') startClip();
       },
     });
   }
   function binIt(s) { s.bx = jit(.16); s.by = jit(.16); s.br = jit(24); s.el.classList.remove('live', 'good', 'bad'); if (!s.el.classList.contains('flip')) { face(s); s.el.classList.add('flip'); } g.bin.push(s); }
-  function discard() { const a = g.active; if (!a) return; endClip(); g.active = null; g.arming = null; binIt(a.s); emit('skip', { card: a.el, song: a.s }); update(); }
+  function discard() {
+    const a = g.active; if (!a || (a.team != null && !canSkip(a.team))) return; endClip();
+    if (a.team != null) { if (skipCost(a.team)) { const k = g.tokens.find(k => k.owner === a.team); k.owner = null; own(k); emit('token', { owner: null, token: k.el }); } g.skipped[a.team]++; }
+    g.active = null; g.arming = null; binIt(a.s); emit('skip', { card: a.el, song: a.s }); update(); }
 
   // ---------- clip ----------
   function startClip() {
-    const a = g.active; if (!a || a.au !== 'idle') return; a.left = set.clip * 1000; a.au = 'playing'; a.loading = true; a.el.classList.add('play', 'paused');
+    const a = g.active; if (!a || a.au !== 'idle') return; a.left = set.clip * 1000; a.au = 'playing'; a.loading = true; a.fail = false; a.el.classList.add('play', 'paused');
     clipStart(a.s, set.clip, set.start, {
-      playing() { if (g.active !== a || a.au === 'done') return; heard(a.s); a.loading = false; a.t0 = Date.now(); a.el.classList.remove('paused'); clearTimeout(stopT); stopT = setTimeout(finish, a.left); emit('play', { team: a.team, card: a.el }); refresh(); },
-      ended() { if (g.active === a) finish(); }, failed() { console.warn('TIDAL playback failed, playing a stand-in tune'); },
+      playing() { if (g.active !== a || a.au === 'done') return; a.fails = 0; heard(a.s); a.loading = false; a.t0 = Date.now(); a.el.classList.remove('paused'); clearTimeout(stopT); stopT = setTimeout(finish, a.left); emit('play', { team: a.team, card: a.el }); refresh(); if (!menuEl.hidden) toggleClip(); },
+      ended() { if (g.active === a) finish(); }, failed() { if (g.active === a) noSound(a); },
     });
     refresh();
+  }
+  // TIDAL could not play the song. Broken off halfway: the clip is simply over. No sound at all: the face-down card quietly becomes
+  // the next song of the deck (nobody has heard or seen it, so its place and a steal stay). Three in a row: it is the connection, not the songs.
+  function noSound(a) {
+    if (!a.loading) return finish();
+    a.el.classList.remove('play', 'paused'); a.au = 'idle'; a.loading = false; a.fails = (a.fails || 0) + 1; console.warn('TIDAL could not play', a.s.tid, a.s.a, '-', a.s.t);
+    if (a.fails < 3 && g.deck.length) { const s = g.deck.pop(); s.el = a.el; a.s.el = null; a.s = s; return startClip(); }
+    a.fails = 0; a.fail = true; emit('pause', { team: a.team }); refresh();
   }
   function toggleClip() {
     const a = g.active; if (!a || a.team == null) return; if (a.au === 'idle') return startClip(); if (a.loading) return;
@@ -353,7 +369,7 @@ export function createGame(skin) {
     await wait(skin.verdictMs ?? 1400); if (run !== g.run) return;
     const w = result.kind === 'correct' ? t : result.kind === 'stolen' ? e : null;
     if (w === t) cs.splice(a.k, 0, s); else if (w === e) { const ec = g.teams[e].cards; let i = ec.findIndex(x => x.y > s.y); if (i < 0) i = ec.length; ec.splice(i, 0, s); }
-    a.el.classList.remove('live'); g.active = null; if (st) { st.toks.forEach(k => { k.owner = null; own(k); }); g.steal = null; } if (w == null) binIt(s); g.turn = e;
+    a.el.classList.remove('live'); g.active = null; if (st) { st.toks.forEach(k => { k.owner = null; own(k); }); g.steal = null; } if (w == null) binIt(s); g.turn = e; g.skipped = [0, 0];
     setTimeout(() => s.el.classList.remove('good', 'bad'), 900); emit('settled', { winner: w, card: s.el, song: s }); emit('turn', { team: g.turn }); update();
     if (w != null && g.teams[w].cards.length >= set.target) setTimeout(() => { if (run === g.run) win(w); }, 900);
   }
@@ -390,7 +406,7 @@ export function createGame(skin) {
     const info = { winner: t, note, teams: g.teams.map(x => ({ name: x.name, cards: x.cards.length, songs: x.cards })), target: set.target };
     info.note = note && tr(note); winEl.innerHTML = skin.winHTML(info); localize(winEl, 'ol,.fan,.lml,[data-song]'); winEl.hidden = false; emit('win', { ...info, root: winEl });
   }
-  function reset() { sfx.hush(); g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; }
+  function reset() { sfx.hush(); g.run++; clearInterval(winT); clearTimeout(stopT); clipStop(); play.querySelectorAll('.card,.tok').forEach(e => e.remove()); g.active = g.steal = g.arming = null; hover = null; mark.hidden = true; g.bin = []; g.tokens = []; g.skipped = [0, 0]; }
   /** opts (tests, demos): deal: [cards, cards], tokens: [n, n], songs */
   function start(opts = {}) {
     scrollTo(0, 0); root.querySelector('#tidalAuth')?.remove();
@@ -404,6 +420,7 @@ export function createGame(skin) {
   }
 
   // ---------- menu model ----------
+  let sized = {};
   const m = {
     set, get cats() { return cats; }, get inGame() { return g.phase === 'play'; },
     get cat() { return cats.find(c => c.id === set.cat); },
@@ -417,7 +434,9 @@ export function createGame(skin) {
     /** songs per year at this difficulty, for a histogram: [[year, count], ...] over the whole span */
     get histogram() { const n = {}; for (const s of pick(songs, { ...set, y0: 0, y1: 9999 })) n[s.y] = (n[s.y] || 0) + 1; const [a, b] = m.span; return Array.from({ length: b - a + 1 }, (_, i) => [a + i, n[a + i] || 0]); },
     get count() { return pick(songs, set).length; }, get loading() { return loading; }, get ready() { return !loading && m.count >= 6; },
-    get status() { return loading ? tr('Loading songs…') : loadErr ? tr(loadErr) : tr('{n} songs', { n: m.count }); },
+    /** cards in one game's deck (the rules per year and artist leave out many songs), or 0 while loading */
+    get deckSize() { const p = pick(songs, set), k = `${set.diff}|${set.y0}|${set.y1}|${p.length}`; if (sized.of !== songs || sized.k !== k) sized = { of: songs, k, n: p.length ? buildDeck(p).length : 0 }; return sized.n; },
+    get status() { return loading ? tr('Loading songs…') : loadErr ? tr(loadErr) : tr('{n} songs, {d} per game', { n: m.count, d: m.deckSize }); },
     get account() { return tidalUser ? `TIDAL: ${tidalUser.username}` : tr(__DEMO__ ? 'Design preview: stand-in tunes instead of the real songs' : 'No TIDAL login: stand-in tunes'); },
     async change(key, val) {
       set[key] = val; if (key === 'cat' && val) openCat = openOf(val); if (key === 'mix' && !val.length && !set.cat) set.cat = DEF.cat;
@@ -450,6 +469,7 @@ export function createGame(skin) {
       // the language comes first, in the same dress as the skin's other settings
       const like = more.querySelector('[data-opts="sound"]').parentElement, row = like.cloneNode(true), first = more.querySelector('[data-opts="clip"]').parentElement;
       row.querySelector('[data-opts]').dataset.opts = 'lang'; row.querySelector('h2,h3,.lb').textContent = 'Language'; first.before(row);
+      const skips = like.cloneNode(true); skips.querySelector('[data-opts]').dataset.opts = 'skips'; skips.querySelector('h2,h3,.lb').textContent = 'Skips per turn'; like.before(skips);
       const pop = h('<div id="settings" data-settings hidden><div class="set-box" role="dialog" aria-modal="true" aria-label="Settings"><header><h2>Settings</h2><button type="button" class="set-x" data-act="more" aria-label="Close settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></header></div></div>');
       more.removeAttribute('data-more'); more.hidden = false; more.classList.add('set-body'); pop.firstChild.append(more); menuEl.append(pop);
       pop.addEventListener('click', e => { if (e.target === pop) pop.hidden = true; });
@@ -675,7 +695,7 @@ export function createGame(skin) {
     if (name === 'steal' || name === 'stolen') { commitSteal(1, a.good); await wait(900); if (name === 'steal') return; }
     g.target !== 10 && (set.target = 10); return reveal();
   };
-  Object.assign(g, { near1, start, win, openMenu, update, reveal, armSteal, commitSteal, place, syncBg });
+  Object.assign(g, { near1, source, start, win, openMenu, update, reveal, armSteal, commitSteal, place, syncBg });
   window.__tb = g;
   return g;
 }

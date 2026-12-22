@@ -30,8 +30,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm test
       - run: npm run build
-      - run: if [ -d data ]; then cp -r data dist/data; fi
+      # also copies the three data files the game loads into dist/data (the lookups, about 100 MB, stay out of the site)
+      - run: node tests/run.mjs quick
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

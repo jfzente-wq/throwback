@@ -12,9 +12,10 @@ Draw a card, listen to a short audio clip via **TIDAL**, and place the track int
 
 1. **Gather two teams** around one iPad placed flat on a table between you.
 2. **Sign in with TIDAL** directly in your browser (uses OAuth PKCE—no backend or shared credentials).
-3. **Pick your category & difficulty** (`Easy`, `Normal`, or `Hard`).
+3. **Pick your genres, years and difficulty** (`Easy`, `Normal`, `Hard` or `Fan`). Drag several genres into the box to mix them.
 4. **Listen & place:** A song starts playing automatically past the intro. Discuss with your team and place the card where it belongs chronologically in your timeline.
-5. **Reveal & keep:** If the release year placement is accurate, your team keeps the card.
+5. **Reveal & keep:** If the placement is right, your team keeps the card. If it is wrong, the other team can steal it with tokens.
+6. **Skip:** The first skipped card of a turn is free, every further one costs a token (can be changed in Settings).
 
 ---
 
@@ -22,22 +23,30 @@ Draw a card, listen to a short audio clip via **TIDAL**, and place the track int
 
 - **Tabletop Pass-and-Play:** Designed specifically for shared-table iPad play.
 - **Zero-Backend Static Architecture:** Built with **Vite + plain JavaScript**, hosted on **GitHub Pages**, and backed entirely by static JSON files in `data/`. Nothing is fetched from Wikipedia or external scrapers during gameplay.
-- **Strictly Verified Release Years:** Every playable track has its **original recording release year** cross-checked against Wikipedia and Wikidata (`P577`). Chart years, remasters, compilations, covers, and live versions are filtered out—anything uncertain goes to `data/review.json` and is never played.
-- **Balanced Deck Rules:**
-  - Maximum of **2 songs from the same release year** per game deck.
-  - Songs are scored by recognisability (Wikimedia 12-month pageviews, Wikidata language count, YouTube views, and chart rank) normalized within each decade.
-  - Difficulty bands per year: **Easy** (top 10), **Normal** (top 25), **Hard** (all verified tracks).
+- **Checked Release Years:** The card shows the first public release of the recording that plays. A year needs two signs that agree, for example MusicBrainz and Wikipedia / Wikidata, or MusicBrainz and the album date in a shop. For Hungarian songs, where sources are thin, one source can be enough. Doubtful songs go to `data/db/review.json` and are never played. Mistakes are still possible: please report them as an issue.
+- **Balanced Decks:** At most 2 songs per release year (3 or 4 in genres that cover only a few years) and 3 per artist. Songs heard in earlier games come last.
+- **When a song will not play:** The game swaps it for another one without showing it.
 
 ---
 
 ## Song Database (`data/`)
 
+About 27,000 playable songs in nearly 150 genres.
+
 | File | Purpose |
 | :--- | :--- |
-| `data/global.json` | Verified US Billboard Year-End Hot 100 songs (1959–2026, up to 50 per year). |
-| `data/review.json` | Tracks excluded from gameplay due to release-year conflicts, covers, or missing TIDAL matches. |
-| `data/blocklist.json` | Song IDs manually excluded after play-testing. |
-| `data/report.md` | Automated coverage, pool size, and verification summary from the latest data build. |
+| `data/db/game.json` | What the game loads: songs, years, TIDAL ids, genres and difficulty. |
+| `data/songs_v1.json` | The "US charts" list. `scripts/db/sync-charts.mjs` keeps it in line with the database. |
+| `data/db/songs.json` | The same songs with their year sources. |
+| `data/db/review.json` | Songs left out, with the reason. |
+| `data/db/report.md` | Summary of the latest build. |
+| `data/blocklist.json` | Songs taken out after play-testing. |
+
+---
+
+## Tests
+
+`npm test` checks the deck rules and the TIDAL layer. `npm run build` and then `npm run test:browser` plays real games in Chrome in every look. A short version of both runs before each deploy.
 
 ---
 
@@ -55,9 +64,9 @@ Draw a card, listen to a short audio clip via **TIDAL**, and place the track int
 
 - **Frontend:** Vite, Vanilla JavaScript, HTML/CSS
 - **Playback & Auth:** TIDAL Catalogue API & OAuth 2.1 PKCE
-- **Data Pipeline:** Node.js scripts automated via GitHub Actions (Wikimedia, Wikidata, YouTube Data API v3, TIDAL API)
+- **Data Pipeline:** Node.js scripts, partly on GitHub Actions (MusicBrainz, ListenBrainz, Wikipedia, Wikidata, Discogs, Deezer, YouTube, TIDAL)
 - **Hosting:** GitHub Pages
 
 ## License
 
-Released under the [MIT License](LICENSE).
+The code is released under the [MIT License](LICENSE). The song data in `data/` is **not** covered by it: see [data/LICENSE.md](data/LICENSE.md).

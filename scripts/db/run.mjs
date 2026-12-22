@@ -256,6 +256,15 @@ function albumBeforeSingle(s) {
   s.year = { status: 'verified', year: x.year, by: s.year.by, note: 'album before single' };
   s.sources.add(x.url);
 }
+// yearVerdict trusts MusicBrainz when it is one year before Wikipedia / Wikidata (album before single). But MusicBrainz is often
+// simply one year early (The Real Slim Shady 1999, Take Me Out 2003). When the ISRC was given out in the later year too and nothing
+// else knows the earlier one (Discogs, an album in a shop, Gemini), the later year is right.
+function oneYearEarly(s, masters) {
+  if (s.year.status !== 'verified' || s.year.note !== 'album before single' || s.year.year !== s.year.by['first-release']) return;
+  const y = s.year.year, m = /^[A-Z]{2}[A-Z0-9]{3}(\d\d)\d{5}$/.exec(s.isrc ?? ''), coded = m && (+m[1] > 26 ? 1900 : 2000) + +m[1];
+  if (coded !== y + 1 || HINTS[s.key] === y || (masters ?? []).some((d) => d.year && d.year <= y) || s.years.some((a) => a.kind === 'album' && a.year === y)) return;
+  s.year = { status: 'verified', year: y + 1, by: s.year.by, note: 'single year, ISRC agrees' };
+}
 // The year sources date a compilation, a reissue or the album, but the recording was out earlier.
 // [{ artist, title, year, url, evidence }] counts only when the quoted page names that year AND a second source fits it: the
 // earliest Discogs release, a shop or year source, or the year in the ISRC. A song without that second source is held.
@@ -393,6 +402,7 @@ function build() {
       s.sources.add(src);
     }
     s.year = yearVerdict(s);
+    oneYearEarly(s, discogs[s.key]);
     discogsConfirms(s, discogs[s.key], Object.keys(c.genres));
     albumBeforeSingle(s);
     s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount, ...(x.viaArtist && { viaArtist: true }) }]));

@@ -10,7 +10,7 @@ You can add a new category (for example, `data/hungary.json`, `data/germany.json
 1. **Original release year only:** Never use the chart year, remaster year, compilation year, or re-recording date. If a song was released in November 1984 and charted in 1985, its `year` is `1984`.
 2. **Two-source verification:** Every song's release year must be verified against at least two reliable sources (e.g., Wikipedia infobox + Wikidata `P577`), recorded in `yearSources`.
 3. **No guessing:** If sources disagree, a song is a cover pointing to an older original article, or the version on TIDAL is a live/remix/karaoke track, exclude it from the playable JSON.
-4. **Playable deck size:** Because a game allows **at most 2 songs from the same release year**, a playable category needs at least **15 covered years** per difficulty band (~25–35+ cards minimum).
+4. **Playable deck size:** Because a game normally allows **at most 2 songs from the same release year** (up to 4 in genres of only a few years), a playable category needs at least **15 covered years** per difficulty band (~25–35+ cards minimum).
 5. **No secrets or paid APIs:** Never commit API keys, client secrets, or tokens.
 
 ### Required JSON Schema (`data/<category>.json`)

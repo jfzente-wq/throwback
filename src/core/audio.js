@@ -77,7 +77,8 @@ function graph() {
   master.connect(analyser); analyser.connect(ctx.destination);
 }
 
-/** Starts a clip. cb.playing() fires when sound really starts, cb.ended() if the stream runs out, cb.failed() on a TIDAL error. */
+/** Starts a clip. cb.playing() fires when sound really starts, cb.ended() if the stream runs out, cb.failed() on a TIDAL error
+ *  (the game then takes another song: a made-up tune cannot be guessed). */
 export function clipStart(song, clipSec, startSec, cb) {
   clipStop(); const my = ++gen; clipPaused = false; unlock();
   if (song.src) {
@@ -91,7 +92,7 @@ export function clipStart(song, clipSec, startSec, cb) {
     source.tidal.tidalStart(song.tid, startSec, clipSec, song.st, {
       onPlaying() { if (my === gen) { beatT0 = performance.now() / 1000; cb.playing(); } },
       onEnded() { if (my === gen) cb.ended(); },
-      onError() { if (my !== gen) return; source.tidal.tidalStop(); cb.failed(); kind = 'synth'; synth(song.seed || 1, clipSec); cb.playing(); },
+      onError() { if (my !== gen) return; source.tidal.tidalStop(); kind = null; cb.failed(); },
     });
     return;
   }

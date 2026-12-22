@@ -6,7 +6,7 @@ import { initTidal, startLogin, handleRedirect, pastedToQuery, isLoggedIn, loadU
 // Songs come from the verified database (data/songs_v1.json for global, or data/<category>.json).
 // Fallback stand-in list only for playing without TIDAL (generated tunes).
 const SONGS=[["Elvis Presley","Jailhouse Rock",1957],["Ben E. King","Stand by Me",1961],["The Beatles","Hey Jude",1968],["Omega","Gyöngyhajú lány",1969],["Don McLean","American Pie",1971],["Queen","Bohemian Rhapsody",1975],["ABBA","Dancing Queen",1976],["Fleetwood Mac","Dreams",1977],["Bee Gees","Stayin' Alive",1977],["Gloria Gaynor","I Will Survive",1978],["Survivor","Eye of the Tiger",1982],["Toto","Africa",1982],["Cyndi Lauper","Girls Just Want to Have Fun",1983],["Prince","Purple Rain",1984],["Kate Bush","Running Up That Hill",1985],["Bon Jovi","Livin' on a Prayer",1986],["Madonna","Like a Prayer",1989],["Nirvana","Smells Like Teen Spirit",1991],["Whitney Houston","I Will Always Love You",1992],["Oasis","Wonderwall",1995],["Spice Girls","Wannabe",1996],["Britney Spears","...Baby One More Time",1998],["Eminem","Lose Yourself",2002],["Beyoncé","Crazy in Love",2003],["Rihanna","Umbrella",2007],["Adele","Rolling in the Deep",2010],["Daft Punk","Get Lucky",2013],["Pharrell Williams","Happy",2013],["Avicii","Wake Me Up",2013],["The Weeknd","Blinding Lights",2019]];
-const MAX_PER_YEAR=2,MAX_PER_ARTIST=12,MAX_ARTIST_PER_DECK=3;
+const PER_YEAR=[2,3,4],MIN_DECK=36,MAX_PER_ARTIST=12,MAX_ARTIST_PER_DECK=3;
 const artistKey=s=>String(s.a||'').trim().toLowerCase();
 const capCount=(list,key,max)=>{const n={};return list.filter(s=>(n[key(s)]=(n[key(s)]||0)+1)<=max)};
 const capPoolArtists=list=>{
@@ -18,8 +18,9 @@ const capPoolArtists=list=>{
   return out;
 };
 
-// Rule: one game's deck holds at most MAX_PER_YEAR songs per year and MAX_ARTIST_PER_DECK per artist (from top MAX_PER_ARTIST per artist in genre pools).
-const buildDeck=pool=>shuffle(capCount(capCount(shuffle(capPoolArtists(pool)),s=>s.y,MAX_PER_YEAR),artistKey,MAX_ARTIST_PER_DECK));
+// Rule: one game's deck holds at most 2 songs per year (3 or 4 when it would have fewer than MIN_DECK cards) and MAX_ARTIST_PER_DECK per artist (from top MAX_PER_ARTIST per artist in genre pools).
+const deckOf=(pool,n)=>shuffle(capCount(capCount(shuffle(capPoolArtists(pool)),s=>s.y,n),artistKey,MAX_ARTIST_PER_DECK));
+const buildDeck=pool=>{let d=[];for(const n of PER_YEAR){d=deckOf(pool,n);if(d.length>=MIN_DECK)break}return d};
 let tidalSongs=[],resolving=false,startSec=-1,kind=null,dbInfo='';
 const BANDS={easy:['easy'],normal:['easy','normal'],hard:['easy','normal','hard'],fan:['easy','normal','hard','fan']};
 // songs a new deck may use: difficulty band and the chosen year range
@@ -335,7 +336,7 @@ function start(keep){
   $('#peek').hidden=!dev;$('#obsc').hidden=!dev;$('#peekbox').hidden=true;
   const pool=mine.length>=6?mine:user?pickable():SONGS.map(([a,t,y],i)=>({a,t,y,seed:i+1}));
   deck=buildDeck(pool);
-  info('Deck built',{source:mine.length>=6?'MP3':user?`TIDAL ${$('#cat').value} ${$('#diff').value}`:'stand-in tunes',cards:deck.length,from:pool.length,maxPerYear:MAX_PER_YEAR});
+  info('Deck built',{source:mine.length>=6?'MP3':user?`TIDAL ${$('#cat').value} ${$('#diff').value}`:'stand-in tunes',cards:deck.length,from:pool.length});
   bin=[];tokens=[];active=null;hover=null;steal=null;
   teams=[0,1].map(i=>({name:$('#n'+i).value.trim()||'Team '+(i+1),cards:[]}));
   L();T.classList.add('still');
@@ -411,7 +412,12 @@ function play(){
       onEnded(){if(active===a)finish()},
       onError(){
         if(active!==a||(a.au!=='playing'&&a.au!=='paused'))return;
-        tidalStop();kind='synth';a.loading=false;a.au='playing';a.t0=Date.now();a.el.classList.remove('paused');
+        tidalStop();
+        if(!a.loading)return finish();
+        // no sound at all: the face-down card becomes the next song of the deck
+        a.fails=(a.fails||0)+1;
+        if(a.fails<3&&deck.length){const s=deck.pop();s.el=a.el;a.s.el=null;a.s=s;a.loading=false;a.au='idle';a.el.classList.remove('play','paused');updDeck();setHint('That song did not play','Trying another one');return play()}
+        kind='synth';a.loading=false;a.au='playing';a.t0=Date.now();a.el.classList.remove('paused');
         setHint('TIDAL playback failed','Playing a stand-in tune');synth(a.s.seed||1);clearTimeout(stopT);stopT=setTimeout(finish,a.left);
       }
     });

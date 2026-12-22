@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test tests/decks.test.mjs tests/tidal.test.mjs",
+    "test:browser": "node tests/run.mjs"
   },
   "dependencies": {
     "@tidal-music/api": "0.70.0",
@@ -15,6 +17,7 @@
   },
   "devDependencies": {
     "cheerio": "1.2.0",
+    "puppeteer-core": "^26.1.0",
     "vite": "8.4.2"
   }
 }

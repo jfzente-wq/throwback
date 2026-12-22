@@ -143,12 +143,14 @@ function stripCrossOrigin() {
 let cur = null;      // callbacks of the clip currently owned by the game
 let gen = 0;         // bumps on every start/stop so stale async steps bail out
 let resetting = Promise.resolve();
+const START_MS = 8000; // no sound this long after a load: the song counts as failed
+let slowT = null;
 let previewLen = null; // set once we learn the account only gets previews (~30 s)
 
 function wirePlayerEvents() {
   Player.events.addEventListener('playback-state-change', (e) => {
     const st = e.detail.state;
-    if (cur && st === 'PLAYING' && !cur.started) { cur.started = true; cur.onPlaying?.(); }
+    if (cur && st === 'PLAYING' && !cur.started) { clearTimeout(slowT); cur.started = true; cur.onPlaying?.(); }
   });
   Player.events.addEventListener('media-product-transition', (e) => {
     const c = e.detail.playbackContext;
@@ -174,6 +176,8 @@ function wirePlayerEvents() {
 export async function tidalStart(tid, startSec, clipSec, st, cb) {
   const my = ++gen;
   cur = { ...cb, started: false };
+  const watch = () => { clearTimeout(slowT); slowT = setTimeout(() => { if (my === gen && cur && !cur.started) { error('TIDAL gave no sound in time', tid); cur.onError?.('timeout'); } }, START_MS); };
+  watch();
   await resetting;
   if (my !== gen) return;
   stripCrossOrigin();
@@ -198,6 +202,7 @@ export async function tidalStart(tid, startSec, clipSec, st, cb) {
     if (dur && Math.abs(fit(dur, full) - pos) > 0.5) {
       pos = fit(dur, full);
       info(`Stream is ${Math.round(dur)} s (${ctx.actualAssetPresentation}) → reloading at ${pos} s so the clip fits`);
+      watch();
       await Player.load(product, pos);
       if (my !== gen) return;
     }
@@ -214,7 +219,9 @@ export function tidalPause() { try { Player.pause(); } catch (e) { error('pause 
 export function tidalResume() { Player.play().catch((e) => { if (e?.name !== 'AbortError') error('resume failed', e); }); }
 export function tidalStop() {
   gen++;
+  clearTimeout(slowT);
   cur = null;
   try { Player.pause(); } catch {}
-  resetting = Player.reset().catch(() => {});
+  // a reset that hangs must not block the next song
+  resetting = Promise.race([Player.reset().catch(() => {}), new Promise((r) => setTimeout(r, 2000))]);
 }
