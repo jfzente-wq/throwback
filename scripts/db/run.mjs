@@ -265,6 +265,16 @@ function oneYearEarly(s, masters) {
   if (coded !== y + 1 || HINTS[s.key] === y || (masters ?? []).some((d) => d.year && d.year <= y) || s.years.some((a) => a.kind === 'album' && a.year === y)) return;
   s.year = { status: 'verified', year: y + 1, by: s.year.by, note: 'single year, ISRC agrees' };
 }
+// Artists that playlists put into a genre they do not belong to (Thrift Shop in swing). { genre: { move, artists } }: the genre is taken
+// off their songs; a song that would have no fitting genre left goes to `move` instead.
+const NOT_GENRE = Object.entries(readJson(new URL('./not-genre.json', import.meta.url), {})).map(([g, x]) => [g, x.move, new Set(x.artists.map(canonArtist))]);
+function dropNoise(s) {
+  for (const [g, move, artists] of NOT_GENRE) {
+    if (!s.genres[g] || !artists.has(canonArtist(s.artist))) continue;
+    const was = s.genres[g]; delete s.genres[g];
+    if (!Object.keys(s.genres).some((x) => genreFits(s, x))) s.genres[move] = was;
+  }
+}
 // The year sources date a compilation, a reissue or the album, but the recording was out earlier.
 // [{ artist, title, year, url, evidence }] counts only when the quoted page names that year AND a second source fits it: the
 // earliest Discogs release, a shop or year source, or the year in the ISRC. A song without that second source is held.
@@ -408,6 +418,7 @@ function build() {
     s.genres = Object.fromEntries(Object.entries(c.genres).map(([g, x]) => [g, { genreAgree: x.genreAgree, playlists: x.playlistCount, ...(x.viaArtist && { viaArtist: true }) }]));
     s.wrongGenres = wrongGenres(c, s.tags);
     for (const g of s.wrongGenres) delete s.genres[g];
+    dropNoise(s);
     hungarianSingle(s, Object.keys(s.genres));
     firstRelease(s, discogs[s.key]);
     hintDisagrees(s);

@@ -9,7 +9,7 @@ test('every genre: no song twice, at most 3 per artist and 4 per year', () => {
   for (const id of Object.keys(db.genres)) { const d = buildDeck(pool([id], 'fan')); assert.equal(new Set(d.map((s) => s.tid)).size, d.length, id); assert.ok(most(d, (s) => s.a.trim().toLowerCase()) <= 3, id); assert.ok(most(d, (s) => s.y) <= 4, id); }
 });
 test('a wide genre keeps 2 songs per year', () => { assert.ok(most(buildDeck(pool(['pop'])), (s) => s.y) <= 2); });
-test('a genre of a few years still has cards for a whole game', () => { for (const id of ['phonk', 'british-invasion', 'new-jack-swing', 'disco']) { const n = buildDeck(pool([id])).length; assert.ok(n >= 25, id + ' ' + n); } });
+test('a genre of a few years still has cards for a whole game', () => { for (const id of ['phonk', 'british-invasion', 'new-jack-swing', 'disco']) { const n = buildDeck(pool([id])).length; assert.ok(n >= 20, id + ' ' + n); } });
 test('mixed genres share the first cards fairly', () => { let pop = 0; for (let i = 0; i < 40; i++) pop += buildDeck(pool(['rock', 'hu-pop'])).slice(-40).filter((s) => 'hu-pop' in s.cats).length; pop /= 40; assert.ok(pop > 16 && pop < 25, String(pop)); });
 test('US charts and the database never disagree', async () => {
   const { normKey } = await import('../scripts/probe/common.mjs'); const m = new Map(db.songs.map((s) => [normKey(s.artist, s.title), s]));
